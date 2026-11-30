@@ -329,7 +329,12 @@ include 'includes/header.php';
         </div>
         <div class="ivf-sec"><div class="ivf-sec-h"><i class="fa-solid fa-paperclip"></i> Invoice document <span style="font-weight:500;text-transform:none;letter-spacing:0;color:#64748b">(optional)</span></div>
             <div class="ivf-fl"><div class="ivf-file-cur" data-ivf-filecur hidden></div><input type="file" id="ivfFile" accept="application/pdf,.pdf" data-testid="ivf-file">
-                <div class="ivf-small">PDF only, up to <?= (int)(invoiceMaxBytes() / 1048576) ?> MB. You can also use Generate Invoice later.</div><div class="ivf-e" data-e="file"></div></div></div>
+                <div class="ivf-small">
+                    PDF only, up to
+                    <?= (int)(invoiceMaxBytes() / 1048576) ?> MB.
+                    Download PDF automatically attaches the generated
+                    invoice here. You can also upload a PDF manually.
+                </div><div class="ivf-e" data-e="file"></div></div></div>
 
         <div class="ivf-sec" data-testid="ivf-rec-sec"><div class="ivf-sec-h"><i class="fa-solid fa-droplet"></i> Recovery invoice <span style="font-weight:500;text-transform:none;letter-spacing:0;color:#64748b">(optional)</span></div>
             <div class="ivf-fl"><label class="ivf-recon"><input type="checkbox" id="ivfRecOn" data-testid="ivf-rec-on"> Add a recovery invoice for this vessel too</label><div class="ivf-e" data-e="rec_on"></div></div>
@@ -698,6 +703,44 @@ window.INV_CONFIG = <?= json_encode([
             document.getElementById('ivfNo')?.value.trim()
             || 'YMR-Invoice';
 
+
+        // Automatically attach the generated PDF
+        // to the Invoice Document field.
+
+        var generatedFileName =
+            invoiceNo.replace(
+                /[^A-Za-z0-9._-]+/g,
+                '_'
+            ) + '.pdf';
+
+        var fileInput =
+            document.getElementById('ivfFile');
+
+        if (fileInput) {
+
+            var generatedFile = new File(
+                [blob],
+                generatedFileName,
+                {
+                    type: 'application/pdf',
+                    lastModified: Date.now()
+                }
+            );
+
+            var transfer = new DataTransfer();
+
+            transfer.items.add(generatedFile);
+
+            fileInput.files = transfer.files;
+
+            fileInput.dispatchEvent(
+                new Event('change', {
+                    bubbles: true
+                })
+            );
+        }
+
+        // Continue with the normal PDF download.
 
         var a =
             document.createElement('a');
