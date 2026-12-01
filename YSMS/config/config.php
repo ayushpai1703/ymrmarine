@@ -77,8 +77,8 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'GET' && isset($_GET['ysms_page'])
 // 🔐 మీ లైవ్ సర్వర్ / cPanel డేటాబేస్ కనెక్షన్ వివరాలు
 // (env variable సెట్ చేసి ఉంటే దాన్ని వాడుతుంది, లేకపోతే కింద ఉన్న డిఫాల్ట్ విలువలనే వాడుతుంది —
 //  కాబట్టి ఇప్పుడు ఏమీ మారదు, కానీ future లో సర్వర్ env vars లో పెట్టి ఇక్కడి నుండి ప్లెయిన్‌టెక్స్ట్ తీసేయొచ్చు)
-define('DB_HOST', getenv('YSMS_DB_HOST') ?: '/cloudsql/ymr-sms:asia-south1:ymrmarine');
-define('DB_USER', getenv('YSMS_DB_USER') ?: 'ysms_user');
+define('DB_HOST', getenv('YSMS_DB_HOST') ?: '127.0.0.1');
+define('DB_USER', getenv('YSMS_DB_USER') ?: 'root');
 define('DB_PASS', getenv('YSMS_DB_PASS') ?: '');
 define('DB_NAME', getenv('YSMS_DB_NAME') ?: 'ysms_db');
 define('SITE_NAME', 'YMR Survey Management System');
@@ -174,6 +174,19 @@ function checkAuth() {
         exit();
     }
     csrf_require();
+}
+
+/** Verify the stored credential using its hash format. */
+function ysmsPasswordMatches(string $password, string $stored): bool {
+    if ($password === '' || $stored === '') return false;
+    if (password_verify($password, $stored)) return true;
+    // Older crypt formats may be outside password_verify's supported set.
+    if (preg_match('~^(?:\$|_[./0-9A-Za-z]{19}$|[./0-9A-Za-z]{13}$)~D', $stored)) {
+        $result = crypt($password, $stored);
+        return strlen($result) > 2 && hash_equals($stored, $result);
+    }
+    // Preserve existing plaintext accounts until their password is reset.
+    return hash_equals($stored, $password);
 }
 
 function sanitize($data) {

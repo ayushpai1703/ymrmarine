@@ -21,8 +21,8 @@ require_once __DIR__ . '/../config/config.php';
             --card-bg: #ffffff;
             --text-dark: #1e293b;
             --text-muted: #64748b;
-            --accent-purple: #5B2DEE;
-            --accent-purple2: #6C4CF1;
+            --accent-purple: #2dc1ee;
+            --accent-purple2: #4ccaf1;
             --accent-blue: #2563EB;
             --accent-green: #16A34A;
             --accent-orange: #EA580C;
@@ -101,7 +101,7 @@ require_once __DIR__ . '/../config/config.php';
 
         .profile-menu-wrap { position: relative; flex: 0 0 45px; z-index: 1200; }
         .profile-menu-trigger { width: 45px; height: 45px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease; }
-        .profile-menu-trigger:hover, .profile-menu-trigger:focus-visible { transform: translateY(-1px); box-shadow: 0 0 0 3px rgba(59,50,179,.14); outline: none; }
+        .profile-menu-trigger:hover, .profile-menu-trigger:focus-visible { transform: translateY(-1px); box-shadow: 0 0 0 3px rgba(50,149,179,.14); outline: none; }
         .profile-dropdown-menu { position: absolute; top: calc(100% + 10px); right: 0; min-width: 178px; background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: 7px; box-shadow: 0 16px 34px rgba(15,23,42,.16); opacity: 0; visibility: hidden; transform: translateY(-8px) scale(.98); transform-origin: top right; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; }
         .profile-menu-wrap.open .profile-dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
         .profile-dropdown-item { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 10px; color: var(--text-dark); text-decoration: none; font-size: 13px; font-weight: 600; transition: background-color .18s ease, transform .18s ease; }
@@ -227,8 +227,8 @@ require_once __DIR__ . '/../config/config.php';
         }
         .global-search-wrap .search-control:focus {
             outline: none;
-            border-color: rgba(91,45,238,.35);
-            box-shadow: 0 4px 16px rgba(91,45,238,.12);
+            border-color: rgba(45,193,238,.35);
+            box-shadow: 0 4px 16px rgba(45,193,238,.12);
         }
 
         .overview-grid {
@@ -341,8 +341,8 @@ require_once __DIR__ . '/../config/config.php';
         .stat-title.stat-title--blue .stat-title-icon { background: rgba(37,99,235,.14); color: #2563EB; }
         .stat-title.stat-title--orange { color: #c2410c; background: #FFF1E8; }
         .stat-title.stat-title--orange .stat-title-icon { background: rgba(234,88,12,.14); color: #EA580C; }
-        .stat-title.stat-title--purple { color: #5B21B6; background: #F3EEFE; }
-        .stat-title.stat-title--purple .stat-title-icon { background: rgba(91,45,238,.14); color: #5B2DEE; }
+        .stat-title.stat-title--purple { color: #2193b6; background: #eefafe; }
+        .stat-title.stat-title--purple .stat-title-icon { background: rgba(45,193,238,.14); color: #2dc1ee; }
 
         .stat-val {
             font-size: 19px;
@@ -421,7 +421,7 @@ require_once __DIR__ . '/../config/config.php';
         .center-fab-btn {
             width: 58px;
             height: 58px;
-            background: linear-gradient(155deg, #4d43d6, var(--accent-purple));
+            background: linear-gradient(155deg, #43b4d6, var(--accent-purple));
             border-radius: 50%;
             display: flex;
             justify-content: center;
@@ -429,7 +429,7 @@ require_once __DIR__ . '/../config/config.php';
             color: white;
             font-size: 22px;
             margin-top: -34px;
-            box-shadow: 0 8px 20px rgba(59, 50, 179, .42), 0 0 0 5px rgba(255,255,255,.9);
+            box-shadow: 0 8px 20px rgba(50,149,179, .42), 0 0 0 5px rgba(255,255,255,.9);
             cursor: pointer;
             border: none;
             transition: transform .18s cubic-bezier(.4,0,.2,1), box-shadow .18s ease;
@@ -510,7 +510,7 @@ require_once __DIR__ . '/../config/config.php';
         .ysms-ms { position: relative; min-width: 0; }
         .ysms-ms > select { display: none !important; }
         .ysms-ms-trigger { width: 100%; min-width: 0; display: flex; align-items: center; gap: 6px; padding: 9px 10px; border: 1px solid var(--border-color); border-radius: 9px; color: var(--text-dark); background: #f8fafc; font-size: 12px; text-align: left; cursor: pointer; }
-        .ysms-ms-trigger.has-value { border-color: #A78BFA; background: #F3EEFE; color: #5B2DEE; font-weight: 600; }
+        .ysms-ms-trigger.has-value { border-color: #8fdef6; background: #eefafe; color: #2dc1ee; font-weight: 600; }
         .ysms-ms-label { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .ysms-ms-trigger i { font-size: 9px; color: #94A3B8; flex: none; transition: transform .15s ease; }
         .ysms-ms.open .ysms-ms-trigger i { transform: rotate(180deg); }
@@ -518,18 +518,18 @@ require_once __DIR__ . '/../config/config.php';
         .ysms-ms.open .ysms-ms-panel { display: block; }
         .ysms-ms-list { max-height: 240px; overflow-y: auto; }
         .ysms-ms-opt { display: flex; align-items: center; gap: 9px; padding: 9px 10px; border-radius: 10px; font-size: 13px; color: #334155; cursor: pointer; margin: 0; }
-        .ysms-ms-opt:hover { background: #F3EEFE; }
-        .ysms-ms-opt input { width: 16px; height: 16px; accent-color: #5B2DEE; flex: none; margin: 0; }
+        .ysms-ms-opt:hover { background: #eefafe; }
+        .ysms-ms-opt input { width: 16px; height: 16px; accent-color: #2dc1ee; flex: none; margin: 0; }
         .ysms-ms-bar { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid #eef1f6; margin-top: 4px; padding: 6px 4px 2px; }
         .ysms-ms-bar button { border: 0; background: transparent; font-size: 12.5px; font-weight: 700; color: #64748b; padding: 6px 8px; border-radius: 8px; cursor: pointer; }
-        .ysms-ms-bar .ysms-ms-done { background: #5B2DEE; color: #fff; padding: 6px 14px; }
+        .ysms-ms-bar .ysms-ms-done { background: #2dc1ee; color: #fff; padding: 6px 14px; }
         /* In the desktop list toolbars: same size as the other filter controls there. */
         /* Filters that don't fit go to a second line instead of a hidden side-scroll. */
         body .vd-toolbar:has(.ysms-ms), body .vd-toolbar:has(.ysms-ms) .vd-toolbar-inner, body .vd-toolbar:has(.ysms-ms) form { flex-wrap: wrap; overflow: visible; }
         .vd-toolbar .ysms-ms { flex: 0 0 auto; width: 140px; }
         .vd-toolbar .ysms-ms-trigger { height: 40px; padding: 0 12px; border-radius: 10px; border-color: #e2e8f0; background: #fff; color: #0f172a; font-size: 13px; }
-        .vd-toolbar .ysms-ms-trigger.has-value { border-color: #A78BFA; background: #F3EEFE; color: #5B2DEE; }
-        .vd-dd-trigger.has-value { border-color: #A78BFA; background: #F3EEFE; color: #5B2DEE; }
+        .vd-toolbar .ysms-ms-trigger.has-value { border-color: #8fdef6; background: #eefafe; color: #2dc1ee; }
+        .vd-dd-trigger.has-value { border-color: #8fdef6; background: #eefafe; color: #2dc1ee; }
         @keyframes controlsReveal { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
         .list-empty-state { display: none; }
 
@@ -613,7 +613,7 @@ require_once __DIR__ . '/../config/config.php';
             }
             .mobile-container.sidebar-page .bottom-nav-bar.drawer-mode .nav-item-btn:active { transform: scale(.98); background: rgba(255,255,255,.05); }
             .mobile-container.sidebar-page .bottom-nav-bar.drawer-mode .nav-item-btn.active {
-                background: linear-gradient(90deg, rgba(99,102,241,.32), rgba(99,102,241,.06));
+                background: linear-gradient(90deg, rgba(99,208,241,.32), rgba(99,208,241,.06));
                 color: #fff; box-shadow: inset 3px 0 0 #818cf8;
             }
             .mobile-container.sidebar-page .bottom-nav-bar.drawer-mode .nav-item-btn.active i { color: #a5b4fc; }
@@ -643,7 +643,7 @@ require_once __DIR__ . '/../config/config.php';
             }
             .mobile-container.sidebar-page .desktop-sidebar-user-avatar {
                 width: 36px; height: 36px; border-radius: 10px;
-                background: linear-gradient(135deg, #6366f1, #3b32b3);
+                background: linear-gradient(135deg, #63d0f1, #3295b3);
                 color: #fff; font-weight: 700; font-size: 14px;
                 display: flex; align-items: center; justify-content: center; flex: none;
             }
@@ -849,10 +849,10 @@ require_once __DIR__ . '/../config/config.php';
 .desktop-sidebar-brand { align-items: center; gap: 12px; border-bottom: 1px solid rgba(255,255,255,.08); flex: 0 0 auto; }
 .desktop-sidebar-mark {
     width: 40px; height: 40px; border-radius: 12px;
-    background: linear-gradient(135deg, #6366f1, #3b32b3);
+    background: linear-gradient(135deg, #63d0f1, #3295b3);
     color: #fff; font-weight: 800; font-size: 18px;
     display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 6px 16px rgba(59,50,179,.45);
+    box-shadow: 0 6px 16px rgba(50,149,179,.45);
     flex: none; overflow: hidden;
 }
 .desktop-sidebar-mark.has-logo { background: #fff; box-shadow: 0 2px 8px rgba(15,23,42,.18); }
@@ -946,10 +946,10 @@ require_once __DIR__ . '/../config/config.php';
     }
     .desktop-sidebar-mark {
         width: 40px; height: 40px; border-radius: 12px;
-        background: linear-gradient(135deg, #6366f1, #3b32b3);
+        background: linear-gradient(135deg, #63d0f1, #3295b3);
         color: #fff; font-weight: 800; font-size: 18px;
         display: flex; align-items: center; justify-content: center;
-        box-shadow: 0 6px 16px rgba(59,50,179,.45);
+        box-shadow: 0 6px 16px rgba(50,149,179,.45);
         flex: none;
         overflow: hidden;
     }
@@ -1026,7 +1026,7 @@ require_once __DIR__ . '/../config/config.php';
     }
     .nav-item-btn:hover i { color: #a5b4fc; }
     .nav-item-btn.active {
-        background: linear-gradient(90deg, rgba(59,50,179,.35), rgba(59,50,179,.08));
+        background: linear-gradient(90deg, rgba(50,149,179,.35), rgba(50,149,179,.08));
         color: #fff;
         box-shadow: inset 3px 0 0 #818cf8;
     }
@@ -1059,7 +1059,7 @@ require_once __DIR__ . '/../config/config.php';
     }
     .desktop-sidebar-user-avatar {
         width: 36px; height: 36px; border-radius: 10px;
-        background: linear-gradient(135deg, #6366f1, #3b32b3);
+        background: linear-gradient(135deg, #63d0f1, #3295b3);
         color: #fff; font-weight: 700; font-size: 14px;
         display: flex; align-items: center; justify-content: center;
         flex: none;
@@ -1347,6 +1347,8 @@ input, select, textarea, .form-control { font-size: 16px; } /* prevents iOS auto
 }
     </style>
     <?php include __DIR__ . '/app_shell.php'; ?>
+    <link rel="stylesheet" href="assets/css/system-theme.css?v=<?= filemtime(__DIR__ . '/../assets/css/system-theme.css') ?>">
+<link rel="stylesheet" href="assets/css/responsive-layout.css?v=<?= filemtime(__DIR__ . '/../assets/css/responsive-layout.css') ?>">
 </head>
 <body>
 <div class="mobile-container">

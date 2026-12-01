@@ -110,9 +110,7 @@ function bhiRequiredFields(): array
         'survey_assigned'  => 'Survey Assigned',
         'survey_type'      => 'Survey Type',
         'port'             => 'Port',
-        'vlsfo'            => 'VLSFO',
-        'hsfo'             => 'HSFO',
-        'lsmgo'            => 'LSMGO',
+        
     ];
 }
 
@@ -1140,7 +1138,7 @@ function bhiDateDisplay(?string $date): string
 ?>
 <style>
 .bhi-page{padding:18px;max-width:none}
-.bhi-hero{background:linear-gradient(120deg,#0f172a,#1e1b6b 55%,#4b2fd6);border-radius:20px;padding:22px 24px;color:#fff;margin-bottom:16px;box-shadow:0 12px 30px rgba(30,27,107,.18)}
+.bhi-hero{background:linear-gradient(120deg,#0f172a,#1b586b 55%,#2fafd6);border-radius:20px;padding:22px 24px;color:#fff;margin-bottom:16px;box-shadow:0 12px 30px rgba(27,88,107,.18)}
 .bhi-hero h1{font-size:21px;font-weight:800;margin:0 0 4px}
 .bhi-hero p{font-size:12px;color:rgba(255,255,255,.72);margin:0}
 .bhi-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 3px 14px rgba(15,23,42,.04)}
@@ -1148,13 +1146,13 @@ function bhiDateDisplay(?string $date): string
 .bhi-sub{font-size:12px;color:#64748b;margin-bottom:14px}
 .bhi-error{background:#fef2f2;border:1px solid #fecaca;border-radius:12px;padding:12px 14px;color:#991b1b;font-size:12px;font-weight:600;margin-bottom:14px}
 .bhi-drop{display:block;border:2px dashed #cbd5e1;border-radius:14px;padding:32px 18px;text-align:center;background:#f8fafc;cursor:pointer}
-.bhi-drop:hover{border-color:#8b5cf6;background:#faf5ff}
-.bhi-drop i{font-size:30px;color:#7c3aed;margin-bottom:9px}
+.bhi-drop:hover{border-color:#60d0f2;background:#f6fcfe}
+.bhi-drop i{font-size:30px;color:#3ac3ed;margin-bottom:9px}
 .bhi-drop b{display:block;font-size:13px;color:#334155}
 .bhi-drop small{display:block;color:#94a3b8;margin-top:4px}
 .bhi-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
 .bhi-btn{border:0;border-radius:10px;padding:10px 16px;font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:7px;text-decoration:none;cursor:pointer}
-.bhi-primary{background:#4f46e5;color:#fff}
+.bhi-primary{background:#46c0e5;color:#fff}
 .bhi-success{background:#059669;color:#fff}
 .bhi-ghost{background:#f1f5f9;color:#334155}
 .bhi-help{font-size:12px;color:#475569;line-height:1.7;margin:14px 0 0;padding-left:18px}
@@ -1175,7 +1173,7 @@ function bhiDateDisplay(?string $date): string
 .bhi-badge.ready{background:#dcfce7;color:#166534}
 .bhi-badge.duplicate{background:#fef3c7;color:#92400e}
 .bhi-badge.error{background:#fee2e2;color:#991b1b}
-.bhi-badge.stage{background:#eef2ff;color:#4338ca}
+.bhi-badge.stage{background:#eef2ff;color:#38a8ca}
 .bhi-msg{font-size:10.5px;line-height:1.5;margin-top:3px}
 .bhi-msg.err{color:#b91c1c}
 .bhi-msg.warn{color:#b45309}

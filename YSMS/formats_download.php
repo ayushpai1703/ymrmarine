@@ -389,5 +389,5 @@ include 'includes/header.php';
         <div class="format-contact" data-testid="formats-contact-notice">Have any error in any format? <a href="<?= sanitize($whatsapp_url) ?>" target="_blank" rel="noopener" data-testid="formats-contact-admin-link">Please contact Admin.</a></div>
     </main>
 </div>
-<?php if ($format_upload_success): ?><script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script><script>Swal.fire({icon:'success',title:'Format Uploaded',text:'The Excel format is now available for download.',confirmButtonColor:'#3b32b3'});</script><?php endif; ?>
+<?php if ($format_upload_success): ?><script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script><script>Swal.fire({icon:'success',title:'Format Uploaded',text:'The Excel format is now available for download.',confirmButtonColor:'#3295b3'});</script><?php endif; ?>
 <?php include 'includes/nav.php'; include 'includes/footer.php'; ?>

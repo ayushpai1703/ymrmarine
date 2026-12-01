@@ -472,7 +472,7 @@
       g('invRecHint').textContent = recAuto ? 'The invoice number + B — type here to use a different number.' : 'Typed number — it must not be used by another invoice.';
     }
     return Swal.fire({
-      title: title, width: 560, showCancelButton: true, confirmButtonText: d.has_file ? 'Save' : 'Upload', confirmButtonColor: '#6C4CF1', showLoaderOnConfirm: true,
+      title: title, width: 560, showCancelButton: true, confirmButtonText: d.has_file ? 'Save' : 'Upload', confirmButtonColor: '#4ccaf1', showLoaderOnConfirm: true,
       html: '<form class="inv-form" onsubmit="return false">' +
         '<label>Invoice PDF' + (d.has_file ? ' (choose a new file to replace ' + esc(d.file_name) + ')' : '') + '</label><input type="file" id="invFile" accept="application/pdf,.pdf" data-testid="inv-file-input"><small>PDF only, up to ' + C.maxMb + ' MB.</small>' +
         '<div class="two"><div><label>Invoice No.</label><input id="invNo" value="' + esc(d.invoice_no) + '" data-testid="inv-no-input"></div><div><label>Invoice Date</label><input type="date" id="invDate" value="' + esc(d.invoice_date) + '"></div></div>' +

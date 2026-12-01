@@ -15,10 +15,10 @@ include 'includes/header.php';
 <style>
     .ba-hero {
         position: relative; overflow: hidden; border-radius: 22px;
-        background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+        background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
         padding: 22px 24px; margin: 12px 12px 16px;
         display: flex; align-items: center; gap: 16px;
-        box-shadow: 0 14px 34px rgba(30,27,107,.22);
+        box-shadow: 0 14px 34px rgba(27,88,107,.22);
     }
     .ba-hero-icon-bg { position: absolute; right: -22px; top: -34px; font-size: 150px; color: rgba(255,255,255,.07); pointer-events: none; line-height: 1; }
     .ba-hero-ico { width: 50px; height: 50px; border-radius: 15px; flex: none; position: relative; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 21px; }
@@ -27,8 +27,8 @@ include 'includes/header.php';
 
     .ba-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 12px 16px; }
     .ba-pill { display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 999px; font-size: 12.5px; font-weight: 700; text-decoration: none; border: 1.5px solid #e2e8f0; color: #334155; background: #fff; transition: all .15s ease; }
-    .ba-pill:hover { border-color: #A78BFA; color: #4B2FD6; }
-    .ba-pill.active { background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; border-color: transparent; box-shadow: 0 6px 16px rgba(75,47,214,.28); }
+    .ba-pill:hover { border-color: #8fdef6; color: #2fafd6; }
+    .ba-pill.active { background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; border-color: transparent; box-shadow: 0 6px 16px rgba(47,175,214,.28); }
 
     .ba-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 0; margin: 0 12px 16px; box-shadow: 0 4px 20px rgba(15,23,42,.05); overflow: hidden; }
     .ba-batch-row { padding: 16px 20px; border-bottom: 1px solid #f1f5f9; cursor: pointer; }
@@ -36,7 +36,7 @@ include 'includes/header.php';
     .ba-batch-row:hover { background: #F8FAFC; }
     .ba-batch-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
     .ba-batch-file { font-size: 13.5px; font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 8px; }
-    .ba-batch-file i { color: #4B2FD6; }
+    .ba-batch-file i { color: #2fafd6; }
     .ba-batch-meta { font-size: 11.5px; color: #94a3b8; margin-top: 3px; }
     .ba-batch-stats { display: flex; gap: 8px; flex-wrap: wrap; }
     .ba-mini-stat { font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
@@ -54,7 +54,7 @@ include 'includes/header.php';
     .ba-status-badge.s-err { background: #FEF2F2; color: #B91C1C; }
     .ba-empty { text-align: center; padding: 48px 20px; color: #94a3b8; }
     .ba-empty i { font-size: 32px; margin-bottom: 10px; display: block; opacity: .5; }
-    .ba-dl-link { font-size: 11.5px; font-weight: 700; color: #4B2FD6; text-decoration: none; }
+    .ba-dl-link { font-size: 11.5px; font-weight: 700; color: #2fafd6; text-decoration: none; }
     .ba-dl-link:hover { text-decoration: underline; }
 
     @media (min-width: 992px) {
