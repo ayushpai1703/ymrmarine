@@ -437,21 +437,25 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true)):
         // 🌟 Month-wise Appointments (Monthly Data rule) and Recovery (Pending Report + Completed by Survey
         //    Completed Date, NOT APPLICABLE types count 0 — same as Monthly Data / Recovery), Jan–Dec, from 2026.
+        //    Surveys Completed: the same vessels counted (the "Surveys Completed This Month" card's rule).
         require_once 'includes/monthly_data.php';
         $mcFirst = 2026;
         $mcLast = max($mcFirst, (int)date('Y'));
         $mcData = [];
-        for ($y = $mcFirst; $y <= $mcLast; $y++) $mcData[$y] = ['appt' => array_fill(0, 12, 0), 'rec' => array_fill(0, 12, 0.0)];
+        for ($y = $mcFirst; $y <= $mcLast; $y++) $mcData[$y] = ['appt' => array_fill(0, 12, 0), 'rec' => array_fill(0, 12, 0.0), 'done' => array_fill(0, 12, 0)];
         try {
             $from = $mcFirst . '-01-01'; $to = ($mcLast + 1) . '-01-01';
             $q = $db->prepare('SELECT YEAR(d) AS y, MONTH(d) AS m, COUNT(*) AS n FROM (SELECT ' . MD_APPT_DATE_SQL . ' AS d FROM surveys s WHERE 1 = 1' . $dashScope . ') x WHERE d >= ? AND d < ? GROUP BY y, m');
             $q->execute(array_merge($dashScopeP, [$from, $to]));
             foreach ($q->fetchAll(PDO::FETCH_ASSOC) as $r) $mcData[(int)$r['y']]['appt'][(int)$r['m'] - 1] = (int)$r['n'];
             $cd = surveyCompletedDateSql('s');
-            $q = $db->prepare("SELECT YEAR($cd) AS y, MONTH($cd) AS m, COALESCE(SUM(" . recoveryCountedSql('s') . "), 0) AS t FROM surveys s
+            $q = $db->prepare("SELECT YEAR($cd) AS y, MONTH($cd) AS m, COALESCE(SUM(" . recoveryCountedSql('s') . "), 0) AS t, COUNT(*) AS n FROM surveys s
                 WHERE s.status IN ('Pending Report','Completed')$dashScope AND $cd >= ? AND $cd < ? GROUP BY y, m");
             $q->execute(array_merge($dashScopeP, [$from, $to]));
-            foreach ($q->fetchAll(PDO::FETCH_ASSOC) as $r) $mcData[(int)$r['y']]['rec'][(int)$r['m'] - 1] = round((float)$r['t'], 3);
+            foreach ($q->fetchAll(PDO::FETCH_ASSOC) as $r) {
+                $mcData[(int)$r['y']]['rec'][(int)$r['m'] - 1] = round((float)$r['t'], 3);
+                $mcData[(int)$r['y']]['done'][(int)$r['m'] - 1] = (int)$r['n'];
+            }
         } catch (Throwable $e) { error_log('dashboard month charts: ' . $e->getMessage()); }
     ?>
     <style>
@@ -459,6 +463,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     .mc-year { border: 1px solid var(--border-color, #e2e8f0); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 700; color: #0f172a; background: #fff; }
     .mc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
     @media (max-width: 767.98px) { .mc-grid { grid-template-columns: 1fr; } }
+    .mc-card.wide { grid-column: 1 / -1; }
     .mc-card { background: #fff; border: 1px solid var(--border-color, #e2e8f0); border-radius: 18px; padding: 14px 16px 10px; box-shadow: 0 4px 16px rgba(15,23,42,.05); position: relative; min-width: 0; }
     .mc-t { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
     .mc-t b { font-size: 14px; font-weight: 800; color: #0f172a; display: inline-flex; align-items: center; gap: 7px; }
@@ -475,7 +480,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </style>
     <div class="overview-section mt-4" data-testid="dash-month-charts">
         <div class="section-title-row mc-head">
-            <span class="section-title"><i class="fa-solid fa-chart-column me-1" style="color:#1d6fe0"></i> Month-wise Appointments &amp; Recovery</span>
+            <span class="section-title"><i class="fa-solid fa-chart-column me-1" style="color:#1d6fe0"></i> Month-wise Appointments, Recovery &amp; Surveys Completed</span>
             <select class="mc-year" data-mc-year aria-label="Year" data-testid="dash-mc-year">
                 <?php for ($y = $mcLast; $y >= $mcFirst; $y--): ?><option value="<?= $y ?>"<?= $y === (int)date('Y') ? ' selected' : '' ?>><?= $y ?></option><?php endfor; ?>
             </select>
@@ -491,6 +496,11 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
                 <svg class="mc-svg" viewBox="0 0 600 230" role="img" aria-label="Recovery per month"></svg>
                 <div class="mc-tip"></div>
             </div>
+            <div class="mc-card wide" data-mc="done" data-testid="dash-mc-done" data-share="Month-wise Surveys Completed {year}">
+                <div class="mc-t"><b><i style="background:#7c3aed"></i>Surveys Completed <small style="font-weight:600;color:#94a3b8;font-size:11px">by Survey Completed Date</small></b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
+                <svg class="mc-svg mc-svg-wide" viewBox="0 0 1200 230" role="img" aria-label="Surveys completed per month"></svg>
+                <div class="mc-tip"></div>
+            </div>
         </div>
     </div>
     <script>
@@ -498,15 +508,17 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
       var LINK = <?= json_encode($role !== 'Surveyor') ?>; // Monthly Data is Admin / Super Admin only
       var DATA = <?= json_encode($mcData) ?>, MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
       var CFG = { appt: { color: '#1d6fe0', tab: 'appointments', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'appointment' : 'appointments'; } },
+                  done: { color: '#7c3aed', tab: 'completed', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'survey completed' : 'surveys completed'; } },
                   rec: { color: '#059669', tab: 'recovery', fmt: function (v) { return v.toLocaleString('en-US', { minimumFractionDigits: 3, maximumFractionDigits: 3 }); }, unit: function () { return 'MT recovery'; } } };
-      var sel = document.querySelector('[data-mc-year]'), NS = 'http://www.w3.org/2000/svg';
+      var sel = document.querySelector('[data-mc-year]'), NS = 'http://www.w3.org/2000/svg', WIDE = window.matchMedia('(min-width: 768px)');
       function el(n, a, t) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; }
       function nice(max) { if (max <= 0) return 1; var p = Math.pow(10, Math.floor(Math.log10(max))), f = max / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p; }
       function draw(card, key, year) {
         var c = CFG[key], vals = (DATA[year] || {})[key] || [], svg = card.querySelector('svg'), tip = card.querySelector('.mc-tip');
         while (svg.firstChild) svg.removeChild(svg.firstChild);
-        var L = 44, R = 8, T = 18, B = 26, W = 600, H = 230, pw = W - L - R, ph = H - T - B, top = nice(Math.max.apply(null, vals.concat([0])));
-        if (key === 'appt') top = Math.max(4, Math.ceil(top / 4) * 4); // whole numbers on the count axis
+        if (svg.classList.contains('mc-svg-wide')) svg.setAttribute('viewBox', '0 0 ' + (WIDE.matches ? 1200 : 600) + ' 230'); // full width on desktop, as the others on phones
+        var L = 44, R = 8, T = 18, B = 26, W = (svg.viewBox && svg.viewBox.baseVal && svg.viewBox.baseVal.width) || 600, H = 230, pw = W - L - R, ph = H - T - B, top = nice(Math.max.apply(null, vals.concat([0])));
+        if (key !== 'rec') top = Math.max(4, Math.ceil(top / 4) * 4); // whole numbers on the count axis
         var total = vals.reduce(function (a, b) { return a + b; }, 0);
         card.querySelector('[data-mc-total]').textContent = c.fmt(key === 'rec' ? Math.round(total * 1000) / 1000 : total) + (key === 'rec' ? ' MT' : '');
         for (var g = 0; g <= 4; g++) { // recessive grid + y labels
@@ -542,8 +554,9 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
           svg.appendChild(hit);
         });
       }
-      function all() { var y = sel.value; ['appt', 'rec'].forEach(function (k) { draw(document.querySelector('[data-mc="' + k + '"]'), k, y); }); }
+      function all() { var y = sel.value; ['appt', 'rec', 'done'].forEach(function (k) { draw(document.querySelector('[data-mc="' + k + '"]'), k, y); }); }
       sel.addEventListener('change', all);
+      if (WIDE.addEventListener) WIDE.addEventListener('change', all);
       all();
     })();
     </script>
