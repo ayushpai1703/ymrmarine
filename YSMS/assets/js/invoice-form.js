@@ -215,10 +215,14 @@
       if (row) {
         el.no.value = row.invoice_no || '';
         el.hint.textContent = row.invoice_no ? 'You can change the number; it must not be used by another invoice.' + (row.has_file ? ' A stored PDF keeps the number it was made with until you generate or upload it again.' : '') : 'No number yet — it is given on the first Generate Invoice download, or type one.';
+        form.elements.currency.value = row.currency || 'USD'; form.elements.rec_currency.value = row.rec_currency || 'USD';
         el.date.value = row.invoice_date || ''; el.status.value = row.status; el.amt.value = row.invoice_amount || ''; el.notes.value = row.invoice_notes || '';
         el.vessel.value = row.vessel || ''; el.report.value = row.report_no || ''; el.scd.value = row.survey_completed_ymd || '';
         el.client.value = row.client_id ? String(row.client_id) : ''; setPort(row.port_id); setTypes(row.type_ids);
-        var ms = row.manual_service || {}, keys = { service_desc: 'desc', service_rate: 'rate', service_qty: 'qty', travel_cost: 'travel', launch_cost: 'launch' };
+        var ms = row.manual_service || {};
+        form.elements.cost_currency.value = ms.cost_currency || row.currency || 'USD';
+        form.elements.exchange_rate.value = ms.exchange_rate || '1';
+        var keys = { service_desc: 'desc', service_rate: 'rate', service_qty: 'qty', travel_cost: 'travel', launch_cost: 'launch' };
         svc().forEach(function (x) { var v = ms[keys[x[0]]]; if (v !== undefined && v !== '') x[1].value = v; });
         if (row.client_id && !el.client.value) fieldError('client_id', 'The client of this entry no longer exists — choose one.');
         noState();
@@ -274,11 +278,26 @@
     }
     return e;
   }
+  function updateConvertedAmount(event) {
+    var watched = ['currency', 'cost_currency', 'exchange_rate', 'service_rate', 'service_qty', 'travel_cost', 'launch_cost'];
+    if (event && watched.indexOf(event.target.name) < 0 && !event.target.matches('[data-ivf-service-rate], [data-ivf-service-qty], [data-ivf-travel], [data-ivf-launch]')) return;
+    var values = {};
+    svc().forEach(function (entry) { values[entry[0]] = entry[1].value.replace(/[, ]/g, ''); });
+    if (values.service_rate === '') return;
+    var subtotal = Math.round(Number(values.service_rate || 0) * Number(values.service_qty || 1) * 100) / 100
+      + Number(values.travel_cost || 0) + Number(values.launch_cost || 0);
+    var rate = form.elements.currency.value === form.elements.cost_currency.value ? 1 : Number(form.elements.exchange_rate.value);
+    if (Number.isFinite(rate) && rate > 0) el.amt.value = (Math.round(subtotal * rate * 100) / 100).toFixed(2);
+  }
+  form.addEventListener('input', updateConvertedAmount);
+  form.addEventListener('change', updateConvertedAmount);
   function payload(extra) {
+    updateConvertedAmount();
+
     var d = new FormData();
     var v = {
       a: st.mode === 'add' ? 'create' : 'update', invoice_no: el.no.value.trim(), invoice_date: el.date.value, invoice_status: el.status.value,
-      invoice_amount: el.amt.value.replace(/[,\s$]/g, ''), invoice_notes: el.notes.value, vessel_name: el.vessel.value, report_number: el.report.value,
+      cost_currency: form.elements.cost_currency.value, exchange_rate: form.elements.exchange_rate.value, currency: form.elements.currency.value, rec_currency: form.elements.rec_currency.value, invoice_amount: el.amt.value.replace(/[,\s$]/g, ''), invoice_notes: el.notes.value, vessel_name: el.vessel.value, report_number: el.report.value,
       client_id: el.client.value, port_id: portId() || '', survey_type_ids: typeIds().join(','), survey_completed_date: el.scd.value,
       rec_on: el.recOn.checked ? '1' : '0'
     };
