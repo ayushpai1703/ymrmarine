@@ -241,7 +241,10 @@ include 'includes/header.php';
                 <div class="ivf-fl"><label for="ivfDate">Invoice Date <b data-req-date>*</b></label><input type="date" id="ivfDate" name="invoice_date" data-testid="ivf-date"><div class="ivf-e" data-e="invoice_date"></div></div>
                 <div class="ivf-fl"><label for="ivfStatus">Invoice Status <b>*</b></label><select id="ivfStatus" name="invoice_status" data-testid="ivf-status">
                     <?php foreach (INVOICE_STATUSES as $s): ?><option><?= sanitize($s) ?></option><?php endforeach; ?></select><div class="ivf-e" data-e="invoice_status"></div></div>
-                <div class="ivf-fl"><label for="ivfAmt">Invoice Amount (USD)</label><div class="ivf-money"><span>$</span><input id="ivfAmt" name="invoice_amount" inputmode="decimal" placeholder="0.00" autocomplete="off" data-testid="ivf-amount"></div><div class="ivf-e" data-e="invoice_amount"></div></div>
+                <div class="ivf-fl"><label for="ivfCostCurrency">Costs currency</label><select id="ivfCostCurrency" name="cost_currency"><?php foreach (INVOICE_CURRENCIES as $code): ?><option><?= $code ?></option><?php endforeach; ?></select></div>
+                <div class="ivf-fl"><label for="currency">Total currency</label><select id="currency" name="currency"><?php foreach (INVOICE_CURRENCIES as $code): ?><option><?= $code ?></option><?php endforeach; ?></select></div>
+                <div class="ivf-fl"><label for="ivfExchangeRate">Exchange rate</label><input id="ivfExchangeRate" name="exchange_rate" type="number" step="any" min="0.000000001" value="1"><small>1 unit of costs currency = this many units of total currency.</small></div>
+                <div class="ivf-fl"><label for="ivfAmt">Invoice Amount</label><div class="ivf-money"><input id="ivfAmt" name="invoice_amount" inputmode="decimal" placeholder="0.00" autocomplete="off" data-testid="ivf-amount"></div><div class="ivf-e" data-e="invoice_amount"></div></div>
                 <div class="ivf-fl full"><label for="ivfNotes">Notes</label><textarea id="ivfNotes" name="invoice_notes" maxlength="500" rows="2" placeholder="Optional" data-testid="ivf-notes"></textarea><div class="ivf-e" data-e="invoice_notes"></div></div>
             </div></div>
 
@@ -277,7 +280,7 @@ include 'includes/header.php';
 
             <div class="ivf-grid">
                 <div class="ivf-fl">
-                    <label for="ivfServiceRate">Unit Price (USD) <b>*</b></label>
+                    <label for="ivfServiceRate">Unit Price <b>*</b></label>
                     <input
                         id="ivfServiceRate"
                         type="number"
@@ -344,7 +347,8 @@ include 'includes/header.php';
                     <input id="ivfRecNo" maxlength="64" autocomplete="off" spellcheck="false" data-testid="ivf-rec-no">
                     <div class="ivf-small" data-ivf-rechint></div><div class="ivf-e" data-e="rec_invoice_no"></div></div>
                 <div class="ivf-fl"><label for="ivfRecDate">Recovery Invoice Date <b>*</b></label><input type="date" id="ivfRecDate" data-testid="ivf-rec-date"><div class="ivf-e" data-e="rec_invoice_date"></div></div>
-                <div class="ivf-fl"><label for="ivfRecAmt">Recovery Amount (USD)</label><div class="ivf-money"><span>$</span><input id="ivfRecAmt" inputmode="decimal" placeholder="0.00" autocomplete="off" data-testid="ivf-rec-amount"></div><div class="ivf-e" data-e="rec_invoice_amount"></div></div>
+                <div class="ivf-fl"><label for="rec_currency">Recovery currency</label><select id="rec_currency" name="rec_currency"><?php foreach (INVOICE_CURRENCIES as $code): ?><option><?= $code ?></option><?php endforeach; ?></select></div>
+                <div class="ivf-fl"><label for="ivfRecAmt">Recovery Amount</label><div class="ivf-money"><input id="ivfRecAmt" inputmode="decimal" placeholder="0.00" autocomplete="off" data-testid="ivf-rec-amount"></div><div class="ivf-e" data-e="rec_invoice_amount"></div></div>
                 <div class="ivf-fl full"><label for="ivfRecFile">Recovery invoice PDF <span style="font-weight:500;color:#64748b">(optional)</span></label><div class="ivf-file-cur" data-ivf-recfilecur hidden></div>
                     <input type="file" id="ivfRecFile" accept="application/pdf,.pdf" data-testid="ivf-rec-file"><div class="ivf-e" data-e="rec_file"></div></div>
             </div></div>
@@ -469,6 +473,9 @@ window.INV_CONFIG = <?= json_encode([
     function buildPdfData(mode) {
 
         var data = new FormData();
+        data.append('currency', form.elements.currency.value);
+        data.append('cost_currency', form.elements.cost_currency.value);
+        data.append('exchange_rate', form.elements.exchange_rate.value);
 
         data.append(
             'mode',
