@@ -42,7 +42,7 @@
 
   // ---------- helpers ----------
   var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  function usd(v) { return v === null || v === undefined || v === '' ? '' : money.format(+v); }
+  function usd(v, currency) { return v === null || v === undefined || v === '' ? '' : new Intl.NumberFormat('en-US', {style:'currency', currency:currency || 'USD'}).format(+v); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   function fdate(d) { if (!d) return ''; var p = String(d).slice(0, 10).split('-'); return p.length === 3 ? p[2] + ' ' + MON[+p[1] - 1] + ' ' + p[0] : esc(d); }
@@ -173,7 +173,7 @@
       case 'report_no': return d.report_no ? esc(d.report_no) : muted();
       case 'document': return docCell(d);
       case 'invoice_date': return d.invoice_date ? fdate(d.invoice_date) : muted();
-      case 'amount': return d.amount === null || d.amount === undefined ? muted() : usd(d.amount);
+      case 'amount': return d.amount === null || d.amount === undefined ? muted() : usd(d.amount, d.currency);
     }
     return '';
   }
@@ -476,14 +476,14 @@
       html: '<form class="inv-form" onsubmit="return false">' +
         '<label>Invoice PDF' + (d.has_file ? ' (choose a new file to replace ' + esc(d.file_name) + ')' : '') + '</label><input type="file" id="invFile" accept="application/pdf,.pdf" data-testid="inv-file-input"><small>PDF only, up to ' + C.maxMb + ' MB.</small>' +
         '<div class="two"><div><label>Invoice No.</label><input id="invNo" value="' + esc(d.invoice_no) + '" data-testid="inv-no-input"></div><div><label>Invoice Date</label><input type="date" id="invDate" value="' + esc(d.invoice_date) + '"></div></div>' +
-        '<label>Amount (USD)</label><input id="invAmt" inputmode="decimal" value="' + esc(d.invoice_amount) + '" data-testid="inv-amount-input">' +
+        '<label>Amount (' + esc(d.currency || 'USD') + ')</label><input id="invAmt"  inputmode="decimal" value="' + esc(d.invoice_amount) + '" data-testid="inv-amount-input">' +
         '<label>Notes</label><textarea id="invNotes" rows="2">' + esc(d.invoice_notes) + '</textarea>' +
         '<div class="inv-rec"><label class="chk"><input type="checkbox" id="invRecOn" data-testid="inv-rec-on"' + (hadRec ? ' checked disabled' : '') + '> Recovery invoice too <span>(optional)</span></label>' +
         (hadRec ? '<small>To remove the recovery invoice use Edit Invoice.</small>' : '') +
         '<div id="invRecBox" hidden>' +
           '<label>Recovery Invoice No. <button type="button" class="lnk" id="invRecReset" data-testid="inv-rec-reset" hidden>Use invoice number + B</button></label><input id="invRecNo" maxlength="64" value="' + esc(d.rec_no || '') + '" data-testid="inv-rec-no"><small id="invRecHint"></small>' +
           '<div class="two"><div><label>Recovery Date</label><input type="date" id="invRecDate" value="' + esc(d.rec_date || d.invoice_date || '') + '" data-testid="inv-rec-date"></div>' +
-          '<div><label>Recovery Amount (USD)</label><input id="invRecAmt" inputmode="decimal" value="' + esc(d.rec_amount || '') + '" data-testid="inv-rec-amount"></div></div>' +
+          '<div><label>Recovery Amount (' + esc(d.rec_currency || 'USD') + ')</label><input id="invRecAmt"  inputmode="decimal" value="' + esc(d.rec_amount || '') + '" data-testid="inv-rec-amount"></div></div>' +
           '<label>Recovery invoice PDF' + (d.has_rec ? ' (choose a new file to replace ' + esc(d.rec_file_name || 'recovery-invoice.pdf') + ')' : ' (optional)') + '</label><input type="file" id="invRecFile" accept="application/pdf,.pdf" data-testid="inv-rec-file">' +
         '</div></div></form>',
       didOpen: function () {
@@ -563,8 +563,8 @@
       kv('Port', d.port ? esc(d.port) : muted()) + kv('Report No', d.report_no ? esc(d.report_no) : muted()) + kv('Survey Completed', d.survey_completed_ymd ? fdate(d.survey_completed_ymd) : muted()) + '</div></div>';
     h += '<div class="at-sec"><div class="at-sec-h">Invoice</div><div class="at-kv">' +
       kv('Invoice Number', d.invoice_no ? '<b>' + esc(d.invoice_no) + '</b>' + (d.has_rec || d.has_rec_entry ? ' <span class="at-kind">+ Recovery ' + esc(d.rec_no || '') + '</span>' : '') : muted('Assigned on the first download')) +
-      (d.has_rec_entry ? kv('Recovery Invoice', '<b>' + esc(d.rec_no || '—') + '</b>' + (d.rec_date ? ' · ' + fdate(d.rec_date) : '') + (d.rec_amount !== '' && d.rec_amount != null ? ' · ' + usd(+d.rec_amount) : '')) : '') +
-      kv('Invoice Date', d.invoice_date ? fdate(d.invoice_date) : muted()) + kv('Invoice Amount', d.amount === null || d.amount === undefined ? muted() : usd(d.amount)) +
+      (d.has_rec_entry ? kv('Recovery Invoice', '<b>' + esc(d.rec_no || '—') + '</b>' + (d.rec_date ? ' · ' + fdate(d.rec_date) : '') + (d.rec_amount !== '' && d.rec_amount != null ? ' · ' + usd(+d.rec_amount, d.rec_currency) : '')) : '') +
+      kv('Invoice Date', d.invoice_date ? fdate(d.invoice_date) : muted()) + kv('Invoice Amount', d.amount === null || d.amount === undefined ? muted() : usd(d.amount, d.currency)) +
       kv('Notes', d.invoice_notes ? esc(d.invoice_notes) : muted()) +
       kv('Status', S.view === 'completed' ? '<span class="at-pill done">Completed</span>' : statusCell(d).replace('data-testid="inv-status-' + d.id + '"', 'data-testid="inv-p-status"').replace('data-testid="inv-update-' + d.id + '"', 'data-testid="inv-p-update"')) +
       kv('Documents', docCell(d).replace(/data-testid="inv-/g, 'data-testid="inv-p-')) + '</div>';

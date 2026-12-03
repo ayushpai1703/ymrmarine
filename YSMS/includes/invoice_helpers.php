@@ -1,4 +1,26 @@
 <?php
+/** Rate means units of the total currency for one unit of the costs currency. */
+function invoiceConversion(array $input, string $totalCurrency): array {
+    $costCurrency = invoiceCurrency($input['cost_currency'] ?? $totalCurrency);
+    $rate = $costCurrency === $totalCurrency ? 1.0 : ($input['exchange_rate'] ?? '');
+    if (!is_scalar($rate) || !is_numeric($rate) || !is_finite((float)$rate) || (float)$rate <= 0) {
+        http_response_code(422);
+        exit('Enter a positive exchange rate for the selected currencies.');
+    }
+    return ['cost_currency' => $costCurrency, 'exchange_rate' => (float)$rate];
+}
+function invoiceCurrencySymbol(string $currency): string {
+    return ['USD' => '$', 'EUR' => '€', 'INR' => '₹'][invoiceCurrency($currency)];
+}
+const INVOICE_CURRENCIES = ['USD', 'EUR', 'INR'];
+function invoiceCurrency($value): string {
+    if (!in_array($value, INVOICE_CURRENCIES, true)) {
+        http_response_code(422);
+        exit('Choose USD, EUR or INR.');
+    }
+    return $value;
+}
+
 /**
  * Invoices module (invoices.php, ajax/invoices.php, invoice_pdf.php).
  *
@@ -75,6 +97,8 @@ function invoiceEnsureTable(PDO $db): void {
 function invoiceEnsureGenColumns(PDO $db): void {
     $have = array_flip(array_map('strtolower', $db->query('SHOW COLUMNS FROM invoices')->fetchAll(PDO::FETCH_COLUMN)));
     $add = [
+        'currency' => "CHAR(3) NOT NULL DEFAULT 'USD'",
+        'rec_currency' => "CHAR(3) NOT NULL DEFAULT 'USD'",
         'gen_data' => 'MEDIUMTEXT NULL',
         'rec_gen_data' => 'MEDIUMTEXT NULL',
         'rec_file_name' => 'VARCHAR(255) NULL',
@@ -266,6 +290,8 @@ function invoiceRowJson(PDO $db, array $r): array {
         'rec_no' => invoiceRecNo($r),
         'rec_no_custom' => trim((string)($r['rec_invoice_no'] ?? '')) !== '',
         'rec_date' => (string)($r['rec_invoice_date'] ?? ''),
+        'currency' => $r['currency'] ?? 'USD',
+        'rec_currency' => $r['rec_currency'] ?? 'USD',
         'rec_amount' => isset($r['rec_invoice_amount']) && $r['rec_invoice_amount'] !== null ? (string)$r['rec_invoice_amount'] : '',
         // a recovery invoice was added (Add / Edit Invoice) or made (Generate Invoice)
         'has_rec_entry' => invoiceFileAbs($r['rec_file_path'] ?? null) !== null || !empty($r['rec_invoice_date']) || trim((string)($r['rec_invoice_no'] ?? '')) !== '',
@@ -292,7 +318,7 @@ function invoiceRowJson(PDO $db, array $r): array {
 function invoiceManualService($json): array {
     $d = is_string($json) && $json !== '' ? json_decode($json, true) : null;
     $out = [];
-    foreach (['desc', 'rate', 'qty', 'travel', 'launch'] as $k) $out[$k] = is_array($d) && isset($d[$k]) && is_scalar($d[$k]) ? (string)$d[$k] : '';
+    foreach (['desc', 'rate', 'qty', 'travel', 'launch', 'cost_currency', 'exchange_rate'] as $k) $out[$k] = is_array($d) && isset($d[$k]) && is_scalar($d[$k]) ? (string)$d[$k] : '';
     return $out;
 }
 
@@ -303,6 +329,8 @@ function invoiceManualServiceFromPost(): ?string {
         return $v !== '' && is_numeric($v) && (float)$v >= 0 ? (string)$v : '';
     };
     $d = [
+        'cost_currency' => invoiceCurrency($_POST['cost_currency'] ?? $_POST['currency'] ?? 'USD'),
+        'exchange_rate' => invoiceConversion($_POST, invoiceCurrency($_POST['currency'] ?? 'USD'))['exchange_rate'],
         'desc' => mb_substr(trim((string)($_POST['service_desc'] ?? '')), 0, 1000),
         'rate' => $num('service_rate'), 'qty' => $num('service_qty'),
         'travel' => $num('travel_cost'), 'launch' => $num('launch_cost'),

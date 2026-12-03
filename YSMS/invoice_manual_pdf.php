@@ -172,6 +172,8 @@ $options->set('isHtml5ParserEnabled', true);
 
 $pdf = new \Dompdf\Dompdf($options);
 
+$d['currency'] = invoiceCurrency($_POST['currency'] ?? 'USD');
+$d += invoiceConversion($_POST, $d['currency']);
 $pdf->loadHtml(invoicePdfHtml($d));
 $pdf->setPaper('A4', 'portrait');
 $pdf->render();

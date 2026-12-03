@@ -39,7 +39,14 @@
   };
 
   // ---------- helpers ----------
-  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var currencyPicker = document.getElementById('ledgerCurrency');
+  var currency = currencyPicker.value;
+  currencyPicker.addEventListener('change', function () {
+    var url = new URL(location.href);
+    url.searchParams.set('currency', currencyPicker.value);
+    location.assign(url.href);
+  });
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: currency, minimumFractionDigits: 2, maximumFractionDigits: 2 });
   function usd(v) { return v === null || v === undefined || v === '' ? '' : money.format(+v); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -66,6 +73,7 @@
 
   function params() {
     var u = new URLSearchParams();
+    u.set('currency', currency);
     if (S.q) u.set('q', S.q);
     Object.keys(S.f).forEach(function (k) { if (S.f[k] !== '' && S.f[k] != null) u.set(k, S.f[k]); });
     if (S.sort.length) u.set('sort', JSON.stringify(S.sort));
@@ -379,6 +387,7 @@
     var scope = b.getAttribute('data-export'), keys = Object.keys(S.sel);
     if (scope === 'selected' && !keys.length) { toast('info', 'Tick the invoices to export first.'); return; }
     var u = scope === 'all' ? new URLSearchParams() : params();
+    u.set('currency', currency);
     if (scope === 'all' && S.sort.length) u.set('sort', JSON.stringify(S.sort));
     u.set('scope', scope);
     if ((scope === 'selected' || scope === 'payments') && keys.length) u.set('keys', keys.join(','));
@@ -420,7 +429,7 @@
       '<div>Invoice Date</div><div><input type="date" data-e="invoice_date" value="' + esc(r.invoice_date) + '" data-testid="at-e-invoice-date"></div>' +
       '<div>Due Date</div><div><input type="date" data-e="due_date" value="' + esc(r.due_date) + '" data-testid="at-e-due-date"><span class="at-quickdue">' +
         [15, 30, 45].map(function (n) { return '<button type="button" data-plus="' + n + '" title="Invoice date + ' + n + ' days">+' + n + 'd</button>'; }).join('') + '</span></div>' +
-      '<div>Invoice Amount</div><div><input inputmode="decimal" data-e="amount" value="' + (r.amount === null ? '' : r.amount.toFixed(2)) + '" placeholder="Enter amount ($)" data-testid="at-e-amount"></div>' +
+      '<div>Invoice Amount</div><div><input inputmode="decimal" data-e="amount" value="' + (r.amount === null ? '' : r.amount.toFixed(2)) + '" placeholder="Enter amount (' + currency + ')" data-testid="at-e-amount"></div>' +
       '<div>Remarks</div><div><textarea rows="2" data-e="remarks" placeholder="Add remarks…" data-testid="at-e-remarks">' + esc(r.remarks) + '</textarea></div>' +
       '<div>Document</div><div>' + (r.has_doc ? '<a class="at-btn" href="' + u + '&mode=view" target="_blank" rel="noopener" data-testid="at-p-view"><i class="fa-solid fa-file-pdf" style="color:#b42318"></i> View</a>&nbsp;<a class="at-btn" href="' + u + '&mode=download" data-testid="at-p-download"><i class="fa-solid fa-download"></i> Download</a>' : muted('No file')) + '</div>' +
       '</div><div class="at-p-actions"><button type="button" class="at-btn pri" data-save disabled data-testid="at-save"><i class="fa-solid fa-floppy-disk"></i> Save changes</button><button type="button" class="at-btn" data-discard hidden>Discard</button></div></div>';
@@ -485,7 +494,7 @@
     var req = rid();
     slot.innerHTML = '<form class="at-payform" data-pf novalidate data-testid="at-payform">' +
       '<label>Payment Date <span class="req">*</span><input type="date" name="payment_date" value="' + esc(C.today) + '" max="' + esc(C.today) + '" required data-testid="at-pay-date"></label>' +
-      '<label>Amount Received ($) <span class="req">*</span><input name="amount" inputmode="decimal" value="' + (r.outstanding > 0 ? r.outstanding.toFixed(2) : '') + '" required data-testid="at-pay-amount"><span class="hint">Outstanding ' + usd(Math.max(0, r.outstanding || 0)) + '</span></label>' +
+      '<label>Amount Received (' + currency + ') <span class="req">*</span><input name="amount" inputmode="decimal" value="' + (r.outstanding > 0 ? r.outstanding.toFixed(2) : '') + '" required data-testid="at-pay-amount"><span class="hint">Outstanding ' + usd(Math.max(0, r.outstanding || 0)) + '</span></label>' +
       '<label>Payment Mode <span class="req">*</span><select name="payment_mode" required data-testid="at-pay-mode">' + C.modes.map(function (m) { return '<option>' + esc(m) + '</option>'; }).join('') + '</select></label>' +
       '<label>Transaction Reference<input name="reference" maxlength="120" data-testid="at-pay-ref"></label>' +
       '<label>Transaction ID<input name="transaction_id" maxlength="120" data-testid="at-pay-txn"></label>' +

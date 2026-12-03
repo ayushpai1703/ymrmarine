@@ -76,6 +76,10 @@ $hasRecFile = invoiceFileAbs($inv['rec_file_path'] ?? null) !== null;
 // fields (client, references…) until it has been downloaded itself.
 $savedVessel = json_decode((string)($inv['gen_data'] ?? ''), true) ?: [];
 $saved = $isRecovery ? (json_decode((string)($inv['rec_gen_data'] ?? ''), true) ?: []) : $savedVessel;
+$currency = invoiceCurrency($_POST['currency'] ?? $inv[$isRecovery ? 'rec_currency' : 'currency'] ?? 'USD');
+$manualPricing = invoiceManualService($inv['manual_service'] ?? null);
+$costCurrency = invoiceCurrency($_POST['cost_currency'] ?? $saved['cost_currency'] ?? ($manualPricing['cost_currency'] ?: $currency));
+$exchangeRate = $_POST['exchange_rate'] ?? $saved['exchange_rate'] ?? ($manualPricing['exchange_rate'] ?: '1');
 $savedHdr = $saved ?: $savedVessel;
 $sv = function (string $k, $def, bool $hdr = false) use ($saved, $savedHdr) {
     $src = $hdr ? $savedHdr : $saved;
@@ -302,6 +306,8 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     }
     // Number: as typed (saved with the PDF below); the recovery invoice: the vessel's + B
     $d['invoice_no'] = $fixNo ?? ($isRecovery ? invoiceRecNo($inv) : ($noFixed ? (string)$inv['invoice_no'] : ''));
+    $d['currency'] = $currency;
+    $d += invoiceConversion($_POST, $currency);
     $d['items'] = $items;
     @include_once __DIR__ . '/vendor/autoload.php';
     if (!class_exists(\Dompdf\Dompdf::class)) {
@@ -335,7 +341,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
             exit('The invoice PDF could not be saved. Please try again.');
         }
         $uid = (int)($_SESSION['user_id'] ?? 0);
-        $amount = array_sum(array_map('invoicePdfLineAmount', $items));
+        $amount = round(array_sum(array_map('invoicePdfLineAmount', $items)) * $d['exchange_rate'], 2);
         try {
             $db->beginTransaction();
             $cur = $db->prepare('SELECT file_path, rec_file_path, invoice_status FROM invoices WHERE id = ? FOR UPDATE');
@@ -344,16 +350,16 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
             $old = $cur[$isRecovery ? 'rec_file_path' : 'file_path'] ?? null;
             if ($isRecovery) {
                 $complete = invoiceFileAbs($cur['file_path'] ?? null) !== null; // vessel invoice already made
-                $db->prepare('UPDATE invoices SET rec_file_name = ?, rec_file_path = ?, rec_generated_at = NOW(), rec_gen_data = ?,
+                $db->prepare('UPDATE invoices SET rec_file_name = ?, rec_file_path = ?, rec_generated_at = NOW(), rec_currency = ?, rec_gen_data = ?,
                         rec_invoice_date = ?, rec_invoice_amount = ? WHERE id = ?')
-                   ->execute([$name, $rel, json_encode($form), $d['invoice_date'] !== '' ? $d['invoice_date'] : null, round($amount, 2), $id]);
+                   ->execute([$name, $rel, $currency, json_encode($form), $d['invoice_date'] !== '' ? $d['invoice_date'] : null, round($amount, 2), $id]);
                 $state = $complete ? 'completed' : 'vessel-next';
             } else {
                 $withRec = ($_POST['with_recovery'] ?? '') === '1';
                 $complete = !$withRec || invoiceFileAbs($cur['rec_file_path'] ?? null) !== null;
                 $db->prepare('UPDATE invoices SET file_name = ?, file_path = ?, file_size = ?, uploaded_by = ?, uploaded_at = NOW(),
-                        invoice_date = ?, invoice_amount = ?, gen_data = ?, recovery_pending = ?, invoice_no = COALESCE(?, invoice_no) WHERE id = ?')
-                   ->execute([$name, $rel, strlen($out), $uid, $d['invoice_date'] !== '' ? $d['invoice_date'] : null, round($amount, 2), json_encode($form), $complete ? 0 : 1, $fixNo, $id]);
+                        invoice_date = ?, invoice_amount = ?, currency = ?, gen_data = ?, recovery_pending = ?, invoice_no = COALESCE(?, invoice_no) WHERE id = ?')
+                   ->execute([$name, $rel, strlen($out), $uid, $d['invoice_date'] !== '' ? $d['invoice_date'] : null, round($amount, 2), $currency, json_encode($form), $complete ? 0 : 1, $fixNo, $id]);
                 $state = $complete ? 'completed' : 'recovery-next';
             }
             if ($complete) {
@@ -486,6 +492,13 @@ include 'includes/header.php';
 <?php endif; ?>
             <div><label>Invoice Date</label><input class="form-control" type="date" name="invoice_date" value="<?= sanitize($defaults['invoice_date']) ?>"></div>
         </div>
+        <label for="igCostCurrency">Costs currency</label>
+        <select class="form-control" id="igCostCurrency" name="cost_currency"><?php foreach (INVOICE_CURRENCIES as $code): ?><option<?= $code === $costCurrency ? ' selected' : '' ?>><?= $code ?></option><?php endforeach; ?></select>
+        <label for="igCurrency">Total currency</label>
+        <select class="form-control" id="igCurrency" name="currency"><?php foreach (INVOICE_CURRENCIES as $code): ?><option<?= $code === $currency ? ' selected' : '' ?>><?= $code ?></option><?php endforeach; ?></select>
+        <label>Exchange rate <span data-fx-label></span></label>
+        <input class="form-control" name="exchange_rate" type="number" min="0.000000001" step="any" value="<?= sanitize((string)$exchangeRate) ?>">
+        <small>Enter how much 1 unit of the costs currency is worth in the total currency.</small>
         <label>Client</label><input class="form-control" name="client" value="<?= sanitize($defaults['client']) ?>" data-testid="ig-client">
         <label>Client address</label>
         <input class="form-control mb-1" name="client_addr1" value="<?= sanitize($defaults['client_addr1']) ?>" placeholder="Address line 1">
@@ -554,7 +567,7 @@ include 'includes/header.php';
 <div data-ig-cp-section>
     <label>
         Agreed CP price
-        <span class="ig-opt">(USD / MT, optional)</span>
+        <span class="ig-opt">(<span data-currency-code><?= $costCurrency ?></span> / MT, optional)</span>
     </label>
 
     <div class="ig-cp-f">
@@ -566,7 +579,7 @@ include 'includes/header.php';
                     class="form-control"
                     name="cp_<?= $k ?>"
                     inputmode="decimal"
-                    placeholder="USD"
+                    data-currency-price placeholder="<?= $costCurrency ?>"
                     value="<?= sanitize($sv('cp_' . $k, '')) ?>"
                     data-ig-cp="<?= $k ?>"
                     data-testid="ig-cp-<?= $k ?>"
@@ -579,7 +592,7 @@ include 'includes/header.php';
         <div class="ig-plat" data-ig-plat-section>
             <label>
                 PLAT Price
-                <span class="ig-opt">(USD / MT)</span>
+                <span class="ig-opt">(<span data-currency-code><?= $costCurrency ?></span> / MT)</span>
             </label>
 
             <div class="ig-cp-f">
@@ -591,7 +604,7 @@ include 'includes/header.php';
                             class="form-control"
                             name="plat_<?= $k ?>"
                             inputmode="decimal"
-                            placeholder="USD"
+                            data-currency-price placeholder="<?= $costCurrency ?>"
                             value="<?= sanitize($sv('plat_' . $k, '')) ?>"
                             data-ig-plat="<?= $k ?>"
                             data-testid="ig-plat-<?= $k ?>"
@@ -616,7 +629,7 @@ include 'includes/header.php';
                 <div class="ig-svc-nums"><input class="form-control" name="<?= $k ?>_rate" inputmode="decimal" placeholder="Unit" value="<?= sanitize($sv($k . '_rate', '')) ?>"<?= $opt ? '' : ' required' ?> data-ig-rate data-ig-fuel-rate="<?= $k ?>" data-testid="ig-<?= $k ?>-rate"><input class="form-control" name="<?= $k ?>_qty" inputmode="decimal" placeholder="Qty" value="<?= sanitize($sv($k . '_qty', $recQty[$k] ?? '')) ?>"<?= $opt ? '' : ' required' ?> data-ig-qty data-testid="ig-<?= $k ?>-qty"></div>
             </div>
             <?php endforeach; ?>
-            <div class="ig-total">Total <b data-ig-total>$0.00</b></div>
+            <div class="ig-total">Total <b data-ig-total><?= $currency ?> <?= invoiceCurrencySymbol($currency) ?>0.00</b></div>
         </div>
 <?php else: ?>
         <label>Services</label>
@@ -639,7 +652,7 @@ include 'includes/header.php';
                 <div class="ig-svc-row extra"><input class="form-control" name="extra_desc[<?= $xn ?>]" placeholder="Service description" value="<?= sanitize((string)$xd) ?>" data-testid="ig-extra-desc"><div class="ig-svc-nums"><input class="form-control" name="extra_rate[<?= $xn ?>]" inputmode="decimal" placeholder="Unit" value="<?= sanitize((string)$xr) ?>" data-ig-rate data-testid="ig-extra-rate"><input class="form-control" name="extra_qty[<?= $xn ?>]" inputmode="decimal" placeholder="Qty" value="<?= sanitize((string)$xq) ?>" data-ig-qty></div><button type="button" class="ig-x" title="Remove" aria-label="Remove service"><i class="fa-solid fa-xmark"></i></button></div>
             <?php $xn++; endforeach; ?></div>
             <button type="button" class="ig-add" data-ig-add data-testid="ig-add-service"><i class="fa-solid fa-plus"></i> Add service</button>
-            <div class="ig-total">Total <b data-ig-total>$0.00</b></div>
+            <div class="ig-total">Total <b data-ig-total><?= $currency ?> <?= invoiceCurrencySymbol($currency) ?>0.00</b></div>
         </div>
 <?php endif; ?>
         <div class="ig-hint" style="margin-top:12px" data-testid="ig-state-hint"><i class="fa-solid fa-circle-info"></i> <?php
@@ -719,7 +732,7 @@ include 'includes/header.php';
   function total() {
     var t = 0;
     document.querySelectorAll('.ig-svc-row').forEach(function (r) { var a = r.querySelector('[data-ig-rate]'), q = r.querySelector('[data-ig-qty]'); if (a) t += num(a.value) * (q && q.value !== '' ? num(q.value) : 1); });
-    document.querySelector('[data-ig-total]').textContent = '$' + t.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    document.querySelector('[data-ig-total]').textContent = f.elements.currency.value + ' ' + ({USD: '$', EUR: '€', INR: '₹'}[f.elements.currency.value]) + ' ' + (t * (f.elements.cost_currency.value === f.elements.currency.value ? 1 : num(f.elements.exchange_rate.value))).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
   // Recovery: unit of each fuel = agreed CP price × agreed % (recalculated when either changes)
   // Recovery pricing: CP or PLAT price × agreed %
@@ -833,6 +846,18 @@ updatePriceMode();
     n++; box.appendChild(r); r.querySelector('input').focus();
   });
   if (box) box.addEventListener('click', function (ev) { var x = ev.target.closest('.ig-x'); if (x) { x.closest('.ig-svc-row').remove(); total(); } });
+  function updateCurrencies() {
+    var same = f.elements.cost_currency.value === f.elements.currency.value;
+    f.elements.exchange_rate.disabled = same;
+    f.elements.exchange_rate.required = !same;
+    f.querySelector('[data-fx-label]').textContent = '(1 ' + f.elements.cost_currency.value + ' = rate in ' + f.elements.currency.value + ')';
+    f.querySelectorAll('[data-currency-code]').forEach(function (node) { node.textContent = f.elements.cost_currency.value; });
+    f.querySelectorAll('[data-currency-price]').forEach(function (node) { node.placeholder = f.elements.cost_currency.value; });
+    total();
+  }
+  f.elements.currency.addEventListener('change', updateCurrencies);
+  f.elements.cost_currency.addEventListener('change', updateCurrencies);
+  updateCurrencies();
   f.addEventListener('input', total);
   total();
   f.addEventListener('submit', function (ev) { if (!f.checkValidity()) { ev.preventDefault(); f.reportValidity(); } });

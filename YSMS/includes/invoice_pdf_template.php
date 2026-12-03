@@ -54,6 +54,9 @@ function invoicePdfLineAmount(array $it): float {
 function invoicePdfHtml(array $d): string {
     $h = function ($v) { return htmlspecialchars((string)$v, ENT_QUOTES, 'UTF-8'); };
     $num = function (float $v, int $dec = 3) { return rtrim(rtrim(number_format($v, $dec, '.', ','), '0'), '.'); };
+    $currency = invoiceCurrency($d['currency'] ?? 'USD');
+    $conversion = invoiceConversion($d, $currency);
+    $costCurrency = $conversion['cost_currency'];
     $itemRows = '';
     $total = 0.0;
     if (trim((string)($d['note'] ?? '')) !== '') {
@@ -64,6 +67,13 @@ function invoicePdfHtml(array $d): string {
         $total += $amt;
         $itemRows .= '<tr><td>' . ($n + 1) . '</td><td>' . nl2br($h($it['desc'])) . '</td><td class="num">' . invoicePdfMoney((float)$it['rate'])
             . '</td><td class="num">' . $h($num((float)$it['qty'])) . '</td><td class="num">' . invoicePdfMoney($amt) . '</td></tr>';
+    }
+    $subtotal = $total;
+    $total = round($subtotal * $conversion['exchange_rate'], 2);
+    $conversionRows = '';
+    if ($costCurrency !== $currency) {
+        $conversionRows = '<tr><td></td><td>Subtotal (' . $costCurrency . ')</td><td colspan="2"></td><td class="num">' . invoicePdfMoney($subtotal) . '</td></tr>'
+            . '<tr><td></td><td colspan="4">Exchange rate: 1 ' . $costCurrency . ' = ' . $h(rtrim(rtrim(number_format($conversion['exchange_rate'], 9, '.', ''), '0'), '.')) . ' ' . $currency . '</td></tr>';
     }
     $sigFont = invoicePdfSignatureFont();
     $sigCss = $sigFont ? "@font-face { font-family: 'InvSign'; src: url('" . str_replace("'", '', $sigFont) . "') format('truetype'); font-weight: normal; font-style: normal; }" : '';
@@ -107,9 +117,9 @@ function invoicePdfHtml(array $d): string {
         . '<tr><td><div class="lbl">Client</div><div class="val" style="font-size:11.5px">' . $h($d['client']) . '</div>'
         . ($d['client_addr1'] !== '' ? $h($d['client_addr1']) . '<br>' : '') . ($d['client_addr2'] !== '' ? $h($d['client_addr2']) : '') . '</td>'
         . '<td colspan="2"><div class="lbl">Vessel details</div><table class="vd">' . $vesselRows . '</table></td></tr></table>'
-        . '<br><table class="items"><thead><tr><th style="width:24px">Sl.</th><th>Description of Services</th><th class="num" style="width:75px">Unit (USD)</th><th class="num" style="width:55px">Quantity</th><th class="num" style="width:85px">Amount (USD)</th></tr></thead><tbody>'
+        . '<br><table class="items"><thead><tr><th style="width:24px">Sl.</th><th>Description of Services</th><th class="num" style="width:75px">Unit (' . $costCurrency . ')</th><th class="num" style="width:55px">Quantity</th><th class="num" style="width:85px">Amount (' . $costCurrency . ')</th></tr></thead><tbody>'
         . $itemRows
-        . '<tr class="tot"><td></td><td>Total (USD)</td><td></td><td></td><td class="num">$' . invoicePdfMoney($total) . '</td></tr></tbody></table>'
+        . $conversionRows . '<tr class="tot"><td></td><td>Total (' . $currency . ')</td><td></td><td></td><td class="num">' . invoiceCurrencySymbol($currency) . invoicePdfMoney($total) . '</td></tr></tbody></table>'
         . '<div class="small" style="text-align:right;margin-top:3px">E. &amp; O.E</div>'
         . '<p style="margin:8px 0 3px"><b><u>BANK DETAILS</u></b></p><table class="bank">' . $bank . '</table>'
         . '<p class="small" style="margin-top:8px">*We declare that this invoice shows the actual price of the goods described and that all particulars are true and correct.</p>'

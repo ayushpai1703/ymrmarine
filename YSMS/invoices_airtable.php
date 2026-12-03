@@ -52,6 +52,7 @@ include 'includes/header.php';
 
     <div class="at-shell">
         <div class="at-bar" data-testid="at-toolbar">
+            <label>Currency <select id="ledgerCurrency"><?php foreach (INVOICE_CURRENCIES as $code): ?><option<?= $code === invoiceCurrency($_GET['currency'] ?? 'USD') ? ' selected' : '' ?>><?= $code ?></option><?php endforeach; ?></select></label>
             <div class="at-bar-l">
                 <button type="button" class="at-tb" data-pop="fields" data-testid="at-btn-fields"><i class="fa-regular fa-eye-slash"></i> <span>Hide fields</span><b class="at-n" data-n="fields"></b></button>
                 <button type="button" class="at-tb" data-pop="filter" data-testid="at-btn-filter"><i class="fa-solid fa-filter"></i> <span>Filter</span><b class="at-n" data-n="filter"></b></button>
@@ -82,10 +83,10 @@ include 'includes/header.php';
                 <label>to<input type="date" data-f="inv_to" data-testid="at-f-inv-to"></label>
                 <label>Due date from<input type="date" data-f="due_from" data-testid="at-f-due-from"></label>
                 <label>to<input type="date" data-f="due_to" data-testid="at-f-due-to"></label>
-                <label>Received ≥ ($)<input inputmode="decimal" data-f="rec_min" data-testid="at-f-rec-min"></label>
-                <label>Received ≤ ($)<input inputmode="decimal" data-f="rec_max"></label>
-                <label>Outstanding ≥ ($)<input inputmode="decimal" data-f="out_min" data-testid="at-f-out-min"></label>
-                <label>Outstanding ≤ ($)<input inputmode="decimal" data-f="out_max"></label>
+                <label>Received ≥<input inputmode="decimal" data-f="rec_min" data-testid="at-f-rec-min"></label>
+                <label>Received ≤<input inputmode="decimal" data-f="rec_max"></label>
+                <label>Outstanding ≥<input inputmode="decimal" data-f="out_min" data-testid="at-f-out-min"></label>
+                <label>Outstanding ≤<input inputmode="decimal" data-f="out_max"></label>
             </div>
             <div class="at-pop-f"><button type="button" class="at-lnk" data-act="clear">Clear filters</button></div>
         </div>

@@ -23,6 +23,11 @@ if (!class_exists('ZipArchive')) {
 
 $db = getDB();
 
+$currency = $_POST['currency'] ?? 'USD';
+if (!in_array($currency, ['USD', 'EUR', 'INR'], true)) {
+    http_response_code(422);
+    exit('Choose a supported invoice currency.');
+}
 $template_id  = (int)($_POST['template_id'] ?? 0);
 $invoice_no   = trim($_POST['invoice_no'] ?? '');
 $invoice_date = trim($_POST['invoice_date'] ?? '');
@@ -77,6 +82,7 @@ $map = [
     '{{CLIENT}}'        => $client,
     '{{CLIENT_ADDR1}}'  => $client_addr1,
     '{{CLIENT_ADDR2}}'  => $client_addr2,
+    '{{CURRENCY}}'      => $currency,
     '{{DESCRIPTION}}'   => $description,
     '{{UNIT}}'          => $unit,
     '{{QUANTITY}}'      => $quantity,
@@ -223,6 +229,12 @@ for ($i = 0; $i < $zin->numFiles; $i++) {
     }
 
     if (preg_match('/\.xml$/i', $name) && strpos($name, 'xl/') === 0) {
+        if ($name === 'xl/styles.xml') {
+            $content = str_replace('[$USD]', '[$' . $currency . ']', $content);
+        }
+        if ($name === 'xl/sharedStrings.xml' || strpos($name, 'xl/worksheets/') === 0) {
+            $content = str_replace('<t>Amount</t>', '<t>Amount (' . $currency . ')</t>', $content);
+        }
         $content = inv_apply_map($content, $map);
         if (strpos($name, 'worksheets/') !== false) {
             $content = inv_inline_str_to_number($content);

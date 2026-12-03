@@ -134,13 +134,13 @@ function ledgerParseKey(string $key): ?array {
 function ledgerBaseSql(PDO $db, string $today): string {
     $t = $db->quote($today);
     $soon = $db->quote(date('Y-m-d', strtotime($today . ' +' . LEDGER_DUE_SOON_DAYS . ' days')));
-    $docs = "SELECT i.id AS invoice_id, 'invoice' AS kind, i.invoice_no AS doc_no, i.invoice_date AS doc_date, i.invoice_amount AS amount,
+    $docs = "SELECT i.id AS invoice_id, 'invoice' AS kind, i.invoice_no AS doc_no, i.invoice_date AS doc_date, i.invoice_amount AS amount, i.currency,
                     i.file_path AS doc_path, i.file_name AS doc_name, i.survey_id, i.vessel_name AS i_vessel, i.report_number AS i_report,
                     i.own_details AS i_own, i.client_id AS i_client, i.port_id AS i_port
              FROM invoices i
              WHERE i.deleted_at IS NULL AND (i.file_path IS NOT NULL OR EXISTS (SELECT 1 FROM invoice_payments ip WHERE ip.invoice_id = i.id AND ip.kind = 'invoice'))
              UNION ALL
-             SELECT i.id, 'recovery', COALESCE(NULLIF(i.rec_invoice_no, ''), CONCAT(COALESCE(i.invoice_no, ''), 'B')), i.rec_invoice_date, i.rec_invoice_amount,
+             SELECT i.id, 'recovery', COALESCE(NULLIF(i.rec_invoice_no, ''), CONCAT(COALESCE(i.invoice_no, ''), 'B')), i.rec_invoice_date, i.rec_invoice_amount, i.rec_currency,
                     i.rec_file_path, i.rec_file_name, i.survey_id, i.vessel_name, i.report_number,
                     i.own_details, i.client_id, i.port_id
              FROM invoices i
@@ -153,7 +153,7 @@ function ledgerBaseSql(PDO $db, string $today): string {
                      WHEN a.due_date IS NOT NULL AND a.due_date >= $t AND a.due_date <= $soon AND ($out IS NULL OR $out > 0) THEN 'Due Soon'
                      WHEN $recv > 0 THEN 'Partially Paid'
                      ELSE 'Unpaid' END)";
-    return "(SELECT CONCAT(d.invoice_id, '-', d.kind) AS doc_key, d.invoice_id, d.kind, d.doc_no, d.doc_date, d.amount,
+    return "(SELECT CONCAT(d.invoice_id, '-', d.kind) AS doc_key, d.invoice_id, d.kind, d.doc_no, d.doc_date, d.amount, d.currency,
                     d.doc_path, d.doc_name, d.survey_id,
                     IF(d.i_own = 1, d.i_vessel, COALESCE(s.vessel_name, d.i_vessel)) AS vessel_name,
                     IF(d.i_own = 1, d.i_report, COALESCE(s.report_number, d.i_report)) AS survey_ref,
@@ -186,7 +186,7 @@ function ledgerFilters(array $g): array {
         'rec_min' => $num($g['rec_min'] ?? ''), 'rec_max' => $num($g['rec_max'] ?? ''),
         'out_min' => $num($g['out_min'] ?? ''), 'out_max' => $num($g['out_max'] ?? ''),
     ];
-    $w = ['1=1']; $p = [];
+    $w = ['x.currency = ?']; $p = [invoiceCurrency($g['currency'] ?? 'USD')];
     if ($st['q'] !== '') {
         $like = '%' . addcslashes($st['q'], '%_\\') . '%';
         $w[] = "(x.doc_no LIKE ? OR x.client_name LIKE ? OR x.vessel_name LIKE ? OR x.port_name LIKE ? OR x.survey_ref LIKE ?
