@@ -228,6 +228,14 @@ include 'includes/header.php';
             <div class="inv-card-body">
                 <div class="row g-2">
                     <div class="col-12">
+                        <label for="invoiceCurrency" class="form-label small fw-semibold mb-1">Quote currency</label>
+                        <select id="invoiceCurrency" name="currency" class="form-select form-select-sm">
+                            <option value="USD">USD — US dollar</option>
+                            <option value="EUR">EUR — Euro</option>
+                            <option value="INR">INR — Indian rupee</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
                         <label class="form-label small fw-semibold mb-1">Description *</label>
                         <textarea class="form-control form-control-sm" name="description" rows="2" required><?= sanitize($defaultDescription) ?></textarea>
                     </div>
@@ -275,8 +283,9 @@ include 'includes/header.php';
 function recalc() {
   var u = parseFloat(document.getElementById('unit').value) || 0;
   var q = parseFloat(document.getElementById('quantity').value) || 0;
-  document.getElementById('amountPreview').value = (u * q).toFixed(2);
+  document.getElementById('amountPreview').value = document.getElementById('invoiceCurrency').value + ' ' + (u * q).toFixed(2);
 }
+document.getElementById('invoiceCurrency').addEventListener('change', recalc);
 document.getElementById('unit').addEventListener('input', recalc);
 document.getElementById('quantity').addEventListener('input', recalc);
 recalc();
