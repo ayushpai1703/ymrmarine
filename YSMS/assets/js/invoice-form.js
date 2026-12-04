@@ -17,7 +17,7 @@
     types: $('[data-ivf-types]'), linkRow: $('[data-ivf-linkrow]'), linkQ: $('#ivfLinkQ'), res: $('[data-ivf-res]'), linked: $('[data-ivf-linked]'),
     linkedTxt: $('[data-ivf-linkedtxt]'), file: $('#ivfFile'), fileCur: $('[data-ivf-filecur]'), save: $('[data-ivf-save]'), reqDate: $('[data-req-date]'),
     recOn: $('#ivfRecOn'), rec: $('[data-ivf-rec]'), recNo: $('#ivfRecNo'), recHint: $('[data-ivf-rechint]'), recReset: $('[data-ivf-recreset]'),
-    recDate: $('#ivfRecDate'), recAmt: $('#ivfRecAmt'), recFile: $('#ivfRecFile'), recFileCur: $('[data-ivf-recfilecur]')
+    recDate: $('#ivfRecDate'), recAmt: $('#ivfRecAmt'), recFile: $('#ivfRecFile'), recFileCur: $('[data-ivf-recfilecur]'), recRemoval: $('[data-ivf-recremoval]')
   };
   var lists = null, listsP = null;
   var st = { mode: 'add', row: null, auto: true, next: null, survey: null, saving: false, rid: '', lastFocus: null, recAuto: true };
@@ -134,11 +134,45 @@
     if (st.mode === 'add' && st.auto) fetchNext(); else checkNoSoon();
   });
 
+  function attachment(input, current, button, hasFile, name) {
+    var stored = false, remove = false, filename = '';
+    function sync() {
+      var selected = input.files.length > 0;
+      current.hidden = !stored;
+      current.textContent = remove ? filename + ' will be removed when you update.' : filename;
+      button.hidden = !selected && !stored;
+      button.textContent = selected ? 'Clear selection' : (remove ? 'Undo PDF removal' : 'Remove saved PDF');
+    }
+    input.addEventListener('change', function () {
+      if (input.files.length) remove = false;
+      sync();
+    });
+    button.addEventListener('click', function () {
+      if (st.saving) return;
+      if (input.files.length) input.value = '';
+      else remove = !remove;
+      sync();
+      if (button.hidden) input.focus();
+    });
+    return {
+      reset: function (row) {
+        stored = !!(row && row[hasFile]);
+        filename = stored ? (row[name] || 'invoice.pdf') : '';
+        remove = false;
+        sync();
+      },
+      removing: function () { return remove && !input.files.length; }
+    };
+  }
+  var vesselPdf = attachment(el.file, el.fileCur, $('[data-ivf-file-action]'), 'has_file', 'file_name');
+  var recoveryPdf = attachment(el.recFile, el.recFileCur, $('[data-ivf-recfile-action]'), 'has_rec', 'rec_file_name');
+
   // ---------- recovery invoice (optional) ----------
   // Its number is the invoice number + "B" until it is typed differently (then it stays as typed).
   function recUsual() { var v = el.no.value.replace(/\s+/g, '').toUpperCase(); return v ? v + 'B' : ''; }
   function recSync() {
     el.rec.hidden = !el.recOn.checked;
+    el.recRemoval.hidden = el.recOn.checked || !st.row || !st.row.has_rec_entry;
     if (st.recAuto) el.recNo.value = recUsual();
     el.recReset.hidden = st.recAuto;
     el.recHint.textContent = st.recAuto
@@ -199,14 +233,11 @@
     el.save.querySelector('span').textContent = row ? 'Update Invoice' : 'Save Invoice';
     el.linkRow.hidden = !!row; el.linked.hidden = true; el.linkQ.parentNode.hidden = false; el.res.hidden = true;
     el.reqDate.hidden = !!row;
-    el.fileCur.hidden = !(row && row.has_file);
+    vesselPdf.reset(row);
+    recoveryPdf.reset(row);
     st.recAuto = !(row && row.rec_no_custom);
     el.recOn.checked = !!(row && (row.has_rec_entry || row.has_rec));
-    el.recOn.disabled = !!(row && row.has_rec); // a stored recovery PDF: the recovery invoice stays
     el.recDate.value = row && row.rec_date ? row.rec_date : ''; el.recAmt.value = row && row.rec_amount ? row.rec_amount : '';
-    el.recFileCur.hidden = !(row && row.has_rec);
-    if (row && row.has_rec) el.recFileCur.innerHTML = '<i class="fa-solid fa-file-pdf" style="color:#dc2626"></i> ' + esc(row.rec_file_name || 'recovery-invoice.pdf') + ' — choose a file only to replace it.';
-    if (row && row.has_file) el.fileCur.innerHTML = '<i class="fa-solid fa-file-pdf" style="color:#dc2626"></i> ' + esc(row.file_name || 'invoice.pdf') + ' — choose a file only to replace it.';
     el.no.value = ''; el.hint.className = 'hint'; el.hint.textContent = row ? '' : 'Getting the next number…';
     noState();
     box.hidden = false; document.body.style.overflow = 'hidden'; document.body.classList.add('ivf-open');
@@ -215,10 +246,14 @@
       if (row) {
         el.no.value = row.invoice_no || '';
         el.hint.textContent = row.invoice_no ? 'You can change the number; it must not be used by another invoice.' + (row.has_file ? ' A stored PDF keeps the number it was made with until you generate or upload it again.' : '') : 'No number yet — it is given on the first Generate Invoice download, or type one.';
+        form.elements.currency.value = row.currency || 'USD'; form.elements.rec_currency.value = row.rec_currency || 'USD';
         el.date.value = row.invoice_date || ''; el.status.value = row.status; el.amt.value = row.invoice_amount || ''; el.notes.value = row.invoice_notes || '';
         el.vessel.value = row.vessel || ''; el.report.value = row.report_no || ''; el.scd.value = row.survey_completed_ymd || '';
         el.client.value = row.client_id ? String(row.client_id) : ''; setPort(row.port_id); setTypes(row.type_ids);
-        var ms = row.manual_service || {}, keys = { service_desc: 'desc', service_rate: 'rate', service_qty: 'qty', travel_cost: 'travel', launch_cost: 'launch' };
+        var ms = row.manual_service || {};
+        form.elements.cost_currency.value = ms.cost_currency || row.currency || 'USD';
+        form.elements.exchange_rate.value = ms.exchange_rate || '1';
+        var keys = { service_desc: 'desc', service_rate: 'rate', service_qty: 'qty', travel_cost: 'travel', launch_cost: 'launch' };
         svc().forEach(function (x) { var v = ms[keys[x[0]]]; if (v !== undefined && v !== '') x[1].value = v; });
         if (row.client_id && !el.client.value) fieldError('client_id', 'The client of this entry no longer exists — choose one.');
         noState();
@@ -274,11 +309,26 @@
     }
     return e;
   }
+  function updateConvertedAmount(event) {
+    var watched = ['currency', 'cost_currency', 'exchange_rate', 'service_rate', 'service_qty', 'travel_cost', 'launch_cost'];
+    if (event && watched.indexOf(event.target.name) < 0 && !event.target.matches('[data-ivf-service-rate], [data-ivf-service-qty], [data-ivf-travel], [data-ivf-launch]')) return;
+    var values = {};
+    svc().forEach(function (entry) { values[entry[0]] = entry[1].value.replace(/[, ]/g, ''); });
+    if (values.service_rate === '') return;
+    var subtotal = Math.round(Number(values.service_rate || 0) * Number(values.service_qty || 1) * 100) / 100
+      + Number(values.travel_cost || 0) + Number(values.launch_cost || 0);
+    var rate = form.elements.currency.value === form.elements.cost_currency.value ? 1 : Number(form.elements.exchange_rate.value);
+    if (Number.isFinite(rate) && rate > 0) el.amt.value = (Math.round(subtotal * rate * 100) / 100).toFixed(2);
+  }
+  form.addEventListener('input', updateConvertedAmount);
+  form.addEventListener('change', updateConvertedAmount);
   function payload(extra) {
+    updateConvertedAmount();
+
     var d = new FormData();
     var v = {
       a: st.mode === 'add' ? 'create' : 'update', invoice_no: el.no.value.trim(), invoice_date: el.date.value, invoice_status: el.status.value,
-      invoice_amount: el.amt.value.replace(/[,\s$]/g, ''), invoice_notes: el.notes.value, vessel_name: el.vessel.value, report_number: el.report.value,
+      cost_currency: form.elements.cost_currency.value, exchange_rate: form.elements.exchange_rate.value, currency: form.elements.currency.value, rec_currency: form.elements.rec_currency.value, invoice_amount: el.amt.value.replace(/[,\s$]/g, ''), invoice_notes: el.notes.value, vessel_name: el.vessel.value, report_number: el.report.value,
       client_id: el.client.value, port_id: portId() || '', survey_type_ids: typeIds().join(','), survey_completed_date: el.scd.value,
       rec_on: el.recOn.checked ? '1' : '0'
     };
@@ -288,7 +338,11 @@
       v.rec_invoice_date = el.recDate.value; v.rec_invoice_amount = el.recAmt.value.replace(/[,\s$]/g, '');
     }
     if (st.mode === 'add') { v.no_auto = st.auto ? '1' : '0'; v.shown_no = el.no.value.trim(); v.request_id = st.rid; if (st.survey) v.survey_id = st.survey.id; }
-    else v.id = st.row.id;
+    else {
+      v.id = st.row.id;
+      if (vesselPdf.removing()) v.remove_pdf = '1';
+      if (el.recOn.checked && recoveryPdf.removing()) v.remove_rec_pdf = '1';
+    }
     Object.keys(extra || {}).forEach(function (k) { v[k] = extra[k]; });
     Object.keys(v).forEach(function (k) { d.append(k, v[k]); });
     return d;

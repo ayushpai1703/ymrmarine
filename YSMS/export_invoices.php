@@ -39,7 +39,7 @@ try {
     $book = new Spreadsheet();
     $sheet = $book->getActiveSheet();
     $sheet->setTitle($title);
-    $headers = ['S.No', 'Vessel', 'Report No', 'Client Name', 'Survey Type', 'Port Name', 'Invoice Status', 'Survey Completed Date', 'Invoice No', 'Invoice Date', 'Amount (USD)', 'Invoice PDF'];
+    $headers = ['S.No', 'Vessel', 'Report No', 'Client Name', 'Survey Type', 'Port Name', 'Invoice Status', 'Survey Completed Date', 'Invoice No', 'Invoice Date', 'Amount', 'Invoice PDF'];
     $sheet->fromArray($headers, null, 'A1');
     $r = 2;
     foreach ($rows as $i => $row) {
@@ -58,13 +58,14 @@ try {
             $row['invoice_amount'] !== null ? (float)$row['invoice_amount'] : '',
             trim((invoiceFileAbs($row['file_path'] ?? null) ? (!empty($row['gen_data']) ? 'Generated' : 'Uploaded') : '') . (invoiceFileAbs($row['rec_file_path'] ?? null) ? ' + Recovery' : '')),
         ], null, 'A' . $r);
+        $sheet->getStyle('K' . $r)->getNumberFormat()->setFormatCode('"' . invoiceCurrency($row['currency'] ?? 'USD') . '" #,##0.00');
         $r++;
     }
     $last = 'L' . max(1, $r - 1);
     $sheet->getStyle('A1:L1')->getFont()->setBold(true)->getColor()->setRGB('FFFFFF');
     $sheet->getStyle('A1:L1')->getFill()->setFillType(Fill::FILL_SOLID)->getStartColor()->setRGB('4B2FD6');
     $sheet->getStyle('A1:' . $last)->getBorders()->getAllBorders()->setBorderStyle(Border::BORDER_THIN)->getColor()->setRGB('CBD5E1');
-    $sheet->getStyle('K2:K' . max(2, $r - 1))->getNumberFormat()->setFormatCode('[$$-409]#,##0.00');
+
     foreach (range('A', 'L') as $col) $sheet->getColumnDimension($col)->setAutoSize(true);
     $sheet->freezePane('A2');
 

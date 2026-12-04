@@ -301,11 +301,11 @@ if ($action === 'create' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         }
         $db->prepare("INSERT INTO invoices (survey_id, vessel_name, report_number, invoice_status, status_updated_by, status_updated_at, invoice_no, invoice_date,
                 invoice_amount, invoice_notes, registered_via, own_details, client_id, port_id, survey_type_ids, survey_completed_date, created_by, request_id,
-                rec_invoice_no, rec_invoice_date, rec_invoice_amount, manual_service)
-            VALUES (?, ?, ?, ?, ?, NOW(), ?, ?, ?, ?, 'manual', 1, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+                rec_invoice_no, rec_invoice_date, rec_invoice_amount, manual_service, currency, rec_currency)
+            VALUES (?, ?, ?, ?, ?, NOW(), ?, ?, ?, ?, 'manual', 1, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
            ->execute([$sid, $v['vessel_name'], $v['report_number'], $v['invoice_status'], $uid ?: null, $no, $v['invoice_date'], $v['invoice_amount'], $v['invoice_notes'],
                $v['client_id'], $v['port_id'], $v['survey_type_ids'], $v['survey_completed_date'], $uid ?: null, $rid,
-               $rv['rec_invoice_no'] ?? null, $rv['rec_invoice_date'] ?? null, $rv['rec_invoice_amount'] ?? null, invoiceManualServiceFromPost()]);
+               $rv['rec_invoice_no'] ?? null, $rv['rec_invoice_date'] ?? null, $rv['rec_invoice_amount'] ?? null, invoiceManualServiceFromPost(), invoiceCurrency($_POST['currency'] ?? 'USD'), invoiceCurrency($_POST['rec_currency'] ?? 'USD')]);
         $newId = (int)$db->lastInsertId();
         invoiceAdvanceSequence($db, $no);
         $db->commit();
@@ -406,16 +406,10 @@ switch ($action) {
         }
         [$rv, $rerr] = $recForm(isset($err['invoice_no']) ? null : $no);
         $err += $rerr;
-        $hadRec = !empty($row['rec_file_path']) || !empty($row['rec_invoice_date']) || trim((string)($row['rec_invoice_no'] ?? '')) !== '';
-        if ($rv === null && $hadRec) {
-            // taking the recovery invoice off: only while nothing depends on it
-            if (!empty($row['rec_file_path'])) $err['rec_on'] = 'A recovery invoice PDF is stored for this entry, so the recovery invoice cannot be removed here.';
-            elseif ($db->query("SHOW TABLES LIKE 'invoice_payments'")->fetchColumn()) {
-                $q = $db->prepare("SELECT COUNT(*) FROM invoice_payments WHERE invoice_id = ? AND kind = 'recovery'");
-                $q->execute([$id]);
-                if ((int)$q->fetchColumn() > 0) $err['rec_on'] = 'Payments are recorded for the recovery invoice, so it cannot be removed.';
-            }
-        }
+        $removeRecovery = ($_POST['rec_on'] ?? '') === '0';
+        $removePdf = ($_POST['remove_pdf'] ?? '') === '1';
+        $removeRecPdf = $removeRecovery || ($_POST['remove_rec_pdf'] ?? '') === '1';
+        $removedFiles = [];
         if ($err) invJson(422, ['ok' => false, 'error' => reset($err), 'errors' => $err]);
         if (!$row['sid'] && ($_POST['confirm_dup'] ?? '') !== '1' && strcasecmp($v['vessel_name'], (string)$row['s_vessel_name']) !== 0 && ($same = $sameVessel($v['vessel_name'], $id))) {
             invJson(409, ['ok' => false, 'confirm' => 'vessel', 'matches' => $same, 'error' => 'Invoices already has an entry for this vessel.']);
@@ -430,7 +424,7 @@ switch ($action) {
         $statusChanged = $v['invoice_status'] !== $row['invoice_status'];
         try {
             $db->beginTransaction();
-            $lk = $db->prepare('SELECT invoice_no, deleted_at FROM invoices WHERE id = ? FOR UPDATE'); // same lock order as invoiceAllocateNumber()
+            $lk = $db->prepare('SELECT invoice_no, deleted_at, file_path, rec_file_path, rec_invoice_no, rec_invoice_date, rec_invoice_amount, recovery_pending FROM invoices WHERE id = ? FOR UPDATE'); // same lock order as invoiceAllocateNumber()
             $lk->execute([$id]);
             $now = $lk->fetch(PDO::FETCH_ASSOC);
             if (!$now || !empty($now['deleted_at']) || trim((string)$now['invoice_no']) !== $oldNo) {
@@ -447,9 +441,38 @@ switch ($action) {
                 $db->rollBack();
                 invJson(409, ['ok' => false, 'errors' => ['rec_invoice_no' => $rc], 'error' => $rc]);
             }
-            $set = 'invoice_no = ?, invoice_date = ?, invoice_amount = ?, invoice_notes = ?, invoice_status = ?, rec_invoice_no = ?, rec_invoice_date = ?, rec_invoice_amount = ?';
-            $p = [$no, $v['invoice_date'], $v['invoice_amount'], $v['invoice_notes'], $v['invoice_status'],
-                $rv['rec_invoice_no'] ?? null, $rv['rec_invoice_date'] ?? null, $rv['rec_invoice_amount'] ?? null];
+            $hasRecovery = $now['rec_file_path'] || $now['rec_invoice_no'] || $now['rec_invoice_date']
+                || $now['rec_invoice_amount'] !== null || $now['recovery_pending'];
+            if ($removeRecovery && $hasRecovery && $db->query("SHOW TABLES LIKE 'invoice_payments'")->fetchColumn()) {
+                $q = $db->prepare("SELECT id FROM invoice_payments WHERE invoice_id = ? AND kind = 'recovery' LIMIT 1 FOR UPDATE");
+                $q->execute([$id]);
+                if ($q->fetchColumn()) {
+                    $db->rollBack();
+                    $message = 'Payments are recorded for the recovery invoice, so it cannot be removed.';
+                    invJson(422, ['ok' => false, 'error' => $message, 'errors' => ['rec_on' => $message]]);
+                }
+            }
+
+            $set = 'invoice_no = ?, invoice_date = ?, invoice_amount = ?, invoice_notes = ?, invoice_status = ?';
+            $p = [$no, $v['invoice_date'], $v['invoice_amount'], $v['invoice_notes'], $v['invoice_status']];
+            if ($removeRecovery) {
+                $set .= ", rec_invoice_no = NULL, rec_invoice_date = NULL, rec_invoice_amount = NULL,
+                    rec_currency = 'USD', rec_gen_data = NULL, recovery_pending = 0";
+            } elseif ($rv !== null) {
+                $set .= ', rec_invoice_no = ?, rec_invoice_date = ?, rec_invoice_amount = ?';
+                array_push($p, $rv['rec_invoice_no'], $rv['rec_invoice_date'], $rv['rec_invoice_amount']);
+            }
+            if ($removePdf) {
+                $set .= ', file_name = NULL, file_path = NULL, file_size = NULL, uploaded_by = NULL, uploaded_at = NULL';
+                $removedFiles[] = $now['file_path'];
+            }
+            if ($removeRecPdf) {
+                $set .= ', rec_file_name = NULL, rec_file_path = NULL, rec_generated_at = NULL';
+                $removedFiles[] = $now['rec_file_path'];
+            }
+            foreach ($removeRecovery ? ['currency'] : ['currency', 'rec_currency'] as $column) {
+                if (isset($_POST[$column])) { $set .= ', ' . $column . ' = ?'; $p[] = invoiceCurrency($_POST[$column]); }
+            }
             if (isset($_POST['service_desc'])) { $set .= ', manual_service = ?'; $p[] = invoiceManualServiceFromPost(); } // the form's Invoice Services (older clients don't send them)
             if ($statusChanged) { $set .= ', status_updated_by = ?, status_updated_at = NOW()'; $p[] = $uid ?: null; }
             if ($own) {
@@ -466,6 +489,7 @@ switch ($action) {
             error_log('invoices update: ' . $e->getMessage());
             invJson(500, ['ok' => false, 'error' => 'The invoice could not be updated. Please try again.']);
         }
+        foreach (array_unique($removedFiles) as $path) invoiceRemoveFileIfUnused($db, $path);
         invJson(200, ['ok' => true, 'row' => invoiceGridRow($db, $load($id)), 'number_changed' => $no !== $oldNo && $oldNo !== '']);
     }
 
@@ -530,9 +554,15 @@ switch ($action) {
         $old = $row['rec_file_path'] ?? null;
         try {
             $db->beginTransaction();
-            $cur = $db->prepare('SELECT file_path, recovery_pending FROM invoices WHERE id = ? FOR UPDATE');
+            $cur = $db->prepare('SELECT file_path, recovery_pending, rec_file_path, rec_invoice_date, rec_invoice_no, deleted_at FROM invoices WHERE id = ? FOR UPDATE');
             $cur->execute([$id]);
-            $cur = $cur->fetch(PDO::FETCH_ASSOC) ?: [];
+            $cur = $cur->fetch(PDO::FETCH_ASSOC);
+            if (!$cur || $cur['deleted_at'] || (!$cur['rec_file_path'] && !$cur['rec_invoice_date'] && !$cur['rec_invoice_no'])) {
+                $db->rollBack();
+                @unlink(dirname(__DIR__) . '/' . $rel);
+                invJson(409, ['ok' => false, 'error' => 'Add the recovery invoice details first (Edit Invoice).']);
+            }
+            $old = $cur['rec_file_path'];
             $db->prepare('UPDATE invoices SET rec_file_name = ?, rec_file_path = ?, rec_generated_at = NOW(),
                     rec_invoice_date = COALESCE(rec_invoice_date, invoice_date, CURDATE()), recovery_pending = 0 WHERE id = ?')
                ->execute([$orig, $rel, $id]);
