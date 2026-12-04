@@ -8,9 +8,11 @@
         /* Dashboard header */
 
     .ha-page .dash-header {
-        background: transparent !important;
+        background: linear-gradient(145deg, #103d63, #082b4a) !important;
         box-shadow: none !important;
         border: 0 !important;
+        border-bottom: 3px solid #009bd3 !important;
+        border-radius: 12px !important;
         padding-top: 24px !important;
         padding-bottom: 16px !important;
     }
@@ -26,14 +28,14 @@
     }
 
     .ha-page .user-welcome h2 {
-        color: #0f172a !important;
+        color: #ffffff !important;
         font-size: 24px !important;
         font-weight: 800 !important;
         margin: 0 !important;
     }
 
     .ha-page .user-welcome p {
-        color: #64748b !important;
+        color: #c5e8ef !important;
         font-size: 13px !important;
         font-weight: 500;
         margin: 0 !important;
@@ -72,7 +74,7 @@
     .ha-page .ov-card.pending-report .ov-icon { background: #fff6d6 !important; color: #b88700 !important; }
     .ha-page .ov-card.completed .ov-icon { background: #e7f8ee !important; color: #16a34a !important; }
     .ha-page .ov-card .ov-count { font-weight: 800 !important; color: #0b1324 !important; }
-    .ha-page .ov-card .ov-label { color: #64748b !important; font-weight: 600 !important; }
+    .ha-page .ov-card .ov-label { color: #c5e8ef !important; font-weight: 600 !important; }
     .ha-page .stat-grid { display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; gap: 10px !important; }
     .ha-page .stat-card { border: 0 !important; border-radius: 20px !important; box-shadow: 0 8px 22px rgba(15,23,42,.06) !important; background: #fff; }
     /* green recovery card (with this month inside it) */

@@ -214,6 +214,16 @@ switch ($action) {
         }
         try {
             $db->beginTransaction();
+            if ($kind === 'recovery') {
+                // Match the invoice editor's row lock so removal cannot race a new payment.
+                $recovery = $db->prepare('SELECT rec_invoice_amount FROM invoices WHERE id = ? AND deleted_at IS NULL FOR UPDATE');
+                $recovery->execute([$iid]);
+                if ((float)$recovery->fetchColumn() <= 0) {
+                    $db->rollBack();
+                    if ($rel) @unlink(dirname(__DIR__) . '/' . $rel);
+                    ledJson(422, ['ok' => false, 'error' => 'The recovery invoice no longer has an amount. Reload the invoice before adding a payment.']);
+                }
+            }
             ledgerEnsureAccount($db, $iid, $kind);
             // one payment at a time per invoice: lock its account row, then re-check the balance
             $db->prepare('SELECT id FROM invoice_accounts WHERE invoice_id = ? AND kind = ? FOR UPDATE')->execute([$iid, $kind]);

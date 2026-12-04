@@ -1,0 +1,163 @@
+/* Opportunity detail only. Does not affect admin, sign-up or the world map. */
+#yg-market #yg-detail{--yg-navy:#0d3048;--yg-ink:#132f43;--yg-muted:#526b7c;--yg-line:#dce7ed;--yg-accent:#00576d;max-width:1500px;margin:0 auto 24px;color:var(--yg-ink)}
+#yg-market #yg-detail *,#yg-market #yg-detail *::before,#yg-market #yg-detail *::after{box-sizing:border-box}
+#yg-market .yg-detail-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+#yg-market .yg-back{display:inline-flex;align-items:center;gap:9px;background:white;color:var(--yg-accent);border:1px solid var(--yg-line);border-radius:9px;padding:9px 14px;font-size:13px;font-weight:600;text-decoration:none}
+#yg-market .yg-back:hover{background:#eaf4f7}
+#yg-market .yg-detail-crumb{color:var(--yg-muted);font-size:12px}
+#yg-market .yg-op-hero{position:relative;isolation:isolate;overflow:hidden;padding:24px 30px 28px;background:linear-gradient(115deg,#0b2b43 0%,#12435b 100%);color:#fff;border-radius:15px;margin-bottom:20px}
+#yg-market .yg-op-hero::after{content:'';position:absolute;z-index:-1;inset:0 0 0 auto;width:42%;background:repeating-radial-gradient(circle at 100% 100%,transparent 0,transparent 28px,rgba(160,218,233,.12) 29px,transparent 30px,transparent 56px);pointer-events:none}
+#yg-market .yg-hero-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+#yg-market .yg-ref{display:inline-flex;padding:5px 10px;border:1px solid #ffffff35;border-radius:6px;background:#ffffff0b;font-size:12px;font-weight:600;letter-spacing:.05em;color:#e6f4fa;overflow-wrap:anywhere}
+#yg-market .yg-status,#yg-market .yg-own-status{display:inline-flex;align-items:center;gap:7px;background:#e0f5ed;color:#16624e;border-radius:30px;padding:6px 11px;font-size:12px;font-weight:650;line-height:1.3}
+#yg-market .yg-status::before,#yg-market .yg-own-status::before{content:'';width:7px;height:7px;background:currentColor;border-radius:50%;flex:none}
+#yg-market .yg-hero-copy{max-width:850px;position:relative}
+#yg-market .yg-eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.10em;font-weight:650;margin:0 0 7px;color:var(--yg-muted)}
+#yg-market .yg-hero-copy .yg-eyebrow{color:#acd4e5}
+#yg-market #yg-survey-title{font-size:clamp(23px,2.5vw,34px);font-weight:700;line-height:1.2;color:white;letter-spacing:-.035em;margin:0 0 10px;overflow-wrap:anywhere}
+#yg-market #yg-location{font-size:14px;color:#d3e8f1;margin:0;overflow-wrap:anywhere}
+#yg-market .yg-detail-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr);gap:20px;align-items:start}
+#yg-market .yg-detail-main{display:grid;gap:16px;min-width:0}
+#yg-market .yg-detail-card{margin:0;padding:22px;border:1px solid var(--yg-line);border-radius:14px;box-shadow:0 3px 10px #0d304807;background:#fff;min-width:0}
+#yg-market .yg-section-heading{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+#yg-market .yg-section-heading h2{font-size:17px;font-weight:650;letter-spacing:-.025em;margin:0 0 3px;color:var(--yg-ink)}
+#yg-market .yg-section-heading p{font-size:12px;color:var(--yg-muted);margin:0}
+#yg-market .yg-section-icon{width:40px;height:40px;display:grid;place-items:center;flex:none;border-radius:10px;color:#00627d;background:#eaf5f8}
+#yg-market .yg-section-icon svg{width:22px;height:22px;display:block}
+#yg-market .yg-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+#yg-market .yg-info-item{min-width:0;padding:14px;background:#f5f8fa;border:1px solid #e6edf1;border-radius:10px}
+#yg-market .yg-info-item dt{font-size:11px;letter-spacing:.02em;font-weight:550;color:var(--yg-muted);margin:0 0 7px}
+#yg-market .yg-info-item dd{font-size:14px;font-weight:600;line-height:1.5;margin:0;overflow-wrap:anywhere}
+#yg-market .yg-deadline{background:#fff8eb;border-color:#f0dfbb}
+#yg-market .yg-deadline dt{color:#855b18}
+#yg-market .yg-private{background:#f5f8fa;border:1px solid #e6edf1;border-radius:10px;padding:15px 16px;border-left:3px solid #91b3c4}
+#yg-market .yg-private strong{font-size:14px;font-weight:650}
+#yg-market .yg-private p,#yg-market .yg-activity-note{margin:5px 0 0;font-size:13px;color:var(--yg-muted);line-height:1.55}
+#yg-market .yg-bid-count{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:13px;color:var(--yg-muted)}
+#yg-market .yg-bid-count strong{font-size:25px;color:var(--yg-ink);font-variant-numeric:tabular-nums}
+#yg-market .yg-quote-table{border-collapse:collapse;width:100%;font-size:13px}
+#yg-market .yg-quote-table th{background:#edf4f7;color:var(--yg-muted);font-weight:600;text-align:left;font-size:11px}
+#yg-market .yg-quote-table td,#yg-market .yg-quote-table th{padding:10px 12px;border-bottom:1px solid #e6edf1}
+#yg-market .yg-quote-table td:last-child,#yg-market .yg-quote-table th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#yg-market .yg-quote-table td:last-child{font-weight:600}
+#yg-market .yg-own{padding:18px;background:#f1f8fa;border:1px solid #d9e9ee;border-radius:12px;margin:0 0 16px}
+#yg-market .yg-own-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#yg-market .yg-own-top .yg-eyebrow{margin:0}
+#yg-market .yg-own-status{font-size:11px;padding:5px 9px}
+#yg-market .is-withdrawn .yg-own-status{background:#e8edf0;color:#53616b}
+#yg-market .yg-own-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:13px 0 16px;color:var(--yg-ink);font-variant-numeric:tabular-nums}
+#yg-market .yg-own-price span{font-size:14px;font-weight:600;color:#436677}
+#yg-market .yg-own-price strong{font-size:clamp(28px,3vw,40px);line-height:1;letter-spacing:-.045em;font-weight:700;overflow-wrap:anywhere;min-width:0}
+#yg-market .yg-bid-times{display:grid;grid-template-columns:1fr;gap:9px;margin:0;padding-top:13px;border-top:1px solid #d5e5eb}
+#yg-market .yg-bid-times div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#yg-market .yg-bid-times dt{color:var(--yg-muted);font-size:12px;font-weight:500}
+#yg-market .yg-bid-times dd{color:var(--yg-ink);font-size:12px;font-weight:600;margin:0;font-variant-numeric:tabular-nums}
+#yg-market .yg-bid-actions,#yg-market .yg-form-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+#yg-market .yg-bid-actions>button,#yg-market .yg-bid-actions>form,#yg-market .yg-form-actions>button{flex:1 1 130px}
+#yg-market .yg-bid-actions form button{width:100%}
+#yg-market .yg-primary,#yg-market .yg-danger,#yg-market .yg-form-actions .btn{padding:11px 14px;border-radius:9px;font-size:13px;font-weight:600;min-height:43px;cursor:pointer}
+#yg-market .yg-primary{color:white;background:var(--yg-accent);border:1px solid var(--yg-accent)}
+#yg-market .yg-primary:hover{color:white;background:#004457;border-color:#004457}
+#yg-market .yg-primary:disabled{opacity:.5;cursor:not-allowed}
+#yg-market .yg-danger{background:white;color:#b43b45;border:1px solid #e8bfc2}
+#yg-market .yg-danger:hover{background:#fff1f2;color:#922532;border-color:#cc969a}
+#yg-market .yg-policy{margin-top:17px;padding:14px 0 0;border-top:1px solid var(--yg-line)}
+#yg-market .yg-policy strong{font-size:12px;font-weight:650;color:var(--yg-ink)}
+#yg-market .yg-policy p{font-size:12px;color:var(--yg-muted);line-height:1.65;margin:4px 0 0}
+#yg-market #yg-bid-form .form-label{display:block;font-weight:550;font-size:12px;color:var(--yg-ink);margin:0 0 5px}
+#yg-market #yg-bid-form .form-control{display:block;width:100%;font:inherit;font-size:14px;min-height:42px;border:1px solid #d6e2e8;border-radius:8px;padding:9px 12px;color:var(--yg-ink);margin:0 0 11px}
+#yg-market #yg-bid-form input[readonly]{background:#f5f8fa;color:#4d6574}
+#yg-market #yg-bid-form a{color:var(--yg-accent);font-size:12px}
+#yg-market .yg-contact-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px}
+#yg-market .yg-contact-heading span{font-size:10px;background:#edf3f6;color:var(--yg-muted);padding:4px 7px;border-radius:5px}
+#yg-market .yg-contact-hint{font-size:12px;color:var(--yg-muted);margin:5px 0 14px}
+#yg-market .yg-quote-input{padding:14px;background:#f1f8fa;border:1px solid #d9e9ee;border-radius:10px;margin:15px 0 12px}
+#yg-market .yg-money-field{display:flex;align-items:center;gap:9px}
+#yg-market .yg-money-field span{font-size:13px;font-weight:650;color:#436677}
+#yg-market #yg-bid-form .yg-money-field input{font-size:20px;font-weight:650;min-width:0;flex:1;margin:0}
+#yg-market #yg-detail input:focus-visible{outline:2px solid #2799be;outline-offset:2px}
+@media(max-width:1250px){#yg-market .yg-detail-grid{grid-template-columns:minmax(0,1.2fr) minmax(290px,1fr);gap:14px}#yg-market .yg-detail-card{padding:17px}}
+@media(max-width:760px){#yg-market .yg-detail-grid{grid-template-columns:minmax(0,1fr);gap:14px}#yg-market .yg-op-hero{padding:20px}#yg-market .yg-detail-crumb{display:none}#yg-market .yg-detail-main{gap:14px}}
+@media(max-width:430px){#yg-market .yg-info-grid{grid-template-columns:minmax(0,1fr)}#yg-market .yg-detail-card{padding:15px}#yg-market .yg-own-price strong{font-size:32px}}
+
+/* Surveyor-facing network and country results */
+#yg-market {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 24px 0 36px;
+    color: #132f43;
+}
+#yg-market .yg-market-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: #0c304b;
+    color: #fff;
+}
+#yg-market .yg-market-header h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 650;
+    letter-spacing: -.025em;
+}
+#yg-market .yg-market-header p { margin: 0; color: #c3dce7; font-size: 13px; }
+#yg-market .yg-warning,
+#yg-market .alert { border-radius: 8px; font-size: 13px; line-height: 1.5; }
+#yg-market #yg-back-map { margin-bottom: 14px; }
+#yg-market #yg-region { margin: 0 0 14px; font-size: 20px; font-weight: 650; }
+#yg-market #yg-jobs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr));
+    align-items: start;
+    gap: 16px;
+}
+#yg-market .yg-job-card {
+    margin: 0;
+    padding: 18px;
+    border-top: 3px solid #007898;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(12, 48, 75, .06);
+}
+#yg-market .yg-job-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    font-weight: 650;
+}
+#yg-market .yg-job-reference { color: #526b7c; overflow-wrap: anywhere; }
+#yg-market .yg-job-status {
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: #e3f5ee;
+    color: #17614b;
+}
+#yg-market .yg-job-card h3 { margin: 12px 0; font-size: 18px; font-weight: 650; overflow-wrap: anywhere; }
+#yg-market .yg-job-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 0 16px;
+    gap: 8px;
+}
+#yg-market .yg-job-fields > div { background: #f0f5f8; padding: 9px 10px; border-radius: 7px; }
+#yg-market .yg-job-fields dt { color: #526b7c; font-size: 11px; margin-bottom: 3px; }
+#yg-market .yg-job-fields dd { font-size: 13px; }
+#yg-market .yg-job-card .yg-primary { background: #00566e; color: #fff; border-color: #00566e; }
+#yg-market .yg-job-card .yg-primary:hover { background: #00718c; }
+
+@media (min-width: 992px) {
+    .yg-market-shell > .top-app-bar { display: none; }
+}
+@media (max-width: 991.98px) {
+    .yg-market-shell > .top-app-bar { background: #0c304b; border-bottom: 0; }
+    .yg-market-shell .top-app-bar-title { color: #fff; }
+    .yg-market-shell .profile-avatar { border: 2px solid rgba(255, 255, 255, .85); }
+    .yg-market-shell > #yg-market { padding: 12px 12px 24px; scroll-margin-top: 72px; }
+    .yg-market-shell #yg-market .yg-market-header { display: none; }
+}

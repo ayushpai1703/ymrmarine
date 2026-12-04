@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Learn about YMR Marine Solutions LLP, our independent marine surveying approach and services."><title>About Us | YMR Marine Solutions LLP</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover"><meta name="description" content="Learn about YMR Marine Solutions LLP, our independent marine surveying approach and services."><title>About Us | YMR Marine Solutions LLP</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
 :root{--navy:#082b4a;--deep:#06233d;--blue:#009bd3;--sky:#eaf6fc;--muted:#587185;--line:#dbe7ee;--nav-h:66px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--navy);line-height:1.65}a{color:inherit}button,input,textarea,select{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,90%);margin-inline:auto}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.section{padding:100px 0}.section-title{font-size:clamp(34px,4vw,54px);letter-spacing:-.05em;line-height:1.14;font-weight:650;margin:14px 0 23px}.lead{font-size:16px;color:var(--muted);line-height:1.85}.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:48px;padding:12px 24px;border-radius:5px;text-decoration:none;font-weight:650;font-size:13px;border:0;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--blue);color:#fff}.btn-primary:hover{background:#007eaf}
 /* HERO */.about-hero{background:linear-gradient(125deg,#06233d,#0c4269);color:white;overflow:hidden}.hero-grid{min-height:480px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:70px}.hero-copy{padding:75px 0}.hero-copy .eyebrow{color:#70d8ff}.hero-copy h1{font-size:clamp(48px,5.5vw,76px);letter-spacing:-.065em;line-height:1.07;margin:20px 0}.hero-copy h1 span{color:#38c3f1}.hero-copy p{font-size:17px;color:#d2e7f4;max-width:550px;margin:0 0 30px}.hero-visual{height:360px;border:1px solid #ffffff25;border-radius:18px;position:relative;overflow:hidden;background:radial-gradient(circle at 70% 20%,#2b82aa99,transparent 48%),linear-gradient(145deg,#16547c,#082b4a)}.hero-visual:before{content:"";position:absolute;left:-10%;right:-10%;bottom:0;height:36%;background:repeating-linear-gradient(175deg,#37b9e322 0 2px,transparent 2px 25px),linear-gradient(#0b6086,#07334f);clip-path:polygon(0 22%,100% 0,100% 100%,0 100%)}.ship{position:absolute;width:83%;left:8%;top:32%;height:42%;background:#d9f3ff;clip-path:polygon(5% 47%,95% 47%,85% 86%,20% 86%);filter:drop-shadow(0 12px 8px #0006)}.ship:before{content:"";position:absolute;left:32%;top:0;width:38%;height:55%;background:#9ed8f0}.ship-deck{position:absolute;left:32%;top:30%;width:40%;height:19%;background:#c0e8fa;border-radius:4px}.ship-deck:before{content:"";position:absolute;left:45%;bottom:100%;height:70px;width:4px;background:#c0e8fa}.hero-caption{position:absolute;bottom:22px;left:24px;color:#c4eaff;font-size:12px;letter-spacing:.13em;font-weight:700}
 /* =========================================
@@ -1086,28 +1086,28 @@ html {
 /* IMAGE 1 */
 
 #company .who-slide:nth-child(1) {
-    background-image: url('images/marine-1.jpg');
+    background-image: url('marine-1.jpg');
     animation-delay: 0s;
 }
 
 /* IMAGE 2 */
 
 #company .who-slide:nth-child(2) {
-    background-image: url('images/marine-2.jpg');
+    background-image: url('marine-2.jpg');
     animation-delay: 6s;
 }
 
 /* IMAGE 3 */
 
 #company .who-slide:nth-child(3) {
-    background-image: url('images/marine-3.jpg');
+    background-image: url('marine-3.jpg');
     animation-delay: 12s;
 }
 
 /* IMAGE 4 */
 
 #company .who-slide:nth-child(4) {
-    background-image: url('images/marine-4.jpg');
+    background-image: url('marine-4.jpg');
     animation-delay: 18s;
 }
 
@@ -1143,7 +1143,7 @@ html {
 
 #company .who-slideshow {
     background: #082B4A
-        url('images/marine-1.jpg') center / cover no-repeat;
+        url('marine-1.jpg') center / cover no-repeat;
 }
 
 /* NAVY BLUE OVERLAY */
@@ -1869,7 +1869,7 @@ html {
     inset: 0;
     z-index: -2;
 
-    background-image: url('images/marine-1.jpg');
+    background-image: url('marine-1.jpg');
     background-size: cover;
     background-position: center;
 
@@ -2166,7 +2166,79 @@ footer .footer-container {
         padding-right: 24px;
     }
 }
-</style></head><body><nav aria-label="Main navigation" id="navbar">
+/* Keep narrow grids and long contact links within the page. */
+@media (max-width: 1000px) {
+    .contact-layout > *,
+    .survey-form-grid > *,
+    .footer-layout > * {
+        min-width: 0;
+    }
+
+    .contact-detail-value,
+    .footer-contact-block {
+        overflow-wrap: anywhere;
+    }
+
+    #why-ymr .why-visual {
+        display: flex;
+        align-items: flex-end;
+    }
+
+    #why-ymr .why-visual-content {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        padding: 32px 40px 55px;
+    }
+}
+
+@media (max-width: 600px) {
+    .survey-field input,
+    .survey-field select,
+    .survey-field textarea {
+        font-size: 16px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .footer-watermark {
+        font-size: 15vw;
+    }
+}
+
+@media (max-width: 550px) {
+    #why-ymr .why-option {
+        grid-template-columns: 28px minmax(0, 1fr) 24px;
+    }
+
+    #why-ymr .why-visual-content {
+        padding: 24px 24px 45px;
+    }
+}
+
+@media (max-width: 380px) {
+    .who-title {
+        font-size: 34px;
+    }
+
+    .survey-form-panel {
+        padding: 18px;
+    }
+}
+@media (max-width: 1000px) {
+    footer .footer-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 24px;
+    }
+}
+@media (max-width: 600px) {
+    footer .footer-layout { gap: 28px 18px; padding-bottom: 24px; }
+    footer .footer-brand, footer .footer-contact-column { grid-column: 1 / -1; }
+    footer .footer-bottom-bar { flex-direction: column; align-items: flex-start; gap: 12px; }
+    footer .footer-watermark { font-size: 14vw; }
+}
+</style><link rel="stylesheet" href="responsive.css">
+</head><body class="ymr-public"><nav aria-label="Main navigation" id="navbar">
 <!-- COMPANY BRAND -->
 <a class="nav-logo" href="ymr7.html">
 <div class="nav-logo-icon">
@@ -3224,42 +3296,42 @@ const whyItems = [
         heading: "Objective observations.",
         description:
             "Survey findings focused on the condition, quantities and facts relevant to the assignment.",
-        image: "images/marine-1.jpg"
+        image: "marine-1.jpg"
     },
     {
         category: "EXPERIENCE",
         heading: "Marine-focused knowledge.",
         description:
             "A practical understanding of vessel operations and the needs of marine industry clients.",
-        image: "images/marine-2.jpg"
+        image: "marine-2.jpg"
     },
     {
         category: "COORDINATION",
         heading: "Clear communication.",
         description:
             "Direct coordination around survey requirements, location, timing and next steps.",
-        image: "images/marine-3.jpg"
+        image: "marine-3.jpg"
     },
     {
         category: "REPORTING",
         heading: "Useful documentation.",
         description:
             "Organised reporting intended to help clients review findings and make informed decisions.",
-        image: "images/marine-4.jpg"
+        image: "marine-4.jpg"
     },
     {
         category: "RESPONSIVENESS",
         heading: "An operational mindset.",
         description:
             "Attention to the time-sensitive nature of vessel attendance and port operations.",
-        image: "images/marine-2.jpg"
+        image: "marine-2.jpg"
     },
     {
         category: "SERVICE",
         heading: "Focused on your assignment.",
         description:
             "Support shaped around the scope of work, rather than a one-size-fits-all approach.",
-        image: "images/marine-3.jpg"
+        image: "marine-3.jpg"
     }
 ];
 
@@ -3340,5 +3412,14 @@ function selectWhy(index, immediate = false) {
 
 selectWhy(0, true);
 
+</script>
+<script>
+    document.addEventListener('keydown', event => {
+        const button = document.getElementById('hamburgerBtn');
+        if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+            toggleMenu();
+            button.focus();
+        }
+    });
 </script>
 </body></html>

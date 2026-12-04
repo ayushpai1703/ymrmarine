@@ -270,6 +270,33 @@ include 'includes/header.php';
             border-radius: 999px; box-shadow: 0 8px 18px rgba(220,38,38,.25);
         }
     }
+    #adminFormModal {
+        z-index: 1300;
+        overflow-y: auto;
+    }
+    body:has(> #adminFormModal.show) > .modal-backdrop {
+        z-index: 1299;
+    }
+    #adminFormModal .modal-dialog {
+        position: relative;
+        inset: auto;
+        width: min(560px, calc(100% - 24px));
+        max-width: none;
+        min-height: calc(100% - 24px);
+        margin: 12px auto !important;
+    }
+    #adminFormModal .modal-content {
+        min-width: 0;
+        max-height: none;
+        overflow-wrap: anywhere;
+    }
+    #adminFormModal .modal-body {
+        overflow: visible;
+    }
+    #adminFormModal .modal-content::before {
+        display: none;
+    }
+
 </style>
 
 <div class="scroll-content ac-page">
@@ -411,7 +438,7 @@ include 'includes/header.php';
 </div>
 
 <!-- Add / Edit Modal (shared, rebuilt per module) -->
-<div class="modal fade" id="adminFormModal" tabindex="-1" data-testid="admin-form-modal">
+<div class="modal fade" id="adminFormModal" tabindex="-1" aria-labelledby="adminFormModalTitle" data-testid="admin-form-modal">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content" style="border-radius: 16px; border: none;">
             <div class="modal-header" style="border-bottom: 1px solid var(--border-color);">
@@ -454,7 +481,10 @@ $(document).ready(function() {
         headers: { 'X-CSRF-Token': CSRF_TOKEN }
     });
 
-    let adminFormModal = new bootstrap.Modal(document.getElementById('adminFormModal'));
+    const adminFormModalElement = document.getElementById('adminFormModal');
+    // Keep the fixed dialog outside the sidebar and scrolling page layout.
+    document.body.appendChild(adminFormModalElement);
+    const adminFormModal = new bootstrap.Modal(adminFormModalElement);
     let currentModule = '<?= sanitize($default_module) ?>';
     let currentEditId = null;
     let loadedModules = {};

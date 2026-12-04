@@ -7,7 +7,7 @@
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
 >
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
 <link
     rel="stylesheet"
@@ -2016,7 +2016,7 @@
     }
 
     #mobile-menu .mobile-cta {
-        background: var(--brand-green);
+        background: #009BD3;
         color: white;
         padding: 18px 24px;
         font-size: 16px;
@@ -4522,6 +4522,48 @@ main > section {
     }
 }
 
+
+/* =========================================
+   HERO — MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    #hero {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        height: auto;
+        padding: 50px 24px;
+        box-sizing: border-box;
+    }
+
+    #hero h1 {
+        font-size: clamp(36px, 10vw, 48px);
+        line-height: 1.12;
+        letter-spacing: -1.5px;
+    }
+
+    #hero p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    #hero .wrap {
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        margin: 0 auto;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #hero img,
+    #hero video {
+        max-width: 100%;
+    }
+
+}
+
 /* =========================================
    SECTION CONTAINER ALIGNMENT
 ========================================= */
@@ -4615,9 +4657,140 @@ footer .footer-container {
     background: #009BD3;
 }
 
-    </style>
-    </head>
-    <body>
+    /* Let the hero grow when its content needs more than one screen. */
+@media (min-width: 1001px) {
+    #hero {
+        height: auto;
+        min-height: calc(100svh - var(--nav-height) - var(--stats-height));
+    }
+
+    .hero-container {
+        height: auto;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    }
+
+    .hero-demo {
+        height: auto;
+        padding-bottom: 86px;
+    }
+}
+
+@media (max-width: 1000px) {
+    #hero {
+        height: auto;
+        min-height: 0;
+        padding: clamp(40px, 7vw, 70px) 6%;
+        background-image:
+            linear-gradient(rgba(5, 35, 65, 0.78), rgba(5, 35, 65, 0.58)),
+            url("hero-vessel.jpeg");
+    }
+
+    #hero .hero-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .hero-demo {
+        height: auto;
+        padding: 24px clamp(16px, 4vw, 35px);
+    }
+
+    .demo-controls {
+        position: static;
+        margin-top: 24px;
+    }
+
+    .global-coverage-layout > *,
+    .services-grid > *,
+    .testimonials-layout > *,
+    .contact-layout > *,
+    .survey-form-grid > *,
+    .footer-layout > * {
+        min-width: 0;
+    }
+
+    .contact-detail-value,
+    .footer-contact-block,
+    .coverage-country {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 600px) {
+    #hero h1 {
+        font-size: clamp(31px, 8vw, 46px);
+    }
+
+    .hero-actions {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .hero-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 0 6%;
+    }
+
+    .hero-metric {
+        min-width: 0;
+        padding: 20px 12px;
+    }
+
+    .hero-metric-number {
+        font-size: clamp(25px, 7vw, 34px);
+    }
+
+    #ymrWorldMap {
+        height: clamp(240px, 72vw, 350px);
+    }
+
+    .survey-field input,
+    .survey-field select,
+    .survey-field textarea {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .footer-watermark {
+        font-size: 15vw;
+    }
+}
+
+@media (max-width: 380px) {
+    .coverage-country-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .survey-form-panel {
+        padding: 18px;
+    }
+}
+@media (max-width: 1000px) {
+    footer .footer-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 24px;
+    }
+}
+@media (max-width: 600px) {
+    footer .footer-layout { gap: 28px 18px; padding-bottom: 24px; }
+    footer .footer-brand, footer .footer-contact-column { grid-column: 1 / -1; }
+    footer .footer-bottom-bar { flex-direction: column; align-items: flex-start; gap: 12px; }
+    footer .footer-watermark { font-size: 14vw; }
+}
+@media (max-width: 1000px) {
+    #testimonials.testimonials-section { padding-inline: 5%; }
+}
+@media (max-width: 650px) {
+    #testimonials.testimonials-section { padding: 65px 22px; }
+    .testimonials-section .testimonials-heading { font-size: clamp(30px, 8.5vw, 38px); margin-bottom: 28px; }
+    .testimonials-section .testimonial-feature { padding: 24px; min-height: auto; }
+    .testimonials-section .testimonial-quote { font-size: 18px; line-height: 1.55; }
+}
+</style>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+    <body class="ymr-public">
 
     <!-- NAVBAR -->
 
@@ -4686,6 +4859,8 @@ footer .footer-container {
                 How We Work
             </a>
 
+            <a href="ygsn.html">YGSN</a>
+
             <a href="#testimonials">
                 Testimonials
             </a>
@@ -4704,7 +4879,7 @@ footer .footer-container {
 
         <div class="nav-actions">
 
-            <a href="EMPLOYEE_LOGIN_URL" class="nav-utility-link">
+            <a href="YSMS/login_select.php" class="nav-utility-link">
 
                 Login
 
@@ -4780,6 +4955,8 @@ footer .footer-container {
         <a href="#attendance-process" onclick="toggleMenu()">
             How We Work
         </a>
+
+        <a href="ygsn.html" onclick="toggleMenu()">YGSN</a>
 
         <a href="#testimonials" onclick="toggleMenu()">
             Testimonials
@@ -6726,5 +6903,14 @@ showTestimonial(2);
 
 </script>
 
+<script>
+    document.addEventListener('keydown', event => {
+        const button = document.getElementById('hamburgerBtn');
+        if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+            toggleMenu();
+            button.focus();
+        }
+    });
+</script>
 </body>
 </html>

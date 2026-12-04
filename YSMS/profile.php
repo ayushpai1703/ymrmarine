@@ -276,10 +276,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['change_password'])) {
             $stmt->execute([$user_id]);
             $hashed_password = $stmt->fetchColumn();
 
-            // మీ సిస్టమ్ password_verify వాడుతుంటే అది, లేదా ఎండ్‌క్రిప్షన్ లేకపోతే డైరెక్ట్ మ్యాచ్ చెక్
-            if (ysmsPasswordMatches($current_pass, $hashed_password)) {
-                // కొత్త పాస్‌వర్డ్ అప్‌డేట్ (సేఫ్ సైడ్ హాష్ చేయడం లేదా డైరెక్ట్ సేవ్ మీ config బట్టి)
-                $new_hashed = function_exists('password_hash') ? password_hash($new_pass, PASSWORD_BCRYPT) : $new_pass;
+            if (is_string($hashed_password) && ysmsPasswordMatches($current_pass, $hashed_password)) {
+                $new_hashed = password_hash($new_pass, PASSWORD_BCRYPT);
                 
                 $update_pass = $db->prepare("UPDATE users SET password = ? WHERE id = ?");
                 if ($update_pass->execute([$new_hashed, $user_id])) {

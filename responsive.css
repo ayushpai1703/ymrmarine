@@ -1,0 +1,165 @@
+@media (max-width: 1100px) {
+    html {
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        --safe-top: env(safe-area-inset-top, 0px);
+        --safe-right: env(safe-area-inset-right, 0px);
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        --safe-left: env(safe-area-inset-left, 0px);
+        padding-inline: var(--safe-left) var(--safe-right);
+        padding-bottom: var(--safe-bottom);
+    }
+
+    #navbar {
+        padding-inline: var(--safe-left) var(--safe-right);
+    }
+
+    #mobile-menu {
+        max-height: calc(100vh - 66px - var(--safe-top));
+        max-height: calc(100dvh - 66px - var(--safe-top));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding-inline: calc(28px + var(--safe-left)) calc(28px + var(--safe-right));
+        padding-bottom: calc(24px + var(--safe-bottom));
+    }
+
+    #mobile-menu a,
+    #mobileMenu a,
+    .menu-toggle,
+    .member-menu summary,
+    .member-links a,
+    .member-links button {
+        min-height: 44px;
+    }
+
+    #mobile-menu a,
+    #mobileMenu a {
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar {
+        left: var(--safe-left);
+        right: var(--safe-right);
+        padding-top: var(--safe-top);
+    }
+
+    .nav-inner {
+        gap: 8px;
+    }
+
+    .menu-toggle {
+        min-width: 44px;
+        flex: 0 0 auto;
+    }
+
+    .mobile-menu.open {
+        gap: 4px;
+        max-height: calc(100vh - 88px - var(--safe-top));
+        max-height: calc(100dvh - 88px - var(--safe-top));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding-bottom: calc(16px + var(--safe-bottom));
+    }
+}
+
+@media (max-width: 1050px) {
+    html {
+        scroll-padding-top: calc(66px + env(safe-area-inset-top, 0px));
+    }
+
+    body.ymr-public {
+        padding-top: env(safe-area-inset-top, 0px);
+    }
+
+    #navbar {
+        box-sizing: border-box;
+        height: calc(66px + var(--safe-top));
+        padding-top: var(--safe-top);
+    }
+
+    #mobile-menu {
+        top: calc(66px + var(--safe-top));
+    }
+}
+
+@media (max-width: 800px) {
+    .ymr-public :is(input:not([type="checkbox"], [type="radio"]), select, textarea),
+    .ygsn-public :is(select, #portSearch) {
+        font-size: 16px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .footer-bottom-bar,
+    .footer-legal-links {
+        flex-wrap: wrap;
+    }
+
+    #footer a,
+    .footer-inner a {
+        overflow-wrap: anywhere;
+    }
+
+    #footer :is(.footer-nav-links, .footer-legal-links, .footer-contact-block) a,
+    .footer-inner a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .ymr-public .testimonials-grid {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    }
+
+    .ygsn-public :is(.search-chip, .filter-option, .reset-filters, .text-link, .sort-select, #portSearch, #mapType) {
+        min-height: 44px;
+    }
+
+    .ygsn-public .text-link {
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .ygsn-public :is(.search-box, .search-field, .listing-toolbar, .filter-heading) > * {
+        min-width: 0;
+    }
+
+    .ygsn-public .world-map-tooltip {
+        max-width: calc(100% - 10px);
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 700px) {
+    .ygsn-public .hero {
+        padding-top: calc(125px + var(--safe-top));
+    }
+
+    .ygsn-public .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+}
+
+@media (max-width: 380px) {
+    .ygsn-public .mobile-member .member-menu summary span {
+        max-width: 20vw;
+    }
+
+    .ygsn-public .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+@media (min-width: 701px) and (max-width: 950px) and (max-height: 500px) {
+    .ygsn-public .hero {
+        min-height: auto;
+        padding-top: calc(112px + var(--safe-top));
+    }
+}

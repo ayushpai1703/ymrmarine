@@ -1,0 +1,2429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>YGSN — Find Your Next Survey</title>
+
+    <link rel="icon" href="favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+    
+    <style>
+:root{--primary:#0077b6;--primary-dark:#005c91;--navy:#08283e;--muted:#52697a;--border:#dce6ed;--background:#f3f8fb;--light-blue:#e7f5fc;--white:#fff;--cyan:#38d4ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Plus Jakarta Sans",sans-serif;color:var(--navy);background:var(--background);line-height:1.65}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #20b9e5;outline-offset:4px}[hidden]{display:none!important}.container{width:min(88%,1440px);margin:auto}section{scroll-margin-top:90px}.btn-primary,.hero-secondary,.job-action{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:5px;font-weight:700;font-size:13px;transition:background .2s,transform .2s;border:1px solid transparent}.btn-primary{background:var(--primary);color:white}.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.navbar{position:absolute;top:0;left:0;right:0;z-index:20;color:white;border-bottom:1px solid #ffffff30;background:#08283e38}.nav-inner,.nav-links,.nav-actions,.brand{display:flex;align-items:center;gap:24px}.nav-inner{min-height:88px;justify-content:space-between}.brand{gap:12px;flex-shrink:0}.brand img{width:44px;height:44px;object-fit:contain;background:white;border-radius:7px;padding:3px}.brand-name{font-size:28px;font-weight:800;line-height:1;letter-spacing:-1px}.brand-name span{color:var(--cyan)}.brand-caption{font-size:9px;letter-spacing:1.4px;margin-top:6px}.nav-links a,.sign-in{font-size:13px;font-weight:700}.nav-links a:hover{color:var(--cyan)}.menu-toggle{display:none;color:white;background:none;border:0;font-size:26px}.mobile-menu{display:none}
+.hero{position:relative;min-height:740px;padding:180px 0 60px;background:linear-gradient(90deg,rgba(3,27,44,.91),rgba(3,35,53,.65) 48%,rgba(3,35,53,.12)),linear-gradient(0deg,#08283e99,transparent 45%),url('hero-vessel.jpeg') center/cover no-repeat;background-color:#08283e;color:white;display:flex;align-items:flex-end}.hero-content{max-width:790px;padding:0 0 72px}.hero-eyebrow,.section-label{font-size:11px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase;color:var(--primary);margin-bottom:18px}.hero-eyebrow{color:#8ceaff;display:flex;align-items:center;gap:12px}.hero-eyebrow span{width:35px;height:2px;background:var(--cyan)}.hero h1{font-size:clamp(42px,5.7vw,88px);line-height:1.08;letter-spacing:-.055em;margin:0 0 25px;font-weight:800}.hero h1 span{color:#8ceaff}.hero-description{max-width:560px;font-size:17px;color:#e4f2fa;margin:0 0 28px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-actions .btn-primary{background:white;color:var(--navy)}.hero-secondary{border-color:#ffffffa0;color:white}.hero-secondary:hover{background:#ffffff25}.hero-note{margin-top:24px;font-size:12px;color:#c8e5f4}.hero-search-panel{background:white;color:var(--navy);padding:25px 30px;border-radius:8px;box-shadow:0 15px 40px #001a3040;display:grid;grid-template-columns: .8fr 1.5fr;gap:20px;align-items:center}.hero-search-heading span{font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--primary)}.hero-search-heading h3{margin:5px 0;font-size:21px;line-height:1.35}.search-box{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:end}.search-field{min-width:0}.search-field label{display:block;font-size:10px;font-weight:800;margin-bottom:6px}.search-field select,.sort-select,#mapType,#portSearch{width:100%;min-width:0;background:white;border:1px solid var(--border);border-radius:5px;padding:12px;color:var(--navy);font-size:13px}.popular-searches{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}.popular-searches:empty{display:none}.search-chip{background:var(--light-blue);color:var(--primary-dark);border:0;padding:7px 12px;border-radius:4px;font-size:12px;font-weight:700}
+.benefits-strip{background:#0b3c57;color:white;padding:28px 0}.benefits-grid,.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.benefit-item{display:flex;align-items:center;gap:15px;padding:10px 20px}.benefit-item:not(:last-child){border-right:1px solid #ffffff30}.benefit-icon{font-size:26px;color:var(--cyan)}.benefit-item strong,.benefit-item small{display:block}.benefit-item small{color:#b8d9e8;font-size:12px}.intro{background:white;padding:80px 0}.intro-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px}.intro h2,.section-heading h2,.join-panel h2{font-size:clamp(30px,3.5vw,49px);line-height:1.15;letter-spacing:-.045em;margin:0 0 18px}.intro p,.section-heading p{color:var(--muted);margin:0 0 15px}.intro-photo{background:radial-gradient(ellipse at center,#d6eef8,#f3f8fb);border-radius:8px;overflow:hidden}.intro-photo img{display:block;width:100%;height:360px;object-fit:contain;object-position:center bottom}.stats-grid{margin-top:30px;gap:10px}.stat{border-top:2px solid #b9e6f5;padding-top:12px}.stat strong{display:block;font-size:32px;color:var(--primary-dark)}.stat small{font-size:11px;color:var(--muted)}
+.world-map-section{padding:75px 0;background:#08283e;color:white}.world-map-section .section-label{color:var(--cyan)}.world-map-section .section-heading p{color:#b9d5e4}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}.world-map-panel{border:1px solid #ffffff25;border-radius:10px;overflow:hidden;background:#0b314b}.world-map-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:20px 24px;background:#103c56;font-size:13px;font-weight:700}.world-map-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:#d1e6f0}.world-map-legend span{display:flex;align-items:center;gap:7px}.world-map-legend i{width:11px;height:11px;border-radius:2px}.legend-available{background:#38d4ee}.legend-unavailable{background:#365a71}#mapType{width:auto;max-width:100%;background:#08283e;color:white;border-color:#50738a}#worldMapCanvas{position:relative;min-height:200px;padding:35px;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:40px 40px}#worldMapCanvas svg{display:block;width:100%;height:auto;max-height:540px;margin:auto}#worldMapCanvas .map-country{fill:#365a71!important;stroke:#163e55!important;stroke-width:.6px;outline:none!important}#worldMapCanvas .map-country.available{fill:#38d4ee!important;cursor:help;transition:fill .2s}#worldMapCanvas .map-country.available:hover,#worldMapCanvas .map-country.available:focus-visible{fill:#b7f8ff!important;stroke:white!important;stroke-width:1.5px}.world-map-tooltip{position:absolute;z-index:10;pointer-events:none;background:white;color:#08283e;padding:8px 13px;border-radius:5px;font-size:12px;font-weight:700;white-space:nowrap}
+.opportunities{padding:80px 0}.text-link{color:var(--primary);font-size:13px;font-weight:700}.marketplace-grid{display:grid;gap:24px}.filters{background:white;border:1px solid var(--border);border-radius:8px;padding:20px 24px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.filter-heading{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}.filter-heading h3,.filter-group h4{margin:0 0 10px}.reset-filters{background:none;border:0;color:var(--primary);font-weight:700;font-size:13px}.filter-group{min-width:0}.filter-group>div{display:flex;flex-wrap:wrap;gap:8px;max-height:150px;overflow:auto}.filter-option{display:flex;align-items:center;gap:5px;font-size:12px;background:#edf5fa;border-radius:5px;padding:7px 10px;cursor:pointer}.filter-option input{accent-color:var(--primary)}.listing-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 0}.listing-count{font-size:13px;color:var(--muted)}.sort-select,#portSearch{width:auto}.sample-notice{font-size:12px;color:var(--muted);padding:12px 16px;background:#e6f3fa;border-left:3px solid var(--primary)}#jobList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.job-card{background:white;border:1px solid var(--border);border-top:3px solid var(--primary);border-radius:8px;padding:23px;display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere;transition:transform .2s,box-shadow .2s}.job-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #08283e12}.job-top{display:flex;flex-direction:column;gap:10px}.job-card h3{font-size:20px;line-height:1.35;margin:0 0 7px}.job-location,.job-description,.job-reference{font-size:13px;color:var(--muted);margin:0}.job-badge{align-self:flex-start;background:#e1f6fa;color:#08677c;padding:5px 10px;border-radius:4px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}.job-description{margin-top:14px}.job-description.deadline{color:#925400;background:#fff4dc;padding:9px;border-radius:4px}.job-bottom{margin-top:auto;padding-top:22px;display:flex;flex-direction:column;gap:12px}.job-action{border-color:var(--primary);color:var(--primary)}.job-action:hover{background:var(--primary);color:white}.empty-state{text-align:center;padding:40px;background:white;border:1px solid var(--border);border-radius:8px}.how-section{background:white}.join-section{background:linear-gradient(110deg,#08283e,#086c99);color:white;padding:55px 0}.join-panel{display:flex;justify-content:space-between;align-items:center;gap:25px}.join-panel p{color:#d0e9f5}.join-panel .btn-primary{background:white;color:var(--navy);flex-shrink:0}footer{background:#061e30;color:#b9d5e4;padding:25px 0}.footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px;font-size:12px}
+@media(max-width:1100px){.nav-links,.nav-actions{display:none}.menu-toggle{display:block}.mobile-menu.open{display:flex;flex-direction:column;gap:18px;background:#08283e;padding:25px 6%}.hero-search-panel{grid-template-columns:1fr}#jobList{grid-template-columns:repeat(2,minmax(0,1fr))}.intro-grid{gap:30px}}@media(max-width:700px){.container{width:calc(100% - 36px)}.nav-inner{min-height:72px}.hero{min-height:0;padding:125px 0 30px;background-position:60% center}.hero-content{padding-bottom:35px}.hero h1{font-size:clamp(38px,10vw,56px)}.hero-description{font-size:15px}.hero-search-panel{padding:18px}.search-box,.benefits-grid,.intro-grid,.filters,#jobList{grid-template-columns:1fr}.benefit-item:not(:last-child){border-right:0;border-bottom:1px solid #ffffff30}.benefit-item{padding:10px 0}.intro,.world-map-section,.opportunities{padding:50px 0}.intro-photo img{height:260px}.section-heading,.join-panel{align-items:flex-start;flex-direction:column}.world-map-toolbar{padding:15px}#worldMapCanvas{padding:12px}.stats-grid{gap:8px}.stat strong{font-size:25px}.hero-actions a{width:100%}.sort-select,#portSearch{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Introduction image refinement */
+
+img[src="ship-surveyor.jpeg"] {
+    display: block;
+    width: 100%;
+    height: 440px;
+    object-fit: contain;
+    object-position: center bottom;
+    mix-blend-mode: multiply;
+}
+
+div:has(> img[src="ship-surveyor.jpeg"]) {
+    background: #FFFFFF;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    img[src="ship-surveyor.jpeg"] {
+        height: auto;
+        max-height: 340px;
+    }
+}
+
+#mapType {
+    display: none !important;
+}
+
+.world-map-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Wider assignment search field */
+
+#portSearch {
+    width: 320px;
+    min-width: 280px;
+    padding: 14px 16px;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    #portSearch {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+/* =========================================
+   YGSN — PROFESSIONAL JOURNEY
+========================================= */
+
+/* =========================================
+   YGSN — CONNECTED SURVEYOR JOURNEY
+========================================= */
+
+.how-section {
+    padding: clamp(60px, 7vw, 110px) 0;
+    background: #EAF3F7;
+    border-top: 1px solid #D5E6EF;
+    overflow: hidden;
+}
+
+.journey-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(40px, 7vw, 110px);
+    align-items: start;
+}
+
+/* LEFT SIDE */
+
+.journey-intro h2 {
+    max-width: 13ch;
+    margin: 0 0 22px;
+    font-size: clamp(38px, 4.6vw, 70px);
+    line-height: 1.08;
+    letter-spacing: -.055em;
+}
+
+.journey-intro h2 span {
+    color: #0077B6;
+}
+
+.journey-intro p {
+    max-width: 440px;
+    margin: 0 0 28px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.journey-intro .btn-primary {
+    padding: 16px 25px;
+}
+
+.journey-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.journey-highlight {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 13px;
+    border: 1px solid #C6DDE9;
+    background: #FFFFFF80;
+    border-radius: 6px;
+    color: #36566B;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.journey-highlight::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #0077B6;
+}
+
+/* RIGHT SIDE — TIMELINE */
+
+.journey-steps {
+    position: relative;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.journey-steps li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 22px;
+    padding-bottom: 25px;
+}
+
+.journey-steps li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 52px;
+    bottom: 0;
+    left: 25px;
+    width: 2px;
+    background: #B7D5E5;
+}
+
+.journey-number {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: #FFFFFF;
+    border: 1px solid #C7DFEB;
+    color: #0077B6;
+    font-size: 16px;
+    font-weight: 800;
+    box-shadow: 0 4px 12px #08283E08;
+}
+
+.journey-detail {
+    padding: 8px 0 24px;
+    border-bottom: 1px solid #C9DEE9;
+}
+
+.journey-detail h3 {
+    margin: 0 0 6px;
+    font-size: clamp(18px, 2vw, 23px);
+    letter-spacing: -.5px;
+}
+
+.journey-detail p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.journey-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    color: #0077B6;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.journey-link:hover {
+    text-decoration: underline;
+}
+
+.journey-steps li:last-child {
+    padding-bottom: 0;
+}
+
+.journey-steps li:last-child .journey-number {
+    background: #08283E;
+    border-color: #08283E;
+    color: #FFFFFF;
+}
+
+.journey-steps li:last-child .journey-detail {
+    border: none;
+    padding-bottom: 0;
+}
+
+/* CONNECTOR BETWEEN SECTIONS */
+
+.journey-connector {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85px;
+    position: relative;
+}
+
+.journey-connector::before {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(#B7D5E5, #0077B6);
+}
+
+.journey-connector span {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #C6DDE9;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: #0077B6;
+    font-size: 19px;
+}
+
+/* =========================================
+   PREMIUM QUOTATION PANEL
+========================================= */
+
+.quote-panel {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+    align-items: center;
+    gap: clamp(30px, 6vw, 85px);
+    padding: clamp(30px, 5vw, 75px);
+    background: linear-gradient(
+        125deg,
+        #08283E 0%,
+        #0B3D59 60%,
+        #07678C 100%
+    );
+    border-radius: 20px;
+    overflow: hidden;
+    isolation: isolate;
+    color: #FFFFFF;
+    box-shadow: 0 20px 50px #08283E15;
+}
+
+/* Nautical grid */
+
+.quote-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+        linear-gradient(#FFFFFF08 1px, transparent 1px),
+        linear-gradient(90deg, #FFFFFF08 1px, transparent 1px);
+    background-size: 42px 42px;
+    pointer-events: none;
+}
+
+.quote-panel::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 450px;
+    height: 450px;
+    right: -200px;
+    bottom: -250px;
+    border: 1px solid #FFFFFF20;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 50px #FFFFFF05,
+        0 0 0 100px #FFFFFF05,
+        0 0 0 150px #FFFFFF05;
+    pointer-events: none;
+}
+
+.quote-intro .section-label {
+    color: #38D4EE;
+}
+
+.quote-intro h2 {
+    margin: 0 0 20px;
+    font-size: clamp(32px, 4vw, 58px);
+    line-height: 1.12;
+    letter-spacing: -.045em;
+}
+
+.quote-intro h2 span {
+    color: #7DE5F6;
+}
+
+.quote-intro p {
+    max-width: 480px;
+    color: #C2DCE9;
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0 0 25px;
+}
+
+.quote-benefits {
+    display: grid;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.quote-benefits li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    color: #E1F0F7;
+}
+
+.quote-benefits li span {
+    display: grid;
+    place-items: center;
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    background: #38D4EE20;
+    color: #7DE5F6;
+    border-radius: 50%;
+}
+
+/* =========================================
+   INTERACTIVE QUOTATION PREVIEW
+========================================= */
+
+.quote-preview {
+    min-width: 0;
+    padding: clamp(22px, 3vw, 35px);
+    background: #FFFFFF;
+    color: #08283E;
+    border: 1px solid #FFFFFF;
+    border-radius: 14px;
+    box-shadow: 0 20px 45px #00182B35;
+}
+
+.quote-preview-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.quote-preview-header h3 {
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: -.5px;
+}
+
+.quote-demo-badge {
+    padding: 5px 10px;
+    background: #E5F4FC;
+    color: #0077B6;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.quote-currency-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-top: 1px solid #E0EAF0;
+    border-bottom: 1px solid #E0EAF0;
+    font-size: 13px;
+}
+
+.quote-currency-row span {
+    color: #64748B;
+}
+
+.quote-amount-label {
+    display: block;
+    margin: 22px 0 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.quote-amount-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #F4F8FB;
+    border: 1px solid #CBDDE8;
+    border-radius: 7px;
+}
+
+.quote-amount-field:focus-within {
+    border-color: #0077B6;
+    box-shadow: 0 0 0 3px #0077B610;
+}
+
+.quote-amount-field span {
+    font-size: 23px;
+    font-weight: 700;
+    color: #0077B6;
+}
+
+#demoQuoteAmount {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    outline: none;
+    color: #08283E;
+    font-size: 25px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
+.quote-total-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+    font-size: 13px;
+    color: #64748B;
+}
+
+#demoQuoteTotal {
+    color: #08283E;
+    font-size: 19px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.quote-demo-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: #0077B6;
+    border: none;
+    border-radius: 6px;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 800;
+    transition: background .2s;
+}
+
+.quote-demo-button:hover {
+    background: #005C91;
+}
+
+.quote-demo-note {
+    text-align: center;
+    font-size: 10px;
+    color: #64748B;
+    margin: 13px 0 0;
+    line-height: 1.6;
+}
+
+.quote-demo-feedback {
+    padding: 12px;
+    margin-top: 12px;
+    background: #E7F5FC;
+    border: 1px solid #C6E3F3;
+    border-radius: 6px;
+    color: #005C91;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 900px) {
+    .journey-layout,
+    .quote-panel {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 35px;
+    }
+
+    .journey-intro h2 {
+        max-width: 16ch;
+    }
+
+    .quote-preview {
+        width: 100%;
+        max-width: 560px;
+    }
+
+    .journey-connector {
+        height: 65px;
+    }
+}
+
+@media (max-width: 600px) {
+    .how-section {
+        padding: 50px 0;
+    }
+
+    .journey-steps li {
+        grid-template-columns: 42px minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .journey-number {
+        width: 42px;
+        height: 42px;
+        border-radius: 9px;
+    }
+
+    .journey-steps li:not(:last-child)::before {
+        left: 20px;
+        top: 42px;
+    }
+
+    .journey-highlights {
+        margin-top: 22px;
+    }
+
+    .quote-panel {
+        padding: 25px 18px;
+        border-radius: 14px;
+    }
+
+    .quote-preview {
+        padding: 20px;
+    }
+
+    #demoQuoteAmount {
+        font-size: 22px;
+    }
+}
+
+/* =========================================
+   YMR MARINE — SHARED CORPORATE FOOTER
+========================================= */
+
+#footer {
+    position: relative;
+    background: #082B4A;
+    padding: 75px 7% 28px;
+    color: #FFFFFF;
+    border: none;
+    overflow: hidden;
+}
+
+#footer .footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+#footer .footer-layout {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1.2fr 1fr;
+    gap: 60px;
+    padding-bottom: 60px;
+}
+
+
+/* COMPANY BRAND */
+
+#footer .footer-brand-logo {
+    display: inline-block;
+    margin-bottom: 25px;
+    text-decoration: none;
+}
+
+#footer .footer-brand-logo img {
+    display: block;
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+}
+
+#footer .footer-brand-desc {
+    font-size: 14px;
+    line-height: 1.85;
+    color: #B7CEC4;
+    max-width: 320px;
+    margin: 0 0 25px;
+}
+
+
+/* FOOTER COLUMNS */
+
+#footer .footer-column {
+    min-width: 0;
+}
+
+#footer .footer-column-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 0 0 26px;
+}
+
+#footer .footer-nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#footer .footer-nav-links a {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #B7CEC4;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+#footer .footer-nav-links a:hover {
+    color: #FFFFFF;
+}
+
+
+/* CONTACT INFORMATION */
+
+#footer .footer-contact-block {
+    margin: 0 0 22px;
+}
+
+#footer .footer-contact-block a {
+    display: block;
+    color: #FFFFFF;
+    font-size: 15px;
+    line-height: 1.8;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+#footer .footer-contact-block a:hover {
+    color: #38D4EE;
+}
+
+#footer .footer-location {
+    font-size: 13px;
+    color: #B7CEC4;
+    line-height: 1.8;
+}
+
+
+/* AVAILABILITY INDICATOR */
+
+#footer .footer-availability {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 24px;
+    font-size: 12px;
+    color: #FFFFFF;
+}
+
+#footer .footer-status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #38D4EE;
+    box-shadow: 0 0 12px rgba(56, 212, 238, .5);
+}
+
+
+/* LARGE FADING BRAND WATERMARK */
+
+#footer .footer-watermark {
+    font-size: clamp(55px, 12vw, 200px);
+    font-weight: 800;
+    letter-spacing: -.065em;
+    line-height: 1.1;
+    text-align: center;
+    white-space: nowrap;
+    user-select: none;
+    pointer-events: none;
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, .16),
+        rgba(255, 255, 255, .015)
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 20px;
+}
+
+
+/* BOTTOM COPYRIGHT BAR */
+
+#footer .footer-bottom-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(255, 255, 255, .15);
+}
+
+#footer .footer-copyright {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #B7CEC4;
+}
+
+#footer .footer-legal-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+#footer .footer-legal-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    color: #B7CEC4;
+    text-decoration: none;
+}
+
+#footer .footer-legal-links a span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    color: #FFFFFF;
+    font-size: 18px;
+    transition: background .25s, color .25s;
+}
+
+#footer .footer-legal-links a:hover span {
+    background: #FFFFFF;
+    color: #082B4A;
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+
+    #footer {
+        padding: 60px 6% 25px;
+    }
+
+    #footer .footer-layout {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 24px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    #footer {
+        padding: 45px 6% 24px;
+    }
+
+    #footer .footer-layout {
+        gap: 28px 18px;
+        padding-bottom: 24px;
+    }
+
+    #footer .footer-brand,
+    #footer .footer-contact-column {
+        grid-column: 1 / -1;
+    }
+
+    #footer .footer-bottom-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    #footer .footer-watermark {
+        font-size: 14vw;
+    }
+
+    #footer .footer-column-title {
+        margin-bottom: 18px;
+    }
+
+}
+
+/* =========================================
+   YGSN — COMPACT MARKETPLACE FILTERS
+========================================= */
+
+#opportunities .filters {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.4fr;
+    gap: 22px;
+    padding: 26px 30px;
+    background: #FFFFFF;
+    border: 1px solid #DCE8EF;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(8, 40, 62, .035);
+    overflow: visible;
+}
+
+.filter-heading {
+    grid-column: 1 / -1;
+    align-items: center;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #E5EDF3;
+}
+
+.filter-heading h3 {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -.5px;
+    margin: 0 0 4px;
+}
+
+.filter-heading p {
+    font-size: 12px;
+    color: #64748B;
+    margin: 0;
+}
+
+.reset-filters {
+    padding: 9px 15px;
+    background: #EDF6FC;
+    color: #0077B6;
+    border-radius: 6px;
+    transition: background .2s;
+}
+
+.reset-filters:hover {
+    background: #DCEEF8;
+}
+
+.filter-group h4 {
+    font-size: 12px;
+    font-weight: 800;
+    color: #08283E;
+    margin-bottom: 9px;
+}
+
+/* DROPDOWN BUTTON */
+
+.filter-dropdown {
+    position: relative;
+}
+
+.filter-dropdown summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    list-style: none;
+    min-height: 50px;
+    padding: 12px 16px;
+    background: #F8FBFD;
+    border: 1px solid #D6E3EC;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color .2s, background .2s;
+}
+
+.filter-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.filter-dropdown summary::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid #0077B6;
+    border-bottom: 2px solid #0077B6;
+    transform: rotate(45deg);
+    margin-bottom: 4px;
+    flex-shrink: 0;
+}
+
+.filter-dropdown[open] summary {
+    border-color: #0077B6;
+    background: #FFFFFF;
+}
+
+.filter-dropdown[open] summary::after {
+    transform: rotate(225deg);
+}
+
+/* DROPDOWN PANEL */
+
+.filter-dropdown-panel {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    z-index: 50;
+    padding: 12px;
+    background: #FFFFFF;
+    border: 1px solid #DCE8EF;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(8, 40, 62, .15);
+}
+
+.filter-search {
+    width: 100%;
+    padding: 11px 12px;
+    margin-bottom: 10px;
+    border: 1px solid #DCE8EF;
+    border-radius: 6px;
+    background: #F5F9FC;
+    font-size: 12px;
+    color: #08283E;
+}
+
+#typeOptions,
+#locationOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+#opportunities .filter-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background: transparent;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: background .2s;
+}
+
+#opportunities .filter-option:hover {
+    background: #EDF6FC;
+}
+
+#opportunities .filter-option:has(input:checked) {
+    background: #E2F2FC;
+    color: #005C91;
+    font-weight: 700;
+}
+
+.filter-option input {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    accent-color: #0077B6;
+}
+
+/* ASSIGNMENT SEARCH */
+
+#opportunities #portSearch {
+    width: 100%;
+    min-width: 0;
+    height: 50px;
+    padding: 12px 16px;
+    background: #F8FBFD;
+    border: 1px solid #D6E3EC;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+/* SELECTED FILTER CHIPS */
+
+#selectedFilters {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 15px;
+    border-top: 1px solid #E5EDF3;
+}
+
+.selected-filter-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748B;
+    margin-right: 5px;
+}
+
+.selected-filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 12px;
+    background: #E5F3FC;
+    color: #005C91;
+    border: 1px solid #CDE7F6;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.selected-filter-chip:hover {
+    background: #D1EAF9;
+}
+
+/* COMPACT LIVE STATUS */
+
+#listingStatus {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-size: 11px;
+    color: #64748B;
+}
+
+#listingStatus::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #94A3B8;
+}
+
+#listingStatus.is-live::before {
+    background: #0077B6;
+    box-shadow: 0 0 0 4px #0077B615;
+}
+
+#opportunities .listing-toolbar {
+    margin: 14px 0 22px;
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    #opportunities .filters {
+        grid-template-columns: 1fr 1fr;
+        padding: 22px;
+    }
+
+    #opportunities .filter-group:nth-of-type(4) {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+
+    #opportunities .filters {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 16px;
+    }
+
+    .filter-heading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .filter-heading h3 {
+        font-size: 16px;
+    }
+
+    .reset-filters {
+        flex-shrink: 0;
+        font-size: 11px;
+    }
+
+    .filter-dropdown-panel {
+        position: static;
+        margin-top: 8px;
+        box-shadow: none;
+    }
+}
+</style>
+
+<link rel="stylesheet" href="network/member.css">
+<link rel="stylesheet" href="responsive.css">
+<style>
+    @media (min-width: 701px) {
+        .job-card {
+            min-block-size: 386px;
+        }
+
+        .job-card h3 {
+            min-block-size: 2.7em;
+        }
+
+        .job-card > .job-description:not(.deadline) {
+            margin-bottom: 14px;
+        }
+
+        .job-card > .deadline {
+            margin-top: auto;
+        }
+
+        .job-card > .job-bottom {
+            margin-top: 0;
+        }
+    }
+</style>
+</head>
+
+<body class="ygsn-public">
+
+    <!-- NAVIGATION -->
+
+    <header class="navbar">
+
+        <div class="container nav-inner">
+
+            <a href="ygsn.html" class="brand">
+
+                <img src="LOGO.webp" alt="YMR">
+
+                <div>
+
+                    <div class="brand-name">
+                        YG<span>SN</span>
+                    </div>
+
+                    <div class="brand-caption">
+                        BY YMR MARINE
+                    </div>
+
+                </div>
+
+            </a>
+
+            <nav class="nav-links">
+
+                <a href="#opportunities">Find Work</a>
+
+                <a href="#global-map">Explore Locations</a>
+
+                <a href="#how">How It Works</a>
+
+                <a href="ymr7.html">About YMR</a>
+
+            </nav>
+
+            <div class="nav-actions">
+
+                <a href="network/login.php"
+                   class="sign-in">
+                    Sign In
+                </a>
+
+                <a href="network/signup.php"
+                   class="btn-primary">
+                    Join Network →
+                </a>
+
+            </div>
+
+            <div class="mobile-member"></div>
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-controls="mobileMenu"
+                    aria-expanded="false">
+
+                ☰
+
+            </button>
+
+        </div>
+
+        <nav class="mobile-menu" id="mobileMenu"><a href="#global-map">Explore Locations</a>
+
+            <a href="#opportunities">Find Work</a>
+
+            <a href="#how">How It Works</a>
+
+            <a href="ymr7.html">About YMR</a>
+
+            <a href="network/login.php">Sign In</a>
+
+            <a href="network/signup.php"
+               class="btn-primary">
+                Join Network →
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="container">
+
+                <div class="hero-layout">
+
+                    <!-- LEFT CONTENT -->
+
+                    <div class="hero-content">
+
+                        <div class="hero-eyebrow">
+                            <span></span>
+                            YMR GLOBAL SURVEYOR NETWORK
+                        </div>
+
+                        <h1>
+                            Your expertise.<br><span>A world of opportunities.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            A dedicated network connecting marine
+                            surveyors with professional assignments
+                            across international ports.
+                            Discover opportunities, submit quotations
+                            and take your expertise further.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <a href="#opportunities"
+                            class="btn-primary">
+                                Explore Opportunities ↗
+                            </a>
+
+                            <a href="network/signup.php"
+                            class="hero-secondary hero-register">
+                                Join the Network
+                            </a>
+
+                        </div>
+
+                        <div class="hero-note">
+                            <span class="hero-note-line"></span>
+                            Built for marine survey professionals.
+                        </div>
+
+                    </div>
+
+
+                    </div>
+<!-- SEARCH INTERFACE -->
+
+                <div class="hero-search-panel">
+
+                    <div class="hero-search-heading">
+
+                        <span>FIND YOUR NEXT ASSIGNMENT</span>
+
+                        <h3>Where can your expertise take you?</h3>
+
+                    </div>
+
+                    <form class="search-box" id="heroSearch">
+
+                        <div class="search-field">
+
+                            <label for="surveyType">
+                                SURVEY TYPE
+                            </label>
+
+                            <select id="surveyType">
+                                <option value="">All Survey Types</option>
+                            </select>
+
+                        </div>
+
+                        <div class="search-field">
+
+                            <label for="country">
+                                COUNTRY / LOCATION
+                            </label>
+
+                            <select id="country">
+                                <option value="">All Locations</option>
+                            </select>
+
+                        </div>
+
+                        <button class="btn-primary search-button"
+                                type="submit">
+
+                            Find Assignments →
+
+                        </button>
+
+                    </form>
+
+                    <div class="popular-searches"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- BENEFITS STRIP -->
+
+        <section class="benefits-strip">
+
+            <div class="container benefits-grid">
+
+                <div class="benefit-item">
+
+                    <div class="benefit-icon">◎</div>
+
+                    <div>
+
+                        <strong>Global Opportunities</strong>
+
+                        <small>Explore assignments across ports</small>
+
+                    </div>
+
+                </div>
+
+                <div class="benefit-item">
+
+                    <div class="benefit-icon">↗</div>
+
+                    <div>
+
+                        <strong>Competitive Bidding</strong>
+
+                        <small>Submit your own quotations</small>
+
+                    </div>
+
+                </div>
+
+                <div class="benefit-item">
+
+                    <div class="benefit-icon">✓</div>
+
+                    <div>
+
+                        <strong>Professional Network</strong>
+
+                        <small>Connect with marine operations</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+        <section class="intro"><div class="container intro-grid"><div><div class="section-label">Introducing YGSN</div><h2>Local expertise.<br>Global connections.</h2><p>A dedicated network for marine survey professionals. Discover open assignments, review requirements and submit your own quotations across international ports.</p><a class="text-link" href="#global-map">Explore the network →</a><div class="stats-grid" aria-label="Public opportunity statistics"><div class="stat"><strong id="statCountries">—</strong><small>Active countries</small></div><div class="stat"><strong id="statJobs">—</strong><small>Open public assignments</small></div><div class="stat"><strong id="statPorts">—</strong><small>Active ports</small></div></div></div><div class="intro-photo"><img src="ship-surveyor.jpeg" alt="Marine surveyors shaking hands" loading="lazy"></div></div></section>
+<!-- INTERACTIVE WORLD MAP -->
+
+        <section class="world-map-section" id="global-map">
+
+            <div class="container">
+
+                <div class="section-label">
+                    GLOBAL SURVEYOR NETWORK
+                </div>
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Survey opportunities across the globe.</h2>
+
+                        <p>
+                            Discover where survey opportunities are currently
+                            available across our global network.
+                        </p>
+                    </div>
+
+                    
+
+                </div>
+
+                <div class="world-map-panel">
+
+                    <div class="world-map-toolbar">
+
+                        <span>Global opportunity overview</span><select id="mapType" hidden aria-label="Filter map by survey type"><option value="">All survey types</option></select>
+
+                        <div class="world-map-legend">
+
+                            <span>
+                                <i class="legend-available"></i>
+                                Open opportunities
+                            </span>
+
+                            <span>
+                                <i class="legend-unavailable"></i>
+                                No open opportunities
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div id="worldMapCanvas">
+                        <p>Loading world map...</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- OPPORTUNITIES -->
+
+        <section class="opportunities" id="opportunities">
+
+            <div class="container">
+
+                <div class="section-label">
+                    FIND YOUR NEXT ASSIGNMENT
+                </div>
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <h2>Explore opportunities.</h2>
+
+                        <p>
+                            Find assignments that match your
+                            expertise and operating locations.
+                        </p>
+
+                    </div>
+
+                    <a href="network/login.php"
+                       class="text-link">
+
+                        Sign in to view live assignments →
+
+                    </a>
+
+                </div>
+
+                <div class="marketplace-grid">
+
+
+                    <!-- FILTERS -->
+
+                    <aside class="filters">
+
+    <div class="filter-heading">
+        <div>
+            <h3>Find your next assignment</h3>
+            <p>Refine opportunities based on your expertise and location.</p>
+        </div>
+
+        <button type="button" class="reset-filters" id="resetFilters">
+            Reset filters ↻
+        </button>
+    </div>
+
+    <div class="filter-group">
+
+        <h4>Survey Type</h4>
+
+        <details class="filter-dropdown">
+
+            <summary>
+                <span id="typeFilterLabel">All survey types</span>
+            </summary>
+
+            <div class="filter-dropdown-panel">
+
+                <input type="search"
+                       class="filter-search"
+                       placeholder="Search survey types..."
+                       aria-label="Search survey types">
+
+                <div id="typeOptions"></div>
+
+            </div>
+
+        </details>
+
+    </div>
+
+    <div class="filter-group">
+
+        <h4>Country / Location</h4>
+
+        <details class="filter-dropdown">
+
+            <summary>
+                <span id="locationFilterLabel">All countries</span>
+            </summary>
+
+            <div class="filter-dropdown-panel">
+
+                <input type="search"
+                       class="filter-search"
+                       placeholder="Search countries..."
+                       aria-label="Search countries">
+
+                <div id="locationOptions"></div>
+
+            </div>
+
+        </details>
+
+    </div>
+
+    <div class="filter-group">
+
+        <h4>Search assignments</h4>
+
+        <input id="portSearch"
+               type="search"
+               list="portOptions"
+               placeholder="Search port or reference..."
+               aria-label="Search port or reference">
+
+        <datalist id="portOptions"></datalist>
+
+    </div>
+
+    <div id="selectedFilters" hidden></div>
+
+</aside>
+
+
+                    <!-- LISTINGS -->
+
+                    <div class="job-listings">
+
+                        <div class="sample-notice" id="listingStatus" role="status">Loading assignments…</div>
+
+                        <div class="listing-toolbar">
+
+                            <div class="listing-count"
+                                 aria-live="polite">
+
+                                Showing
+                                <strong id="jobCount">0</strong>
+                                open assignments
+
+                            </div>
+
+                            <select class="sort-select"
+                                    id="sortJobs"
+                                    aria-label="Sort assignments">
+
+                                <option value="default">
+                                    Default order
+                                </option>
+
+                                <option value="az">
+                                    Survey type: A–Z
+                                </option>
+
+                                <option value="location">
+                                    Location: A–Z
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div id="jobList"></div>
+<div class="empty-state"
+                             id="emptyState"
+                             hidden>
+
+                            <h3>No matching assignments</h3>
+
+                            <p>
+                                Try changing your filters
+                                or selecting another survey type.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+     YGSN — CONNECTED SURVEYOR JOURNEY
+========================================= -->
+
+<section class="how-section"
+         id="how"
+         aria-labelledby="journey-title">
+
+    <div class="container">
+
+        <div class="journey-layout">
+
+            <!-- LEFT CONTENT -->
+
+            <div class="journey-intro">
+
+                <div class="section-label">
+                    YOUR JOURNEY WITH YGSN
+                </div>
+
+                <h2 id="journey-title">
+                    From opportunity
+                    <span>to attendance.</span>
+                </h2>
+
+                <p>
+                    A straightforward approach to finding,
+                    reviewing and bidding on marine survey
+                    assignments across international ports.
+                </p>
+
+                <a href="#opportunities"
+                   class="btn-primary">
+
+                    Explore Opportunities ↗
+
+                </a>
+
+                <div class="journey-highlights">
+
+                    <span class="journey-highlight">
+                        Global opportunities
+                    </span>
+
+                    <span class="journey-highlight">
+                        Competitive bidding
+                    </span>
+
+                    <span class="journey-highlight">
+                        Flexible quotations
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT TIMELINE -->
+
+            <ol class="journey-steps" role="list">
+
+                <li>
+
+                    <span class="journey-number"
+                          aria-hidden="true">01</span>
+
+                    <div class="journey-detail">
+
+                        <h3>Join the network</h3>
+
+                        <p>
+                            Create your surveyor account
+                            to access the marketplace.
+                        </p>
+
+                        <a href="network/signup.php"
+                           class="journey-link hero-register">
+
+                            Create an account →
+
+                        </a>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="journey-number"
+                          aria-hidden="true">02</span>
+
+                    <div class="journey-detail">
+
+                        <h3>Discover assignments</h3>
+
+                        <p>
+                            Find survey opportunities that
+                            match your expertise and location.
+                        </p>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="journey-number"
+                          aria-hidden="true">03</span>
+
+                    <div class="journey-detail">
+
+                        <h3>Review requirements</h3>
+
+                        <p>
+                            Check the survey scope, attendance
+                            window and assignment requirements.
+                        </p>
+
+                    </div>
+
+                </li>
+
+                <li>
+
+                    <span class="journey-number"
+                          aria-hidden="true">04</span>
+
+                    <div class="journey-detail">
+
+                        <h3>Submit your quotation</h3>
+
+                        <p>
+                            Set your quotation and submit it
+                            for consideration before the
+                            bidding deadline.
+                        </p>
+
+                    </div>
+
+                </li>
+
+            </ol>
+
+        </div>
+
+        <!-- VISUAL CONNECTION -->
+
+        <div class="journey-connector"
+             aria-hidden="true">
+
+            <span>↓</span>
+
+        </div>
+
+        <!-- QUOTATION PANEL -->
+
+        <div class="quote-panel">
+
+            <!-- QUOTATION INFORMATION -->
+
+            <div class="quote-intro">
+
+                <div class="section-label">
+                    YOUR EXPERTISE. YOUR PRICE.
+                </div>
+
+                <h2>
+                    You set your
+                    <span>quotation.</span>
+                </h2>
+
+                <p>
+                    Every assignment is different.
+                    Review the requirements, evaluate
+                    your costs and submit a quotation
+                    that reflects your professional expertise.
+                </p>
+
+                <ul class="quote-benefits">
+
+                    <li>
+                        <span aria-hidden="true">✓</span>
+                        Set your own quotation amount
+                    </li>
+
+                    <li>
+                        <span aria-hidden="true">✓</span>
+                        Quote in the specified currency
+                    </li>
+
+                    <li>
+                        <span aria-hidden="true">✓</span>
+                        Submit before the bidding deadline
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- INTERACTIVE PREVIEW -->
+
+            <div class="quote-preview">
+
+                <div class="quote-preview-header">
+
+                    <h3>Quotation preview</h3>
+
+                    <span class="quote-demo-badge">
+                        DEMO
+                    </span>
+
+                </div>
+
+                <div class="quote-currency-row">
+
+                    <span>Assignment currency</span>
+
+                    <strong>USD</strong>
+
+                </div>
+
+                <label for="demoQuoteAmount"
+                       class="quote-amount-label">
+
+                    Your quotation amount
+
+                </label>
+
+                <div class="quote-amount-field">
+
+                    <span aria-hidden="true">$</span>
+
+                    <input type="number"
+                           id="demoQuoteAmount"
+                           value="1250"
+                           min="0.01"
+                           max="999999999"
+                           step="0.01"
+                           inputmode="decimal"
+                           aria-describedby="demoQuoteNote">
+
+                </div>
+
+                <div class="quote-total-row">
+
+                    <span>Total quotation</span>
+
+                    <strong id="demoQuoteTotal">
+                        USD 1,250.00
+                    </strong>
+
+                </div>
+
+                <button type="button"
+                        class="quote-demo-button"
+                        id="demoQuoteButton">
+
+                    Preview Submission →
+
+                </button>
+
+                <div class="quote-demo-feedback"
+                     id="demoQuoteFeedback"
+                     role="status"
+                     hidden>
+
+                </div>
+
+                <p class="quote-demo-note"
+                   id="demoQuoteNote">
+
+                    Illustrative preview only.
+                    No actual quotation will be submitted.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+        <!-- YMR MARINE — SHARED FOOTER -->
+
+<footer id="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-layout">
+
+            <!-- COLUMN 1 — COMPANY BRAND -->
+
+            <div class="footer-brand">
+
+                <a href="ymr7.html#hero" class="footer-brand-logo">
+
+                    <img src="./ymr_logo.png"
+                         alt="YMR Marine Solutions LLP">
+
+                </a>
+
+                <p class="footer-brand-desc">
+                    Independent marine surveys, inspections
+                    and maritime consultancy services.
+                    Delivering expertise, integrity and
+                    confidence across the maritime industry.
+                </p>
+
+            </div>
+
+
+            <!-- COLUMN 2 — COMPANY -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-column-title">
+                    Company
+                </h3>
+
+                <ul class="footer-nav-links">
+
+                    <li>
+                        <a href="about.html#company">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html#team">Our Team</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html#why-ymr">Why YMR</a>
+                    </li>
+
+                    <li>
+                        <a href="ymr7.html#services">Our Services</a>
+                    </li>
+
+                    <li>
+                        <a href="ymr7.html#testimonials">Our Clients</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 3 — QUICK ACCESS -->
+
+            <div class="footer-column">
+
+                <h3 class="footer-column-title">
+                    Quick Access
+                </h3>
+
+                <ul class="footer-nav-links">
+
+                    <li>
+                        <a href="ymr7.html#contact">Request a Survey</a>
+                    </li>
+
+                    <li>
+                        <a href="ymr7.html#global-coverage">Find a Port</a>
+                    </li>
+
+                    <li>
+                        <a href="ymr7.html#attendance-process">
+                            Our Survey Process
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="ymr7.html#contact">Contact Us</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- COLUMN 4 — CONTACT -->
+
+            <div class="footer-column footer-contact-column">
+
+                <h3 class="footer-column-title">
+                    Get in Touch
+                </h3>
+
+                <div class="footer-contact-block">
+
+                    <a href="mailto:ops@ymrmarine.com">
+                        ops@ymrmarine.com
+                    </a>
+
+                    <a href="tel:+919820482713">
+                        +91 98204 82713
+                    </a>
+
+                </div>
+
+                <div class="footer-location">
+
+                    YMR Marine Solutions LLP<br>
+                    Mumbai, Maharashtra, India
+
+                </div>
+
+                <div class="footer-availability">
+
+                    <span class="footer-status-dot"></span>
+                    Available 24/7
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BRAND WATERMARK -->
+
+        <div class="footer-watermark" aria-hidden="true">
+            YMR MARINE
+        </div>
+
+
+        <!-- BOTTOM BAR -->
+
+        <div class="footer-bottom-bar">
+
+            <div class="footer-copyright">
+
+                &copy; <span id="year">2026</span>
+                YMR Marine Solutions LLP.
+                All rights reserved.
+
+            </div>
+
+            <div class="footer-legal-links">
+
+                <a href="ymr7.html#hero">
+                    Back to Home
+                    <span>↑</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script>
+
+        /* =========================================
+           MOBILE NAVIGATION
+        ========================================= */
+
+        const menuToggle =
+            document.getElementById("menuToggle");
+
+        const mobileMenu =
+            document.getElementById("mobileMenu");
+
+        function closeMenu() {
+
+            mobileMenu.classList.remove("open");
+
+            menuToggle.setAttribute(
+                "aria-expanded", "false"
+            );
+
+            menuToggle.textContent = "☰";
+
+        }
+
+        menuToggle.addEventListener("click", () => {
+
+            const open =
+                mobileMenu.classList.toggle("open");
+
+            menuToggle.textContent =
+                open ? "✕" : "☰";
+
+            menuToggle.setAttribute(
+                "aria-expanded", String(open)
+            );
+
+        });
+
+        mobileMenu.querySelectorAll("a")
+            .forEach(link => {
+
+                link.addEventListener("click", closeMenu);
+
+            });
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "Escape" && mobileMenu.classList.contains("open")) {
+
+                closeMenu();
+                menuToggle.focus();
+
+            }
+
+        });
+
+
+        /* =========================================
+           FUNCTIONAL DEMO FILTERS
+        ========================================= */
+
+        let mapRequest = 0;
+async function loadWorldMap(activeCountries) {
+ const request = ++mapRequest;
+ const canvas=document.getElementById("worldMapCanvas");
+    try {
+
+        const response = await fetch("ygsn_world.svg");
+
+        if (!response.ok) {
+            throw new Error("Unable to load world map");
+        }
+
+        const svgText = await response.text();
+ if(request !== mapRequest) return;
+
+        const parsed = new DOMParser().parseFromString(
+            svgText,
+            "image/svg+xml"
+        );
+
+        if (parsed.documentElement.namespaceURI !==
+            "http://www.w3.org/2000/svg") {
+
+            throw new Error("Invalid SVG namespace");
+        }
+
+        canvas.replaceChildren(
+            document.importNode(parsed.documentElement, true)
+        );
+
+        const svg = canvas.querySelector("svg");
+
+        svg.removeAttribute("width");
+        svg.removeAttribute("height");
+
+        svg.setAttribute(
+            "preserveAspectRatio",
+            "xMidYMid meet"
+        );
+
+        /* CREATE TOOLTIP */
+
+        const tooltip = document.createElement("div");
+
+        tooltip.className = "world-map-tooltip";
+        tooltip.hidden = true;
+
+        canvas.appendChild(tooltip);
+
+        /* IDENTIFY COUNTRIES */
+
+        // This simplified world map omits Singapore's land outline.
+        if (activeCountries.has("SG") && !svg.querySelector('[data-code="SG"]')) {
+            const marker = document.createElementNS(svg.namespaceURI, "circle");
+            marker.setAttribute("cx", "777.9");
+            marker.setAttribute("cy", "245.9");
+            marker.setAttribute("r", "6");
+            marker.setAttribute("class", "yg-country");
+            marker.dataset.code = "SG";
+            marker.dataset.name = "Singapore";
+            svg.appendChild(marker);
+        }
+
+        const countries = svg.querySelectorAll(
+            ".yg-country[data-code]"
+        );
+
+        countries.forEach(shape => {
+
+            const countryCode = shape.dataset.code.toUpperCase();
+
+            const countryName =
+                shape.dataset.name || countryCode;
+
+            shape.classList.add("map-country");
+
+            shape.classList.remove("selected", "available");
+
+            shape.removeAttribute("tabindex");
+            shape.removeAttribute("role");
+
+            /* Highlight active countries only */
+
+            if (!activeCountries.has(countryCode)) {
+                return;
+            }
+
+            shape.classList.add("available");
+
+            shape.setAttribute("tabindex", "0");
+
+            shape.setAttribute(
+                "aria-label",
+                countryName + " — Open opportunities available"
+            );
+
+            function positionTooltip(x, y) {
+
+                const bounds = canvas.getBoundingClientRect();
+
+                const left = Math.max(5, Math.min(
+                    x - bounds.left + 15,
+                    canvas.clientWidth - tooltip.offsetWidth - 5
+                ));
+
+                const top = Math.max(5, Math.min(
+                    y - bounds.top + 15,
+                    canvas.clientHeight - tooltip.offsetHeight - 5
+                ));
+
+                tooltip.style.left = left + "px";
+                tooltip.style.top = top + "px";
+            }
+
+            /* Show country name */
+
+            function showTooltip(event) {
+                tooltip.textContent = countryName;
+                tooltip.hidden = false;
+                positionTooltip(event.clientX, event.clientY);
+            }
+
+            shape.addEventListener("mouseenter", showTooltip);
+            shape.addEventListener("pointerup", event => {
+                if (event.pointerType === "touch") showTooltip(event);
+            });
+
+            shape.addEventListener("mousemove", event => {
+
+                positionTooltip(event.clientX, event.clientY);
+            });
+
+            shape.addEventListener("mouseleave", () => {
+
+                tooltip.hidden = true;
+            });
+
+            /* Keyboard accessibility */
+
+            shape.addEventListener("focus", () => {
+
+                const bounds = shape.getBoundingClientRect();
+
+                tooltip.textContent = countryName;
+                tooltip.hidden = false;
+
+                positionTooltip(
+                    bounds.left + bounds.width / 2,
+                    bounds.top + bounds.height / 2
+                );
+            });
+
+            shape.addEventListener("blur", () => {
+
+                tooltip.hidden = true;
+            });
+
+        });
+
+    } catch (error) {
+
+        if(request !== mapRequest) return;
+ canvas.textContent = "Unable to load the world map.";
+
+        console.error("YGSN Map:", error);
+    }
+}
+
+
+
+</script>
+<script src="network/listings.js" defer></script>
+<script src="network/menu.js" defer></script>
+<script>
+/* =========================================
+   INTERACTIVE QUOTATION DEMONSTRATION
+========================================= */
+
+(() => {
+
+    const amountInput =
+        document.getElementById("demoQuoteAmount");
+
+    const totalDisplay =
+        document.getElementById("demoQuoteTotal");
+
+    const previewButton =
+        document.getElementById("demoQuoteButton");
+
+    const feedback =
+        document.getElementById("demoQuoteFeedback");
+
+    if (!amountInput || !totalDisplay ||
+        !previewButton || !feedback) {
+        return;
+    }
+
+    const formatter = new Intl.NumberFormat("en-US", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+    });
+
+    function validAmount() {
+
+        return amountInput.value.trim() !== "" &&
+               amountInput.validity.valid &&
+               Number.isFinite(amountInput.valueAsNumber) &&
+               amountInput.valueAsNumber > 0;
+
+    }
+
+    function updateQuotation() {
+
+        feedback.hidden = true;
+
+        if (!validAmount()) {
+
+            totalDisplay.textContent = "—";
+            return;
+
+        }
+
+        totalDisplay.textContent =
+            "USD " + formatter.format(
+                amountInput.valueAsNumber
+            );
+
+    }
+
+    amountInput.addEventListener(
+        "input",
+        updateQuotation
+    );
+
+    previewButton.addEventListener("click", () => {
+
+        feedback.hidden = false;
+
+        if (!validAmount()) {
+
+            feedback.textContent =
+                "Please enter a valid quotation amount.";
+
+            amountInput.focus();
+            return;
+
+        }
+
+        const formattedAmount =
+            formatter.format(amountInput.valueAsNumber);
+
+        feedback.textContent =
+            "Your sample quotation of USD " +
+            formattedAmount +
+            " is ready. This is a demonstration only. " +
+            "Sign in to submit quotations for actual assignments.";
+
+    });
+
+    updateQuotation();
+
+})();
+</script>
+</body>
+
+</html>

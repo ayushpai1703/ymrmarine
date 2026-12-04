@@ -163,8 +163,11 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
             <i class="fa-solid fa-calendar-days"></i>
             <span>Monthly Data</span>
         </a>
+        <a href="surveyor_network.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= in_array($current_page, ['surveyor_network.php','surveyor_network_bids.php','surveyor_network_scores.php'], true) ? 'active' : '' ?>" data-testid="sidebar-surveyor-network-link">
+            <i class="fa-solid fa-globe"></i>
+            <span>Surveyor Network</span>
+        </a>
         <?php endif; ?>
-
         <?php if ($user_role === 'Admin'): ?>
         <!-- Desktop sidebar + mobile drawer. Sales Team, Word / Photo Templates, Possible Duplicates,
              Login Activity and Formats open from Admin Controls. -->

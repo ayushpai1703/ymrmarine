@@ -1,0 +1,19 @@
+/* Scoped to the Surveyor Network map; does not affect the detail or admin views. */
+#yg-market .yg-map-toolbar{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:17px 20px;background:#fff;border:1px solid #d8e5ec;border-radius:12px;margin:0 0 12px}
+#yg-market .yg-map-heading{min-width:0;flex:1 1 200px}
+#yg-market .yg-map-heading h2{margin:0 0 5px;color:#132f43;font-weight:650}
+#yg-market .yg-map-heading p{font-size:13px;color:#526b7c;margin:0}
+#yg-market .yg-map-controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap;flex:0 1 auto;min-width:0}
+#yg-market .yg-type-control{flex:1 1 220px;min-width:0}
+#yg-market .yg-type-control label{display:block;font-weight:600;font-size:12px;color:#405b6d;margin-bottom:5px}
+#yg-market #yg-type-filter{display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box;font:inherit;font-size:14px;min-height:44px;padding:8px 32px 8px 12px;border:1px solid #c9dce5;border-radius:8px;background-color:#f7fafb;color:#173b50}
+#yg-market .yg-filter-reset{min-height:44px;padding:9px 13px;border:1px solid #c9dce5;border-radius:8px;background:#fff;color:#00576d;font-size:13px;font-weight:600;cursor:pointer}
+#yg-market .yg-filter-reset:hover:not(:disabled){background:#eaf5f8}
+#yg-market .yg-filter-reset:disabled{opacity:.5;cursor:not-allowed}
+#yg-market #yg-type-filter:focus-visible{outline:2px solid #2799be;outline-offset:2px}
+#yg-market .yg-map-summary{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 2px 10px;font-size:12px;color:#526b7c}
+#yg-market #yg-filter-summary{font-weight:600;color:#173b50}
+#yg-market .yg-map-legend{display:inline-flex;align-items:center;gap:7px}
+#yg-market .yg-map-legend span{width:10px;height:10px;background:#1b92ad;border-radius:50%}
+#yg-market .yg-filter-empty{color:#526b7c;font-size:13px;margin:5px 0}
+@media(max-width:640px){#yg-market .yg-map-toolbar{padding:14px;gap:12px}#yg-market .yg-map-controls{flex:1 1 100%}#yg-market .yg-type-control{flex:1 1 160px}#yg-market #yg-type-filter{font-size:16px}}
