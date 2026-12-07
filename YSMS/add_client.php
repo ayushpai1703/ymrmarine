@@ -125,10 +125,10 @@ include 'includes/header.php';
         .top-app-bar { display: none !important; }
         .vdd-hero {
             position: relative; overflow: hidden; border-radius: 22px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 26px 30px; margin-bottom: 18px;
             display: flex; align-items: center; gap: 16px;
-            box-shadow: 0 14px 34px rgba(30,27,107,.22);
+            box-shadow: 0 14px 34px rgba(27,88,107,.22);
         }
         .vdd-hero-icon-bg {
             position: absolute; right: -26px; top: -40px; font-size: 170px; color: rgba(255,255,255,.07);
@@ -154,7 +154,7 @@ include 'includes/header.php';
     }
     .vdd-form-head-icon {
         width: 32px; height: 32px; border-radius: 10px; flex: none;
-        background: linear-gradient(135deg, #8B7CF6, #4B2FD6); color: #fff;
+        background: linear-gradient(135deg, #7dd9f4, #2fafd6); color: #fff;
         display: flex; align-items: center; justify-content: center; font-size: 14px;
     }
     .vdd-form-head-title { font-size: 15px; font-weight: 800; color: #0f172a; }
@@ -169,12 +169,12 @@ include 'includes/header.php';
     .vdd-field { margin-bottom: 14px; }
     .vdd-field.span-2 { grid-column: 1 / -1; }
     .vdd-field label { display: flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; color: #64748b; margin-bottom: 6px; }
-    .vdd-field label i { color: #A78BFA; font-size: 11px; width: 14px; text-align: center; }
+    .vdd-field label i { color: #8fdef6; font-size: 11px; width: 14px; text-align: center; }
     .vdd-field input {
         width: 100%; box-sizing: border-box; border: 1.5px solid #e2e8f0; border-radius: 12px;
         padding: 11px 14px; font-size: 13.5px; color: #0f172a; font-family: inherit; background: #F8FAFC;
     }
-    .vdd-field input:focus { outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); background: #fff; }
+    .vdd-field input:focus { outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); background: #fff; }
     .vdd-field input::placeholder { color: #cbd5e1; }
 
     @media (max-width: 680px) {
@@ -184,9 +184,9 @@ include 'includes/header.php';
 
     .vdd-submit-btn {
         width: 100%; border: none; border-radius: 14px; height: 48px; margin-top: 6px;
-        background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; font-weight: 800; font-size: 13.5px;
+        background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; font-weight: 800; font-size: 13.5px;
         display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
-        box-shadow: 0 10px 22px rgba(75,47,214,.3);
+        box-shadow: 0 10px 22px rgba(47,175,214,.3);
     }
 </style>
 <div class="scroll-content">

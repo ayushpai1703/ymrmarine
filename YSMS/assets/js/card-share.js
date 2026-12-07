@@ -97,7 +97,7 @@
       cv.width = Math.round(W * k); cv.height = Math.round(Ht * k);
       c = cv.getContext('2d'); c.scale(k, k);
       c.fillStyle = '#ffffff'; c.fillRect(0, 0, W, Ht);
-      c.fillStyle = '#1E1B6B'; c.fillRect(0, 0, W, 4);
+      c.fillStyle = '#1b586b'; c.fillRect(0, 0, W, 4);
       if (logo) c.drawImage(logo, P, P, LH * (logo.naturalWidth / logo.naturalHeight || 7.5), LH);
       else { c.fillStyle = '#0b1324'; c.font = '800 18px ' + FONT; c.fillText('YMR Marine', P, P + 19); }
       c.textAlign = 'right'; c.fillStyle = '#64748b'; c.font = '600 12px ' + FONT;
@@ -144,7 +144,7 @@
       '.cs-img img{display:block;max-width:100%;height:auto;margin:0 auto}' +
       '.cs-acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}' +
       '.cs-acts button{flex:1 1 0;min-width:110px;height:44px;border-radius:12px;border:1px solid #cbd5e1;background:#fff;color:#0b1324;font:inherit;font-size:14.5px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px}' +
-      '.cs-acts button.pri{background:#1E1B6B;border-color:#1E1B6B;color:#fff}' +
+      '.cs-acts button.pri{background:#1b586b;border-color:#1b586b;color:#fff}' +
       '.cs-msg{font-size:13px;color:#64748b;margin-top:8px;min-height:18px;text-align:center}' +
       '.cs-wait{padding:40px 10px;text-align:center;color:#475569;font-size:14px;font-weight:600}' +
       '@media (max-width:575.98px){.cs-sheet{align-items:flex-end;padding:0}.cs-box{max-width:none;border-radius:20px 20px 0 0;max-height:92vh;padding:14px 14px calc(14px + env(safe-area-inset-bottom))}.cs-acts button{min-width:0}}';

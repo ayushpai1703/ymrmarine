@@ -547,13 +547,13 @@ $(document).ready(function() {
             }).done(function(res) {
                 if (res && res.success) {
                     clientLoginModal.hide();
-                    Swal.fire({ icon: 'success', title: 'Login Deleted', text: res.message, confirmButtonColor: '#3b32b3', timer: 1600, showConfirmButton: false });
+                    Swal.fire({ icon: 'success', title: 'Login Deleted', text: res.message, confirmButtonColor: '#3295b3', timer: 1600, showConfirmButton: false });
                     loadClients($('#clientsSearchInput').val());
                 } else {
-                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3b32b3' });
+                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3295b3' });
                 }
             }).fail(function() {
-                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
             });
         });
     }
@@ -593,13 +593,13 @@ $(document).ready(function() {
                 dataType: 'json'
             }).done(function(res) {
                 if (res && res.success) {
-                    Swal.fire({ icon: 'success', title: 'Deleted', text: res.message, confirmButtonColor: '#3b32b3', timer: 1400, showConfirmButton: false });
+                    Swal.fire({ icon: 'success', title: 'Deleted', text: res.message, confirmButtonColor: '#3295b3', timer: 1400, showConfirmButton: false });
                     loadClients($('#clientsSearchInput').val());
                 } else {
-                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3b32b3' });
+                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3295b3' });
                 }
             }).fail(function() {
-                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
             });
         });
     }
@@ -632,13 +632,13 @@ $(document).ready(function() {
         }).done(function(res) {
             if (res && res.success) {
                 clientFormModal.hide();
-                Swal.fire({ icon: 'success', title: (action === 'add' ? CLIENTS_MOD.singular + ' Added' : CLIENTS_MOD.singular + ' Updated'), text: res.message, confirmButtonColor: '#3b32b3', timer: 1400, showConfirmButton: false });
+                Swal.fire({ icon: 'success', title: (action === 'add' ? CLIENTS_MOD.singular + ' Added' : CLIENTS_MOD.singular + ' Updated'), text: res.message, confirmButtonColor: '#3295b3', timer: 1400, showConfirmButton: false });
                 loadClients($('#clientsSearchInput').val());
             } else {
-                Swal.fire({ icon: 'error', title: 'Could Not Save', text: (res && res.message) ? res.message : 'Please check the form and try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Could Not Save', text: (res && res.message) ? res.message : 'Please check the form and try again.', confirmButtonColor: '#3295b3' });
             }
         }).fail(function() {
-            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
         }).always(function() {
             $btn.prop('disabled', false).text('Save');
         });
@@ -668,13 +668,13 @@ $(document).ready(function() {
         }).done(function(res) {
             if (res && res.success) {
                 clientLoginModal.hide();
-                Swal.fire({ icon: 'success', title: 'Login Saved', text: res.message, confirmButtonColor: '#3b32b3', timer: 1600, showConfirmButton: false });
+                Swal.fire({ icon: 'success', title: 'Login Saved', text: res.message, confirmButtonColor: '#3295b3', timer: 1600, showConfirmButton: false });
                 loadClients($('#clientsSearchInput').val());
             } else {
-                Swal.fire({ icon: 'error', title: 'Could Not Save', text: (res && res.message) ? res.message : 'Please check the form and try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Could Not Save', text: (res && res.message) ? res.message : 'Please check the form and try again.', confirmButtonColor: '#3295b3' });
             }
         }).fail(function() {
-            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
         }).always(function() {
             $btn.prop('disabled', false).text('Save Login');
         });
@@ -696,13 +696,13 @@ $(document).ready(function() {
         }).done(function(res) {
             if (res && res.success) {
                 linkLoginModal.hide();
-                Swal.fire({ icon: 'success', title: 'Login Linked', text: res.message, confirmButtonColor: '#3b32b3', timer: 1600, showConfirmButton: false });
+                Swal.fire({ icon: 'success', title: 'Login Linked', text: res.message, confirmButtonColor: '#3295b3', timer: 1600, showConfirmButton: false });
                 loadClients($('#clientsSearchInput').val());
             } else {
-                Swal.fire({ icon: 'error', title: 'Cannot Link', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Cannot Link', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3295b3' });
             }
         }).fail(function() {
-            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
         }).always(function() {
             $btn.prop('disabled', false).text('Link Login');
         });

@@ -536,7 +536,7 @@
   function toggleCancel(on) {
     Swal.fire(on ? { icon: 'warning', title: 'Cancel this invoice?', text: 'It stays in the table for audit but is left out of all totals.', input: 'text', inputPlaceholder: 'Reason (required)', showCancelButton: true, confirmButtonText: 'Cancel invoice', confirmButtonColor: '#DC2626', cancelButtonText: 'Keep',
         preConfirm: function (v) { if (!v || !v.trim()) { Swal.showValidationMessage('Give a reason.'); return false; } return v.trim(); } }
-      : { icon: 'question', title: 'Restore this invoice?', showCancelButton: true, confirmButtonText: 'Restore', confirmButtonColor: '#6C4CF1' }
+      : { icon: 'question', title: 'Restore this invoice?', showCancelButton: true, confirmButtonText: 'Restore', confirmButtonColor: '#4ccaf1' }
     ).then(function (r) {
       if (!r.isConfirmed) return;
       post(fd({ a: 'cancel', key: D.row.key, cancelled: on ? '1' : '0', reason: on ? r.value : '' })).then(function (res) {

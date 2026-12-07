@@ -221,7 +221,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && empty($_POST) && empty($_FILES) && 
 include 'includes/header.php';
 ?>
 <style>
-    .pi-hero { position: relative; overflow: hidden; border-radius: 22px; background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%); padding: 22px 24px; margin: 12px 12px 16px; display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(30,27,107,.22); }
+    .pi-hero { position: relative; overflow: hidden; border-radius: 22px; background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%); padding: 22px 24px; margin: 12px 12px 16px; display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(27,88,107,.22); }
     .pi-hero-ico { width: 50px; height: 50px; border-radius: 15px; flex: none; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 21px; }
     .pi-hero-title { font-size: 20px; font-weight: 800; color: #fff; }
     .pi-hero-sub { font-size: 12px; color: rgba(255,255,255,.7); margin-top: 3px; font-weight: 500; }
@@ -229,15 +229,15 @@ include 'includes/header.php';
     .pi-card-title { font-size: 15px; font-weight: 800; color: #0f172a; margin-bottom: 4px; }
     .pi-card-sub { font-size: 12px; color: #64748b; margin-bottom: 14px; }
     .pi-drop { display: block; border: 2px dashed #cbd5e1; border-radius: 16px; padding: 28px 16px; text-align: center; cursor: pointer; background: #F8FAFC; }
-    .pi-drop:hover { border-color: #A78BFA; background: #F5F3FF; }
-    .pi-drop i { font-size: 30px; color: #A78BFA; display: block; margin-bottom: 8px; }
+    .pi-drop:hover { border-color: #8fdef6; background: #f4fcfe; }
+    .pi-drop i { font-size: 30px; color: #8fdef6; display: block; margin-bottom: 8px; }
     .pi-drop-title { font-size: 13.5px; font-weight: 700; color: #334155; word-break: break-word; }
     .pi-drop-sub { font-size: 11.5px; color: #94a3b8; margin-top: 4px; }
     .pi-btn { display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 12px; padding: 11px 20px; font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: none; }
-    .pi-btn-primary { background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; }
+    .pi-btn-primary { background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; }
     .pi-btn-success { background: linear-gradient(120deg, #14532D, #16A34A); color: #fff; }
     .pi-btn-ghost { background: #F1F5F9; color: #334155; }
-    .pi-btn-outline { background: #fff; color: #4B2FD6; border: 1.5px solid #C4B5FD; }
+    .pi-btn-outline { background: #fff; color: #2fafd6; border: 1.5px solid #b9eaf9; }
     .pi-btn:disabled { opacity: .5; cursor: not-allowed; }
     .pi-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     .pi-error { background: #FEF2F2; border: 1.5px solid #FECACA; border-radius: 12px; padding: 12px 14px; font-size: 12.5px; color: #991B1B; font-weight: 600; margin: 0 12px 16px; }
