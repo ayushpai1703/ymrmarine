@@ -1164,6 +1164,30 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
         }
     }
 </style>
+<style>
+.ygsn-region-nav,.ygsn-region-footer {display:none;}
+@media(max-width:768px){
+ #global-map .world-map-panel:has(svg) .ygsn-region-nav {display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px;padding:12px 16px;text-align:center;}
+ #global-map .world-map-panel:has(svg) .ygsn-region-footer {display:block;padding:12px 16px 20px;}
+ #global-map .world-map-toolbar {padding:16px;gap:8px;}
+ #global-map .world-map-legend {gap:8px 14px;font-size:10px;}
+ #global-map #worldMapCanvas {padding:8px;min-height:0;touch-action:pan-y pinch-zoom;}
+ #global-map #worldMapCanvas svg {width:100%;height:300px;max-height:none;}
+ .ygsn-region-nav button {width:44px;height:44px;border:1px solid #ffffff40;border-radius:50%;background:#ffffff0c;color:white;font-size:23px;}
+ .ygsn-region-nav strong {display:block;font-size:16px;color:white;}
+ .ygsn-region-nav small {display:block;font-size:11px;color:#a9c8d9;}
+ .ygsn-region-dots {display:flex;justify-content:center;gap:3px;}
+ .ygsn-region-dots button {width:36px;height:44px;border:0;background:none;display:grid;place-items:center;padding:0;}
+ .ygsn-region-dots button::before {content:'';width:7px;height:7px;border-radius:10px;background:#ffffff55;}
+ .ygsn-region-dots button[aria-pressed=true]::before {width:22px;background:#38d4ee;}
+ .ygsn-region-hint {text-align:center;color:#a9c8d9;font-size:11px;margin:0 0 18px;}
+ .ygsn-region-active {border-top:1px solid #ffffff20;padding-top:14px;}
+ .ygsn-region-active h4 {margin:0 0 10px;font-size:11px;letter-spacing:1px;color:#8ceaff;text-transform:uppercase;}
+ #ygsnRegionCountries {display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;font-size:12px;color:#d1e6f0;}
+ #ygsnRegionCountries li {padding:6px 10px;border:1px solid #ffffff25;border-radius:5px;background:#ffffff08;}
+ #global-map .map-country.region-outside {fill:#365a71!important;}
+}
+</style>
 </head>
 
 <body class="ygsn-public">
@@ -1213,7 +1237,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
 
                 <a href="network/signup.php"
                    class="btn-primary">
-                    Join Network →
+                    Join Network →︎
                 </a>
 
             </div>
@@ -1243,7 +1267,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
 
             <a href="network/signup.php"
                class="btn-primary">
-                Join Network →
+                Join Network →︎
             </a>
 
         </nav>
@@ -1286,7 +1310,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
 
                             <a href="#opportunities"
                             class="btn-primary">
-                                Explore Opportunities ↗
+                                Explore Opportunities ↗︎
                             </a>
 
                             <a href="network/signup.php"
@@ -1346,7 +1370,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
                         <button class="btn-primary search-button"
                                 type="submit">
 
-                            Find Assignments →
+                            Find Assignments →︎
 
                         </button>
 
@@ -1381,7 +1405,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
 
                 <div class="benefit-item">
 
-                    <div class="benefit-icon">↗</div>
+                    <div class="benefit-icon">↗︎</div>
 
                     <div>
 
@@ -1412,7 +1436,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
         </section>
 
         
-        <section class="intro"><div class="container intro-grid"><div><div class="section-label">Introducing YGSN</div><h2>Local expertise.<br>Global connections.</h2><p>A dedicated network for marine survey professionals. Discover open assignments, review requirements and submit your own quotations across international ports.</p><a class="text-link" href="#global-map">Explore the network →</a><div class="stats-grid" aria-label="Public opportunity statistics"><div class="stat"><strong id="statCountries">—</strong><small>Active countries</small></div><div class="stat"><strong id="statJobs">—</strong><small>Open public assignments</small></div><div class="stat"><strong id="statPorts">—</strong><small>Active ports</small></div></div></div><div class="intro-photo"><img src="ship-surveyor.jpeg" alt="Marine surveyors shaking hands" loading="lazy"></div></div></section>
+        <section class="intro"><div class="container intro-grid"><div><div class="section-label">Introducing YGSN</div><h2>Local expertise.<br>Global connections.</h2><p>A dedicated network for marine survey professionals. Discover open assignments, review requirements and submit your own quotations across international ports.</p><a class="text-link" href="#global-map">Explore the network →︎</a><div class="stats-grid" aria-label="Public opportunity statistics"><div class="stat"><strong id="statCountries">—</strong><small>Active countries</small></div><div class="stat"><strong id="statJobs">—</strong><small>Open public assignments</small></div><div class="stat"><strong id="statPorts">—</strong><small>Active ports</small></div></div></div><div class="intro-photo"><img src="ship-surveyor.jpeg" alt="Marine surveyors shaking hands" loading="lazy"></div></div></section>
 <!-- INTERACTIVE WORLD MAP -->
 
         <section class="world-map-section" id="global-map">
@@ -1460,8 +1484,18 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
 
                     </div>
 
+                    <div class="ygsn-region-nav" aria-label="Map region navigation">
+                        <button type="button" id="ygsnRegionPrev" aria-label="Previous region">&#8592;</button>
+                        <div aria-live="polite"><strong id="ygsnRegionName">Americas</strong><small id="ygsnRegionNumber">01 / 05</small></div>
+                        <button type="button" id="ygsnRegionNext" aria-label="Next region">&#8594;</button>
+                    </div>
                     <div id="worldMapCanvas">
                         <p>Loading world map...</p>
+                    </div>
+                    <div class="ygsn-region-footer">
+                        <div class="ygsn-region-dots" id="ygsnRegionDots" aria-label="Select map region"></div>
+                        <p class="ygsn-region-hint">Swipe the map to explore regions</p>
+                        <div class="ygsn-region-active"><h4>Open opportunities in this region</h4><ul id="ygsnRegionCountries" aria-live="polite"></ul></div>
                     </div>
                 </div>
 
@@ -1494,7 +1528,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
                     <a href="network/login.php"
                        class="text-link">
 
-                        Sign in to view live assignments →
+                        Sign in to view live assignments →︎
 
                     </a>
 
@@ -1682,7 +1716,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
                 <a href="#opportunities"
                    class="btn-primary">
 
-                    Explore Opportunities ↗
+                    Explore Opportunities ↗︎
 
                 </a>
 
@@ -1725,7 +1759,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
                         <a href="network/signup.php"
                            class="journey-link hero-register">
 
-                            Create an account →
+                            Create an account →︎
 
                         </a>
 
@@ -1797,7 +1831,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
         <div class="journey-connector"
              aria-hidden="true">
 
-            <span>↓</span>
+            <span>↓︎</span>
 
         </div>
 
@@ -1904,7 +1938,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
                         class="quote-demo-button"
                         id="demoQuoteButton">
 
-                    Preview Submission →
+                    Preview Submission →︎
 
                 </button>
 
@@ -2089,7 +2123,7 @@ div:has(> img[src="ship-surveyor.jpeg"]) {
 
                 <a href="ymr7.html#hero">
                     Back to Home
-                    <span>↑</span>
+                    <span>↑︎</span>
                 </a>
 
             </div>
@@ -2278,6 +2312,7 @@ async function loadWorldMap(activeCountries) {
             /* Show country name */
 
             function showTooltip(event) {
+                if (shape.classList.contains("region-outside")) return;
                 tooltip.textContent = countryName;
                 tooltip.hidden = false;
                 positionTooltip(event.clientX, event.clientY);
@@ -2331,6 +2366,62 @@ async function loadWorldMap(activeCountries) {
 
 
 
+</script>
+<script>
+
+/* Mobile regional map — uses the existing live SVG, not a second feed. */
+(() => {
+ const canvas = document.getElementById('worldMapCanvas');
+ const media = matchMedia('(max-width: 768px)');
+ const regions = [
+  {name:'Americas', box:'15 15 460 390', codes:'AG AI AR AW BB BL BM BO BQ BR BS BZ CA CL CO CR CU CW DM DO EC FK GD GF GL GP GT GY HN HT JM KN KY LC MF MQ MS MX NI PA PE PM PR PY SR SV SX TC TT US UY VC VE VG VI'},
+  {name:'Europe', box:'448 20 225 150', codes:'AD AL AT AX BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GG GI GR HR HU IE IM IS IT JE LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SJ SK SM UA VA XK'},
+  {name:'Africa', box:'440 140 210 215', codes:'AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EG EH ER ET GA GH GM GN GQ GW KE KM LR LS LY MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SH SL SN SO SS ST SZ TD TG TN TZ UG YT ZA ZM ZW'},
+  {name:'Middle East', box:'555 120 125 110', codes:'AE BH IL IQ IR JO KW LB OM PS QA SA SY TR YE'},
+  {name:'Asia Pacific', box:'650 20 345 365', codes:'AF AM AU AZ BD BN BT CC CK CN CX FJ FM GE GU HK ID IN IO JP KG KH KI KP KR KZ LA LK MH MM MN MO MP MV MY NC NF NP NR NU NZ PF PG PH PK PN PW RU SB SG TH TJ TK TL TM TO TV TW UZ VN VU WF WS'}
+ ];
+ regions.forEach(r => r.codes = new Set(r.codes.split(' ')));
+ let index = 0;
+ const dots = document.getElementById('ygsnRegionDots');
+ const countryList = document.getElementById('ygsnRegionCountries');
+ regions.forEach((region,i) => {
+  const b = document.createElement('button'); b.type='button';
+  b.setAttribute('aria-label',region.name); b.addEventListener('click',()=>select(i)); dots.append(b);
+ });
+ function renderRegion(){
+  const svg=canvas.querySelector('svg'); if(!svg)return;
+  const region=regions[index];
+  svg.setAttribute('viewBox',media.matches?region.box:'0 0 1000 425');
+  const names=new Set();
+  svg.querySelectorAll('.map-country').forEach(shape=>{
+   const inRegion=region.codes.has(shape.dataset.code.toUpperCase());
+   const outside=media.matches&&!inRegion;
+   shape.classList.toggle('region-outside',outside);
+   if(shape.classList.contains('available')){
+    shape.setAttribute('tabindex',outside?'-1':'0');
+    if(inRegion)names.add(shape.dataset.name||shape.dataset.code);
+   }
+  });
+  const tip=canvas.querySelector('.world-map-tooltip'); if(tip)tip.hidden=true;
+  document.getElementById('ygsnRegionName').textContent=region.name;
+  document.getElementById('ygsnRegionNumber').textContent=String(index+1).padStart(2,'0')+' / 05';
+  [...dots.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+  countryList.replaceChildren();
+  for(const name of [...names].sort((a,b)=>a.localeCompare(b))){const li=document.createElement('li');li.textContent=name;countryList.append(li);}
+  if(!names.size){const li=document.createElement('li');li.textContent='No open opportunities shown in this region.';countryList.append(li);}
+ }
+ function select(i){index=(i+regions.length)%regions.length;renderRegion();}
+ document.getElementById('ygsnRegionPrev').addEventListener('click',()=>select(index-1));
+ document.getElementById('ygsnRegionNext').addEventListener('click',()=>select(index+1));
+ let start=null;
+ canvas.addEventListener('touchstart',e=>{start=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;},{passive:true});
+ canvas.addEventListener('touchcancel',()=>{start=null;},{passive:true});
+ canvas.addEventListener('touchend',e=>{if(!start||!media.matches||!e.changedTouches.length)return;const dx=e.changedTouches[0].clientX-start.x,dy=e.changedTouches[0].clientY-start.y;start=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)select(index+(dx<0?1:-1));},{passive:true});
+ // The existing loader replaces the SVG whenever the live country set changes.
+ new MutationObserver(renderRegion).observe(canvas,{childList:true});
+ media.addEventListener('change',renderRegion);
+ renderRegion();
+})();
 </script>
 <script src="network/listings.js" defer></script>
 <script src="network/menu.js" defer></script>

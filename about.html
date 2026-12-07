@@ -316,6 +316,21 @@
     grid-column: 1 / -1;
 }
 
+.attendance-date-field {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.attendance-date-field input[type="date"] {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
 .survey-field label {
     font-size: 13px;
     font-weight: 500;
@@ -1618,7 +1633,7 @@ html {
 }
 
 #team .team-bio summary::after {
-    content: "↗";
+    content: "↗︎";
     font-size: 20px;
     color: #009BD3;
     transition: transform 0.3s ease;
@@ -2237,7 +2252,7 @@ footer .footer-container {
     footer .footer-bottom-bar { flex-direction: column; align-items: flex-start; gap: 12px; }
     footer .footer-watermark { font-size: 14vw; }
 }
-</style><link rel="stylesheet" href="responsive.css">
+</style><link rel="stylesheet" href="responsive.css?v=10">
 </head><body class="ymr-public"><nav aria-label="Main navigation" id="navbar">
 <!-- COMPANY BRAND -->
 <a class="nav-logo" href="ymr7.html">
@@ -2289,6 +2304,8 @@ footer .footer-container {
     <a href="ymr7.html#attendance-process">
         How We Work
     </a>
+
+    <a href="ygsn.html">YGSN</a>
 
     <a href="ymr7.html#testimonials">
         Testimonials
@@ -2353,6 +2370,8 @@ footer .footer-container {
         How We Work
     </a>
 
+    <a href="ygsn.html" onclick="toggleMenu()">YGSN</a>
+
     <a href="ymr7.html#testimonials" onclick="toggleMenu()">
         Testimonials
     </a>
@@ -2367,7 +2386,7 @@ footer .footer-container {
             href="#contact"
             onclick="toggleMenu()"
         >
-            Request a Survey →
+            Request a Survey →︎
         </a>
 
         <a href="tel:+919820482713">
@@ -2743,42 +2762,42 @@ footer .footer-container {
                         onclick="selectWhy(0)">
                     <span class="why-number">01</span>
                     <span>Independence</span>
-                    <span class="why-arrow">↗</span>
+                    <span class="why-arrow">↗︎</span>
                 </button>
 
                 <button type="button" class="why-option"
                         onclick="selectWhy(1)">
                     <span class="why-number">02</span>
                     <span>Experience</span>
-                    <span class="why-arrow">↗</span>
+                    <span class="why-arrow">↗︎</span>
                 </button>
 
                 <button type="button" class="why-option"
                         onclick="selectWhy(2)">
                     <span class="why-number">03</span>
                     <span>Coordination</span>
-                    <span class="why-arrow">↗</span>
+                    <span class="why-arrow">↗︎</span>
                 </button>
 
                 <button type="button" class="why-option"
                         onclick="selectWhy(3)">
                     <span class="why-number">04</span>
                     <span>Reporting</span>
-                    <span class="why-arrow">↗</span>
+                    <span class="why-arrow">↗︎</span>
                 </button>
 
                 <button type="button" class="why-option"
                         onclick="selectWhy(4)">
                     <span class="why-number">05</span>
                     <span>Responsiveness</span>
-                    <span class="why-arrow">↗</span>
+                    <span class="why-arrow">↗︎</span>
                 </button>
 
                 <button type="button" class="why-option"
                         onclick="selectWhy(5)">
                     <span class="why-number">06</span>
                     <span>Service</span>
-                    <span class="why-arrow">↗</span>
+                    <span class="why-arrow">↗︎</span>
                 </button>
 
             </div>
@@ -2816,6 +2835,38 @@ footer .footer-container {
             <div class="why-progress" aria-hidden="true">
                 <div id="whyProgress"></div>
             </div>
+
+        </div>
+
+        <!-- MOBILE CAROUSEL NAVIGATION -->
+
+        <div class="why-mobile-navigation">
+
+            <div class="why-carousel-controls">
+
+                <button type="button"
+                        class="why-carousel-arrow"
+                        id="whyPrev"
+                        aria-label="Previous reason">
+                    &#8592;
+                </button>
+
+                <div class="why-carousel-dots"
+                    id="whyDots">
+                </div>
+
+                <button type="button"
+                        class="why-carousel-arrow"
+                        id="whyNext"
+                        aria-label="Next reason">
+                    &#8594;
+                </button>
+
+            </div>
+
+            <p class="why-swipe-hint">
+                Swipe to explore
+            </p>
 
         </div>
 
@@ -3001,7 +3052,7 @@ footer .footer-container {
                                 placeholder="Port of attendance">
                         </div>
 
-                        <div class="survey-field full-width">
+                        <div class="survey-field full-width attendance-date-field">
                             <label for="surveyDate">
                                 Expected Date of Attendance
                             </label>
@@ -3032,7 +3083,7 @@ footer .footer-container {
 
                     <button type="submit" class="survey-submit">
                         Submit Survey Request
-                        <span>→</span>
+                        <span>→︎</span>
                     </button>
 
                     <p
@@ -3211,7 +3262,7 @@ footer .footer-container {
 
                 <a href="ymr7.html#hero">
                     Back to Home
-                    <span>↑</span>
+                    <span>↑︎</span>
                 </a>
 
             </div>
@@ -3352,6 +3403,7 @@ function selectWhy(index, immediate = false) {
     if (!whyItems[index] || index === whyCurrentIndex) return;
 
     whyCurrentIndex = index;
+    updateWhyDots(index);
 
     clearTimeout(whyTransitionTimer);
 
@@ -3408,7 +3460,123 @@ function selectWhy(index, immediate = false) {
     whyTransitionTimer = setTimeout(updateContent, 350);
 }
 
-/* INITIALISE SECTION */
+/* =========================================
+   WHY YMR — MOBILE CAROUSEL
+========================================= */
+
+const whyDots = document.getElementById("whyDots");
+
+const whyVisual = document.querySelector(
+    "#why-ymr .why-visual"
+);
+
+/* Generate pagination dots */
+
+whyItems.forEach((item, index) => {
+
+    const dot = document.createElement("button");
+
+    dot.type = "button";
+    dot.className = "why-dot";
+
+    dot.setAttribute(
+        "aria-label",
+        "View " + item.category
+    );
+
+    dot.addEventListener("click", () => {
+        selectWhy(index);
+    });
+
+    whyDots.appendChild(dot);
+
+});
+
+/* Synchronise desktop and mobile navigation */
+
+function updateWhyDots(index) {
+
+    whyDots.querySelectorAll(".why-dot")
+        .forEach((dot, i) => {
+
+            dot.classList.toggle("active", i === index);
+
+            dot.setAttribute(
+                "aria-pressed",
+                String(i === index)
+            );
+
+        });
+}
+
+/* Previous slide */
+
+function previousWhy() {
+
+    const index =
+        (whyCurrentIndex - 1 + whyItems.length)
+        % whyItems.length;
+
+    selectWhy(index);
+}
+
+/* Next slide */
+
+function nextWhy() {
+
+    const index =
+        (whyCurrentIndex + 1)
+        % whyItems.length;
+
+    selectWhy(index);
+}
+
+document.getElementById("whyPrev")
+    .addEventListener("click", previousWhy);
+
+document.getElementById("whyNext")
+    .addEventListener("click", nextWhy);
+
+/* Touch swipe detection */
+
+let whyTouchX = 0;
+let whyTouchY = 0;
+
+whyVisual.addEventListener("touchstart", event => {
+
+    whyTouchX = event.changedTouches[0].clientX;
+    whyTouchY = event.changedTouches[0].clientY;
+
+}, { passive: true });
+
+whyVisual.addEventListener("touchend", event => {
+
+    if (!window.matchMedia("(max-width: 768px)").matches) {
+        return;
+    }
+
+    const differenceX =
+        event.changedTouches[0].clientX - whyTouchX;
+
+    const differenceY =
+        event.changedTouches[0].clientY - whyTouchY;
+
+    if (
+        Math.abs(differenceX) > 50 &&
+        Math.abs(differenceX) > Math.abs(differenceY) * 1.5
+    ) {
+
+        if (differenceX < 0) {
+            nextWhy();
+        } else {
+            previousWhy();
+        }
+
+    }
+
+}, { passive: true });
+
+/* Initialise */
 
 selectWhy(0, true);
 
