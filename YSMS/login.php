@@ -23,13 +23,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $stmt->execute([$username]);
     $user = $stmt->fetch();
 
+    // The stored value decides how the password is checked (a stored hash can't be typed in as
+    // the password); plain-text / older hashes are saved as password_hash() after this login.
     require_once 'includes/password_check.php';
     if ($user && ysmsPasswordMatches($password, (string)$user['password'])) {
         ysmsPasswordUpgrade($db, (int)$user['id'], $password, (string)$user['password']);
-        if (!session_regenerate_id(true)) {
-            http_response_code(503);
-            exit('Unable to start your signed-in session. Please try again.');
-        }
+        session_regenerate_id(true); // a new session id once signed in (no session fixation)
         $_SESSION['user_id'] = $user['id'];
         $_SESSION['username'] = $user['username'];
         $_SESSION['role'] = $user['role_name'];
@@ -89,7 +88,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             --app-bg: #f4f6fa;
             --text-dark: #1e293b;
             --text-muted: #64748b;
-            --accent-purple: #3295b3;
+            --accent-purple: #3b32b3;
         }
         * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
         html { overflow-x: hidden; }
@@ -223,7 +222,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             transition: border-color .18s ease, background-color .18s ease, box-shadow .18s ease;
         }
         .field-wrap input::placeholder { color: rgba(255,255,255,.38); }
-        .field-wrap input:focus { border-color: #72c6e0; background: rgba(255,255,255,.11); box-shadow: 0 0 0 4px rgba(114,198,224,.18); }
+        .field-wrap input:focus { border-color: #7c72e0; background: rgba(255,255,255,.11); box-shadow: 0 0 0 4px rgba(124,114,224,.18); }
         .field-wrap input:focus ~ i.field-icon,
         .field-wrap:focus-within i.field-icon { color: #a5b4fc; }
         .field-wrap .toggle-pass { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: rgba(255,255,255,.5); cursor: pointer; background: none; border: none; padding: 6px; font-size: 14px; }
@@ -231,19 +230,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         .options-row { display: flex; justify-content: space-between; align-items: center; margin: 2px 0 24px; font-size: 12.5px; }
         .remember-label { display: flex; align-items: center; gap: 7px; color: rgba(255,255,255,.7); cursor: pointer; user-select: none; }
-        .remember-label input { accent-color: #72c6e0; width: 15px; height: 15px; }
+        .remember-label input { accent-color: #7c72e0; width: 15px; height: 15px; }
         .forgot-link { color: #a5b4fc; text-decoration: none; font-weight: 600; transition: color .15s ease; }
         .forgot-link:hover { color: #fff; }
 
         .login-submit-btn {
-            width: 100%; background: linear-gradient(135deg,#38a8ca,#0ea5e9); color: #fff; border: none;
+            width: 100%; background: linear-gradient(135deg,#4338ca,#0ea5e9); color: #fff; border: none;
             padding: 14.5px; border-radius: 15px; font-size: 15.5px; font-weight: 700; letter-spacing: .2px;
             display: flex; align-items: center; justify-content: center; gap: 8px;
-            box-shadow: 0 12px 28px rgba(50,149,179,.4);
+            box-shadow: 0 12px 28px rgba(59,50,179,.4);
             transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;
             position: relative;
         }
-        .login-submit-btn:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(50,149,179,.5); }
+        .login-submit-btn:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(59,50,179,.5); }
         .login-submit-btn:active { transform: translateY(0) scale(.98); }
         .login-submit-btn:disabled { opacity: .75; cursor: progress; transform: none; }
         .login-submit-btn .fa-spinner { animation: spin .7s linear infinite; }
@@ -316,8 +315,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     </style>
     <?php include __DIR__ . '/includes/app_shell.php'; ?>
-    <link rel="stylesheet" href="assets/css/system-theme.css?v=<?= filemtime(__DIR__ . '/assets/css/system-theme.css') ?>">
-<link rel="stylesheet" href="assets/css/responsive-layout.css?v=<?= filemtime(__DIR__ . '/assets/css/responsive-layout.css') ?>">
 </head>
 <body>
     <div class="split-shell">
