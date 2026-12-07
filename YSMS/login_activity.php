@@ -376,7 +376,7 @@ $(document).ready(function () {
         $.get('ajax/login_activity_user_history.php', { user_id: userId }).done(function (data) {
             $('#laUserModalLoading').hide();
             if (!data.success) {
-                Swal.fire({ icon: 'error', title: data.message || 'Could not load user detail.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: data.message || 'Could not load user detail.', confirmButtonColor: '#3295b3' });
                 return;
             }
             const u = data.user;
@@ -414,7 +414,7 @@ $(document).ready(function () {
             $('#laUserModalContent').show();
         }).fail(function () {
             $('#laUserModalLoading').hide();
-            Swal.fire({ icon: 'error', title: 'Could not load user detail.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'error', title: 'Could not load user detail.', confirmButtonColor: '#3295b3' });
         });
     }
 

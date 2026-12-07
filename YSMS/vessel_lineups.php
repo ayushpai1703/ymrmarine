@@ -67,7 +67,7 @@ include 'includes/header.php';
     .vl-port-left { display: flex; align-items: center; gap: 12px; }
     .vl-port-icon {
         width: 36px; height: 36px; border-radius: 10px; flex: 0 0 auto;
-        background: rgba(59,50,179,.1); color: var(--accent-purple);
+        background: rgba(50,149,179,.1); color: var(--accent-purple);
         display: flex; align-items: center; justify-content: center; font-size: 14px;
     }
     .vl-port-name { font-size: 13.5px; font-weight: 650; color: var(--text-dark); }

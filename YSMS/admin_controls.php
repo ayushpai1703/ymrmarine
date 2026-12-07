@@ -103,7 +103,7 @@ include 'includes/header.php';
         border: 1.5px solid var(--accent-purple); color: var(--accent-purple); background: #fff;
         border-radius: 10px; padding: 0 14px; font-size: 13px; font-weight: 650; white-space: nowrap; text-decoration: none;
     }
-    .admin-bulk-btn:hover { background: #F5F3FF; color: var(--accent-purple); }
+    .admin-bulk-btn:hover { background: #f4fcfe; color: var(--accent-purple); }
     .admin-item-card {
         background: #fff;
         border: 1px solid var(--border-color);
@@ -172,10 +172,10 @@ include 'includes/header.php';
 
         .vdd-hero {
             position: relative; overflow: hidden; border-radius: 22px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 26px 30px; margin-bottom: 18px;
             display: flex; align-items: center; gap: 16px;
-            box-shadow: 0 14px 34px rgba(30,27,107,.22);
+            box-shadow: 0 14px 34px rgba(27,88,107,.22);
         }
         .vdd-hero-icon-bg {
             position: absolute; right: -26px; top: -40px; font-size: 170px; color: rgba(255,255,255,.07);
@@ -197,10 +197,10 @@ include 'includes/header.php';
             border-radius: 999px; font-size: 12.5px; padding: 9px 16px;
             transition: all .15s ease; border-color: #e2e8f0;
         }
-        .admin-tab-btn:hover { border-color: #A78BFA; color: #5B2DEE; background: #FAF8FF; }
+        .admin-tab-btn:hover { border-color: #8fdef6; color: #2dc1ee; background: #f9fdfe; }
         .admin-tab-btn.active {
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6); border-color: transparent;
-            box-shadow: 0 6px 14px rgba(75,47,214,.3);
+            background: linear-gradient(120deg, #1b586b, #2fafd6); border-color: transparent;
+            box-shadow: 0 6px 14px rgba(47,175,214,.3);
         }
 
         .admin-module-panel.active { padding: 0; }
@@ -208,11 +208,11 @@ include 'includes/header.php';
         .admin-search-input {
             border: 1.5px solid #e2e8f0; border-radius: 999px; padding: 11px 18px; font-size: 13px; background: #F8FAFC;
         }
-        .admin-search-input:focus { outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); background: #fff; }
+        .admin-search-input:focus { outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); background: #fff; }
         .admin-add-btn {
             border-radius: 999px; padding: 0 20px; height: 42px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6); font-weight: 800;
-            box-shadow: 0 8px 18px rgba(75,47,214,.28); display: inline-flex; align-items: center; gap: 7px;
+            background: linear-gradient(120deg, #1b586b, #2fafd6); font-weight: 800;
+            box-shadow: 0 8px 18px rgba(47,175,214,.28); display: inline-flex; align-items: center; gap: 7px;
         }
 
         .admin-bulk-btn { border-radius: 999px; height: 42px; padding: 0 18px; font-weight: 800; }
@@ -222,7 +222,7 @@ include 'includes/header.php';
             border-radius: 16px; border-color: #e2e8f0; box-shadow: 0 2px 10px rgba(15,23,42,.04);
             padding: 14px 16px; margin-bottom: 0; transition: box-shadow .15s ease, border-color .15s ease;
         }
-        .admin-item-card:hover { border-color: #A78BFA; box-shadow: 0 8px 20px rgba(91,45,238,.1); }
+        .admin-item-card:hover { border-color: #8fdef6; box-shadow: 0 8px 20px rgba(45,193,238,.1); }
         .admin-item-title { font-size: 14px; font-weight: 700; color: #0f172a; }
         .admin-item-sub { font-size: 11.5px; }
         .admin-item-actions button, .admin-item-actions a {
@@ -230,7 +230,7 @@ include 'includes/header.php';
             background: #F8FAFC; color: #64748b; transition: all .15s ease;
         }
         .admin-item-actions button.edit-btn:hover, .admin-item-actions a.edit-btn:hover {
-            background: #5B2DEE; color: #fff; border-color: #5B2DEE;
+            background: #2dc1ee; color: #fff; border-color: #2dc1ee;
         }
         .admin-item-actions button.delete-btn:hover { background: #DC2626; color: #fff; border-color: #DC2626; }
         .admin-item-actions button.cancel-btn { color: #B45309; }
@@ -243,7 +243,7 @@ include 'includes/header.php';
             border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 11px 14px; font-size: 13.5px; background: #F8FAFC;
         }
         .admin-field-group input:focus, .admin-field-group select:focus {
-            outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); background: #fff;
+            outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); background: #fff;
         }
 
         .admin-danger-zone {
@@ -263,13 +263,40 @@ include 'includes/header.php';
         #adminFormModal .modal-footer, #deleteCompletedModal .modal-footer { padding: 14px 22px; }
         #adminFormModal #adminFormSubmitBtn {
             border-radius: 999px !important; padding: 0 22px !important; height: 40px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6) !important;
-            box-shadow: 0 8px 18px rgba(75,47,214,.28);
+            background: linear-gradient(120deg, #1b586b, #2fafd6) !important;
+            box-shadow: 0 8px 18px rgba(47,175,214,.28);
         }
         #deleteCompletedModal .btn-danger {
             border-radius: 999px; box-shadow: 0 8px 18px rgba(220,38,38,.25);
         }
     }
+    #adminFormModal {
+        z-index: 1300;
+        overflow-y: auto;
+    }
+    body:has(> #adminFormModal.show) > .modal-backdrop {
+        z-index: 1299;
+    }
+    #adminFormModal .modal-dialog {
+        position: relative;
+        inset: auto;
+        width: min(560px, calc(100% - 24px));
+        max-width: none;
+        min-height: calc(100% - 24px);
+        margin: 12px auto !important;
+    }
+    #adminFormModal .modal-content {
+        min-width: 0;
+        max-height: none;
+        overflow-wrap: anywhere;
+    }
+    #adminFormModal .modal-body {
+        overflow: visible;
+    }
+    #adminFormModal .modal-content::before {
+        display: none;
+    }
+
 </style>
 
 <div class="scroll-content ac-page">
@@ -411,7 +438,7 @@ include 'includes/header.php';
 </div>
 
 <!-- Add / Edit Modal (shared, rebuilt per module) -->
-<div class="modal fade" id="adminFormModal" tabindex="-1" data-testid="admin-form-modal">
+<div class="modal fade" id="adminFormModal" tabindex="-1" aria-labelledby="adminFormModalTitle" data-testid="admin-form-modal">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content" style="border-radius: 16px; border: none;">
             <div class="modal-header" style="border-bottom: 1px solid var(--border-color);">
@@ -454,7 +481,10 @@ $(document).ready(function() {
         headers: { 'X-CSRF-Token': CSRF_TOKEN }
     });
 
-    let adminFormModal = new bootstrap.Modal(document.getElementById('adminFormModal'));
+    const adminFormModalElement = document.getElementById('adminFormModal');
+    // Keep the fixed dialog outside the sidebar and scrolling page layout.
+    document.body.appendChild(adminFormModalElement);
+    const adminFormModal = new bootstrap.Modal(adminFormModalElement);
     let currentModule = '<?= sanitize($default_module) ?>';
     let currentEditId = null;
     let loadedModules = {};
@@ -554,13 +584,13 @@ $(document).ready(function() {
                 dataType: 'json'
             }).done(function(res) {
                 if (res && res.success) {
-                    Swal.fire({ icon: 'success', title: 'Cancelled', text: res.message, confirmButtonColor: '#3b32b3', timer: 1400, showConfirmButton: false });
+                    Swal.fire({ icon: 'success', title: 'Cancelled', text: res.message, confirmButtonColor: '#3295b3', timer: 1400, showConfirmButton: false });
                     loadModule(moduleKey, $('[data-module-panel="' + moduleKey + '"] .admin-search-input').val());
                 } else {
-                    Swal.fire({ icon: 'error', title: 'Cannot Cancel', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3b32b3' });
+                    Swal.fire({ icon: 'error', title: 'Cannot Cancel', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3295b3' });
                 }
             }).fail(function() {
-                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
             });
         });
     }
@@ -584,13 +614,13 @@ $(document).ready(function() {
                 dataType: 'json'
             }).done(function(res) {
                 if (res && res.success) {
-                    Swal.fire({ icon: 'success', title: 'Deleted', text: res.message, confirmButtonColor: '#3b32b3', timer: 1400, showConfirmButton: false });
+                    Swal.fire({ icon: 'success', title: 'Deleted', text: res.message, confirmButtonColor: '#3295b3', timer: 1400, showConfirmButton: false });
                     loadModule(moduleKey, $('[data-module-panel="' + moduleKey + '"] .admin-search-input').val());
                 } else {
-                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3b32b3' });
+                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3295b3' });
                 }
             }).fail(function() {
-                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
             });
         });
     }
@@ -687,13 +717,13 @@ $(document).ready(function() {
                 dataType: 'json'
             }).done(function(res) {
                 if (res && res.success) {
-                    Swal.fire({ icon: 'success', title: 'Deleted', text: res.message, confirmButtonColor: '#3b32b3', timer: 1400, showConfirmButton: false });
+                    Swal.fire({ icon: 'success', title: 'Deleted', text: res.message, confirmButtonColor: '#3295b3', timer: 1400, showConfirmButton: false });
                     loadModule(moduleKey, $('[data-module-panel="' + moduleKey + '"] .admin-search-input').val());
                 } else {
-                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3b32b3' });
+                    Swal.fire({ icon: 'error', title: 'Cannot Delete', text: (res && res.message) ? res.message : 'Please try again.', confirmButtonColor: '#3295b3' });
                 }
             }).fail(function() {
-                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
             });
         });
     }
@@ -760,13 +790,13 @@ $(document).ready(function() {
         }).done(function(res) {
             if (res && res.success) {
                 adminFormModal.hide();
-                Swal.fire({ icon: 'success', title: (action === 'add' ? mod.singular + ' Added' : mod.singular + ' Updated'), text: res.message, confirmButtonColor: '#3b32b3', timer: 1400, showConfirmButton: false });
+                Swal.fire({ icon: 'success', title: (action === 'add' ? mod.singular + ' Added' : mod.singular + ' Updated'), text: res.message, confirmButtonColor: '#3295b3', timer: 1400, showConfirmButton: false });
                 loadModule(currentModule, $('[data-module-panel="' + currentModule + '"] .admin-search-input').val());
             } else {
-                Swal.fire({ icon: 'error', title: 'Could Not Save', text: (res && res.message) ? res.message : 'Please check the form and try again.', confirmButtonColor: '#3b32b3' });
+                Swal.fire({ icon: 'error', title: 'Could Not Save', text: (res && res.message) ? res.message : 'Please check the form and try again.', confirmButtonColor: '#3295b3' });
             }
         }).fail(function() {
-            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'error', title: 'Network Error', text: 'Please try again.', confirmButtonColor: '#3295b3' });
         }).always(function() {
             $btn.prop('disabled', false).text('Save');
         });
