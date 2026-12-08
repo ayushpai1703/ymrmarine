@@ -276,11 +276,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['change_password'])) {
             $stmt->execute([$user_id]);
             $hashed_password = $stmt->fetchColumn();
 
-            // మీ సిస్టమ్ password_verify వాడుతుంటే అది, లేదా ఎండ్‌క్రిప్షన్ లేకపోతే డైరెక్ట్ మ్యాచ్ చెక్
-            require_once 'includes/password_check.php';
-            if (ysmsPasswordMatches((string)$current_pass, (string)$hashed_password)) {
-                // కొత్త పాస్‌వర్డ్ అప్‌డేట్ (సేఫ్ సైడ్ హాష్ చేయడం లేదా డైరెక్ట్ సేవ్ మీ config బట్టి)
-                $new_hashed = function_exists('password_hash') ? password_hash($new_pass, PASSWORD_BCRYPT) : $new_pass;
+            if (is_string($hashed_password) && ysmsPasswordMatches($current_pass, $hashed_password)) {
+                $new_hashed = password_hash($new_pass, PASSWORD_BCRYPT);
                 
                 $update_pass = $db->prepare("UPDATE users SET password = ? WHERE id = ?");
                 if ($update_pass->execute([$new_hashed, $user_id])) {
@@ -372,9 +369,9 @@ include 'includes/header.php';
 <style>
     .profile-card { background: white; border-radius: 16px; padding: 20px; margin: 15px; border: 1px solid var(--border-color); }
     .profile-form-control { width: 100%; padding: 11px 13px; border: 1px solid var(--border-color); border-radius: 10px; font-size: 13.5px; background: #f8fafc; outline: none; margin-bottom: 12px; }
-    .profile-form-control:focus { border-color: #3b32b3; background: #ffffff; }
+    .profile-form-control:focus { border-color: #3295b3; background: #ffffff; }
     .profile-locked-control { width: 100%; padding: 11px 13px; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 13.5px; background: #f1f5f9; color: #64748b; margin-bottom: 12px; cursor: not-allowed; }
-    .save-profile-btn { background: #3b32b3; color: white; border: none; width: 100%; padding: 12px; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; }
+    .save-profile-btn { background: #3295b3; color: white; border: none; width: 100%; padding: 12px; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; }
     .logout-zone-btn { background: #fef2f2; color: #dc2626; border: 1px solid #fee2e2; width: 100%; padding: 12px; border-radius: 10px; font-size: 14px; font-weight: 600; text-align: center; display: block; text-decoration: none; margin-top: 15px; }
     #imageUploadInput { display: none; }
     .profile-panel-icon { color: inherit; }
@@ -415,9 +412,9 @@ include 'includes/header.php';
 
         .profile-photo-block {
             position: relative; overflow: hidden; border-radius: 22px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 30px 20px; margin-top: 20px !important;
-            box-shadow: 0 14px 34px rgba(30,27,107,.22);
+            box-shadow: 0 14px 34px rgba(27,88,107,.22);
         }
         .profile-photo-block::before {
             content: '\f2bd'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 170px;
@@ -443,7 +440,7 @@ include 'includes/header.php';
         .profile-card-body > a.save-profile-btn:first-child { margin-top: 0 !important; }
         .profile-panel-icon {
             width: 28px; height: 28px; border-radius: 9px; flex: none; margin-right: 10px;
-            background: linear-gradient(135deg, #8B7CF6, #4B2FD6);
+            background: linear-gradient(135deg, #7dd9f4, #2fafd6);
             display: inline-flex; align-items: center; justify-content: center; font-size: 12.5px;
         }
         .profile-panel-icon i { color: #fff !important; }
@@ -452,13 +449,13 @@ include 'includes/header.php';
             border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 11px 14px; font-size: 13.5px;
         }
         .profile-form-control { background: #F8FAFC; }
-        .profile-form-control:focus { outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); background: #fff; }
+        .profile-form-control:focus { outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); background: #fff; }
         .profile-locked-control { background: #F1F5F9; }
 
         .save-profile-btn {
             border: none; border-radius: 12px; height: 46px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6); font-weight: 800; font-size: 13px;
-            box-shadow: 0 8px 18px rgba(75,47,214,.28);
+            background: linear-gradient(120deg, #1b586b, #2fafd6); font-weight: 800; font-size: 13px;
+            box-shadow: 0 8px 18px rgba(47,175,214,.28);
         }
         .profile-card form .save-profile-btn[style*="eab308"] {
             background: linear-gradient(120deg, #B45309, #F59E0B) !important; color: #fff !important;
@@ -495,7 +492,7 @@ include 'includes/header.php';
         <input type="hidden" name="phone" value="<?= sanitize($current_phone) ?>">
         <div class="text-center mt-4">
             <div class="mx-auto position-relative" style="width: 90px; height: 90px; cursor: pointer;" onclick="document.getElementById('imageUploadInput').click();">
-                <img src="<?= $avatar_url ?>" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid #3b32b3;">
+                <img src="<?= $avatar_url ?>" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid #3295b3;">
                 <span class="position-absolute bottom-0 end-0 bg-primary text-white d-flex justify-content-center align-items-center rounded-circle shadow" style="width: 28px; height: 28px; border: 2px solid white; font-size: 11px;">
                     <i class="fa-solid fa-camera"></i>
                 </span>

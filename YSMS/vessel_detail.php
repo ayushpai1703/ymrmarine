@@ -375,7 +375,7 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
 
 <style>
     .status-update-card { background: #ffffff; margin: 15px 20px; border-radius: 16px; padding: 20px; border: 1px solid var(--border-color); }
-    .small-status-btn { background: #3b32b3; color: white; border: none; padding: 8px 16px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .small-status-btn { background: #3295b3; color: white; border: none; padding: 8px 16px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
     .status-input { width: 100%; border: 1px solid var(--border-color); border-radius: 8px; padding: 10px 12px; font-size: 13px; background: #f8fafc; outline: none; resize: none; }
     .vessel-edit-btn { display: inline-flex; align-items: center; gap: 6px; background: #fff; color: #00a3df; border: 1px solid #00a3df; border-radius: 8px; padding: 5px 12px; font-size: 11px; font-weight: 700; text-decoration: none; }
     .vessel-edit-btn:hover { background: #00a3df; color: #fff; }
@@ -385,14 +385,14 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
        completed_detail.php where Client/Super Admin see View/Download too). */
     .doc-replace-btn {
         display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border-color);
-        background: #fff; color: #3b32b3; border-radius: 8px; padding: 0 10px; height: 32px; font-size: 11.5px; font-weight: 650;
+        background: #fff; color: #3295b3; border-radius: 8px; padding: 0 10px; height: 32px; font-size: 11.5px; font-weight: 650;
     }
-    .doc-replace-btn:hover { border-color: #3b32b3; background: #eef2ff; }
+    .doc-replace-btn:hover { border-color: #3295b3; background: #eef2ff; }
     .doc-view-btn {
         display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);
         background: #fff; color: var(--text-muted); border-radius: 8px; width: 32px; height: 32px; font-size: 13px;
     }
-    .doc-view-btn:hover { color: #3b32b3; border-color: #3b32b3; }
+    .doc-view-btn:hover { color: #3295b3; border-color: #3295b3; }
     .doc-actions-row { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
     /* WhatsApp brand green */
     .btn-whatsapp {
@@ -496,7 +496,7 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
         .vdm-update-text i { color: #1D63ED; margin-right: 3px; } .vdm-update-text i.vdm-info { color: #f5b301; }
         .vdm-update-by { font-size: 11px; color: #64748b; margin-top: 2px; }
         .vdm-edit { flex: none; display: inline-flex; align-items: center; gap: 7px; background: #fff; color: #1D63ED; border: 2px solid #1D63ED; border-radius: 16px; padding: 8px 16px; font-size: 15px; font-weight: 800; text-decoration: none; }
-        .vdm-note { flex: none; width: 46px; height: 46px; border: none; border-radius: 15px; background: linear-gradient(180deg, #6d3df0 0%, #4f22d6 100%); color: #fff; font-size: 18px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(79,34,214,.3); }
+        .vdm-note { flex: none; width: 46px; height: 46px; border: none; border-radius: 15px; background: linear-gradient(180deg, #3ec6ef 0%, #22acd6 100%); color: #fff; font-size: 18px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(34,172,214,.3); }
         @media (max-width: 370px) { .vdm-row { grid-template-columns: 22px 96px 8px minmax(0, 1fr) auto; column-gap: 7px; } .vdm-status { font-size: 12px; padding: 3px 10px; gap: 5px; } .vdm-status i { font-size: 11px; } .vdm-type, .vdm-port { font-size: 12px; padding-left: 10px; padding-right: 10px; } .vdm-k { font-size: 13px; } .vdm-v b { font-size: 13.5px; } .vdm-name { font-size: 17px; } .vdm-edit { padding: 7px 12px; font-size: 14px; } }
     }
     .detail-desktop-view { display: none; }
@@ -515,7 +515,7 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
             display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
             font-size: 13px; font-weight: 600; color: #64748b; text-decoration: none;
         }
-        .vdd-back:hover { color: #5B2DEE; }
+        .vdd-back:hover { color: #2dc1ee; }
         .vdd-back-icon {
             width: 32px; height: 32px; border-radius: 10px; background: #fff;
             border: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center;
@@ -524,10 +524,10 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
 
         .vdd-hero {
             position: relative; overflow: hidden; border-radius: 22px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 26px 30px; margin-bottom: 18px;
             display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
-            box-shadow: 0 14px 34px rgba(30,27,107,.22);
+            box-shadow: 0 14px 34px rgba(27,88,107,.22);
         }
         .vdd-hero-icon-bg {
             position: absolute; right: -26px; top: -40px; font-size: 190px; color: rgba(255,255,255,.07);
@@ -549,7 +549,7 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
         }
         .vdd-btn-whatsapp { background: #25D366; color: #fff !important; box-shadow: 0 8px 18px rgba(37,211,102,.35); }
         .vdd-btn-email { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); color: #fff !important; }
-        .vdd-btn-edit { background: #fff; color: #1E1B6B !important; }
+        .vdd-btn-edit { background: #fff; color: #1b586b !important; }
 
         .vdd-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 18px; align-items: start; }
         .vdd-card {
@@ -572,7 +572,7 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
         .vdd-info-row {
             display: flex; align-items: center; gap: 14px; padding: 13px 12px; border-radius: 12px;
         }
-        .vdd-info-row.alt { background: #FAFAFE; }
+        .vdd-info-row.alt { background: #fafdfe; }
         .vdd-info-row.align-top { align-items: flex-start; }
         .vdd-info-icon {
             width: 34px; height: 34px; border-radius: 10px; flex: none;
@@ -587,7 +587,7 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
             padding: 4px 12px; border-radius: 999px; text-transform: uppercase; letter-spacing: .03em;
         }
         .vdd-badge .dot { width: 5px; height: 5px; border-radius: 50%; background: #2563EB; flex: none; }
-        .vdd-agent-send { display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 11.5px; font-weight: 700; color: #5B2DEE; }
+        .vdd-agent-send { display: inline-flex; align-items: center; gap: 5px; margin-top: 5px; font-size: 11.5px; font-weight: 700; color: #2dc1ee; }
         .vdd-avatar {
             width: 34px; height: 34px; border-radius: 10px; flex: none; color: #fff; font-size: 11px; font-weight: 800;
             display: flex; align-items: center; justify-content: center;
@@ -626,9 +626,9 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
         }
         .vdd-submit-btn {
             margin-top: 14px; width: 100%; height: 46px; border: none; border-radius: 14px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; font-weight: 800; font-size: 13.5px;
+            background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; font-weight: 800; font-size: 13.5px;
             display: flex; align-items: center; justify-content: center; gap: 8px;
-            box-shadow: 0 10px 22px rgba(75,47,214,.3); cursor: pointer;
+            box-shadow: 0 10px 22px rgba(47,175,214,.3); cursor: pointer;
         }
 
         .vdd-status-textarea {
@@ -636,19 +636,19 @@ if ($mvCanMark || $mvBlock !== '') echo missedAssets();
             padding: 13px 14px; font-size: 13px; font-family: inherit; background: #F8FAFC;
             resize: none; color: #334155; min-height: 68px;
         }
-        .vdd-status-textarea:focus { outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); }
+        .vdd-status-textarea:focus { outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); }
         .vdd-status-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; gap: 10px; }
         .vdd-status-meta { font-size: 11px; color: #94a3b8; font-weight: 500; }
         .vdd-status-btn {
-            border: none; background: #5B2DEE; color: #fff; height: 38px; padding: 0 20px;
-            border-radius: 999px; font-weight: 700; font-size: 12.5px; box-shadow: 0 8px 18px rgba(91,45,238,.3); flex: none;
+            border: none; background: #2dc1ee; color: #fff; height: 38px; padding: 0 20px;
+            border-radius: 999px; font-weight: 700; font-size: 12.5px; box-shadow: 0 8px 18px rgba(45,193,238,.3); flex: none;
         }
 
         .vdd-attachment {
             display: flex; align-items: center; justify-content: space-between; gap: 12px;
             background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 12px 14px; margin-bottom: 10px;
         }
-        .vdd-attachment-icon { width: 34px; height: 34px; border-radius: 10px; background: #EEF2FF; color: #4F46E5; display: flex; align-items: center; justify-content: center; flex: none; }
+        .vdd-attachment-icon { width: 34px; height: 34px; border-radius: 10px; background: #EEF2FF; color: #46c0e5; display: flex; align-items: center; justify-content: center; flex: none; }
 
         /* 🌟 Surveyor Uploaded Documents (desktop) — same row style as
            report_detail.php / completed_detail.php's "Dossier Archive",
@@ -708,7 +708,7 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
 .vdates { border: 1px solid #e2e8f0; border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; background: #fff; }
 .vdates-dapp { margin: 0 0 12px; }
 .vdates-h { font-size: 12px; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 10px; display: flex; align-items: center; gap: 7px; }
-.vdates-h i { color: #5B2DEE; }
+.vdates-h i { color: #2dc1ee; }
 .vdates-form { margin: 0; }
 .vdates-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; }
 .vdates-f { display: flex; flex-direction: column; gap: 4px; margin: 0; min-width: 0; }
@@ -716,10 +716,10 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
 .vdates-in { display: flex; align-items: center; gap: 4px; }
 .vdates-in input { flex: 1; min-width: 0; border: 1.5px solid #d6e0ee; border-radius: 10px; padding: 7px 8px; font-size: 13px; min-height: 40px; background: #fff; }
 .vdates-x { border: 0; background: #f1f5f9; color: #b91c1c; width: 28px; height: 28px; border-radius: 50%; font-size: 16px; line-height: 26px; padding: 0; flex: none; cursor: pointer; }
-.vdates-f small { font-size: 11px; color: #5B2DEE; font-weight: 700; letter-spacing: .02em; }
-.vdates-save { margin-top: 12px; width: 100%; border: 0; border-radius: 10px; background: linear-gradient(135deg, #5B2DEE, #7c3aed); color: #fff; font-weight: 700; min-height: 42px; cursor: pointer; }
+.vdates-f small { font-size: 11px; color: #2dc1ee; font-weight: 700; letter-spacing: .02em; }
+.vdates-save { margin-top: 12px; width: 100%; border: 0; border-radius: 10px; background: linear-gradient(135deg, #2dc1ee, #3ac3ed); color: #fff; font-weight: 700; min-height: 42px; cursor: pointer; }
 .vdates-list { display: flex; flex-wrap: wrap; gap: 6px; }
-.vdates-chip { display: inline-flex; align-items: center; gap: 4px; background: #F3EEFE; border: 1px solid #ddd0fb; color: #3b1d9a; border-radius: 999px; padding: 4px 11px; font-size: 12.5px; white-space: nowrap; }
+.vdates-chip { display: inline-flex; align-items: center; gap: 4px; background: #eefafe; border: 1px solid #d0f1fb; color: #1d7d9a; border-radius: 999px; padding: 4px 11px; font-size: 12.5px; white-space: nowrap; }
 .vdates-chip span { font-weight: 600; } .vdates-chip b { font-weight: 800; letter-spacing: .02em; }
 @media (max-width: 480px) { .vdates-grid { grid-template-columns: 1fr; } }
 </style>
@@ -942,22 +942,22 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
                 <div>
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#4F46E5;"><i class="fa-solid fa-file-lines"></i></div>
+                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#46c0e5;"><i class="fa-solid fa-file-lines"></i></div>
                             <div class="vdd-card-head-title">Survey Information</div>
                         </div>
                         <div class="vdd-info-rows">
                             <div class="vdd-info-row">
-                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#4F46E5;"><i class="fa-solid fa-building"></i></div>
+                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#46c0e5;"><i class="fa-solid fa-building"></i></div>
                                 <div class="vdd-info-label">Client Name<?= aie('client_id') ?></div>
                                 <div class="vdd-info-value"><?= sanitize($survey['company_name']) ?></div>
                             </div>
                             <div class="vdd-info-row alt">
-                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#4F46E5;"><i class="fa-solid fa-hashtag"></i></div>
+                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#46c0e5;"><i class="fa-solid fa-hashtag"></i></div>
                                 <div class="vdd-info-label">Report No<?= aie('report_number') ?></div>
                                 <div class="vdd-info-value"><?= !empty($survey['report_number']) ? sanitize($survey['report_number']) : '—' ?></div>
                             </div>
                             <div class="vdd-info-row">
-                                <div class="vdd-info-icon" style="background:#F3EEFE;color:#5B2DEE;"><i class="fa-solid fa-file-circle-check"></i></div>
+                                <div class="vdd-info-icon" style="background:#eefafe;color:#2dc1ee;"><i class="fa-solid fa-file-circle-check"></i></div>
                                 <div class="vdd-info-label">Survey Type<?= aie('survey_type_ids') ?></div>
                                 <div><span class="vdd-badge"><span class="dot"></span><?= sanitize($combined_survey_type) ?></span></div>
                             </div>
@@ -988,7 +988,7 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
                             <div class="vdd-info-row alt">
                                 <div class="vdd-avatar" style="background: <?= pvAvatarGradient($combined_surveyor_names) ?>;"><?= sanitize(pvInitials($combined_surveyor_names)) ?></div>
                                 <div class="vdd-info-label">Surveyor Name<?= aie('surveyors') ?></div>
-                                <div class="vdd-info-value" style="color:#5B2DEE;"><?= sanitize($combined_surveyor_names) ?></div>
+                                <div class="vdd-info-value" style="color:#2dc1ee;"><?= sanitize($combined_surveyor_names) ?></div>
                             </div>
                             <div class="vdd-info-row">
                                 <div class="vdd-info-icon" style="background:#ECFEFF;color:#0891B2;"><i class="fa-solid fa-location-dot"></i></div>
@@ -1022,7 +1022,7 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
                     <?php if (!$is_client_viewer && !$is_super_admin): ?>
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:linear-gradient(135deg,#8B7CF6,#4B2FD6);color:#fff;"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                            <div class="vdd-card-head-icon" style="background:linear-gradient(135deg,#7dd9f4,#2fafd6);color:#fff;"><i class="fa-solid fa-cloud-arrow-up"></i></div>
                             <div class="vdd-card-head-title">Upload Required Reports</div>
                         </div>
                         <div class="vdd-card-body">
@@ -1042,7 +1042,7 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
                                         <div style="font-size:11px;color:#94a3b8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"><?= sanitize($vdd_att_label_clean) ?></div>
                                     </div>
                                 </div>
-                                <a href="<?= sanitize($vdd_att_url) ?>" download="<?= sanitize($vdd_att_label_clean) ?>" style="flex:none;width:32px;height:32px;border-radius:9px;background:#F8FAFC;border:1px solid #e2e8f0;color:#5B2DEE;display:flex;align-items:center;justify-content:center;"><i class="fa-solid fa-download"></i></a>
+                                <a href="<?= sanitize($vdd_att_url) ?>" download="<?= sanitize($vdd_att_label_clean) ?>" style="flex:none;width:32px;height:32px;border-radius:9px;background:#F8FAFC;border:1px solid #e2e8f0;color:#2dc1ee;display:flex;align-items:center;justify-content:center;"><i class="fa-solid fa-download"></i></a>
                             </div>
                             <?php endif; endforeach; ?>
 
@@ -1108,7 +1108,7 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
                                     <label class="vdd-upload-choose"><i class="fa-solid fa-arrow-up-from-bracket"></i> Choose file<input type="file" class="vdd-file-input" name="excel_report" accept=".xlsx, .xls"></label>
                                 </div>
                                 <div class="vdd-upload-row">
-                                    <div class="vdd-upload-icon" style="background:#EEF2FF;color:#4F46E5;"><i class="fa-solid fa-paperclip"></i></div>
+                                    <div class="vdd-upload-icon" style="background:#EEF2FF;color:#46c0e5;"><i class="fa-solid fa-paperclip"></i></div>
                                     <div style="flex:1 1 auto;min-width:0;">
                                         <div class="vdd-upload-label">Additional Files <span style="color:#94a3b8;font-weight:500;">(optional)</span></div>
                                         <div class="vdd-upload-hint" data-upload-hint data-default="Excel, Word or PDF — multiple allowed">Excel, Word or PDF — multiple allowed</div>
@@ -1124,7 +1124,7 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
                     <?= $vdDatesHtml('vdd') ?>
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:#F3EEFE;color:#5B2DEE;"><i class="fa-solid fa-pen-fancy"></i></div>
+                            <div class="vdd-card-head-icon" style="background:#eefafe;color:#2dc1ee;"><i class="fa-solid fa-pen-fancy"></i></div>
                             <div class="vdd-card-head-title">Latest Update / Live Status</div>
                         </div>
                         <div class="vdd-card-body">
@@ -1134,7 +1134,7 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
                                 <div class="vdd-status-foot">
                                     <div class="vdd-status-meta">
                                         <?php if (!empty($survey['status_updated_at'])): ?>
-                                            <span style="color:#334155;font-weight:700;"><?= formatLatestUpdateWhen($survey['status_updated_at']) ?></span> By <span style="color:#5B2DEE;font-weight:700;"><?= sanitize($survey['modifier_name'] ?? 'User') ?></span>
+                                            <span style="color:#334155;font-weight:700;"><?= formatLatestUpdateWhen($survey['status_updated_at']) ?></span> By <span style="color:#2dc1ee;font-weight:700;"><?= sanitize($survey['modifier_name'] ?? 'User') ?></span>
                                         <?php else: ?>
                                             <span style="color:#334155;font-weight:700;">No updates yet</span>
                                         <?php endif; ?>
@@ -1202,8 +1202,8 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
         #remarksModal .modal-body { padding: 22px; font-size: 14px; line-height: 1.65; color: #334155; background: #fff; }
         #remarksModal .modal-footer { border-top: 1px solid #f1f5f9; padding: 14px 22px; }
         #remarksModal .modal-footer .btn-modern-close {
-            border: none; background: #5B2DEE; color: #fff; height: 38px; padding: 0 20px;
-            border-radius: 999px; font-weight: 700; font-size: 12.5px; box-shadow: 0 8px 18px rgba(91,45,238,.3);
+            border: none; background: #2dc1ee; color: #fff; height: 38px; padding: 0 20px;
+            border-radius: 999px; font-weight: 700; font-size: 12.5px; box-shadow: 0 8px 18px rgba(45,193,238,.3);
         }
     </style>
         <?php if (!empty($remarks_full) && strlen($remarks_full) > 150): ?>
@@ -1257,9 +1257,9 @@ $vdDatesHtml = function (string $ui) use ($vdCanDates, $vdDates, $survey): strin
         border: 1px solid #e2e8f0; background: #fff; border-radius: 10px; padding: 8px 14px; font-weight: 600;
     }
     .agent-email-modal-foot .btn-send {
-        border: 0; background: #3b32b3; color: #fff; border-radius: 10px; padding: 8px 14px; font-weight: 600;
+        border: 0; background: #3295b3; color: #fff; border-radius: 10px; padding: 8px 14px; font-weight: 600;
     }
-    #agentEmailActions .btn-link { color: #3b32b3; text-decoration: none; font-weight: 600; }
+    #agentEmailActions .btn-link { color: #3295b3; text-decoration: none; font-weight: 600; }
     #agentEmailActions .btn-link:hover { text-decoration: underline; }
 </style>
 <div class="agent-email-modal-backdrop" id="agentEmailModal" role="dialog" aria-modal="true">
@@ -1478,22 +1478,22 @@ document.addEventListener('click', function (ev) {
 .vdc-modal[hidden] { display: none; }
 .vdc-box { background: #fff; border-radius: 18px; width: 100%; max-width: 420px; padding: 20px; box-shadow: 0 24px 60px rgba(0,0,0,.25); max-height: calc(100vh - 32px); overflow: auto; }
 .vdc-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-.vdc-ico { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg,#1E1B6B,#4B2FD6); color: #fff; display: flex; align-items: center; justify-content: center; flex: none; }
+.vdc-ico { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg,#1b586b,#2fafd6); color: #fff; display: flex; align-items: center; justify-content: center; flex: none; }
 .vdc-title { font-size: 16px; font-weight: 800; color: #0f172a; }
 .vdc-sub { font-size: 12px; color: #64748b; }
 .vdc-label { display: block; font-size: 12px; font-weight: 700; color: #334155; margin: 10px 0 6px; }
 .vdc-label .req { color: #DC2626; }
 .vdc-input { width: 100%; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 9px 11px; font-size: 14px; background: #F8FAFC; min-width: 0; }
-.vdc-input:focus { outline: none; border-color: #A78BFA; background: #fff; }
+.vdc-input:focus { outline: none; border-color: #8fdef6; background: #fff; }
 .vdc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .vdc-grid span { display: block; font-size: 11px; font-weight: 700; color: #64748b; margin-bottom: 4px; }
-.vdc-total { font-weight: 800; color: #1E1B6B; }
+.vdc-total { font-weight: 800; color: #1b586b; }
 .vdc-hint { font-size: 11px; color: #94a3b8; margin-top: 6px; }
 .vdc-note { margin-top: 12px; font-size: 12px; color: #047857; background: #ECFDF5; border-radius: 10px; padding: 8px 10px; }
 .vdc-error { margin-top: 12px; font-size: 12px; color: #B91C1C; background: #FEF2F2; border-radius: 10px; padding: 8px 10px; font-weight: 600; }
 .vdc-actions { display: flex; gap: 10px; margin-top: 18px; }
 .vdc-btn { flex: 1; border: none; border-radius: 12px; padding: 11px 14px; font-size: 13px; font-weight: 700; }
-.vdc-btn.primary { background: linear-gradient(120deg,#1E1B6B,#4B2FD6); color: #fff; }
+.vdc-btn.primary { background: linear-gradient(120deg,#1b586b,#2fafd6); color: #fff; }
 .vdc-btn.ghost { background: #F1F5F9; color: #334155; }
 </style>
 <script>

@@ -1155,7 +1155,7 @@
     var x = c.getContext('2d'), F = function (w, s) { return w + ' ' + s + 'px Lexend, "Segoe UI", Roboto, Arial, sans-serif'; };
     var rr = function (X, Y, w, h, r) { x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + w, Y, X + w, Y + h, r); x.arcTo(X + w, Y + h, X, Y + h, r); x.arcTo(X, Y + h, X, Y, r); x.arcTo(X, Y, X + w, Y, r); x.closePath(); };
     x.fillStyle = '#F4F7FB'; x.fillRect(0, 0, W, H);
-    var gr = x.createLinearGradient(0, 0, W, 300); gr.addColorStop(0, '#00A3DF'); gr.addColorStop(1, '#6C4CF1');
+    var gr = x.createLinearGradient(0, 0, W, 300); gr.addColorStop(0, '#00A3DF'); gr.addColorStop(1, '#4ccaf1');
     x.fillStyle = gr; x.fillRect(0, 0, W, 300);
     x.fillStyle = 'rgba(255,255,255,.85)'; x.font = F(600, 30); x.fillText('YMR MARINE SOLUTIONS', pad, 78);
     x.fillStyle = '#fff'; x.font = F(800, 54);

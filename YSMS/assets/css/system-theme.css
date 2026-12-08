@@ -1,0 +1,58 @@
+/* YMR application palette */
+:root {
+    --ymr-navy: #0c304b; --ymr-teal: #00566e; --ymr-cyan: #00a3d4;
+    --ymr-green: #004b3b; --ymr-surface: #f3f8fa; --ymr-line: #d7e5eb;
+    --primary-bg: #0c304b !important; --app-bg: #f3f8fa !important;
+    --text-dark: #0b2d48 !important; --text-muted: #597182 !important;
+    --border-color: #d7e5eb !important;
+    --accent-purple: #00566e !important; --accent-purple2: #007b93 !important;
+    --accent-blue: #007898 !important; --btn-blue: #00566e !important;
+    --accent-green: #08785d !important;
+    --navy-950: #08273d; --navy-900: #0c304b; --navy-800: #143d56;
+    --cyan-600: #007898; --cyan-500: #00566e; --cyan-400: #67cbe6;
+    --surface: #f3f8fa; --surface-2: #edf5f7; --ink-900: #0b2d48;
+    --ink-700: #25465c; --ink-500: #597182; --border: #d7e5eb;
+    --ysms-primary: #00566e !important; --ysms-accent: #00a3d4 !important;
+    --rt-primary: #007898 !important; --rt-secondary: #00566e !important; --rt-soft: #eaf4f7 !important;
+    --bs-primary: #00566e; --bs-primary-rgb: 0,86,110;
+    --bs-link-color: #00566e; --bs-link-hover-color: #007898;
+}
+body, .mobile-container, .scroll-content { background-color: var(--ymr-surface); }
+.btn-primary, .btn-info, .blue-action-btn, .btn-primary-glow, .center-fab-btn {
+    background: var(--ymr-teal) !important; border-color: var(--ymr-teal) !important; color: #fff !important;
+}
+.btn-primary:hover, .btn-info:hover, .blue-action-btn:hover { background: #00718c !important; border-color: #00718c !important; }
+.btn-outline-primary { --bs-btn-color: #00566e; --bs-btn-border-color: #00566e; --bs-btn-hover-bg: #00566e; --bs-btn-hover-border-color: #00566e; --bs-btn-active-bg: #00566e; --bs-btn-active-border-color: #00566e; }
+.text-primary { color: #00566e !important; }
+.bg-primary, .nav-pills .nav-link.active { background-color: #00566e !important; }
+.form-control:focus, .form-select:focus { border-color: #007898; box-shadow: 0 0 0 .2rem rgba(0,120,152,.15); }
+.form-check-input:checked { background-color: #00566e; border-color: #00566e; }
+input[type=checkbox], input[type=radio] { accent-color: #00566e; }
+.pagination .page-link { color: #00566e; }
+.pagination .active .page-link { background: #00566e; border-color: #00566e; color: #fff; }
+:is(.vd-hero, .lp-hero, .dash-header) { background: #0c304b !important; box-shadow: none !important; }
+.fnotes-fab { background: #00566e !important; box-shadow: 0 6px 18px rgba(0,86,110,.22) !important; }
+.fnotes-header { background: #0c304b !important; }
+.desktop-sidebar-mark, .desktop-sidebar-user-avatar { background: #00566e !important; box-shadow: none !important; }
+.desktop-sidebar-mark.has-logo { background: #fff !important; }
+@media (min-width: 992px) {
+    .bottom-nav-bar { background: #0c304b !important; border-right: 1px solid #264a62 !important; box-shadow: none !important; }
+    .bottom-nav-bar .nav-item-btn { color: #d0e2eb; }
+    .bottom-nav-bar .nav-item-btn i { color: #9ebfce; }
+    .bottom-nav-bar .nav-item-btn:hover { background: #163f58; color: white; }
+    .bottom-nav-bar .nav-item-btn.active { background: #16485f !important; color: white !important; box-shadow: inset 3px 0 0 #67cbe6 !important; }
+    .bottom-nav-bar .nav-item-btn.active i { color: #91def0 !important; }
+    .bottom-nav-bar .nav-item-btn.active::before { display: none; }
+    .desktop-sidebar-section-label, .desktop-sidebar-brand-text span, .desktop-sidebar-user-role { color: #a7c2d0 !important; }
+    .desktop-sidebar-footer { background: #08273d !important; }
+}
+@media (max-width: 991.98px) {
+    .top-app-bar { background: #0c304b !important; }
+    .top-app-bar-title { color: #fff !important; }
+    .top-app-bar .hamburger-menu-btn { color: #fff; }
+    .bottom-nav-bar:not(.drawer-mode) .nav-item-btn.active { background: #e3f2f6 !important; color: #00566e !important; }
+    .bottom-nav-bar:not(.drawer-mode) .nav-item-btn.active i { color: #00566e !important; }
+    .mobile-container.sidebar-page .bottom-nav-bar.drawer-mode { background: #0c304b !important; }
+    .mobile-container.sidebar-page .bottom-nav-bar.drawer-mode .nav-item-btn.active { background: #16485f !important; box-shadow: inset 3px 0 0 #67cbe6 !important; }
+    .mobile-container.sidebar-page .bottom-nav-bar.drawer-mode .nav-item-btn.active i { color: #91def0 !important; }
+}

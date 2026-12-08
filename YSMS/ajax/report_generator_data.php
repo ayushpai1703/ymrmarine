@@ -7,7 +7,7 @@ checkAuth();
 
 header('Content-Type: application/json');
 
-$db = getDB();
+$db = getDB();  
 $action = $_GET['action'] ?? '';
 
 // 🌟 `uploads` టేబుల్ లో ఏదైనా టైమ్‌స్టాంప్ కాలమ్ ఉందేమో డైనమిక్‌గా చెక్ చేసే హెల్పర్

@@ -14,10 +14,10 @@ include 'includes/header.php';
 <style>
     .ba-hero {
         position: relative; overflow: hidden; border-radius: 22px;
-        background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+        background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
         padding: 22px 24px; margin: 12px 12px 16px;
         display: flex; align-items: center; gap: 16px;
-        box-shadow: 0 14px 34px rgba(30,27,107,.22);
+        box-shadow: 0 14px 34px rgba(27,88,107,.22);
     }
     .ba-hero-icon-bg { position: absolute; right: -22px; top: -34px; font-size: 150px; color: rgba(255,255,255,.07); pointer-events: none; line-height: 1; }
     .ba-hero-ico { width: 50px; height: 50px; border-radius: 15px; flex: none; position: relative; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 21px; }
@@ -26,12 +26,12 @@ include 'includes/header.php';
 
     .ba-toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 12px 16px; }
     .ba-pill { display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 999px; font-size: 12.5px; font-weight: 700; text-decoration: none; border: 1.5px solid #e2e8f0; color: #334155; background: #fff; transition: all .15s ease; }
-    .ba-pill:hover { border-color: #A78BFA; color: #4B2FD6; }
-    .ba-pill.active { background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; border-color: transparent; box-shadow: 0 6px 16px rgba(75,47,214,.28); }
+    .ba-pill:hover { border-color: #8fdef6; color: #2fafd6; }
+    .ba-pill.active { background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; border-color: transparent; box-shadow: 0 6px 16px rgba(47,175,214,.28); }
 
     .ba-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 22px; margin: 0 12px 16px; box-shadow: 0 4px 20px rgba(15,23,42,.05); }
     .ba-card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
-    .ba-card-head-ico { width: 30px; height: 30px; border-radius: 9px; flex: none; background: linear-gradient(135deg, #8B7CF6, #4B2FD6); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+    .ba-card-head-ico { width: 30px; height: 30px; border-radius: 9px; flex: none; background: linear-gradient(135deg, #7dd9f4, #2fafd6); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; }
     .ba-card-head-title { font-size: 15px; font-weight: 800; color: #0f172a; }
     .ba-card-head-sub { font-size: 11.5px; color: #94a3b8; font-weight: 500; margin-top: 1px; }
 
@@ -39,16 +39,16 @@ include 'includes/header.php';
         border: 2px dashed #cbd5e1; border-radius: 16px; padding: 32px 20px; text-align: center; cursor: pointer;
         background: #F8FAFC; transition: border-color .15s ease, background .15s ease;
     }
-    .ba-drop:hover, .ba-drop.drag-over { border-color: #A78BFA; background: #F5F3FF; }
-    .ba-drop i { font-size: 30px; color: #A78BFA; margin-bottom: 10px; display: block; }
+    .ba-drop:hover, .ba-drop.drag-over { border-color: #8fdef6; background: #f4fcfe; }
+    .ba-drop i { font-size: 30px; color: #8fdef6; margin-bottom: 10px; display: block; }
     .ba-drop-title { font-size: 13.5px; font-weight: 700; color: #334155; }
     .ba-drop-sub { font-size: 11.5px; color: #94a3b8; margin-top: 4px; }
     .ba-file-chosen { display: none; align-items: center; gap: 10px; background: #F0FDF4; border: 1.5px solid #BBF7D0; border-radius: 12px; padding: 10px 14px; margin-top: 12px; font-size: 12.5px; font-weight: 600; color: #166534; }
     .ba-file-chosen i { color: #16A34A; }
 
     .ba-btn { display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 12px; padding: 11px 20px; font-size: 13px; font-weight: 700; cursor: pointer; transition: all .15s ease; }
-    .ba-btn-primary { background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; box-shadow: 0 6px 16px rgba(75,47,214,.28); }
-    .ba-btn-primary:hover { box-shadow: 0 10px 22px rgba(75,47,214,.38); transform: translateY(-1px); }
+    .ba-btn-primary { background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; box-shadow: 0 6px 16px rgba(47,175,214,.28); }
+    .ba-btn-primary:hover { box-shadow: 0 10px 22px rgba(47,175,214,.38); transform: translateY(-1px); }
     .ba-btn-primary:disabled { opacity: .5; cursor: not-allowed; transform: none; box-shadow: none; }
     .ba-btn-ghost { background: #F1F5F9; color: #334155; }
     .ba-btn-ghost:hover { background: #E2E8F0; }
@@ -90,7 +90,7 @@ include 'includes/header.php';
     .ba-row-msg { max-width: 260px; white-space: normal; color: #94a3b8; font-size: 11.5px; }
 
     .ba-progress-wrap { background: #F1F5F9; border-radius: 999px; height: 10px; overflow: hidden; margin: 14px 0 8px; }
-    .ba-progress-bar { height: 100%; background: linear-gradient(120deg, #1E1B6B, #4B2FD6); width: 0%; transition: width .2s ease; border-radius: 999px; }
+    .ba-progress-bar { height: 100%; background: linear-gradient(120deg, #1b586b, #2fafd6); width: 0%; transition: width .2s ease; border-radius: 999px; }
     .ba-progress-label { font-size: 12px; font-weight: 700; color: #64748b; text-align: center; }
 
     .ba-result-hero { text-align: center; padding: 20px 10px; }
@@ -435,7 +435,7 @@ $('#baConfirmBtn').on('click', function () {
         icon: 'question',
         showCancelButton: true,
         confirmButtonText: 'Yes, assign them',
-        confirmButtonColor: '#4B2FD6',
+        confirmButtonColor: '#2fafd6',
     }).then(function (r) {
         if (r.isConfirmed) startProcessing();
     });
