@@ -175,7 +175,29 @@ function checkAuth() {
     }
     csrf_require();
 }
+/** Verify the stored credential using its hash format. */
+function ysmsPasswordMatches(string $password, string $stored): bool {
+    if ($password === '' || $stored === '') return false;
 
+    // Modern password hashes
+    if (password_get_info($stored)['algo']) {
+        return password_verify($password, $stored);
+    }
+
+    // Older crypt formats
+    if ($stored[0] === '$') {
+        $result = crypt($password, $stored);
+        return strlen($result) > 13 && hash_equals($stored, $result);
+    }
+
+    // Reject unsupported or ambiguous hash formats
+    if (preg_match('/^[a-f0-9]{32,128}$/i', $stored)) return false;
+    if (preg_match('/^[.\/0-9A-Za-z]{13}$/D', $stored)) return false;
+    if ($stored === '*0' || $stored === '*1') return false;
+
+    // Temporary compatibility with legacy plaintext accounts
+    return hash_equals($stored, $password);
+}
 function sanitize($data) {
     return htmlspecialchars(trim($data), ENT_QUOTES, 'UTF-8');
 }

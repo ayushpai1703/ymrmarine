@@ -33,7 +33,7 @@
     .dapp-act { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 600; color: #334155 !important; text-decoration: none !important; background: none; border: 0; padding: 0; font-family: inherit; }
     .dapp-act > i { width: 48px; height: 48px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 19px; }
     .dapp-act.wa > i { background: #e7f8ee; color: #16a34a; } .dapp-act.em > i { background: #fdecec; color: #dc2626; }
-    .dapp-act.ed > i { background: #eaf1ff; color: #1D63ED; } .dapp-act.sh > i { background: #f1ecff; color: #6d3df0; }
+    .dapp-act.ed > i { background: #eaf1ff; color: #1D63ED; } .dapp-act.sh > i { background: #edfafe; color: #3ec6ef; }
     .dapp-act.iv > i { background: #eaf1ff; color: #1e3a8a; } .dapp-act.wd > i { background: #eaf1ff; color: #1D63ED; } .dapp-act.ph > i { background: #e7f8ee; color: #16a34a; }
     .dapp-sec-h { display: flex; align-items: center; gap: 10px; padding: 14px 16px 4px; }
     .dapp-sec-h .si { flex: none; width: 32px; height: 32px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 14px; background: var(--acc-soft); color: var(--acc); }
@@ -54,7 +54,7 @@
     .dapp-people { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
     .dapp-p { display: inline-flex; align-items: center; gap: 6px; background: #f3f6fb; border-radius: 999px; padding: 3px 10px 3px 3px; font-size: 12.5px; font-weight: 600; }
     .dapp-p em { width: 22px; height: 22px; border-radius: 50%; background: var(--blue); color: #fff; font-style: normal; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
-    .dapp-p:nth-child(2n) em { background: #6d3df0; } .dapp-p:nth-child(3n) em { background: #0f766e; }
+    .dapp-p:nth-child(2n) em { background: #3ec6ef; } .dapp-p:nth-child(3n) em { background: #0f766e; }
     .dapp-agentmail { font-size: 11.5px; line-height: 1.45; margin-top: 4px; }
     .dapp-agentmail .btn { font-size: 11.5px !important; text-align: left; }
     .dapp-rem { margin: 0 16px 14px; background: #fff7ed; border-radius: 14px; padding: 12px 14px; border-left: 4px solid #f97316; }
@@ -85,7 +85,7 @@
     .dapp-tl small i { color: var(--blue); font-style: normal; font-weight: 600; }
     .dapp-inp { display: flex; gap: 8px; margin-top: 10px; align-items: stretch; }
     .dapp-inp textarea { flex: 1; min-width: 0; border: 1.5px solid #d6e0ee; border-radius: 14px; padding: 10px 12px; font: 13px 'Lexend', system-ui, sans-serif; resize: vertical; min-height: 46px; }
-    .dapp-btn { border: 0; border-radius: 14px; background: linear-gradient(135deg, #1D63ED, #4f46e5); color: #fff !important; font: 700 14px 'Lexend', system-ui, sans-serif; padding: 0 18px; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none !important; }
+    .dapp-btn { border: 0; border-radius: 14px; background: linear-gradient(135deg, #1D63ED, #46c0e5); color: #fff !important; font: 700 14px 'Lexend', system-ui, sans-serif; padding: 0 18px; min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none !important; }
     .dapp-btn.wide { width: 100%; height: 50px; margin-top: 14px; font-size: 15px; background: linear-gradient(135deg, #0b2a5b, #1D63ED); }
     .dapp-green .dapp-btn.wide { background: linear-gradient(135deg, #15803d, #28a745); }
     /* upload tiles (the file inputs stay, styled) */
@@ -111,7 +111,7 @@
     .dapp-tile { border-radius: 18px; padding: 14px 12px; color: #fff !important; font-size: 13px; font-weight: 700; display: flex; flex-direction: column; gap: 10px; min-height: 92px; text-decoration: none !important; }
     .dapp-tile > i { width: 36px; height: 36px; border-radius: 11px; background: rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center; font-size: 16px; }
     .dapp-tile small { display: block; font-weight: 500; font-size: 11px; opacity: .85; margin-top: 2px; }
-    .dapp-tile.t-blue { background: linear-gradient(135deg, #1D63ED, #4f46e5); } .dapp-tile.t-green { background: linear-gradient(135deg, #16a34a, #22c55e); }
+    .dapp-tile.t-blue { background: linear-gradient(135deg, #1D63ED, #46c0e5); } .dapp-tile.t-green { background: linear-gradient(135deg, #16a34a, #22c55e); }
     .dapp-tile.t-navy { background: linear-gradient(135deg, #0b2a5b, #1e4fa8); } .dapp-tile.t-teal { background: linear-gradient(135deg, #0f766e, #14b8a6); }
     .dapp-tile.big { grid-column: 1 / -1; flex-direction: row; align-items: center; min-height: 0; }
     .dapp-tile.big .go { margin-left: auto; }

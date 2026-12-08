@@ -40,7 +40,7 @@ include 'includes/header.php';
 ?>
 <link rel="stylesheet" href="assets/css/app-pages.css?v=<?= @filemtime(__DIR__ . '/assets/css/app-pages.css') ?>">
 <style>
-    .prv-hero { border-radius: 22px; background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%); padding: 22px 24px; margin: 12px 12px 16px; display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(30,27,107,.22); color: #fff; }
+    .prv-hero { border-radius: 22px; background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%); padding: 22px 24px; margin: 12px 12px 16px; display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(27,88,107,.22); color: #fff; }
     .prv-hero i { width: 50px; height: 50px; border-radius: 15px; flex: none; background: rgba(255,255,255,.12); display: flex; align-items: center; justify-content: center; font-size: 21px; }
     .prv-hero b { display: block; font-size: 20px; font-weight: 800; }
     .prv-hero small { display: block; font-size: 12px; color: rgba(255,255,255,.75); margin-top: 3px; }
@@ -48,11 +48,11 @@ include 'includes/header.php';
     .prv-stats { display: flex; flex-wrap: wrap; gap: 10px; }
     .prv-stat { flex: 1 1 110px; border-radius: 14px; padding: 10px 12px; text-align: center; background: #F1F5F9; color: #334155; }
     .prv-stat .n { font-size: 20px; font-weight: 800; } .prv-stat .l { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-    .prv-stat.miss { background: #FEF2F2; color: #DC2626; } .prv-stat.chg { background: #F5F3FF; color: #5B21B6; }
+    .prv-stat.miss { background: #FEF2F2; color: #DC2626; } .prv-stat.chg { background: #f4fcfe; color: #2193b6; }
     .prv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
     .prv-btn { display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 12px; padding: 10px 16px; font-size: 13px; font-weight: 700; cursor: pointer; }
     .prv-btn.pri { background: linear-gradient(120deg, #14532D, #16A34A); color: #fff; }
-    .prv-btn.ai { background: #F5F3FF; color: #5B21B6; border: 1.5px solid #C4B5FD; }
+    .prv-btn.ai { background: #f4fcfe; color: #2193b6; border: 1.5px solid #b9eaf9; }
     .prv-btn.ghost { background: #F1F5F9; color: #334155; }
     .prv-btn:disabled { opacity: .55; cursor: not-allowed; }
     .prv-bar input[type=search] { flex: 1 1 200px; min-height: 40px; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 6px 12px; font-size: 13px; }
@@ -64,13 +64,13 @@ include 'includes/header.php';
     table.prv td { padding: 7px 10px; border-bottom: 1px solid #f1f5f9; color: #334155; vertical-align: top; }
     table.prv tr.miss td { background: #FFF7F7; }
     table.prv input[type=text] { width: 100%; min-width: 150px; border: 1.5px solid #e2e8f0; border-radius: 9px; padding: 6px 8px; font-size: 12.5px; font-weight: 700; text-transform: uppercase; }
-    table.prv input.chg { border-color: #A78BFA; background: #FAF8FF; }
+    table.prv input.chg { border-color: #8fdef6; background: #f9fdfe; }
     table.prv input.need { border-color: #F87171; background: #FEF2F2; }
     .prv-old { font-size: 11px; color: #94a3b8; margin-top: 3px; }
     .prv-tag { display: inline-block; margin: 3px 4px 0 0; padding: 2px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 700; }
     .prv-tag.m { background: #FEE2E2; color: #B91C1C; } .prv-tag.d { background: #FFEDD5; color: #9A3412; } .prv-tag.s { background: #F1F5F9; color: #475569; }
-    .prv-ai { margin-top: 4px; font-size: 11.5px; color: #5B21B6; }
-    .prv-ai button { margin-left: 6px; border: 1px solid #C4B5FD; background: #fff; color: #5B21B6; border-radius: 8px; padding: 1px 8px; font-weight: 700; font-size: 11px; }
+    .prv-ai { margin-top: 4px; font-size: 11.5px; color: #2193b6; }
+    .prv-ai button { margin-left: 6px; border: 1px solid #b9eaf9; background: #fff; color: #2193b6; border-radius: 8px; padding: 1px 8px; font-weight: 700; font-size: 11px; }
     @media (min-width: 992px) { .top-app-bar { display: none !important; } .prv-hero, .prv-card { margin-left: 0; margin-right: 0; } }
 </style>
 <?php

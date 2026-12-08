@@ -355,18 +355,6 @@
     st.saving = on; el.save.disabled = on;
     el.save.innerHTML = on ? '<i class="fa-solid fa-spinner fa-spin"></i> <span>Saving…</span>' : '<i class="fa-solid fa-floppy-disk"></i> <span>' + (st.mode === 'add' ? 'Save Invoice' : 'Update Invoice') + '</span>';
   }
-  /** Edit: what Update will delete for good (recovery invoice, stored PDFs) is confirmed first. */
-  function confirmRemoval() {
-    if (st.mode !== 'edit' || !st.row) return Promise.resolve(true);
-    var gone = [];
-    if (!el.recOn.checked && st.row.has_rec_entry) gone.push('the recovery invoice (number, date, amount' + (st.row.has_rec ? ' and its PDF' : '') + ')');
-    if (vesselPdf.removing()) gone.push('the stored invoice PDF');
-    if (el.recOn.checked && recoveryPdf.removing()) gone.push('the stored recovery invoice PDF');
-    if (!gone.length) return Promise.resolve(true);
-    if (!window.Swal) return Promise.resolve(window.confirm('Update will permanently remove ' + gone.join(' and ') + '. Continue?'));
-    return Swal.fire({ icon: 'warning', title: 'Remove for good?', html: 'Updating will permanently remove ' + gone.map(function (g) { return '<b>' + esc(g) + '</b>'; }).join(' and ') + '. This cannot be undone.',
-      showCancelButton: true, confirmButtonText: 'Yes, remove', cancelButtonText: 'Go back', confirmButtonColor: '#dc2626', focusCancel: true }).then(function (r) { return r.isConfirmed; });
-  }
   function confirmHigh() {
     // a typed number far above the series moves the series on — make sure it is meant
     if ((st.mode === 'add' && st.auto) || !st.next) return Promise.resolve(true);
@@ -412,8 +400,7 @@
     if (st.saving) return;
     var e = validate();
     if (Object.keys(e).length) { showErrors(e); return; }
-    confirmRemoval().then(function (ok) { return ok ? confirmHigh() : null; }).then(function (go) {
-      if (go === null) return; // removal not confirmed: stay in the form
+    confirmHigh().then(function (go) {
       if (!go) { el.no.focus(); return; }
       busy(true);
       return send().then(function (res) {
