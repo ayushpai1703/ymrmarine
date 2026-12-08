@@ -4,7 +4,8 @@ function invoiceConversion(array $input, string $totalCurrency): array {
     $costCurrency = invoiceCurrency($input['cost_currency'] ?? $totalCurrency);
     $rate = $costCurrency === $totalCurrency ? 1.0 : ($input['exchange_rate'] ?? '');
     if (!is_scalar($rate) || !is_numeric($rate) || !is_finite((float)$rate) || (float)$rate <= 0) {
-        invoiceInputError('Enter a positive exchange rate for the selected currencies.', 'exchange_rate');
+        http_response_code(422);
+        exit('Enter a positive exchange rate for the selected currencies.');
     }
     return ['cost_currency' => $costCurrency, 'exchange_rate' => (float)$rate];
 }
@@ -13,21 +14,11 @@ function invoiceCurrencySymbol(string $currency): string {
 }
 const INVOICE_CURRENCIES = ['USD', 'EUR', 'INR'];
 function invoiceCurrency($value): string {
-    if (!in_array($value, INVOICE_CURRENCIES, true)) invoiceInputError('Choose USD, EUR or INR.', 'currency');
-    return $value;
-}
-/** A bad currency / exchange rate: stop with 422 — JSON for the ajax/ endpoints (the forms show the message), text elsewhere. */
-function invoiceInputError(string $message, string $field): void {
-    while (ob_get_level() > 0) ob_end_clean();
-    http_response_code(422);
-    if (strpos(str_replace('\\', '/', (string)($_SERVER['SCRIPT_NAME'] ?? '')), '/ajax/') !== false) {
-        header('Content-Type: application/json; charset=utf-8');
-        echo json_encode(['ok' => false, 'error' => $message, 'errors' => [$field => $message]]);
-    } else {
-        header('Content-Type: text/plain; charset=utf-8');
-        echo $message;
+    if (!in_array($value, INVOICE_CURRENCIES, true)) {
+        http_response_code(422);
+        exit('Choose USD, EUR or INR.');
     }
-    exit;
+    return $value;
 }
 
 /**
