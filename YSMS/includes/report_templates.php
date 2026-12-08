@@ -23,7 +23,7 @@
 require_once __DIR__ . '/survey_form.php'; // PhpSpreadsheet, SF_FIELDS, sfValidate, sfDateText, sfShiftSheetRefs
 
 /** Report types (one template each, uploaded by the Admin under Report Templates). */
-const RT_KINDS = ['BQS' => 'BQS','rob' => '221B / ROB Survey', 'offhire' => 'Offhire', 'onhire' => 'Onhire',
+const RT_KINDS = ['rob' => '221B / ROB Survey', 'offhire' => 'Offhire', 'onhire' => 'Onhire',
     'offhire3' => '3 Party Offhire', 'onhire3' => '3 Party Onhire', 'offhire4' => '4 Party Offhire'];
 const RT_MAX_UPLOAD = 20 * 1024 * 1024;
 const RT_MAX_TANKS = 60;
