@@ -169,11 +169,11 @@ include 'includes/header.php';
     .admin-merge-zone {
         margin: 16px 16px 24px;
         padding: 16px;
-        border: 1px solid rgba(50,149,179,.25);
-        background: rgba(50,149,179,.04);
+        border: 1px solid rgba(59,50,179,.25);
+        background: rgba(59,50,179,.04);
         border-radius: 14px;
     }
-    .admin-merge-zone-title { color: #3295b3; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+    .admin-merge-zone-title { color: #3b32b3; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
     .admin-merge-zone-copy { font-size: 12px; color: var(--text-muted); margin-bottom: 14px; max-width: 640px; }
     .amz-group { border: 1px solid var(--border-color); border-radius: 10px; padding: 12px; margin-bottom: 10px; background: #fff; }
     .amz-company { font-weight: 700; font-size: 13px; margin-bottom: 8px; }
@@ -182,7 +182,7 @@ include 'includes/header.php';
     .amz-confirm { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
     .amz-confirm input { max-width: 160px; }
     .amz-btn {
-        flex: 0 0 auto; background: #3295b3; color: #fff; border: none; border-radius: 10px;
+        flex: 0 0 auto; background: #3b32b3; color: #fff; border: none; border-radius: 10px;
         padding: 10px 16px; font-weight: 650; font-size: 13px; white-space: nowrap;
     }
 </style>
