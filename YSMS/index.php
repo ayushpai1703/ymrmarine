@@ -431,10 +431,18 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     <?php
     // Surveyors see the month charts, Need Attention and the overdue boxes for their own vessels only
     // (assigned to them, or shared with them through survey_surveyors) — the same rule as their other pages.
-    $dashScope = $role === 'Surveyor' ? ' AND (s.surveyor_id = ? OR s.id IN (SELECT survey_id FROM survey_surveyors WHERE surveyor_id = ?))' : '';
-    $dashScopeP = $role === 'Surveyor' ? [(int)$user_id, (int)$user_id] : [];
+    // Clients see them for their own company's vessels only (no client record → nothing).
+    $dashScope = ''; $dashScopeP = [];
+    if ($role === 'Surveyor') {
+        $dashScope = ' AND (s.surveyor_id = ? OR s.id IN (SELECT survey_id FROM survey_surveyors WHERE surveyor_id = ?))';
+        $dashScopeP = [(int)$user_id, (int)$user_id];
+    } elseif ($role === 'Client') {
+        $dashScope = ' AND s.client_id = ?';
+        $dashScopeP = [(int)$client_row_id];
+    }
+    $mcClient = $role === 'Client'; // clients: Surveys Completed and Recovery charts (no Appointments)
     ?>
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true)):
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true)):
         // 🌟 Month-wise Appointments (Monthly Data rule) and Recovery (Pending Report + Completed by Survey
         //    Completed Date, NOT APPLICABLE types count 0 — same as Monthly Data / Recovery), Jan–Dec, from 2026.
         //    Surveys Completed: the same vessels counted (the "Surveys Completed This Month" card's rule).
@@ -480,32 +488,34 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </style>
     <div class="overview-section mt-4" data-testid="dash-month-charts">
         <div class="section-title-row mc-head">
-            <span class="section-title"><i class="fa-solid fa-chart-column me-1" style="color:#1d6fe0"></i> Month-wise Appointments, Recovery &amp; Surveys Completed</span>
+            <span class="section-title"><i class="fa-solid fa-chart-column me-1" style="color:#1d6fe0"></i> <?= $mcClient ? 'Month-wise Surveys Completed &amp; Recovery' : 'Month-wise Appointments, Recovery &amp; Surveys Completed' ?></span>
             <select class="mc-year" data-mc-year aria-label="Year" data-testid="dash-mc-year">
                 <?php for ($y = $mcLast; $y >= $mcFirst; $y--): ?><option value="<?= $y ?>"<?= $y === (int)date('Y') ? ' selected' : '' ?>><?= $y ?></option><?php endfor; ?>
             </select>
         </div>
         <div class="mc-grid">
+            <?php if (!$mcClient): ?>
             <div class="mc-card" data-mc="appt" data-testid="dash-mc-appt" data-share="Month-wise Appointments {year}">
                 <div class="mc-t"><b><i style="background:#1d6fe0"></i>Appointments</b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
                 <svg class="mc-svg" viewBox="0 0 600 230" role="img" aria-label="Appointments per month"></svg>
                 <div class="mc-tip"></div>
             </div>
+            <?php endif; ?>
             <div class="mc-card" data-mc="rec" data-testid="dash-mc-rec" data-share="Month-wise Recovery {year}">
                 <div class="mc-t"><b><i style="background:#059669"></i>Recovery (MT)</b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
                 <svg class="mc-svg" viewBox="0 0 600 230" role="img" aria-label="Recovery per month"></svg>
                 <div class="mc-tip"></div>
             </div>
-            <div class="mc-card wide" data-mc="done" data-testid="dash-mc-done" data-share="Month-wise Surveys Completed {year}">
+            <div class="mc-card<?= $mcClient ? '' : ' wide' ?>" data-mc="done" data-testid="dash-mc-done" data-share="Month-wise Surveys Completed {year}">
                 <div class="mc-t"><b><i style="background:#7c3aed"></i>Surveys Completed <small style="font-weight:600;color:#94a3b8;font-size:11px">by Survey Completed Date</small></b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
-                <svg class="mc-svg mc-svg-wide" viewBox="0 0 1200 230" role="img" aria-label="Surveys completed per month"></svg>
+                <svg class="mc-svg<?= $mcClient ? '' : ' mc-svg-wide' ?>" viewBox="0 0 <?= $mcClient ? 600 : 1200 ?> 230" role="img" aria-label="Surveys completed per month"></svg>
                 <div class="mc-tip"></div>
             </div>
         </div>
     </div>
     <script>
     (function () {
-      var LINK = <?= json_encode($role !== 'Surveyor') ?>; // Monthly Data is Admin / Super Admin only
+      var LINK = <?= json_encode(in_array($role, ['Admin', 'Super Admin'], true)) ?>; // Monthly Data is Admin / Super Admin only
       var DATA = <?= json_encode($mcData) ?>, MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
       var CFG = { appt: { color: '#1d6fe0', tab: 'appointments', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'appointment' : 'appointments'; } },
                   done: { color: '#7c3aed', tab: 'completed', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'survey completed' : 'surveys completed'; } },
@@ -554,7 +564,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
           svg.appendChild(hit);
         });
       }
-      function all() { var y = sel.value; ['appt', 'rec', 'done'].forEach(function (k) { draw(document.querySelector('[data-mc="' + k + '"]'), k, y); }); }
+      function all() { var y = sel.value; ['appt', 'rec', 'done'].forEach(function (k) { var c = document.querySelector('[data-mc="' + k + '"]'); if (c) draw(c, k, y); }); }
       sel.addEventListener('change', all);
       if (WIDE.addEventListener) WIDE.addEventListener('change', all);
       all();
@@ -562,7 +572,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </script>
     <?php endif; ?>
 
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true)):
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true)):
         // 🌟 Need Attention: vessels whose ETA / ETB / ETC / Expected Supply Date (set on the vessel page) is today,
         //    tomorrow or the day after — a 3 x 4 table, red strongest for today. Pending Vessels only.
         require_once 'includes/vessel_dates.php';
@@ -650,7 +660,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </div>
     <?php endif; ?>
 
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true)):
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true)):
         // 🌟 Overdue lists: Pending Vessels more than 30 days after their Appointment Date, and Pending Reports
         //    more than 15 days after their Survey Completed Date — oldest first, days counted as on the vessel
         //    pages' overdue alert (calendar days since that date). Vessels without that date are not listed.
