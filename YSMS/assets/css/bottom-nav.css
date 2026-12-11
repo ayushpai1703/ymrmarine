@@ -51,7 +51,7 @@
     .fab-overlay .fab-option-item > i { width: 54px !important; height: 54px; border-radius: 18px; display: flex !important; align-items: center; justify-content: center; font-size: 23px; background: #eaf1ff; color: #1D63ED !important; }
     .fab-overlay [data-testid=fab-add-surveyor-link] > i { background: #fff3d6; color: #f5a400 !important; }
     .fab-overlay [data-testid=fab-add-client-link] > i { background: #e5f7ea; color: #16a34a !important; }
-    .fab-overlay [data-testid=fab-admin-controls-link] > i, .fab-overlay [data-testid=fab-add-admin-link] > i { background: #f0eaff; color: #7c3aed !important; }
+    .fab-overlay [data-testid=fab-admin-controls-link] > i, .fab-overlay [data-testid=fab-add-admin-link] > i { background: #ecf9fd; color: #3ac3ed !important; }
     .fab-overlay [data-testid=fab-data-cleanup-link] > i { background: #fdecec; color: #dc2626 !important; }
     body.fab-open .fnotes-fab { opacity: 0; pointer-events: none; } /* the notes button would sit on the menu */
     .fnotes-fab { bottom: calc(104px + env(safe-area-inset-bottom, 0px)) !important; } /* above the floating bar */

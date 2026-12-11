@@ -474,10 +474,10 @@ include 'includes/header.php';
 
         .vd-hero {
             position: relative; overflow: hidden; border-radius: 20px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 15px 26px; margin-bottom: 10px;
             display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
-            box-shadow: 0 10px 28px rgba(30,27,107,.22);
+            box-shadow: 0 10px 28px rgba(27,88,107,.22);
         }
         .vd-hero-icon-bg {
             position: absolute; right: -22px; top: -38px; font-size: 150px; color: rgba(255,255,255,.07);
@@ -511,7 +511,7 @@ include 'includes/header.php';
             padding: 0 12px; height: 34px; flex: 0 0 150px; min-width: 120px; box-sizing: border-box;
             transition: border-color .15s ease, box-shadow .15s ease;
         }
-        .vd-search:focus-within { border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); }
+        .vd-search:focus-within { border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); }
         .vd-search i { color: #94A3B8; font-size: 12.5px; flex: none; }
         .vd-search input[type=search] { border: none; background: transparent; font-size: 12.5px; color: #0f172a; flex: 1 1 auto; height: 100%; min-width: 0; }
         .vd-search input[type=search]:focus { outline: none; }
@@ -522,7 +522,7 @@ include 'includes/header.php';
             padding: 0 12px; height: 34px; flex: 0 0 auto; box-sizing: border-box;
             transition: border-color .15s ease, box-shadow .15s ease;
         }
-        .vd-date-filter:focus-within { border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); }
+        .vd-date-filter:focus-within { border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); }
         .vd-date-filter i { color: #94A3B8; font-size: 12.5px; flex: none; }
         .vd-date-filter input[type=date] { border: none; background: transparent; font-size: 12.5px; color: #0f172a; height: 100%; min-width: 0; }
         .vd-date-filter input[type=date]:focus { outline: none; }
@@ -542,7 +542,7 @@ include 'includes/header.php';
             transition: border-color .15s ease, background .15s ease;
         }
         .vd-dd-trigger:hover { border-color: #c7d2e0; background: #fff; }
-        .vd-dd-trigger.open { border-color: #A78BFA; background: #fff; box-shadow: 0 0 0 3px rgba(91,45,238,.12); }
+        .vd-dd-trigger.open { border-color: #8fdef6; background: #fff; box-shadow: 0 0 0 3px rgba(45,193,238,.12); }
         .vd-dd-trigger .vd-dd-icon { font-size: 11px; color: #94A3B8; flex: none; }
         .vd-dd-trigger .vd-dd-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1 1 auto; }
         .vd-dd-trigger .vd-dd-chevron { font-size: 8px; color: #94A3B8; flex: none; transition: transform .15s ease; }
@@ -560,10 +560,10 @@ include 'includes/header.php';
             padding: 8px 10px 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 500; color: #334155;
             cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
         }
-        .vd-dd-item:hover { background: #F3EEFE; color: #5B2DEE; }
-        .vd-dd-item.selected { background: #F3EEFE; color: #5B2DEE; font-weight: 700; }
+        .vd-dd-item:hover { background: #eefafe; color: #2dc1ee; }
+        .vd-dd-item.selected { background: #eefafe; color: #2dc1ee; font-weight: 700; }
         .vd-dd-item.selected::after {
-            content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 10px; color: #5B2DEE; flex: none;
+            content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 10px; color: #2dc1ee; flex: none;
         }
 
         .vd-clear-btn {
@@ -571,7 +571,7 @@ include 'includes/header.php';
             font-size: 12px; font-weight: 600; color: #94A3B8; text-decoration: none; border: none;
             background: transparent; cursor: pointer; white-space: nowrap;
         }
-        .vd-clear-btn:hover { color: #5B2DEE; }
+        .vd-clear-btn:hover { color: #2dc1ee; }
 
         .btn-export {
             display: inline-flex; align-items: center; gap: 7px; margin-left: auto; flex: 0 0 auto;
@@ -601,20 +601,20 @@ include 'includes/header.php';
             padding: 13px 16px; border-bottom: 1px solid #f1f5f9;
             vertical-align: middle; color: #334155;
         }
-        .vd-table tbody tr:hover { background: #FAF8FF; }
+        .vd-table tbody tr:hover { background: #f9fdfe; }
         .vd-table tbody tr:last-child td { border-bottom: none; }
 
         .vd-vessel-cell { display: flex; align-items: center; gap: 12px; min-width: 0; }
         .vd-vessel-icon {
             width: 36px; height: 36px; border-radius: 11px; flex: none;
-            background: linear-gradient(135deg, #EEF2FF, #DCE3FF); color: #4F46E5;
+            background: linear-gradient(135deg, #EEF2FF, #DCE3FF); color: #46c0e5;
             display: flex; align-items: center; justify-content: center; font-size: 15px;
         }
         .vd-vessel-photo { width: 46px; height: 36px; padding: 0; overflow: hidden; background: #eef3fb; }
         .vd-vessel-photo img { width: 100%; height: 100%; object-fit: contain; display: block; }
         .vd-vessel-photo.real img { object-fit: cover; }
         .vd-vessel { font-weight: 700; color: #0f172a; text-decoration: none; font-size: 13.5px; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 220px; }
-        .vd-vessel:hover { color: #5B2DEE; }
+        .vd-vessel:hover { color: #2dc1ee; }
         .vd-sub { font-size: 11px; color: #94a3b8; margin-top: 1px; font-weight: 500; }
         .vd-vessel.vd-big { font-size: 16px; font-weight: 800; max-width: 260px; }
         .vd-caps { font-weight: 700; color: #1e293b; font-size: 14px; letter-spacing: .02em; }
@@ -654,7 +654,7 @@ include 'includes/header.php';
             text-decoration: none; border: 1.5px solid #e2e8f0; color: #475569; background: #fff;
             transition: all .15s ease;
         }
-        .vd-actions a:hover { background: #5B2DEE; color: #fff; border-color: #5B2DEE; box-shadow: 0 6px 16px rgba(91,45,238,.3); }
+        .vd-actions a:hover { background: #2dc1ee; color: #fff; border-color: #2dc1ee; box-shadow: 0 6px 16px rgba(45,193,238,.3); }
         .vd-actions a.edit { color: #C2410C; border-color: #FED7AA; }
         .vd-actions a.edit:hover { background: #EA580C; color: #fff; border-color: #EA580C; box-shadow: 0 6px 16px rgba(234,88,12,.3); }
 
@@ -670,14 +670,15 @@ include 'includes/header.php';
             border-radius: 10px; font-size: 12.5px; font-weight: 700; text-decoration: none;
             border: 1px solid #e2e8f0; background: #fff; color: #475569; padding: 0 8px;
         }
-        .vd-page-links a:hover { border-color: #A78BFA; color: #5B2DEE; background: #FAF8FF; }
-        .vd-page-links .active { background: linear-gradient(135deg, #8B7CF6, #4B2FD6); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(91,45,238,.35); }
+        .vd-page-links a:hover { border-color: #8fdef6; color: #2dc1ee; background: #f9fdfe; }
+        .vd-page-links .active { background: linear-gradient(135deg, #7dd9f4, #2fafd6); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(45,193,238,.35); }
         .vd-page-links .disabled { opacity: .4; pointer-events: none; }
         .vd-empty { text-align: center; padding: 56px 20px; color: #94a3b8; }
     }
 </style>
 
-<div class="scroll-content" data-list-scope data-testid="pending-vessels-page">
+<link rel="stylesheet" href="assets/css/pending-pages.css?v=<?= filemtime(__DIR__ . '/assets/css/pending-pages.css') ?>">
+<div class="scroll-content operations-list" data-list-scope data-testid="pending-vessels-page">
     <?php $page_title = 'Pending Vessels'; $back_url = ''; $page_testid = 'pending-vessels'; include 'includes/top_app_bar.php'; ?>
 
     <!-- ══════════════ MOBILE VIEW (modern card redesign) ══════════════ -->

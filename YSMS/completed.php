@@ -129,8 +129,8 @@ include 'includes/header.php';
         display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
         font-size: 13px; font-weight: 700; line-height: 1.2; color: #fff;
         padding: 6px 12px; border-radius: 999px;
-        background: linear-gradient(120deg, #4B2FD6 0%, #7C3AED 55%, #DB2777 100%);
-        box-shadow: 0 4px 12px rgba(91,45,238,.28);
+        background: linear-gradient(120deg, #2fafd6 0%, #3ac3ed 55%, #DB2777 100%);
+        box-shadow: 0 4px 12px rgba(45,193,238,.28);
     }
     .recovery-total i { font-size: 11px; opacity: .9; }
     .recovery-total b { font-weight: 800; }
@@ -204,7 +204,7 @@ include 'includes/header.php';
         }
         .pv-import-btn {
             flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-            background: #fff; color: #4B2FD6; border: 1.5px solid #C4B5FD; text-decoration: none;
+            background: #fff; color: #2fafd6; border: 1.5px solid #b9eaf9; text-decoration: none;
             font-weight: 700; font-size: 13px; border-radius: 14px; padding: 0 12px;
         }
         .pv-sort-wrap {
@@ -291,10 +291,10 @@ include 'includes/header.php';
 
         .vd-hero {
             position: relative; overflow: hidden; border-radius: 20px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 15px 26px; margin-bottom: 10px;
             display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
-            box-shadow: 0 10px 28px rgba(30,27,107,.22);
+            box-shadow: 0 10px 28px rgba(27,88,107,.22);
         }
         .vd-hero-icon-bg {
             position: absolute; right: -22px; top: -38px; font-size: 150px; color: rgba(255,255,255,.07);
@@ -325,7 +325,7 @@ include 'includes/header.php';
             padding: 0 12px; height: 34px; flex: 0 0 150px; min-width: 120px; box-sizing: border-box;
             transition: border-color .15s ease, box-shadow .15s ease;
         }
-        .vd-search:focus-within { border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); }
+        .vd-search:focus-within { border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); }
         .vd-search i { color: #94A3B8; font-size: 12.5px; flex: none; }
         .vd-search input[type=search] { border: none; background: transparent; font-size: 12.5px; color: #0f172a; flex: 1 1 auto; height: 100%; min-width: 0; }
         .vd-search input[type=search]:focus { outline: none; }
@@ -345,7 +345,7 @@ include 'includes/header.php';
             transition: border-color .15s ease, background .15s ease;
         }
         .vd-dd-trigger:hover { border-color: #c7d2e0; background: #fff; }
-        .vd-dd-trigger.open { border-color: #A78BFA; background: #fff; box-shadow: 0 0 0 3px rgba(91,45,238,.12); }
+        .vd-dd-trigger.open { border-color: #8fdef6; background: #fff; box-shadow: 0 0 0 3px rgba(45,193,238,.12); }
         .vd-dd-trigger .vd-dd-icon { font-size: 11px; color: #94A3B8; flex: none; }
         .vd-dd-trigger .vd-dd-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1 1 auto; }
         .vd-dd-trigger .vd-dd-chevron { font-size: 8px; color: #94A3B8; flex: none; transition: transform .15s ease; }
@@ -363,10 +363,10 @@ include 'includes/header.php';
             padding: 8px 10px 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 500; color: #334155;
             cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
         }
-        .vd-dd-item:hover { background: #F3EEFE; color: #5B2DEE; }
-        .vd-dd-item.selected { background: #F3EEFE; color: #5B2DEE; font-weight: 700; }
+        .vd-dd-item:hover { background: #eefafe; color: #2dc1ee; }
+        .vd-dd-item.selected { background: #eefafe; color: #2dc1ee; font-weight: 700; }
         .vd-dd-item.selected::after {
-            content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 10px; color: #5B2DEE; flex: none;
+            content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 10px; color: #2dc1ee; flex: none;
         }
 
         .vd-clear-btn {
@@ -374,7 +374,7 @@ include 'includes/header.php';
             font-size: 12px; font-weight: 600; color: #94A3B8; text-decoration: none; border: none;
             background: transparent; cursor: pointer; white-space: nowrap;
         }
-        .vd-clear-btn:hover { color: #5B2DEE; }
+        .vd-clear-btn:hover { color: #2dc1ee; }
 
         .btn-export {
             display: inline-flex; align-items: center; gap: 7px; margin-left: auto; flex: 0 0 auto;
@@ -386,11 +386,11 @@ include 'includes/header.php';
         .btn-export:hover { box-shadow: 0 10px 22px rgba(13,148,136,.4); transform: translateY(-1px); color: #fff; }
         .btn-import-completed {
             display: inline-flex; align-items: center; gap: 7px; flex: 0 0 auto; margin-left: 8px;
-            background: #fff; color: #4B2FD6; border: 1.5px solid #C4B5FD;
+            background: #fff; color: #2fafd6; border: 1.5px solid #b9eaf9;
             padding: 0 14px; border-radius: 999px; font-weight: 700; font-size: 12.5px; height: 34px; box-sizing: border-box;
             text-decoration: none; white-space: nowrap;
         }
-        .btn-import-completed:hover { background: #F5F3FF; color: #4B2FD6; }
+        .btn-import-completed:hover { background: #f4fcfe; color: #2fafd6; }
         .vd-export-icon {
             width: 18px; height: 18px; border-radius: 50%; background: rgba(255,255,255,.22);
             display: inline-flex; align-items: center; justify-content: center; font-size: 9px;
@@ -411,17 +411,17 @@ include 'includes/header.php';
             padding: 13px 12px; border-bottom: 1px solid #f1f5f9;
             vertical-align: middle; color: #334155;
         }
-        .vd-table tbody tr:hover { background: #FAF8FF; }
+        .vd-table tbody tr:hover { background: #f9fdfe; }
         .vd-table tbody tr:last-child td { border-bottom: none; }
 
         .vd-vessel-cell { display: flex; align-items: center; gap: 12px; min-width: 0; }
         .vd-vessel-icon {
             width: 36px; height: 36px; border-radius: 11px; flex: none;
-            background: linear-gradient(135deg, #EEF2FF, #DCE3FF); color: #4F46E5;
+            background: linear-gradient(135deg, #EEF2FF, #DCE3FF); color: #46c0e5;
             display: flex; align-items: center; justify-content: center; font-size: 15px;
         }
         .vd-vessel { font-weight: 700; color: #0f172a; text-decoration: none; font-size: 13.5px; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 220px; }
-        .vd-vessel:hover { color: #5B2DEE; }
+        .vd-vessel:hover { color: #2dc1ee; }
         .vd-sub { font-size: 11px; color: #94a3b8; margin-top: 1px; font-weight: 500; }
 
         .vd-badge {
@@ -448,7 +448,7 @@ include 'includes/header.php';
             text-decoration: none; border: 1.5px solid #e2e8f0; color: #475569; background: #fff;
             transition: all .15s ease;
         }
-        .vd-actions a:hover { background: #5B2DEE; color: #fff; border-color: #5B2DEE; box-shadow: 0 6px 16px rgba(91,45,238,.3); }
+        .vd-actions a:hover { background: #2dc1ee; color: #fff; border-color: #2dc1ee; box-shadow: 0 6px 16px rgba(45,193,238,.3); }
         .vd-actions a.edit { color: #C2410C; border-color: #FED7AA; }
         .vd-actions a.edit:hover { background: #EA580C; color: #fff; border-color: #EA580C; box-shadow: 0 6px 16px rgba(234,88,12,.3); }
 
@@ -464,8 +464,8 @@ include 'includes/header.php';
             border-radius: 10px; font-size: 12.5px; font-weight: 700; text-decoration: none;
             border: 1px solid #e2e8f0; background: #fff; color: #475569; padding: 0 8px;
         }
-        .vd-page-links a:hover { border-color: #A78BFA; color: #5B2DEE; background: #FAF8FF; }
-        .vd-page-links .active { background: linear-gradient(135deg, #8B7CF6, #4B2FD6); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(91,45,238,.35); }
+        .vd-page-links a:hover { border-color: #8fdef6; color: #2dc1ee; background: #f9fdfe; }
+        .vd-page-links .active { background: linear-gradient(135deg, #7dd9f4, #2fafd6); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(45,193,238,.35); }
         .vd-page-links .disabled { opacity: .4; pointer-events: none; }
         .vd-empty { text-align: center; padding: 56px 20px; color: #94a3b8; }
     }
@@ -730,7 +730,7 @@ include 'includes/header.php';
 .cv-rec-summary { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 10px; padding: 10px 14px; border-radius: 14px; background: linear-gradient(120deg,#ECFDF5,#F0FDFA); border: 1px solid #A7F3D0; color: #065F46; font-size: 12.5px; }
 .cv-rec-summary b { font-size: 15px; color: #047857; }
 .cv-rec-summary small { margin-left: auto; color: #64748b; font-weight: 600; }
-.rt-tb-dd.has-value { border-color: #A78BFA; background: #F3EEFE; color: #5B2DEE; }
+.rt-tb-dd.has-value { border-color: #8fdef6; background: #eefafe; color: #2dc1ee; }
 </style>
 <script>window.VC_CFG = <?= json_encode(['csrf' => csrf_token(), 'def' => VI_DEFAULT]) ?>;</script>
 <script src="assets/js/vessel-cards.js?v=<?= @filemtime(__DIR__ . '/assets/js/vessel-cards.js') ?>"></script>

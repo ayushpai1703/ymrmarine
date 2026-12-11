@@ -1,0 +1,88 @@
+/* Shared screen layout. Dense tables scroll inside their own regions. */
+@media screen {
+    :root { --ysms-sidebar-width: 252px; --ysms-page-gap: clamp(14px, 2vw, 28px); }
+    html { -webkit-text-size-adjust: 100%; }
+    *, *::before, *::after { box-sizing: border-box; }
+    .mobile-container { width: 100%; max-width: none !important; min-width: 0; border-radius: 0; }
+    .scroll-content { width: 100%; max-width: none !important; min-width: 0; margin-left: 0 !important; margin-right: 0 !important; }
+    .scroll-content > *, .row > *, :is(.vdd-grid, .profile-desktop-grid, .avm-grid, .sr-grid, .sr-split) > * { min-width: 0; }
+    .scroll-content :is(.container, .container-fluid) { max-width: 100%; }
+    :is(.vd-wrap, .lp-wrap, .sl-wrap, .sr-wrap, .rc-wrap, .at-wrap, .vdd-wrap, .mvp-wrap, .doc-list-wrap) { width: 100%; min-width: 0; max-width: none !important; }
+    :is(.vd-hero, .lp-hero, .vdd-hero, .at-head, .sr-head, .section-title-row) { flex-wrap: wrap; gap: 12px; }
+    :is(.vd-toolbar, .vd-toolbar-inner, .lp-toolbar, .at-toolbar, .sr-actions, .doc-actions-row) { flex-wrap: wrap; min-width: 0; }
+    :is(.vd-toolbar-inner, .lp-search, .search-input-wrapper) { min-width: 0; }
+    :is(.vd-toolbar, .lp-toolbar, .at-toolbar) :is(input, select) { max-width: 100%; min-width: 0; }
+    :is(.form-control, .form-select, .profile-form-control, .profile-locked-control) { max-width: 100%; min-width: 0; }
+    input[type=file] { max-width: 100%; min-width: 0; }
+    textarea { max-width: 100%; resize: vertical; }
+    :is(.table-responsive, .table-wrap, .table-scroll, .vd-table-wrap, .lp-table-wrap, .rc-table-wrap, .sr-grid-wrap, .sr-xwrap, .sr-tk-wrap, .at-grid) { min-width: 0; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; }
+    .scroll-content div:has(> table):not(.dropdown):not(.sr-pv-c) { min-width: 0; max-width: 100%; overflow-x: auto; }
+    :is(.doc-meta, .vdd-info-value, .info-value, .dapp-f b, .dapp-ur .t, .profile-section-title) { overflow-wrap: anywhere; }
+    .scroll-content :is(img, video, canvas, iframe) { max-width: 100%; }
+    .modal-dialog { max-width: calc(100vw - 24px); margin-left: auto; margin-right: auto; }
+    .modal-content { max-height: calc(100dvh - 32px); }
+    .modal-body { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
+    .modal-footer { flex-wrap: wrap; }
+    .swal2-popup { max-width: calc(100vw - 24px) !important; }
+    .swal2-html-container { overflow-wrap: anywhere; }
+    :is(.at-panel, .fnotes-panel) { max-width: 100vw; }
+    :is(.vd-pagination, .rt-foot, .at-pager, .lp-pager) { flex-wrap: wrap; gap: 10px; }
+}
+@media screen and (min-width: 992px) {
+    .mobile-container > .scroll-content {
+        padding-left: calc(var(--ysms-sidebar-width) + var(--ysms-page-gap)) !important;
+        padding-right: var(--ysms-page-gap) !important;
+    }
+    .mobile-container > .scroll-content > :not(.top-app-bar):not(.sidebar-screen-overlay) { max-width: 100%; }
+    .ac-page > :not(.top-app-bar):not(.sidebar-screen-overlay),
+    .profile-desktop-grid, .pr-page > .profile-header-card { max-width: none !important; }
+    :is(.vdd-grid, .profile-desktop-grid, .avm-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .vd-wrap, .lp-wrap, .sl-wrap, .sr-wrap, .rc-wrap, .at-wrap, .vdd-wrap { padding-left: 0; padding-right: 0; }
+}
+@media screen and (min-width: 992px) and (max-width: 1199.98px) {
+    .profile-desktop-grid, .vdd-grid { grid-template-columns: minmax(0, 1fr); }
+    .at-sum { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .vd-hero-stats { flex-wrap: wrap; }
+    .vd-toolbar > .btn-export { margin-left: 0; }
+}
+@media screen and (max-width: 991.98px) {
+    body { min-width: 0; }
+    .mobile-container { min-height: 100dvh; box-shadow: none; border: 0; }
+    .mobile-container > .scroll-content { padding-left: 0 !important; padding-right: 0 !important; padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+    .top-app-bar { max-width: 100vw; padding-left: 14px; padding-right: 14px; gap: 8px; }
+    .top-app-bar-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: clamp(15px, 3vw, 19px) !important; }
+    .top-app-bar-left, .top-app-bar-right { flex-shrink: 0; }
+    :is(.lp-wrap, .sl-wrap, .sr-wrap, .rc-wrap, .at-wrap, .vdd-wrap, .doc-list-wrap) { padding-left: 16px; padding-right: 16px; }
+    .profile-desktop-grid, .vdd-grid { grid-template-columns: minmax(0, 1fr); }
+    .at-head { align-items: flex-start; }
+    .at-sum { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .at-grid { max-height: none; }
+    .dapp-ur { flex-wrap: wrap; }
+    .dapp-ur .t { flex: 1 1 150px; }
+    .doc-card { flex-wrap: wrap; gap: 12px; }
+    .doc-card-left { flex: 1 1 200px; }
+    .doc-card .doc-actions-row { margin-left: auto; }
+    .fnotes-panel { max-height: calc(100dvh - 100px); }
+}
+@media screen and (max-width: 599.98px) {
+    .avm-grid, .sr-grid { grid-template-columns: minmax(0, 1fr); }
+    .avm-grid > *, .sr-grid > * { grid-column: auto; }
+    .at-sum { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .at-sum-i .v { white-space: normal; overflow-wrap: anywhere; }
+    .at-title { min-width: 0; }
+    .at-title h1 { overflow-wrap: anywhere; }
+    .at-pop.wide { width: calc(100vw - 32px); }
+    .ivf { max-width: calc(100vw - 16px); }
+    :is(.vd-toolbar, .lp-toolbar) > :is(.vd-search, .lp-search) { flex-basis: 100%; }
+    :is(.vd-pagination, .lp-pager, .rt-foot, .at-pager) { align-items: flex-start; }
+    :is(.vd-page-links, .lp-pages, .rt-pager) { flex-wrap: wrap; }
+    .modal-dialog { margin-top: 12px; margin-bottom: 12px; }
+    .modal-footer > .btn { flex: 1 1 120px; }
+    :is(.form-control, .form-select, .profile-form-control) { font-size: 16px; }
+    .sr-v4 .sr-split { grid-template-columns: minmax(0, 1fr); }
+}
+@media screen and (max-width: 379.98px) {
+    .dapp-grid, .dapp-tiles { grid-template-columns: minmax(0, 1fr); }
+    .dapp-f { padding-left: 0 !important; border-right: 0 !important; }
+    .dapp-acts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

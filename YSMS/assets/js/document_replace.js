@@ -145,7 +145,7 @@
             updateRowAfterReplace(resp.upload);
             modal.hide();
             if (window.Swal) {
-                Swal.fire({ icon: 'success', title: 'Document replaced successfully.', confirmButtonColor: '#3b32b3', timer: 1800, showConfirmButton: false });
+                Swal.fire({ icon: 'success', title: 'Document replaced successfully.', confirmButtonColor: '#3295b3', timer: 1800, showConfirmButton: false });
             }
         }).fail(function (xhr) {
             $('#drmReplaceBtn').prop('disabled', false);
@@ -203,7 +203,7 @@
                 showCancelButton: true,
                 confirmButtonText: 'Replace Document',
                 cancelButtonText: 'Cancel',
-                confirmButtonColor: '#3b32b3',
+                confirmButtonColor: '#3295b3',
                 cancelButtonColor: '#64748b'
             }).then(function (result) {
                 if (result.isConfirmed) submitReplacement();

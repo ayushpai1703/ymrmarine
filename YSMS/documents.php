@@ -52,9 +52,9 @@ include 'includes/header.php';
     .doc-actions a {
         display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border-radius: 10px;
         font-size: 12.5px; font-weight: 650; text-decoration: none; border: 1px solid var(--border-color);
-        color: #3b32b3; background: #fff; white-space: nowrap;
+        color: #3295b3; background: #fff; white-space: nowrap;
     }
-    .doc-actions a:hover { background: #3b32b3; color: #fff; border-color: #3b32b3; }
+    .doc-actions a:hover { background: #3295b3; color: #fff; border-color: #3295b3; }
     @media (min-width: 992px) {
         .doc-list-wrap { max-width: 900px; margin: 0 auto; padding: 0 16px; }
         .doc-card { margin: 0 0 12px; }

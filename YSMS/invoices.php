@@ -55,8 +55,8 @@ include 'includes/header.php';
 .at-sum.five { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .at-sum-i.grey::before { background: #64748B; } .at-sum-i.grey .v { color: #475569; }
 .at-sum-i[data-quick] { cursor: pointer; transition: box-shadow .15s, border-color .15s; }
-.at-sum-i[data-quick]:hover { border-color: #c9bdfb; }
-.at-sum-i.on { border-color: #6C4CF1; box-shadow: 0 0 0 2px rgba(108,76,241,.15); }
+.at-sum-i[data-quick]:hover { border-color: #beecfa; }
+.at-sum-i.on { border-color: #4ccaf1; box-shadow: 0 0 0 2px rgba(76,202,241,.15); }
 .at-dot.cp { background: #EA580C; } .at-dot.cost { background: #D97706; } .at-dot.other { background: #64748B; } .at-dot.done { background: #16A34A; } .at-dot.pending { background: #2563EB; }
 .at-chip .cnt { font-size: 10.5px; font-weight: 700; opacity: .75; }
 .at-pill.cp { background: #ffedd5; color: #c2410c; } .at-pill.cost { background: #fef3c7; color: #a16207; } .at-pill.other { background: #eef0f3; color: #4b5563; } .at-pill.done { background: #dcfce7; color: #166534; }
@@ -64,8 +64,8 @@ include 'includes/header.php';
     background-repeat: no-repeat; background-position: right 7px center; background-size: 8px;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2364748b' stroke-width='1.6' fill='none'/%3E%3C/svg%3E"); }
 .at-stsel.cp { background-color: #ffedd5; color: #c2410c; } .at-stsel.cost { background-color: #fef3c7; color: #a16207; } .at-stsel.other { background-color: #eef0f3; color: #4b5563; } .at-stsel.done { background-color: #dcfce7; color: #166534; }
-.at-stsel.changed { box-shadow: 0 0 0 2px rgba(108,76,241,.35); }
-.at-upd { border: 0; background: #6C4CF1; color: #fff; border-radius: 6px; height: 22px; padding: 0 8px; font-size: 11px; font-weight: 700; margin-left: 4px; display: inline-flex; align-items: center; gap: 4px; }
+.at-stsel.changed { box-shadow: 0 0 0 2px rgba(76,202,241,.35); }
+.at-upd { border: 0; background: #4ccaf1; color: #fff; border-radius: 6px; height: 22px; padding: 0 8px; font-size: 11px; font-weight: 700; margin-left: 4px; display: inline-flex; align-items: center; gap: 4px; }
 .at-upd[hidden] { display: none; }
 .at-tag { display: inline-block; background: #EFF6FF; color: #1D4ED8; font-size: 10.5px; font-weight: 700; padding: 1px 8px; border-radius: 4px; text-transform: uppercase; letter-spacing: .03em; max-width: 100%; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; }
 .at-pend { font-size: 10px; font-weight: 700; color: #B45309; background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 4px; padding: 0 5px; margin-left: 5px; }
@@ -74,7 +74,7 @@ include 'includes/header.php';
 .at-pill.deleted { background: #fee2e2; color: #b42318; }
 .at-act .rst { color: #166534; }
 .at-del-note { font-size: 12px; color: #991b1b; background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; }
-.at-act .gen { color: #6C4CF1; } .at-act .del { color: #b42318; } .at-act .del:hover { border-color: #b42318; color: #b42318; }
+.at-act .gen { color: #4ccaf1; } .at-act .del { color: #b42318; } .at-act .del:hover { border-color: #b42318; color: #b42318; }
 .at-act button { height: 24px !important; min-height: 0 !important; padding: 0 7px !important; margin: 0; box-shadow: none; line-height: 1; }
 .at-doc a.rec { color: #0E7490; border-color: #a5f3fc; background: #ecfeff; }
 .swal2-popup .inv-form label { display: block; text-align: left; font-size: 12px; font-weight: 700; color: #475569; margin: 10px 0 4px; }
@@ -83,7 +83,7 @@ include 'includes/header.php';
 .swal2-popup .inv-form small { display: block; text-align: left; color: #64748b; font-size: 11px; margin-top: 4px; }
 .swal2-popup .inv-form .inv-rec { margin-top: 14px; padding-top: 10px; border-top: 1px dashed #cbd5e1; }
 .swal2-popup .inv-form label.chk { display: flex; align-items: center; gap: 8px; font-size: 13.5px; color: #334155; cursor: pointer; margin: 0; }
-.swal2-popup .inv-form label.chk input { width: 17px; height: 17px; padding: 0; accent-color: #6C4CF1; }
+.swal2-popup .inv-form label.chk input { width: 17px; height: 17px; padding: 0; accent-color: #4ccaf1; }
 .swal2-popup .inv-form label.chk span { font-weight: 500; color: #64748b; }
 .swal2-popup .inv-form #invRecBox[hidden] { display: none; }
 .swal2-popup .inv-form .lnk { border: 0; background: none; color: #0284c7; font-weight: 700; font-size: 11.5px; padding: 0 0 0 8px; cursor: pointer; }

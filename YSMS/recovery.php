@@ -61,12 +61,12 @@ include 'includes/header.php';
 .rc-card { background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: 12px 14px; }
 .rc-card-l { font-size: 11px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .3px; }
 .rc-card-v { font-size: 18px; font-weight: 800; color: #0f172a; margin-top: 2px; }
-.rc-card-v.rc-main { color: #4B2FD6; }
+.rc-card-v.rc-main { color: #2fafd6; }
 .rc-filters { background: #fff; border: 1px solid var(--border-color); border-radius: 14px; padding: 12px; display: grid; grid-template-columns: 1fr; gap: 8px; }
 .rc-filters input, .rc-filters select { width: 100%; min-width: 0; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 7px 10px; font-size: 13px; background: #F8FAFC; color: #0f172a; }
 .rc-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .rc-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 10px; font-size: 13px; font-weight: 700; text-decoration: none; border: 1.5px solid transparent; cursor: pointer; }
-.rc-btn-apply { background: #4B2FD6; color: #fff; }
+.rc-btn-apply { background: #2fafd6; color: #fff; }
 .rc-btn-clear { background: #fff; color: #475569; border-color: #e2e8f0; }
 .rc-btn-dl { background: #ECFDF5; color: #047857; border-color: #A7F3D0; margin-left: auto; }
 .rc-btn-dl:hover { background: #047857; color: #fff; }
@@ -82,7 +82,7 @@ include 'includes/header.php';
 .rc-table .num { text-align: right; }
 .rc-table tbody tr:hover { background: #F8FAFC; }
 .rc-table a { color: #0f172a; font-weight: 700; text-decoration: none; }
-.rc-table a:hover { color: #4B2FD6; }
+.rc-table a:hover { color: #2fafd6; }
 .rc-table tfoot td { font-weight: 800; background: #F8FAFC; border-top: 2px solid #cbd5e1; }
 .rc-na { font-weight: 700; color: #64748b; text-align: right; }
 .rc-st { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
@@ -90,7 +90,7 @@ include 'includes/header.php';
 .rc-st-p { background: #FFEDD5; color: #9A3412; }
 .rc-pages { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }
 .rc-pages a, .rc-pages span { padding: 5px 11px; border-radius: 8px; border: 1px solid #e2e8f0; font-size: 12.5px; font-weight: 700; color: #475569; text-decoration: none; background: #fff; }
-.rc-pages .active { background: #4B2FD6; color: #fff; border-color: #4B2FD6; }
+.rc-pages .active { background: #2fafd6; color: #fff; border-color: #2fafd6; }
 .rc-empty { text-align: center; padding: 40px 16px; color: #94a3b8; }
 .rc-note { font-size: 11.5px; color: #94a3b8; margin-top: 8px; }
 @media (min-width: 768px) {

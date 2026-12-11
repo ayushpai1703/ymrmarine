@@ -6,8 +6,8 @@
 (function () {
     var css = '.rg-imo{display:flex;align-items:center;gap:6px;margin-left:auto;flex-wrap:nowrap}'
         + '.rg-imo input{width:120px;min-height:42px;padding:6px 10px;border-radius:10px;border:1.5px solid #cbd5e1;font-size:14px;font-weight:700;letter-spacing:.04em;background:#fff;color:#0f172a}'
-        + '.rg-imo input:focus{outline:none;border-color:#7c3aed}'
-        + '.rg-imo-btn{min-height:42px;padding:6px 14px;border-radius:10px;border:1.5px solid #7c3aed;background:#f5f3ff;color:#5b21b6;font-weight:800;white-space:nowrap}'
+        + '.rg-imo input:focus{outline:none;border-color:#3ac3ed}'
+        + '.rg-imo-btn{min-height:42px;padding:6px 14px;border-radius:10px;border:1.5px solid #3ac3ed;background:#f4fcfe;color:#2193b6;font-weight:800;white-space:nowrap}'
         + '.rg-imo-btn:disabled{opacity:.6}'
         + '.rg-imo-note{flex:1 1 100%;font-size:12px;color:#475569;margin:0}.rg-imo-note:empty{display:none}.rg-imo-note.err{color:#b91c1c}'
         + '@media (max-width:575.98px){.rg-imo{margin-left:0;width:100%}.rg-imo input{flex:1;width:auto;min-width:0}}';

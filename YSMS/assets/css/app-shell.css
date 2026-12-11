@@ -91,7 +91,7 @@ html.ysms-app .bottom-nav-bar:not(.drawer-mode) { view-transition-name: ysms-tab
 }
 #ysms-progress i {
     display: block; height: 100%; width: 100%; transform-origin: 0 50%; transform: scaleX(0);
-    background: linear-gradient(90deg, var(--ysms-accent), #5b2dee);
+    background: linear-gradient(90deg, var(--ysms-accent), #2dc1ee);
     box-shadow: 0 0 10px rgba(34, 176, 230, .6);
 }
 #ysms-progress.on { opacity: 1; }

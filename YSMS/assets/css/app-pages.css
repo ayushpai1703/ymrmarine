@@ -85,25 +85,25 @@
 .ac-m-lab { display: none; }
 @media (max-width: 991.98px) {
     .ac-page { background: #f3f6fb; padding-bottom: 120px; }
-    .ac-page > .top-app-bar { background: linear-gradient(150deg, #2e1065 0%, #5b21b6 55%, #7c3aed 100%) !important; border: 0 !important; box-shadow: none !important; }
+    .ac-page > .top-app-bar { background: linear-gradient(150deg, #105165 0%, #2193b6 55%, #3ac3ed 100%) !important; border: 0 !important; box-shadow: none !important; }
     .ac-page > .top-app-bar .top-app-bar-title { color: #fff !important; font-weight: 800; }
     .ac-page > .top-app-bar .hb-line { background: #fff !important; }
     .ac-page > .top-app-bar .hamburger-menu-btn, .ac-page > .top-app-bar .detail-back-btn { color: #fff !important; }
-    .ac-m-lab { display: block; color: #ddd6fe; font-size: 12px; font-weight: 600; padding: 0 18px 54px; margin-top: -1px;
-        background: linear-gradient(150deg, #4c1d95 0%, #6d28d9 55%, #7c3aed 100%); border-radius: 0 0 28px 28px; }
+    .ac-m-lab { display: block; color: #d8f4fc; font-size: 12px; font-weight: 600; padding: 0 18px 54px; margin-top: -1px;
+        background: linear-gradient(150deg, #1d7995 0%, #28b0d9 55%, #3ac3ed 100%); border-radius: 0 0 28px 28px; }
     .ac-page .admin-tabs-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; overflow: visible; padding: 0 14px; margin-top: -42px; position: relative; z-index: 1; }
     .ac-page .admin-tab-btn { flex-direction: column; align-items: flex-start; gap: 10px; white-space: normal; text-align: left; border: 2px solid transparent; border-radius: 20px;
         background: #fff; color: #0b1324; padding: 14px; font-size: 13.5px; font-weight: 700; line-height: 1.25; box-shadow: 0 8px 22px rgba(15,23,42,.07); min-height: 104px; }
-    .ac-page .admin-tab-btn i { width: 42px; height: 42px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; font-size: 17px; background: #ede9fe; color: #6d28d9; }
+    .ac-page .admin-tab-btn i { width: 42px; height: 42px; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; font-size: 17px; background: #eaf9fd; color: #28b0d9; }
     .ac-page .admin-tab-btn:nth-child(6n+2) i { background: #fff7db; color: #b45309; }
     .ac-page .admin-tab-btn:nth-child(6n+3) i { background: #e7f6ec; color: #15803d; }
     .ac-page .admin-tab-btn:nth-child(6n+4) i { background: #eaf1ff; color: #1D63ED; }
     .ac-page .admin-tab-btn:nth-child(6n+5) i { background: #fdf0f1; color: #dc3545; }
     .ac-page .admin-tab-btn:nth-child(6n) i { background: #e6f7f5; color: #0f766e; }
-    .ac-page .admin-tab-btn.active { background: #fff; color: #0b1324; border-color: #7c3aed; }
+    .ac-page .admin-tab-btn.active { background: #fff; color: #0b1324; border-color: #3ac3ed; }
     .ac-page .admin-module-panel { padding: 18px 14px 14px; scroll-margin-top: 70px; }
     .ac-page .admin-search-input { border-radius: 14px !important; height: 48px; font-size: 16px !important; background: #fff !important; border: 1.5px solid #d6e0ee !important; }
-    .ac-page .admin-add-btn { border-radius: 14px; background: #6d28d9; }
+    .ac-page .admin-add-btn { border-radius: 14px; background: #28b0d9; }
     .ac-page .admin-bulk-btn { border-radius: 14px; }
     .ac-page .admin-item-card { border: 0; border-radius: 18px; box-shadow: 0 6px 16px rgba(15,23,42,.06); padding: 14px; }
     .ac-page .admin-item-actions button, .ac-page .admin-item-actions a { width: 36px !important; height: 36px !important; border-radius: 11px !important; }

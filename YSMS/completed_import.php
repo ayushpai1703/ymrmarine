@@ -112,7 +112,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && empty($_POST) && empty($_FILES) && 
 include 'includes/header.php';
 ?>
 <style>
-    .ci-hero { position: relative; overflow: hidden; border-radius: 22px; background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%); padding: 22px 24px; margin: 12px 12px 16px; display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(30,27,107,.22); }
+    .ci-hero { position: relative; overflow: hidden; border-radius: 22px; background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%); padding: 22px 24px; margin: 12px 12px 16px; display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(27,88,107,.22); }
     .ci-hero-ico { width: 50px; height: 50px; border-radius: 15px; flex: none; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 21px; }
     .ci-hero-title { font-size: 20px; font-weight: 800; color: #fff; }
     .ci-hero-sub { font-size: 12px; color: rgba(255,255,255,.7); margin-top: 3px; font-weight: 500; }
@@ -120,12 +120,12 @@ include 'includes/header.php';
     .ci-card-title { font-size: 15px; font-weight: 800; color: #0f172a; margin-bottom: 4px; }
     .ci-card-sub { font-size: 12px; color: #64748b; margin-bottom: 14px; }
     .ci-drop { display: block; border: 2px dashed #cbd5e1; border-radius: 16px; padding: 28px 16px; text-align: center; cursor: pointer; background: #F8FAFC; }
-    .ci-drop:hover { border-color: #A78BFA; background: #F5F3FF; }
-    .ci-drop i { font-size: 30px; color: #A78BFA; display: block; margin-bottom: 8px; }
+    .ci-drop:hover { border-color: #8fdef6; background: #f4fcfe; }
+    .ci-drop i { font-size: 30px; color: #8fdef6; display: block; margin-bottom: 8px; }
     .ci-drop-title { font-size: 13.5px; font-weight: 700; color: #334155; word-break: break-word; }
     .ci-drop-sub { font-size: 11.5px; color: #94a3b8; margin-top: 4px; }
     .ci-btn { display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 12px; padding: 11px 20px; font-size: 13px; font-weight: 700; cursor: pointer; text-decoration: none; }
-    .ci-btn-primary { background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; }
+    .ci-btn-primary { background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; }
     .ci-btn-success { background: linear-gradient(120deg, #14532D, #16A34A); color: #fff; }
     .ci-btn-ghost { background: #F1F5F9; color: #334155; }
     .ci-btn:disabled { opacity: .5; cursor: not-allowed; }
@@ -154,12 +154,12 @@ include 'includes/header.php';
     .ci-saved { font-weight: 600; color: #0f172a; }
     .ci-excel { font-size: 11px; color: #94a3b8; margin-top: 2px; }
     .ci-tag { display: inline-block; font-size: 9.5px; font-weight: 800; letter-spacing: .03em; padding: 1px 6px; border-radius: 6px; margin-left: 4px; vertical-align: middle; }
-    .ci-tag.new { background: #EDE9FE; color: #5B21B6; }
-    .ci-new-box { background: #F5F3FF; border: 1px solid #DDD6FE; border-radius: 14px; padding: 12px 14px; font-size: 12.5px; color: #3B0764; margin-bottom: 12px; display: grid; gap: 6px; }
-    .ci-new-list { color: #6D28D9; }
+    .ci-tag.new { background: #eaf9fd; color: #2193b6; }
+    .ci-new-box { background: #f4fcfe; border: 1px solid #d8f4fc; border-radius: 14px; padding: 12px 14px; font-size: 12.5px; color: #084e63; margin-bottom: 12px; display: grid; gap: 6px; }
+    .ci-new-list { color: #28b0d9; }
     .ci-filter { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
     .ci-filter button { border: 1px solid #E2E8F0; background: #fff; border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 700; color: #475569; }
-    .ci-filter button.active { background: #1E1B6B; border-color: #1E1B6B; color: #fff; }
+    .ci-filter button.active { background: #1b586b; border-color: #1b586b; color: #fff; }
     .ci-msg .e { color: #B91C1C; }
     .ci-msg .w { color: #92400E; }
     @media (min-width: 992px) {

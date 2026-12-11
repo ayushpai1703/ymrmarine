@@ -50,7 +50,7 @@ include 'includes/header.php';
 .pd-table td { padding: 8px 10px; border-top: 1px solid #f1f5f9; color: #0f172a; }
 .pd-table .num { text-align: right; }
 .pd-src { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
-.pd-src.imp { background: #EEF2FF; color: #3730A3; } .pd-src.live { background: #ECFDF5; color: #047857; }
+.pd-src.imp { background: #EEF2FF; color: #3088a3; } .pd-src.live { background: #ECFDF5; color: #047857; }
 .pd-btn { display: inline-flex; align-items: center; gap: 5px; padding: 5px 11px; border-radius: 9px; font-size: 12px; font-weight: 700; text-decoration: none; border: 1.5px solid #e2e8f0; background: #fff; color: #334155; cursor: pointer; }
 .pd-btn.del { border-color: #FECACA; color: #B91C1C; background: #FEF2F2; }
 .pd-btn.del:hover { background: #B91C1C; color: #fff; }

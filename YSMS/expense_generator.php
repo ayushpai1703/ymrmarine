@@ -45,7 +45,7 @@ include 'includes/header.php';
 }
 .exp-grid .full { grid-column:1 / -1; }
 .exp-submit {
-    margin-top:16px; width:100%; background:#3b32b3; color:#fff; border:none;
+    margin-top:16px; width:100%; background:#3295b3; color:#fff; border:none;
     padding:12px; border-radius:12px; font-weight:700; font-size:14px;
 }
 .exp-meta { font-size:12px; color:var(--text-muted); margin-bottom:12px; }

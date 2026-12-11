@@ -106,7 +106,7 @@ include 'includes/header.php';
     @media (min-width: 992px) { .tc-groups { display: flex; } .tc-groups-btn { display: none !important; } }
     .tc-groups-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 14px 14px 10px; }
     .tc-groups-title { font-size: 15px; font-weight: 800; color: var(--text-dark); margin: 0; }
-    .tc-new-group { border: none; border-radius: 10px; padding: 7px 12px; font-size: 12.5px; font-weight: 700; color: #fff; background: linear-gradient(120deg, #1e3a8a, #4B2FD6); display: inline-flex; align-items: center; gap: 6px; }
+    .tc-new-group { border: none; border-radius: 10px; padding: 7px 12px; font-size: 12.5px; font-weight: 700; color: #fff; background: linear-gradient(120deg, #1e3a8a, #2fafd6); display: inline-flex; align-items: center; gap: 6px; }
     .tc-new-group:hover { filter: brightness(1.08); }
     .tc-group-list { flex: 1; min-height: 0; overflow-y: auto; padding: 0 8px 10px; }
     .tc-group-item { width: 100%; display: flex; align-items: center; gap: 10px; padding: 9px 10px; border: none; background: none; border-radius: 12px; text-align: left; color: var(--text-dark); text-decoration: none; }
@@ -343,7 +343,7 @@ include 'includes/header.php';
         return 'fa-file-lines';
     }
     function iconColor(icon) {
-        return { 'fa-file-pdf': '#dc2626', 'fa-file-word': '#2563eb', 'fa-file-excel': '#16a34a', 'fa-file-csv': '#16a34a', 'fa-file-image': '#7c3aed' }[icon] || '#64748b';
+        return { 'fa-file-pdf': '#dc2626', 'fa-file-word': '#2563eb', 'fa-file-excel': '#16a34a', 'fa-file-csv': '#16a34a', 'fa-file-image': '#3ac3ed' }[icon] || '#64748b';
     }
     function showBanner(text, kind) {
         if (!text) { els.banner.className = 'tc-banner'; els.banner.textContent = ''; return; }

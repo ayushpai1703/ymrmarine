@@ -25,7 +25,7 @@
         + '.rg-pdf-file .nm{font-weight:700;color:#0f172a;flex:1 1 160px;min-width:0;overflow-wrap:anywhere}'
         + '.rg-pdf-file .stt{flex:1 1 100%;color:#475569}.rg-pdf-file .stt.err{color:#b91c1c;font-weight:600}.rg-pdf-file .stt.ok{color:#166534}'
         + '.rg-pdf-file button,.rg-pdf-file a{min-height:36px;padding:4px 12px;border-radius:9px;border:1px solid #cbd5e1;background:#fff;font-weight:700;font-size:12px;color:#1e3a8a;text-decoration:none;display:inline-flex;align-items:center}'
-        + '.rg-pdf-bar{height:6px;border-radius:999px;background:#e2e8f0;overflow:hidden;flex:1 1 100%}.rg-pdf-bar>div{height:100%;background:linear-gradient(90deg,#2563eb,#5b2dee);width:0;transition:width .2s}'
+        + '.rg-pdf-bar{height:6px;border-radius:999px;background:#e2e8f0;overflow:hidden;flex:1 1 100%}.rg-pdf-bar>div{height:100%;background:linear-gradient(90deg,#2563eb,#2dc1ee);width:0;transition:width .2s}'
         + '.rg-pdf-read{width:100%;min-height:46px;margin-top:10px;border:0;border-radius:12px;background:#1e3a8a;color:#fff;font-weight:800}'
         + '.rg-pdf-read:disabled{opacity:.5}.rg-pdf-note{font-size:12px;margin-top:8px;text-align:left;color:#475569}'
         + '.rg-b{display:block;font-size:11.5px;line-height:1.35;margin-top:4px;border-radius:8px;padding:4px 7px}'

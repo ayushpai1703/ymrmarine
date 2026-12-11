@@ -25,15 +25,15 @@ include 'includes/header.php';
 <link rel="stylesheet" href="assets/css/list-page.css?v=<?= @filemtime(__DIR__ . '/assets/css/list-page.css') ?>">
 <style>
 /* sortable headings + month picker (rest: assets/css/list-page.css) */
-.lp .md-daychip { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; background: #F5F3FF; border: 1px solid #DDD6FE; color: #4c1d95; border-radius: 14px; padding: 9px 14px; margin-bottom: 10px; font-size: 13px; }
-.lp .md-daychip a { margin-left: auto; color: #5B2DEE; font-weight: 700; text-decoration: none; }
+.lp .md-daychip { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; background: #f4fcfe; border: 1px solid #d8f4fc; color: #1d7995; border-radius: 14px; padding: 9px 14px; margin-bottom: 10px; font-size: 13px; }
+.lp .md-daychip a { margin-left: auto; color: #2dc1ee; font-weight: 700; text-decoration: none; }
 .lp .md-daychip a:hover { text-decoration: underline; }
 .lp .md-sort { all: unset; display: flex; align-items: center; gap: 5px; cursor: pointer; width: 100%; box-sizing: border-box; }
 .lp th.num .md-sort { justify-content: flex-end; }
-.lp .md-sort:hover { color: #5B2DEE; }
+.lp .md-sort:hover { color: #2dc1ee; }
 .lp .md-sort .ar { font-size: 9px; opacity: .35; }
-.lp th[aria-sort="ascending"] .ar, .lp th[aria-sort="descending"] .ar { opacity: 1; color: #5B2DEE; }
-.lp th[aria-sort="ascending"], .lp th[aria-sort="descending"] { color: #5B2DEE; }
+.lp th[aria-sort="ascending"] .ar, .lp th[aria-sort="descending"] .ar { opacity: 1; color: #2dc1ee; }
+.lp th[aria-sort="ascending"], .lp th[aria-sort="descending"] { color: #2dc1ee; }
 .lp .lp-table tbody tr[data-href] { cursor: pointer; }
 .lp td.na { color: #94a3b8; font-weight: 700; }
 .lp .md-month { display: flex; align-items: center; gap: 8px; }
