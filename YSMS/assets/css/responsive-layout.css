@@ -4,7 +4,7 @@
     html { -webkit-text-size-adjust: 100%; }
     *, *::before, *::after { box-sizing: border-box; }
     .mobile-container { width: 100%; max-width: none !important; min-width: 0; border-radius: 0; }
-    .scroll-content { width: 100%; max-width: none !important; min-width: 0; margin-left: 0 !important; margin-right: 0 !important; }
+    .scroll-content { width: 100%; max-width: none !important; min-width: 0; margin-left: 0 !important; margin-right: 0 !important; overflow-x: hidden; }
     .scroll-content > *, .row > *, :is(.vdd-grid, .profile-desktop-grid, .avm-grid, .sr-grid, .sr-split) > * { min-width: 0; }
     .scroll-content :is(.container, .container-fluid) { max-width: 100%; }
     :is(.vd-wrap, .lp-wrap, .sl-wrap, .sr-wrap, .rc-wrap, .at-wrap, .vdd-wrap, .mvp-wrap, .doc-list-wrap) { width: 100%; min-width: 0; max-width: none !important; }
