@@ -1,0 +1,687 @@
+html { overflow-x: hidden; }
+body.ymr-public { overflow-x: hidden; max-width: 100%; }
+@media (max-width: 1100px) {
+    html {
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        --safe-top: env(safe-area-inset-top, 0px);
+        --safe-right: env(safe-area-inset-right, 0px);
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        --safe-left: env(safe-area-inset-left, 0px);
+        padding-inline: var(--safe-left) var(--safe-right);
+        padding-bottom: var(--safe-bottom);
+    }
+
+    #navbar {
+        padding-inline: var(--safe-left) var(--safe-right);
+    }
+
+    #mobile-menu {
+        max-height: calc(100vh - 66px - var(--safe-top));
+        max-height: calc(100dvh - 66px - var(--safe-top));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding-inline: calc(28px + var(--safe-left)) calc(28px + var(--safe-right));
+        padding-bottom: calc(24px + var(--safe-bottom));
+    }
+
+    #mobile-menu a,
+    #mobileMenu a,
+    .menu-toggle,
+    .member-menu summary,
+    .member-links a,
+    .member-links button {
+        min-height: 44px;
+    }
+
+    #mobile-menu a,
+    #mobileMenu a {
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar {
+        left: var(--safe-left);
+        right: var(--safe-right);
+        padding-top: var(--safe-top);
+    }
+
+    .nav-inner {
+        gap: 8px;
+    }
+
+    .menu-toggle {
+        min-width: 44px;
+        flex: 0 0 auto;
+    }
+
+    .mobile-menu.open {
+        gap: 4px;
+        max-height: calc(100vh - 88px - var(--safe-top));
+        max-height: calc(100dvh - 88px - var(--safe-top));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding-bottom: calc(16px + var(--safe-bottom));
+    }
+}
+
+@media (max-width: 1050px) {
+    html {
+        scroll-padding-top: calc(66px + env(safe-area-inset-top, 0px));
+    }
+
+    body.ymr-public {
+        padding-top: env(safe-area-inset-top, 0px);
+    }
+
+    #navbar {
+        box-sizing: border-box;
+        height: calc(66px + var(--safe-top));
+        padding-top: var(--safe-top);
+    }
+
+    #mobile-menu {
+        top: calc(66px + var(--safe-top));
+    }
+}
+
+@media (max-width: 800px) {
+    .ymr-public :is(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+        font-size: 16px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .footer-bottom-bar,
+    .footer-legal-links {
+        flex-wrap: wrap;
+    }
+
+    #footer a,
+    .footer-inner a {
+        overflow-wrap: anywhere;
+    }
+
+    #footer :is(.footer-nav-links, .footer-legal-links, .footer-contact-block) a,
+    .footer-inner a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .ymr-public .testimonials-grid {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    }
+
+
+
+
+}
+
+@media (max-width: 700px) {
+
+}
+
+@media (max-width: 380px) {
+
+}
+
+
+@media (min-width: 701px) and (max-width: 950px) and (max-height: 500px) {
+}
+/* FIX: MOBILE DATE INPUT OVERFLOW */
+/* =========================================
+   MOBILE GLOBAL COVERAGE - FLAG MARQUEE
+========================================= */
+
+.mobile-coverage {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    #ymrWorldMap,
+    .coverage-panel {
+        display: none !important;
+    }
+
+    .mobile-coverage {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow: hidden;
+        padding: 28px 0 10px;
+    }
+
+    .mobile-coverage-heading {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .mobile-coverage-heading span {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: #009BD3;
+    }
+
+    .mobile-coverage-heading h3 {
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: -1px;
+        line-height: 1.25;
+        color: #082B4A;
+        margin-top: 12px;
+    }
+
+    /* SCROLLING ROW */
+
+    .flag-marquee {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        padding: 8px 0;
+        margin-bottom: 10px;
+
+        -webkit-mask-image: linear-gradient(
+            to right,
+            transparent,
+            black 8%,
+            black 92%,
+            transparent
+        );
+
+        mask-image: linear-gradient(
+            to right,
+            transparent,
+            black 8%,
+            black 92%,
+            transparent
+        );
+    }
+
+    .flag-track {
+        display: flex;
+        width: max-content;
+        will-change: transform;
+    }
+
+    .flag-group {
+        display: flex;
+        flex-shrink: 0;
+        gap: 12px;
+        padding-right: 12px;
+    }
+
+    /* COUNTRY CARDS */
+
+    .flag-card {
+        flex-shrink: 0;
+        width: 108px;
+        height: 105px;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+
+        background: #FFFFFF;
+        border: 1px solid #D8E2E9;
+        border-radius: 12px;
+
+        box-shadow: 0 4px 12px rgba(8,43,74,0.04);
+    }
+
+    .flag-card .flag-fallback {
+        display: none;
+        font-size: 34px;
+        line-height: 32px;
+    }
+
+    .flag-card img.is-unavailable { display: none; }
+    .flag-card img.is-unavailable + .flag-fallback { display: block; }
+
+    .flag-card img {
+        width: 48px;
+        height: 32px;
+        object-fit: cover;
+        border-radius: 4px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    }
+
+    .flag-card .region-icon {
+        font-size: 32px;
+        line-height: 32px;
+    }
+
+    .flag-card span {
+        font-size: 12px;
+        font-weight: 600;
+        color: #082B4A;
+        text-align: center;
+    }
+
+    /* ANIMATION */
+
+    .scroll-left {
+        animation: flagsLeft 25s linear infinite;
+    }
+
+    .scroll-right {
+        animation: flagsRight 28s linear infinite;
+    }
+
+    @keyframes flagsLeft {
+        from {
+            transform: translate3d(0, 0, 0);
+        }
+        to {
+            transform: translate3d(calc(0px - var(--flag-distance)), 0, 0);
+        }
+    }
+
+    @keyframes flagsRight {
+        from {
+            transform: translate3d(calc(0px - var(--flag-distance)), 0, 0);
+        }
+        to {
+            transform: translate3d(0, 0, 0);
+        }
+    }
+
+    .mobile-coverage.is-paused .flag-track {
+        animation-play-state: paused;
+    }
+
+    .flag-motion-control {
+        display: block;
+        margin: 12px auto;
+        padding: 10px;
+        background: transparent;
+        border: none;
+        color: #607487;
+        font-size: 12px;
+        cursor: pointer;
+    }
+
+    /* ENQUIRY BUTTON */
+
+    .mobile-coverage-cta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        margin-top: 18px;
+        padding: 18px 22px;
+
+        background: #082B4A;
+        color: #FFFFFF;
+        border-radius: 8px;
+
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .flag-marquee {
+        overflow-x: auto;
+        mask-image: none;
+        -webkit-mask-image: none;
+    }
+
+    .flag-motion-control {
+        display: none;
+    }
+}
+/* Hide desktop coverage components on mobile */
+
+@media screen and (max-width: 768px) {
+
+    #ymrWorldMap,
+    .coverage-panel,
+    .flag-motion-control {
+        display: none !important;
+    }
+
+    .mobile-coverage {
+        padding-bottom: 0;
+        margin-bottom: 0;
+    }
+
+    .mobile-coverage-cta {
+        margin-top: 20px;
+        margin-bottom: 0;
+    }
+}
+/* Hide original map and coverage panel on mobile */
+
+@media screen and (max-width: 768px) {
+
+    #global-coverage .global-coverage-panel,
+    #global-coverage .global-map-wrapper,
+    #global-coverage #ymrWorldMap,
+    #global-coverage .flag-motion-control {
+        display: none !important;
+    }
+
+    #global-coverage .global-coverage-layout {
+        gap: 0 !important;
+    }
+
+    #global-coverage .mobile-coverage {
+        display: block !important;
+        padding-bottom: 0;
+        margin-bottom: 0;
+    }
+}
+
+/* =========================================
+   WHY YMR — MOBILE SWIPE CAROUSEL
+========================================= */
+
+#why-ymr .why-mobile-navigation {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    #why-ymr {
+        padding: 55px 6%;
+    }
+
+    #why-ymr .why-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    /* Hide desktop selection menu */
+
+    #why-ymr .why-options {
+        display: none;
+    }
+
+    #why-ymr .why-label {
+        margin-bottom: 18px;
+    }
+
+    #why-ymr #why-title {
+        font-size: clamp(32px, 8vw, 42px);
+        line-height: 1.15;
+        letter-spacing: -1.5px;
+        margin-bottom: 16px;
+    }
+
+    #why-ymr .why-description {
+        font-size: 14px;
+        line-height: 1.75;
+        margin-bottom: 0;
+    }
+
+    /* Image card */
+
+    #why-ymr .why-visual {
+        width: 100%;
+        min-width: 0;
+        min-height: 430px;
+        border-radius: 14px;
+
+        display: flex;
+        align-items: flex-end;
+
+        touch-action: pan-y pinch-zoom;
+    }
+
+    #why-ymr .why-image {
+        background-position: center;
+        background-size: cover;
+    }
+
+    #why-ymr .why-visual:hover .why-image {
+        transform: none;
+    }
+
+    #why-ymr .why-image-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(8,43,74,0.05) 0%,
+            rgba(8,43,74,0.25) 25%,
+            rgba(8,43,74,0.85) 65%,
+            rgba(8,43,74,0.98) 100%
+        );
+    }
+
+    #why-ymr .why-visual-content {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        padding: 28px 24px;
+    }
+
+    #why-ymr .why-visual-number {
+        font-size: 38px;
+        font-weight: 300;
+        margin-bottom: 20px;
+    }
+
+    #why-ymr .why-visual-category {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 12px;
+    }
+
+    #why-ymr #whyHeading {
+        font-size: 28px;
+        line-height: 1.2;
+        letter-spacing: -0.8px;
+        margin-bottom: 14px;
+    }
+
+    #why-ymr #whyText {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    /* Hide original progress bar */
+
+    #why-ymr .why-progress {
+        display: none;
+    }
+
+    /* Mobile navigation */
+
+    #why-ymr .why-mobile-navigation {
+        display: block;
+        width: 100%;
+    }
+
+    #why-ymr .why-carousel-controls {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    /* Navigation arrows */
+
+    #why-ymr .why-carousel-arrow {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 46px;
+        height: 46px;
+        flex-shrink: 0;
+
+        border: 1px solid rgba(255,255,255,0.25);
+        border-radius: 50%;
+
+        background: rgba(255,255,255,0.06);
+        color: #FFFFFF;
+
+        font-size: 23px;
+        cursor: pointer;
+    }
+
+    #why-ymr .why-carousel-arrow:active {
+        background: #009BD3;
+        border-color: #009BD3;
+    }
+
+    /* Pagination dots */
+
+    #why-ymr .why-carousel-dots {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+    }
+
+    #why-ymr .why-dot {
+        width: 26px;
+        height: 44px;
+        display: grid;
+        place-items: center;
+        border: none;
+        padding: 0;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    #why-ymr .why-dot::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 10px;
+        background: rgba(255,255,255,0.30);
+        transition: width 0.25s, background 0.25s;
+    }
+
+    #why-ymr .why-dot.active::before {
+        width: 22px;
+        background: #65D8FF;
+    }
+
+    #why-ymr .why-dot:focus-visible,
+    #why-ymr .why-carousel-arrow:focus-visible {
+        outline: 2px solid #65D8FF;
+        outline-offset: 2px;
+    }
+
+    #why-ymr .why-swipe-hint {
+        text-align: center;
+        color: #9BB8CD;
+        font-size: 11px;
+        letter-spacing: 1px;
+        margin: 14px 0 0;
+    }
+}
+/* =========================================
+   WHY YMR - MOBILE CAROUSEL CONTROLS FIX
+========================================= */
+
+.why-mobile-navigation {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    .why-mobile-navigation {
+        display: block !important;
+        width: 100%;
+        margin-top: 24px;
+    }
+
+    .why-carousel-controls {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center;
+        justify-content: center;
+        gap: 22px;
+        width: 100%;
+    }
+
+    .why-carousel-arrow {
+        appearance: none;
+        -webkit-appearance: none;
+
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        padding: 0;
+
+        border: 1px solid rgba(255,255,255,0.25);
+        border-radius: 50%;
+
+        background: rgba(255,255,255,0.06);
+        color: #FFFFFF;
+
+        font-size: 22px;
+        cursor: pointer;
+    }
+
+    .why-carousel-arrow:active {
+        background: #009BD3;
+        border-color: #009BD3;
+    }
+
+    .why-carousel-dots {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .why-dot {
+        appearance: none;
+        -webkit-appearance: none;
+
+        display: block;
+        width: 7px;
+        height: 7px;
+        padding: 0;
+
+        border: none;
+        border-radius: 20px;
+
+        background: rgba(255,255,255,0.30);
+        cursor: pointer;
+
+        transition: width 0.3s ease,
+                    background 0.3s ease;
+    }
+
+    .why-dot::before {
+        display: none !important;
+    }
+
+    .why-dot.active {
+        width: 24px;
+        background: #65D8FF;
+    }
+
+    .why-swipe-hint {
+        display: block;
+        text-align: center;
+        color: #9BB8CD;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        margin: 16px 0 0;
+    }
+}

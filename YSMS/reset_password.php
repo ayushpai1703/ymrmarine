@@ -69,7 +69,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-    :root { --primary-bg:#0b1e46; --accent-purple:#3b32b3; }
+    :root { --primary-bg:#0b1e46; --accent-purple:#3295b3; }
     * { box-sizing: border-box; }
     body {
         font-family:'Lexend',sans-serif; margin:0; min-height:100vh;
@@ -96,7 +96,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         animation: floatIn .55s cubic-bezier(.2,.8,.2,1);
     }
     @keyframes floatIn { from{opacity:0; transform:translateY(16px);} to{opacity:1; transform:translateY(0);} }
-    .auth-icon { width:56px; height:56px; border-radius:16px; background:rgba(59,50,179,.35); display:flex; align-items:center; justify-content:center; font-size:22px; margin:0 auto 18px; }
+    .auth-icon { width:56px; height:56px; border-radius:16px; background:rgba(50,149,179,.35); display:flex; align-items:center; justify-content:center; font-size:22px; margin:0 auto 18px; }
     h1 { font-size:20px; font-weight:700; text-align:center; margin:0 0 6px; }
     p.sub { text-align:center; color:rgba(255,255,255,.7); font-size:13px; margin:0 0 26px; }
     .form-label { font-size:12px; font-weight:600; color:rgba(255,255,255,.75); margin-bottom:6px; }
@@ -105,19 +105,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         border-radius:12px; padding:12px 14px; font-size:15px;
     }
     .form-control::placeholder { color:rgba(255,255,255,.45); }
-    .form-control:focus { background:rgba(255,255,255,.12); border-color:#7c72e0; box-shadow:0 0 0 3px rgba(124,114,224,.25); color:#fff; }
+    .form-control:focus { background:rgba(255,255,255,.12); border-color:#72c6e0; box-shadow:0 0 0 3px rgba(114,198,224,.25); color:#fff; }
     .field-wrap { position: relative; }
     .field-wrap input { padding-right: 44px; }
     .field-wrap .toggle-pass { position:absolute; right:12px; top:50%; transform:translateY(-50%); color:rgba(255,255,255,.5); cursor:pointer; background:none; border:none; padding:6px; font-size:14px; }
     .field-wrap .toggle-pass:hover { color:#fff; }
     .btn-primary-glow {
-        width:100%; background:linear-gradient(135deg,#4338ca,#0ea5e9); border:none; color:#fff;
+        width:100%; background:linear-gradient(135deg,#38a8ca,#0ea5e9); border:none; color:#fff;
         padding:13.5px; border-radius:13px; font-weight:700; font-size:15px; margin-top:8px;
         display:flex; align-items:center; justify-content:center; gap:8px;
-        box-shadow: 0 12px 28px rgba(59,50,179,.4);
+        box-shadow: 0 12px 28px rgba(50,149,179,.4);
         transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;
     }
-    .btn-primary-glow:hover { transform:translateY(-2px); box-shadow:0 16px 34px rgba(59,50,179,.5); }
+    .btn-primary-glow:hover { transform:translateY(-2px); box-shadow:0 16px 34px rgba(50,149,179,.5); }
     .btn-primary-glow:disabled { opacity:.75; cursor:progress; transform:none; }
     .btn-primary-glow .fa-spinner { animation: spin .7s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }

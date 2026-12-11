@@ -211,14 +211,14 @@ include 'includes/header.php';
    button itself is PHP-gated to Admin/assigned-Surveyor. */
 .doc-replace-btn {
     display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border-color);
-    background: #fff; color: #3b32b3; border-radius: 8px; padding: 0 10px; height: 32px; font-size: 11.5px; font-weight: 650;
+    background: #fff; color: #3295b3; border-radius: 8px; padding: 0 10px; height: 32px; font-size: 11.5px; font-weight: 650;
 }
-.doc-replace-btn:hover { border-color: #3b32b3; background: #eef2ff; }
+.doc-replace-btn:hover { border-color: #3295b3; background: #eef2ff; }
 .doc-view-btn {
     display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);
     background: #fff; color: var(--text-muted); border-radius: 8px; width: 32px; height: 32px; font-size: 13px;
 }
-.doc-view-btn:hover { color: #3b32b3; border-color: #3b32b3; }
+.doc-view-btn:hover { color: #3295b3; border-color: #3295b3; }
 .doc-actions-row { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
 @media (min-width: 992px) {
     .scroll-content .detail-header-card {
@@ -294,10 +294,10 @@ include 'includes/header.php';
         border-bottom: 1px solid #f1f5f9;
     }
     .recovery-edit-toggle {
-        border: none; background: #F3EEFE; color: #5B2DEE; width: 30px; height: 30px;
+        border: none; background: #eefafe; color: #2dc1ee; width: 30px; height: 30px;
         border-radius: 9px; font-size: 12px; cursor: pointer; flex: none; margin-left: auto;
     }
-    .recovery-edit-toggle:hover { background: #E9E2FE; }
+    .recovery-edit-toggle:hover { background: #e3f7fd; }
     .recovery-block .recovery-edit-form { display: none; }
     .recovery-block.editing .recovery-display { display: none; }
     .recovery-block.editing .recovery-edit-form { display: block; }
@@ -319,7 +319,7 @@ include 'includes/header.php';
             display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
             font-size: 13px; font-weight: 600; color: #64748b; text-decoration: none;
         }
-        .vdd-back:hover { color: #5B2DEE; }
+        .vdd-back:hover { color: #2dc1ee; }
         .vdd-back-icon {
             width: 32px; height: 32px; border-radius: 10px; background: #fff;
             border: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center;
@@ -374,7 +374,7 @@ include 'includes/header.php';
         .vdd-info-row {
             display: flex; align-items: center; gap: 14px; padding: 13px 12px; border-radius: 12px;
         }
-        .vdd-info-row.alt { background: #FAFAFE; }
+        .vdd-info-row.alt { background: #fafdfe; }
         .vdd-info-icon {
             width: 34px; height: 34px; border-radius: 10px; flex: none;
             display: flex; align-items: center; justify-content: center; font-size: 14px;
@@ -412,11 +412,11 @@ include 'includes/header.php';
             width: 100%; box-sizing: border-box; border: 1.5px solid #e2e8f0; border-radius: 12px;
             padding: 10px 14px; font-size: 13.5px; color: #0f172a; font-family: inherit; background: #F8FAFC;
         }
-        .vdd-field input:focus { outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); background: #fff; }
+        .vdd-field input:focus { outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); background: #fff; }
         .vdd-save-btn {
-            width: 100%; border: none; background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff;
+            width: 100%; border: none; background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff;
             height: 44px; border-radius: 12px; font-weight: 800; font-size: 13px; cursor: pointer;
-            box-shadow: 0 8px 18px rgba(75,47,214,.28);
+            box-shadow: 0 8px 18px rgba(47,175,214,.28);
         }
         .vdd-alert { border-radius: 12px; padding: 10px 14px; font-size: 12.5px; font-weight: 600; margin-bottom: 12px; }
         .vdd-alert-success { background: #D1FAE5; color: #065f46; }
@@ -433,15 +433,15 @@ include 'includes/header.php';
         .vdd-file-meta { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
         .vdd-file-dl {
             flex: none; width: 34px; height: 34px; border-radius: 10px; background: #F8FAFC; border: 1px solid #e2e8f0;
-            color: #5B2DEE; display: flex; align-items: center; justify-content: center; text-decoration: none !important;
+            color: #2dc1ee; display: flex; align-items: center; justify-content: center; text-decoration: none !important;
         }
-        .vdd-file-dl:hover { background: #5B2DEE; color: #fff; border-color: #5B2DEE; }
+        .vdd-file-dl:hover { background: #2dc1ee; color: #fff; border-color: #2dc1ee; }
         .vdd-file-empty { text-align: center; padding: 30px 20px; color: #94a3b8; font-size: 12.5px; }
 
         .vdd-invoice-btn {
             display: flex; align-items: center; justify-content: center; gap: 8px;
             width: 100%; border: none; border-radius: 14px; height: 48px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff !important; font-weight: 800; font-size: 13.5px;
+            background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff !important; font-weight: 800; font-size: 13.5px;
             text-decoration: none !important; box-shadow: 0 10px 22px rgba(75,47,214,.3);
         }
         .vdd-expenses-btn {
@@ -660,12 +660,12 @@ $renderCompletedAddFiles = function (string $variant) use ($survey) {
                 <div>
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#4F46E5;"><i class="fa-solid fa-timeline"></i></div>
+                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#46c0e5;"><i class="fa-solid fa-timeline"></i></div>
                             <div class="vdd-card-head-title">Timeline</div>
                         </div>
                         <div class="vdd-info-rows">
                             <div class="vdd-info-row">
-                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#4F46E5;"><i class="fa-regular fa-calendar-plus"></i></div>
+                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#46c0e5;"><i class="fa-regular fa-calendar-plus"></i></div>
                                 <div class="vdd-info-label">Survey Assigned<?= aie('appointment_date') ?></div>
                                 <div><span class="vdd-badge-soft" data-testid="cd-assigned-desktop"><?= $cdAssignedDate ?></span></div>
                             </div>
@@ -684,17 +684,17 @@ $renderCompletedAddFiles = function (string $variant) use ($survey) {
 
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:#F3EEFE;color:#5B2DEE;"><i class="fa-solid fa-file-lines"></i></div>
+                            <div class="vdd-card-head-icon" style="background:#eefafe;color:#2dc1ee;"><i class="fa-solid fa-file-lines"></i></div>
                             <div class="vdd-card-head-title">Survey Records</div>
                         </div>
                         <div class="vdd-info-rows">
                             <div class="vdd-info-row">
-                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#4F46E5;"><i class="fa-solid fa-hashtag"></i></div>
+                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#46c0e5;"><i class="fa-solid fa-hashtag"></i></div>
                                 <div class="vdd-info-label">Report No<?= aie('report_number') ?></div>
                                 <div class="vdd-info-value"><?= !empty($survey['report_number']) ? sanitize($survey['report_number']) : '—' ?></div>
                             </div>
                             <div class="vdd-info-row alt">
-                                <div class="vdd-info-icon" style="background:#F3EEFE;color:#5B2DEE;"><i class="fa-solid fa-file-circle-check"></i></div>
+                                <div class="vdd-info-icon" style="background:#eefafe;color:#2dc1ee;"><i class="fa-solid fa-file-circle-check"></i></div>
                                 <div class="vdd-info-label">Survey Type<?= aie('survey_type_ids') ?></div>
                                 <div><span class="vdd-badge"><span class="dot"></span><?= sanitize(getCombinedSurveyTypeNames($db, $survey['survey_type_ids'] ?? '', $survey['type_name'] ?? 'N/A')) ?></span></div>
                             </div>
@@ -709,7 +709,7 @@ $renderCompletedAddFiles = function (string $variant) use ($survey) {
                                 <div class="vdd-info-value"><?= sanitize($survey['agent_name']) ?></div>
                             </div>
                             <div class="vdd-info-row" data-testid="cd-surveyor-desktop">
-                                <div class="vdd-info-icon" style="background:#EEF2FF;color:#4F46E5;"><i class="fa-solid fa-user-tie"></i></div>
+                                <div class="vdd-info-icon" style="background:#EEF2FF;color:#46c0e5;"><i class="fa-solid fa-user-tie"></i></div>
                                 <div class="vdd-info-label">Surveyor<?= aie('surveyors') ?></div>
                                 <div class="vdd-info-value"><?= sanitize($cd_surveyor_name ?: '—') ?></div>
                             </div>
@@ -806,7 +806,7 @@ $renderCompletedAddFiles = function (string $variant) use ($survey) {
 
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#4F46E5;"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#46c0e5;"><i class="fa-solid fa-cloud-arrow-down"></i></div>
                             <div class="vdd-card-head-title">Dossier Archive (All Uploaded Files)</div>
                         </div>
                         <div class="vdd-card-body">
@@ -955,13 +955,13 @@ $renderCompletedAddFiles = function (string $variant) use ($survey) {
     .remarks-section { padding: 0 12px 24px; }
     .remarks-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 20px; box-shadow: 0 4px 20px rgba(15,23,42,.05); max-width: 100%; }
     .remarks-card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
-    .remarks-card-head-icon { width: 34px; height: 34px; border-radius: 10px; flex: none; background: linear-gradient(135deg, #8B7CF6, #4B2FD6); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+    .remarks-card-head-icon { width: 34px; height: 34px; border-radius: 10px; flex: none; background: linear-gradient(135deg, #7dd9f4, #2fafd6); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 14px; }
     .remarks-card-head-title { font-size: 15px; font-weight: 800; color: #0f172a; }
     .remarks-card-head-sub { font-size: 11.5px; color: #94a3b8; font-weight: 500; margin-top: 1px; }
 
     .remarks-alert { background: #FEF2F2; border: 1.5px solid #FECACA; color: #991B1B; border-radius: 10px; padding: 10px 14px; font-size: 12.5px; font-weight: 600; margin-bottom: 12px; }
     .remarks-textarea { width: 100%; min-height: 110px; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 12px 14px; font-size: 13.5px; font-family: inherit; color: #1e293b; background: #F8FAFC; resize: vertical; }
-    .remarks-textarea:focus { outline: none; border-color: #A78BFA; background: #fff; box-shadow: 0 0 0 4px rgba(91,45,238,.12); }
+    .remarks-textarea:focus { outline: none; border-color: #8fdef6; background: #fff; box-shadow: 0 0 0 4px rgba(45,193,238,.12); }
 
     .remarks-attach-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
     .remarks-attach-btn { display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 10px; background: #F1F5F9; color: #334155; font-size: 12.5px; font-weight: 700; cursor: pointer; border: 1.5px dashed #cbd5e1; }
@@ -972,8 +972,8 @@ $renderCompletedAddFiles = function (string $variant) use ($survey) {
     .remarks-file-row .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .remarks-file-row .remove-btn { border: none; background: none; color: #DC2626; cursor: pointer; font-size: 12px; flex: none; padding: 2px 6px; }
 
-    .remarks-save-btn { display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 12px; padding: 11px 20px; margin-top: 14px; font-size: 13px; font-weight: 700; cursor: pointer; background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; box-shadow: 0 6px 16px rgba(75,47,214,.28); }
-    .remarks-save-btn:hover { box-shadow: 0 10px 22px rgba(75,47,214,.38); }
+    .remarks-save-btn { display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 12px; padding: 11px 20px; margin-top: 14px; font-size: 13px; font-weight: 700; cursor: pointer; background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; box-shadow: 0 6px 16px rgba(47,175,214,.28); }
+    .remarks-save-btn:hover { box-shadow: 0 10px 22px rgba(47,175,214,.38); }
     .remarks-readonly-note { font-size: 12.5px; color: #64748b; background: #F8FAFC; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 14px; }
 
     .remarks-list { margin-top: 18px; display: flex; flex-direction: column; gap: 12px; }
@@ -987,7 +987,7 @@ $renderCompletedAddFiles = function (string $variant) use ($survey) {
     .remarks-delete-btn:hover { color: #DC2626; }
     .remarks-item-text { font-size: 13px; color: #334155; line-height: 1.55; white-space: pre-wrap; word-break: break-word; }
     .remarks-item-attachments { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .remarks-attachment-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; background: #EEF2FF; color: #4338CA; font-size: 11.5px; font-weight: 600; text-decoration: none; }
+    .remarks-attachment-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; background: #EEF2FF; color: #38a8ca; font-size: 11.5px; font-weight: 600; text-decoration: none; }
     .remarks-attachment-chip:hover { background: #E0E7FF; }
 
     @media (min-width: 992px) {

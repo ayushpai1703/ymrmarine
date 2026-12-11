@@ -211,10 +211,10 @@ include 'includes/header.php';
 
         .vdd-hero {
             position: relative; overflow: hidden; border-radius: 22px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 26px 30px; margin-bottom: 18px;
             display: flex; align-items: center; gap: 16px;
-            box-shadow: 0 14px 34px rgba(30,27,107,.22);
+            box-shadow: 0 14px 34px rgba(27,88,107,.22);
         }
         .vdd-hero-icon-bg {
             position: absolute; right: -26px; top: -40px; font-size: 170px; color: rgba(255,255,255,.07);
@@ -237,7 +237,7 @@ include 'includes/header.php';
         }
         .tpl-panel-icon {
             width: 30px; height: 30px; border-radius: 9px; flex: none; margin-right: 10px;
-            background: linear-gradient(135deg, #8B7CF6, #4B2FD6); color: #fff !important;
+            background: linear-gradient(135deg, #7dd9f4, #2fafd6); color: #fff !important;
             display: inline-flex; align-items: center; justify-content: center; font-size: 13px;
         }
         .template-upload-form input[type=text],
@@ -247,12 +247,12 @@ include 'includes/header.php';
             font-size: 13.5px; background: #F8FAFC; color: #0f172a;
         }
         .template-upload-form input:focus, .template-upload-form .form-control:focus {
-            outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); background: #fff;
+            outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); background: #fff;
         }
         .template-upload-form button {
             border: none; border-radius: 12px; height: 46px; padding: 0 18px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff; font-weight: 800; font-size: 13px;
-            box-shadow: 0 8px 18px rgba(75,47,214,.28); align-self: flex-start;
+            background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff; font-weight: 800; font-size: 13px;
+            box-shadow: 0 8px 18px rgba(47,175,214,.28); align-self: flex-start;
         }
 
         .template-empty {
@@ -276,13 +276,13 @@ include 'includes/header.php';
             font-size: 13.5px; color: #334155; vertical-align: middle;
         }
         .templates-modern-table tbody tr:last-child td { border-bottom: 0; }
-        .templates-modern-table tbody tr:hover { background: #FAF8FF; }
+        .templates-modern-table tbody tr:hover { background: #f9fdfe; }
         .templates-modern-table .tpl-name {
             font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 12px;
         }
         .templates-modern-table .tpl-name i {
             width: 36px; height: 36px; border-radius: 11px;
-            background: linear-gradient(135deg, #EEF2FF, #DCE3FF); color: #4F46E5;
+            background: linear-gradient(135deg, #EEF2FF, #DCE3FF); color: #46c0e5;
             display: inline-flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;
         }
         .templates-modern-table .tpl-type {
@@ -310,8 +310,8 @@ include 'includes/header.php';
         }
         .templates-modern-table .template-rename-form button {
             border: none; border-radius: 999px; height: 36px; padding: 0 16px;
-            background: #5B2DEE; color: #fff; font-weight: 700; font-size: 12px; align-self: flex-start;
-            box-shadow: 0 6px 14px rgba(91,45,238,.28);
+            background: #2dc1ee; color: #fff; font-weight: 700; font-size: 12px; align-self: flex-start;
+            box-shadow: 0 6px 14px rgba(45,193,238,.28);
         }
     }
     .template-icon { width: 48px; height: 48px; border-radius: 13px; background: #eff6ff; color: #1d4ed8; display: flex; align-items: center; justify-content: center; font-size: 22px; flex: 0 0 auto; }
@@ -479,7 +479,7 @@ include 'includes/header.php';
     </main>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-<?php if ($template_upload_success): ?><script>Swal.fire({icon:'success',title:'Template Uploaded',text:'The Word template is now available in the Report Generator.',confirmButtonColor:'#3b32b3'});</script><?php endif; ?>
+<?php if ($template_upload_success): ?><script>Swal.fire({icon:'success',title:'Template Uploaded',text:'The Word template is now available in the Report Generator.',confirmButtonColor:'#3295b3'});</script><?php endif; ?>
 <?php
 include 'includes/nav.php';
 include 'includes/footer.php';

@@ -35,7 +35,27 @@ $sidebar_logo_path = 'assets/images/logo.png';
 $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
 ?>
 
-<div class="bottom-nav-bar" data-testid="global-navigation">
+<style>
+
+@media (min-width: 992px) {
+    #ysms-navigation {
+        inset: 0 auto 0 0 !important;
+        height: 100vh;
+        height: 100dvh !important;
+        max-height: none;
+        margin: 0;
+        border-radius: 0 !important;
+        transform: none !important;
+        box-sizing: border-box;
+    }
+    #ysms-navigation .desktop-sidebar-nav-scroll { min-height: 0; overscroll-behavior: contain; }
+    #ysms-navigation .desktop-sidebar-nav-scroll > * { flex-shrink: 0; }
+    #ysms-navigation .desktop-sidebar-brand { padding: 22px 18px 20px; }
+    #ysms-navigation .desktop-sidebar-brand-text { min-width: 0; }
+    #ysms-navigation .desktop-sidebar-brand-text span { white-space: nowrap; font-size: 10px; }
+}
+</style>
+<div id="ysms-navigation" class="bottom-nav-bar" data-testid="global-navigation">
     <!-- Brand (desktop sidebar only) — logo image if present, else anchor icon -->
     <div class="desktop-sidebar-brand" data-testid="desktop-sidebar-brand">
         <div class="desktop-sidebar-mark<?= $sidebar_has_logo ? ' has-logo' : '' ?>">
@@ -109,7 +129,6 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         <a href="invoices.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'invoices.php') ? 'active' : '' ?>" data-testid="navigation-invoices-link">
             <i class="fa-solid fa-file-invoice-dollar"></i>
             <span>Invoices</span>
-            <b class="badge rounded-pill ms-auto nav-tag-badge" style="background:#16A34A;font-size:9.5px;letter-spacing:.04em" data-testid="nav-invoices-new-badge">NEW</b>
         </a>
         <?php endif; ?>
         <a href="completed.php" class="nav-item-btn <?= ($current_page == 'completed.php') ? 'active' : '' ?>" data-testid="navigation-completed-link">
@@ -145,7 +164,6 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
             <span>Monthly Data</span>
         </a>
         <?php endif; ?>
-
         <?php if ($user_role === 'Admin'): ?>
         <!-- Desktop sidebar + mobile drawer. Sales Team, Word / Photo Templates, Possible Duplicates,
              Login Activity and Formats open from Admin Controls. -->

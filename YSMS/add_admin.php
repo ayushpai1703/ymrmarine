@@ -90,7 +90,7 @@ include 'includes/header.php';
         .surveyor-grid { grid-template-columns: 1fr; }
     }
     .btn-save-surveyor {
-        width: 100%; background: #3b32b3; color: #fff; border: none; padding: 12px; border-radius: 12px;
+        width: 100%; background: #3295b3; color: #fff; border: none; padding: 12px; border-radius: 12px;
         font-weight: 700; font-size: 14px; margin-top: 8px;
     }
 </style>

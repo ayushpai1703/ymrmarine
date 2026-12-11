@@ -166,14 +166,14 @@ include 'includes/header.php';
    button itself is PHP-gated to Admin/assigned-Surveyor. */
 .doc-replace-btn {
     display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border-color);
-    background: #fff; color: #3b32b3; border-radius: 8px; padding: 0 10px; height: 32px; font-size: 11.5px; font-weight: 650;
+    background: #fff; color: #3295b3; border-radius: 8px; padding: 0 10px; height: 32px; font-size: 11.5px; font-weight: 650;
 }
-.doc-replace-btn:hover { border-color: #3b32b3; background: #eef2ff; }
+.doc-replace-btn:hover { border-color: #3295b3; background: #eef2ff; }
 .doc-view-btn {
     display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);
     background: #fff; color: var(--text-muted); border-radius: 8px; width: 32px; height: 32px; font-size: 13px;
 }
-.doc-view-btn:hover { color: #3b32b3; border-color: #3b32b3; }
+.doc-view-btn:hover { color: #3295b3; border-color: #3295b3; }
 .doc-actions-row { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
 @media (min-width: 992px) {
     .detail-bottom-row {
@@ -300,7 +300,7 @@ include 'includes/header.php';
             display: flex; align-items: center; gap: 10px; margin-bottom: 10px;
             font-size: 13px; font-weight: 600; color: #64748b; text-decoration: none;
         }
-        .vdd-back:hover { color: #5B2DEE; }
+        .vdd-back:hover { color: #2dc1ee; }
         .vdd-back-icon {
             width: 32px; height: 32px; border-radius: 10px; background: #fff;
             border: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center;
@@ -309,10 +309,10 @@ include 'includes/header.php';
 
         .vdd-hero {
             position: relative; overflow: hidden; border-radius: 22px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 26px 30px; margin-bottom: 18px;
             display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
-            box-shadow: 0 14px 34px rgba(30,27,107,.22);
+            box-shadow: 0 14px 34px rgba(27,88,107,.22);
         }
         .vdd-hero-icon-bg {
             position: absolute; right: -26px; top: -40px; font-size: 190px; color: rgba(255,255,255,.07);
@@ -356,7 +356,7 @@ include 'includes/header.php';
         .vdd-info-row {
             display: flex; align-items: center; gap: 14px; padding: 13px 12px; border-radius: 12px;
         }
-        .vdd-info-row.alt { background: #FAFAFE; }
+        .vdd-info-row.alt { background: #fafdfe; }
         .vdd-info-icon {
             width: 34px; height: 34px; border-radius: 10px; flex: none;
             display: flex; align-items: center; justify-content: center; font-size: 14px;
@@ -394,11 +394,11 @@ include 'includes/header.php';
             width: 100%; box-sizing: border-box; border: 1.5px solid #e2e8f0; border-radius: 12px;
             padding: 10px 14px; font-size: 13.5px; color: #0f172a; font-family: inherit; background: #F8FAFC;
         }
-        .vdd-field input:focus { outline: none; border-color: #A78BFA; box-shadow: 0 0 0 4px rgba(91,45,238,.12); background: #fff; }
+        .vdd-field input:focus { outline: none; border-color: #8fdef6; box-shadow: 0 0 0 4px rgba(45,193,238,.12); background: #fff; }
         .vdd-save-btn {
-            width: 100%; border: none; background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff;
+            width: 100%; border: none; background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff;
             height: 44px; border-radius: 12px; font-weight: 800; font-size: 13px; cursor: pointer;
-            box-shadow: 0 8px 18px rgba(75,47,214,.28);
+            box-shadow: 0 8px 18px rgba(47,175,214,.28);
         }
         .vdd-alert { border-radius: 12px; padding: 10px 14px; font-size: 12.5px; font-weight: 600; margin-bottom: 12px; }
         .vdd-alert-success { background: #D1FAE5; color: #065f46; }
@@ -435,10 +435,10 @@ include 'includes/header.php';
             display: flex; align-items: center; justify-content: center; cursor: pointer;
         }
         .vdd-add-more-btn {
-            width: 100%; margin-top: 10px; border: 1.5px dashed #C7D2E0; background: #fff; color: #5B2DEE;
+            width: 100%; margin-top: 10px; border: 1.5px dashed #C7D2E0; background: #fff; color: #2dc1ee;
             border-radius: 12px; padding: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer;
         }
-        .vdd-add-more-btn:hover { background: #FAF8FF; }
+        .vdd-add-more-btn:hover { background: #f9fdfe; }
 
         .vdd-btn-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
         .vdd-btn-row > * {
@@ -446,7 +446,7 @@ include 'includes/header.php';
             font-weight: 800; font-size: 12.5px; color: #fff !important; text-decoration: none !important;
             display: inline-flex; align-items: center; justify-content: center; gap: 7px; cursor: pointer;
         }
-        .vdd-btn-primary { background: linear-gradient(120deg, #1E1B6B, #4B2FD6); box-shadow: 0 8px 18px rgba(75,47,214,.28); }
+        .vdd-btn-primary { background: linear-gradient(120deg, #1b586b, #2fafd6); box-shadow: 0 8px 18px rgba(47,175,214,.28); }
         .vdd-btn-green { background: #16A34A; box-shadow: 0 8px 18px rgba(22,163,74,.25); }
         .vdd-btn-blue { background: #2563EB; box-shadow: 0 8px 18px rgba(37,99,235,.25); }
 
@@ -460,16 +460,16 @@ include 'includes/header.php';
         .vdd-file-name { font-size: 12.5px; font-weight: 700; color: #0f172a; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 260px; }
         .vdd-file-dl {
             flex: none; width: 34px; height: 34px; border-radius: 10px; background: #F8FAFC; border: 1px solid #e2e8f0;
-            color: #5B2DEE; display: flex; align-items: center; justify-content: center; text-decoration: none !important;
+            color: #2dc1ee; display: flex; align-items: center; justify-content: center; text-decoration: none !important;
         }
-        .vdd-file-dl:hover { background: #5B2DEE; color: #fff; border-color: #5B2DEE; }
+        .vdd-file-dl:hover { background: #2dc1ee; color: #fff; border-color: #2dc1ee; }
         .vdd-file-empty { text-align: center; padding: 30px 20px; color: #94a3b8; font-size: 12.5px; }
 
         .vdd-invoice-btn {
             display: flex; align-items: center; justify-content: center; gap: 8px;
             width: 100%; border: none; border-radius: 14px; height: 48px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6); color: #fff !important; font-weight: 800; font-size: 13.5px;
-            text-decoration: none !important; box-shadow: 0 10px 22px rgba(75,47,214,.3);
+            background: linear-gradient(120deg, #1b586b, #2fafd6); color: #fff !important; font-weight: 800; font-size: 13.5px;
+            text-decoration: none !important; box-shadow: 0 10px 22px rgba(47,175,214,.3);
         }
     }
 </style>
@@ -620,9 +620,9 @@ include 'includes/header.php';
             <div style="padding:0 16px 6px">
                 <div style="display:flex;gap:8px">
                     <input type="email" placeholder="To — Master's email" data-redelivery-to aria-label="To — Master's email" data-testid="redelivery-to-input" style="flex:1;min-width:0;box-sizing:border-box;border:1.5px solid #d6e0ee;border-radius:14px;padding:10px 12px;font-size:13px">
-                    <button type="button" data-redelivery-fetch data-testid="redelivery-fetch-button" style="border:0;border-radius:14px;background:linear-gradient(135deg,#4B2FD6,#7C3AED);color:#fff;font-weight:700;font-size:12.5px;padding:0 12px;white-space:nowrap;cursor:pointer"><i class="fa-solid fa-magnifying-glass"></i> Fetch Master Email</button>
+                    <button type="button" data-redelivery-fetch data-testid="redelivery-fetch-button" style="border:0;border-radius:14px;background:linear-gradient(135deg,#2fafd6,#3ac3ed);color:#fff;font-weight:700;font-size:12.5px;padding:0 12px;white-space:nowrap;cursor:pointer"><i class="fa-solid fa-magnifying-glass"></i> Fetch Master Email</button>
                 </div>
-                <label style="display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:4px 10px;border:1px dashed #a78bfa;border-radius:999px;background:#F5F3FF;color:#5B2DEE;font-size:11.5px;font-weight:700;cursor:pointer" data-testid="redelivery-upload-button"><i class="fa-solid fa-upload"></i> Upload Ships Particulars<input type="file" accept=".pdf,.docx,.xlsx,.xls,.csv,.txt,.jpg,.jpeg,.png,.webp,.zip" data-redelivery-upload hidden></label>
+                <label style="display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:4px 10px;border:1px dashed #8fdef6;border-radius:999px;background:#f4fcfe;color:#2dc1ee;font-size:11.5px;font-weight:700;cursor:pointer" data-testid="redelivery-upload-button"><i class="fa-solid fa-upload"></i> Upload Ships Particulars<input type="file" accept=".pdf,.docx,.xlsx,.xls,.csv,.txt,.jpg,.jpeg,.png,.webp,.zip" data-redelivery-upload hidden></label>
                 <div style="font-size:11px;color:#64748b;margin-top:3px" data-redelivery-note></div>
             </div>
             <div class="dapp-mail">
@@ -671,12 +671,12 @@ include 'includes/header.php';
                 <div>
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#4F46E5;"><i class="fa-solid fa-file-lines"></i></div>
+                            <div class="vdd-card-head-icon" style="background:#EEF2FF;color:#46c0e5;"><i class="fa-solid fa-file-lines"></i></div>
                             <div class="vdd-card-head-title">Survey Information</div>
                         </div>
                         <div class="vdd-info-rows">
                             <div class="vdd-info-row">
-                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#4F46E5;"><i class="fa-solid fa-ship"></i></div>
+                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#46c0e5;"><i class="fa-solid fa-ship"></i></div>
                                 <div class="vdd-info-label">Vessel Name<?= aie('vessel_name') ?></div>
                                 <div class="vdd-info-value"><?= sanitize($survey['vessel_name']) ?></div>
                             </div>
@@ -686,22 +686,22 @@ include 'includes/header.php';
                                 <div class="vdd-info-value"><?= sanitize($survey['port_name'] ?? '—') ?></div>
                             </div>
                             <div class="vdd-info-row">
-                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#4F46E5;"><i class="fa-solid fa-hashtag"></i></div>
+                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#46c0e5;"><i class="fa-solid fa-hashtag"></i></div>
                                 <div class="vdd-info-label">Report No<?= aie('report_number') ?></div>
                                 <div class="vdd-info-value"><?= !empty($survey['report_number']) ? sanitize($survey['report_number']) : '—' ?></div>
                             </div>
                             <div class="vdd-info-row alt">
-                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#4F46E5;"><i class="fa-solid fa-building"></i></div>
+                                <div class="vdd-info-icon" style="background:#F1F5FF;color:#46c0e5;"><i class="fa-solid fa-building"></i></div>
                                 <div class="vdd-info-label">Client Name<?= aie('client_id') ?></div>
                                 <div class="vdd-info-value"><?= sanitize($survey['company_name']) ?></div>
                             </div>
                             <div class="vdd-info-row">
-                                <div class="vdd-info-icon" style="background:linear-gradient(135deg,#8B7CF6,#4B2FD6);color:#fff;"><i class="fa-solid fa-user-tie"></i></div>
+                                <div class="vdd-info-icon" style="background:linear-gradient(135deg,#7dd9f4,#2fafd6);color:#fff;"><i class="fa-solid fa-user-tie"></i></div>
                                 <div class="vdd-info-label">Surveyor Name<?= aie('surveyors') ?></div>
-                                <div class="vdd-info-value" style="color:#5B2DEE;"><?= sanitize(getCombinedSurveyorNames($db, $survey['id'] ?? 0, $survey['surveyor_name'] ?? 'N/A')) ?></div>
+                                <div class="vdd-info-value" style="color:#2dc1ee;"><?= sanitize(getCombinedSurveyorNames($db, $survey['id'] ?? 0, $survey['surveyor_name'] ?? 'N/A')) ?></div>
                             </div>
                             <div class="vdd-info-row alt">
-                                <div class="vdd-info-icon" style="background:#F3EEFE;color:#5B2DEE;"><i class="fa-solid fa-file-circle-check"></i></div>
+                                <div class="vdd-info-icon" style="background:#eefafe;color:#2dc1ee;"><i class="fa-solid fa-file-circle-check"></i></div>
                                 <div class="vdd-info-label">Survey Type<?= aie('survey_type_ids') ?></div>
                                 <div><span class="vdd-badge"><span class="dot"></span><?= sanitize(getCombinedSurveyTypeNames($db, $survey['survey_type_ids'] ?? '', $survey['type_name'] ?? 'N/A')) ?></span></div>
                             </div>
@@ -841,7 +841,7 @@ include 'includes/header.php';
                     <?php if (!$is_super_admin && $role !== 'Client'): ?>
                     <div class="vdd-card">
                         <div class="vdd-card-head">
-                            <div class="vdd-card-head-icon" style="background:linear-gradient(135deg,#8B7CF6,#4B2FD6);color:#fff;"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                            <div class="vdd-card-head-icon" style="background:linear-gradient(135deg,#7dd9f4,#2fafd6);color:#fff;"><i class="fa-solid fa-cloud-arrow-up"></i></div>
                             <div class="vdd-card-head-title">Upload Final Documentation</div>
                         </div>
                         <div class="vdd-card-body">
@@ -896,9 +896,9 @@ include 'includes/header.php';
                                 <label>To — Master's email</label>
                                 <div style="display:flex;gap:8px;align-items:stretch">
                                     <input type="email" placeholder="master@…" data-redelivery-to data-testid="redelivery-to-input-desktop" style="flex:1;min-width:0">
-                                    <button type="button" data-redelivery-fetch data-testid="redelivery-fetch-button-desktop" style="border:0;border-radius:14px;background:linear-gradient(135deg,#4B2FD6,#7C3AED);color:#fff;font-weight:700;font-size:12.5px;padding:0 12px;white-space:nowrap;cursor:pointer;border-radius:10px"><i class="fa-solid fa-magnifying-glass"></i> Fetch Master Email</button>
+                                    <button type="button" data-redelivery-fetch data-testid="redelivery-fetch-button-desktop" style="border:0;border-radius:14px;background:linear-gradient(135deg,#2fafd6,#3ac3ed);color:#fff;font-weight:700;font-size:12.5px;padding:0 12px;white-space:nowrap;cursor:pointer;border-radius:10px"><i class="fa-solid fa-magnifying-glass"></i> Fetch Master Email</button>
                                 </div>
-                                <label style="display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:4px 10px;border:1px dashed #a78bfa;border-radius:999px;background:#F5F3FF;color:#5B2DEE;font-size:11.5px;font-weight:700;cursor:pointer" data-testid="redelivery-upload-button-desktop"><i class="fa-solid fa-upload"></i> Upload Ships Particulars<input type="file" accept=".pdf,.docx,.xlsx,.xls,.csv,.txt,.jpg,.jpeg,.png,.webp,.zip" data-redelivery-upload hidden></label>
+                                <label style="display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:4px 10px;border:1px dashed #8fdef6;border-radius:999px;background:#f4fcfe;color:#2dc1ee;font-size:11.5px;font-weight:700;cursor:pointer" data-testid="redelivery-upload-button-desktop"><i class="fa-solid fa-upload"></i> Upload Ships Particulars<input type="file" accept=".pdf,.docx,.xlsx,.xls,.csv,.txt,.jpg,.jpeg,.png,.webp,.zip" data-redelivery-upload hidden></label>
                                 <div style="font-size:11px;color:#64748b;margin-top:3px" data-redelivery-note></div>
                             </div>
                             <div class="vdd-field" style="margin-bottom:10px;">
@@ -967,7 +967,7 @@ include 'includes/header.php';
             border-radius: 999px; font-weight: 700; font-size: 12.5px; height: 40px; border: none;
         }
         #noReportConfirmModal .btn-outline-secondary { background: #F1F5F9; color: #475569; }
-        #noReportConfirmModal .btn-primary { background: #5B2DEE; box-shadow: 0 8px 18px rgba(91,45,238,.3); }
+        #noReportConfirmModal .btn-primary { background: #2dc1ee; box-shadow: 0 8px 18px rgba(45,193,238,.3); }
     </style>
 
     <!-- 🌟 Confirmation modal shown when Upload and Move is clicked without a report document -->
@@ -1226,7 +1226,7 @@ document.addEventListener('click', function (ev) {
 .rcd-label { display: block; font-size: 12px; font-weight: 700; color: #334155; margin: 8px 0 6px; }
 .rcd-label .req { color: #DC2626; }
 .rcd-input { width: 100%; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 9px 11px; font-size: 14px; background: #F8FAFC; }
-.rcd-input:focus { outline: none; border-color: #A78BFA; background: #fff; }
+.rcd-input:focus { outline: none; border-color: #8fdef6; background: #fff; }
 .rcd-hint { font-size: 11px; color: #94a3b8; margin-top: 6px; }
 .rcd-error { margin-top: 10px; font-size: 12px; color: #B91C1C; background: #FEF2F2; border-radius: 10px; padding: 8px 10px; font-weight: 600; }
 .rcd-actions { display: flex; gap: 10px; margin-top: 18px; }

@@ -7,7 +7,7 @@
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
 >
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
 <link
     rel="stylesheet"
@@ -1716,6 +1716,21 @@
         grid-column: 1 / -1;
     }
 
+    .attendance-date-field {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .attendance-date-field input[type="date"] {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
     .survey-field label {
         font-size: 13px;
         font-weight: 500;
@@ -2016,7 +2031,7 @@
     }
 
     #mobile-menu .mobile-cta {
-        background: var(--brand-green);
+        background: #009BD3;
         color: white;
         padding: 18px 24px;
         font-size: 16px;
@@ -3519,7 +3534,7 @@
         position: relative;
         z-index: 1000;
     }
-        
+
     /* =========================================
     HOW AN ATTENDANCE RUNS
     ========================================= */
@@ -4788,8 +4803,9 @@ footer .footer-container {
     .testimonials-section .testimonial-quote { font-size: 18px; line-height: 1.55; }
 }
 </style>
-    </head>
-    <body>
+    <link rel="stylesheet" href="responsive.css?v=8">
+</head>
+    <body class="ymr-public">
 
     <!-- NAVBAR -->
 
@@ -4858,16 +4874,17 @@ footer .footer-container {
                 How We Work
             </a>
 
+
             <a href="#testimonials">
                 Testimonials
             </a>
 
-            
-
-            
 
 
-           
+
+
+
+
 
         </div>
 
@@ -4953,6 +4970,7 @@ footer .footer-container {
             How We Work
         </a>
 
+
         <a href="#testimonials" onclick="toggleMenu()">
             Testimonials
         </a>
@@ -4963,7 +4981,7 @@ footer .footer-container {
             <a href="#contact"
             class="mobile-cta"
             onclick="toggleMenu()">
-                Request a Survey →
+                Request a Survey →︎
             </a>
 
             <a href="tel:+919820482713">
@@ -5006,7 +5024,7 @@ footer .footer-container {
 
                     <a href="#contact" class="hero-btn-primary">
                         Request a Survey
-                        <span>→</span>
+                        <span>→︎</span>
                     </a>
 
                     <a href="#services" class="hero-btn-secondary">
@@ -5121,10 +5139,10 @@ footer .footer-container {
     <section id="global-coverage">
 
         <div class="global-coverage-container">
-            
+
             <div class="global-coverage-heading">
                 <div>
-                    
+
                     <div class="coverage-eyebrow">
                         <span>01</span>
                         <span class="attendance-label-line"></span>
@@ -5151,7 +5169,35 @@ footer .footer-container {
                         aria-label="Interactive map of YMR Marine coverage">
                     </div>
                 </div>
+                <!-- MOBILE GLOBAL COVERAGE -->
+<div class="mobile-coverage">
 
+    <div class="mobile-coverage-heading">
+        <span>OUR GLOBAL COVERAGE</span>
+        <h3>Local expertise.<br>Global presence.</h3>
+    </div>
+
+    <!-- ROW 1: LEFT TO RIGHT -->
+    <div class="flag-marquee">
+        <div class="flag-track scroll-right" id="flagRowOne"></div>
+    </div>
+
+    <!-- ROW 2: RIGHT TO LEFT -->
+    <div class="flag-marquee">
+        <div class="flag-track scroll-left" id="flagRowTwo"></div>
+    </div>
+
+    <button type="button" class="flag-motion-control"
+        id="flagMotionControl">
+        Pause animation
+    </button>
+
+    <a href="#contact" class="mobile-coverage-cta">
+        Enquire About a Port
+        <span>→︎</span>
+    </a>
+
+</div>
                 <div class="global-coverage-panel">
 
                     <span class="coverage-panel-label">
@@ -5171,10 +5217,11 @@ footer .footer-container {
                     </div>
 
                     <a href="#contact" class="coverage-enquiry-btn">
-                        Enquire About a Port →
+                        Enquire About a Port →︎
                     </a>
 
                 </div>
+
 
             </div>
 
@@ -5234,7 +5281,7 @@ footer .footer-container {
 
                     <div class="service-card-top">
                         <span class="service-number">01</span>
-                        <a href="#contact" class="service-arrow" aria-label="Enquire about Bunker Survey">→</a>
+                        <a href="#contact" class="service-arrow" aria-label="Enquire about Bunker Survey">→︎</a>
                     </div>
 
                     <div class="service-card-content">
@@ -5265,7 +5312,7 @@ footer .footer-container {
 
                     <div class="service-card-top">
                         <span class="service-number">02</span>
-                        <a href="#contact" class="service-arrow" aria-label="Enquire about Pre-Purchase Inspection">→</a>
+                        <a href="#contact" class="service-arrow" aria-label="Enquire about Pre-Purchase Inspection">→︎</a>
                     </div>
 
                     <div class="service-card-content">
@@ -5296,7 +5343,7 @@ footer .footer-container {
 
                     <div class="service-card-top">
                         <span class="service-number">03</span>
-                        <a href="#contact" class="service-arrow" aria-label="Enquire about Draft Survey">→</a>
+                        <a href="#contact" class="service-arrow" aria-label="Enquire about Draft Survey">→︎</a>
                     </div>
 
                     <div class="service-card-content">
@@ -5327,7 +5374,7 @@ footer .footer-container {
 
                     <div class="service-card-top">
                         <span class="service-number">04</span>
-                        <a href="#contact" class="service-arrow" aria-label="Enquire about Cargo Survey">→</a>
+                        <a href="#contact" class="service-arrow" aria-label="Enquire about Cargo Survey">→︎</a>
                     </div>
 
                     <div class="service-card-content">
@@ -5357,7 +5404,7 @@ footer .footer-container {
 
                     <div class="service-card-top">
                         <span class="service-number">05</span>
-                        <a href="#contact" class="service-arrow" aria-label="Enquire about Condition Survey">→</a>
+                        <a href="#contact" class="service-arrow" aria-label="Enquire about Condition Survey">→︎</a>
                     </div>
 
                     <div class="service-card-content">
@@ -5386,7 +5433,7 @@ footer .footer-container {
 
                     <div class="service-card-top">
                         <span class="service-number">06</span>
-                        <a href="#contact" class="service-arrow" aria-label="Enquire about On-Hire / Off-Hire Survey">→</a>
+                        <a href="#contact" class="service-arrow" aria-label="Enquire about On-Hire / Off-Hire Survey">→︎</a>
                     </div>
 
                     <div class="service-card-content">
@@ -5428,7 +5475,7 @@ footer .footer-container {
 
                     <a href="#contact">
                         Request a Survey
-                        <span>↗</span>
+                        <span>↗︎</span>
                     </a>
 
                 </div>
@@ -5661,9 +5708,9 @@ footer .footer-container {
 
 
     </section>
-    
 
-        <!-- CERTIFICATIONS 
+
+        <!-- CERTIFICATIONS
     <section id="certifications">
     <div class="centered animate-in">
         <div class="section-tag">Accreditations</div>
@@ -5685,8 +5732,8 @@ footer .footer-container {
 
     <!-- OUR SURVEY PROCESS -->
 
-    
-    <!-- TESTIMONIALS 
+
+    <!-- TESTIMONIALS
     <section id="testimonials">
     <div class="centered animate-in">
         <div class="section-tag">Client Testimonials</div>
@@ -5724,8 +5771,8 @@ footer .footer-container {
         <div class="contact-container">
 
             <div class="contact-eyebrow">
-                
-                
+
+
                 Get in Touch
             </div>
 
@@ -5962,7 +6009,7 @@ footer .footer-container {
 
                             </div>
 
-                            <div class="survey-field full-width">
+                            <div class="survey-field full-width attendance-date-field">
 
                                 <label for="surveyDate">
                                     Expected Date of Attendance
@@ -6001,7 +6048,7 @@ footer .footer-container {
                             class="survey-submit">
 
                             Submit Survey Request
-                            <span>→</span>
+                            <span>→︎</span>
 
                         </button>
 
@@ -6179,7 +6226,7 @@ footer .footer-container {
 
                 <a href="ymr7.html#hero">
                     Back to Home
-                    <span>↑</span>
+                    <span>↑︎</span>
                 </a>
 
             </div>
@@ -6190,7 +6237,7 @@ footer .footer-container {
 
 </footer>
     <!-- WHATSAPP FLOAT -->
-    <a href="https://wa.me/+919820482713" class="float-wa" title="Chat on WhatsApp">➤</a>
+    <a href="https://wa.me/+919820482713" class="float-wa" title="Chat on WhatsApp">➤︎</a>
 
     <script
     src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
@@ -6898,5 +6945,108 @@ showTestimonial(2);
 
 </script>
 
+<script>
+    document.addEventListener('keydown', event => {
+        const button = document.getElementById('hamburgerBtn');
+        if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+            toggleMenu();
+            button.focus();
+        }
+    });
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const rowOne = [
+        { name: "India", code: "in", flag: "🇮🇳" },
+        { name: "Malaysia", code: "my", flag: "🇲🇾" },
+        { name: "Philippines", code: "ph", flag: "🇵🇭" },
+        { name: "Sri Lanka", code: "lk", flag: "🇱🇰" },
+        { name: "Bangladesh", code: "bd", flag: "🇧🇩" }
+    ];
+
+    const rowTwo = [
+        { name: "Indonesia", code: "id", flag: "🇮🇩" },
+        { name: "China", code: "cn", flag: "🇨🇳" },
+        { name: "Middle East", icon: "🌍" },
+        { name: "Africa", icon: "🌍" }
+    ];
+
+    function createFlagCard(country) {
+
+        return `
+            <div class="flag-card">
+
+                ${country.code
+                    ? `<img
+                        src="https://flagcdn.com/w160/${country.code}.png"
+                        alt=""
+                        draggable="false"><span class="flag-fallback" aria-hidden="true">${country.flag}</span>`
+                    : `<div class="region-icon"
+                        aria-hidden="true">
+                        ${country.icon}
+                       </div>`
+                }
+
+                <span>${country.name}</span>
+
+            </div>
+        `;
+    }
+
+    function buildFlagRow(elementId, countries) {
+
+        const track = document.getElementById(elementId);
+
+        if (!track) return;
+
+        const cards = countries.map(createFlagCard).join("");
+
+        track.innerHTML = `
+            <div class="flag-group">
+                ${cards}
+            </div>
+
+            <div class="flag-group" aria-hidden="true">
+                ${cards}
+            </div>
+        `;
+        const firstGroup = track.querySelector('.flag-group');
+        function updateDistance() {
+            track.style.setProperty('--flag-distance', firstGroup.scrollWidth + 'px');
+        }
+        updateDistance();
+        window.addEventListener('resize', updateDistance);
+        track.querySelectorAll('.flag-card img').forEach(function (image) {
+            image.addEventListener('error', function () {
+                image.classList.add('is-unavailable');
+            });
+            if (image.complete && image.naturalWidth === 0) {
+                image.classList.add('is-unavailable');
+            }
+        });
+    }
+
+    buildFlagRow("flagRowOne", rowOne);
+    buildFlagRow("flagRowTwo", rowTwo);
+
+    const section = document.querySelector(".mobile-coverage");
+    const control = document.getElementById("flagMotionControl");
+
+    if (section && control) {
+
+        control.addEventListener("click", function () {
+
+            const paused = section.classList.toggle("is-paused");
+
+            control.textContent = paused
+                ? "Resume animation"
+                : "Pause animation";
+        });
+    }
+
+});
+</script>
 </body>
 </html>

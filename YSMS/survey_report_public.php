@@ -78,7 +78,7 @@ $kindIcons = ['rob' => 'fa-gas-pump', 'offhire' => 'fa-anchor-circle-xmark', 'on
         .srp-brand small { display: block; font-size: 11.5px; color: #9fc3ff; letter-spacing: .04em; }
         .srp-top-sp { flex: 1; }
         .srp-user { display: flex; align-items: center; gap: 10px; }
-        .srp-av { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, #00A3DF, #6C4CF1); display: grid; place-items: center; font-weight: 800; font-size: 13.5px; flex: none; }
+        .srp-av { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, #00A3DF, #4ccaf1); display: grid; place-items: center; font-weight: 800; font-size: 13.5px; flex: none; }
         .srp-un { line-height: 1.15; min-width: 0; } .srp-un b { display: block; font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 220px; } .srp-un small { color: #9fc3ff; font-size: 11.5px; }
         .srp-tb { height: 36px; padding: 0 14px; border-radius: 9px; font: 700 13px 'Lexend', system-ui, sans-serif; display: inline-flex; align-items: center; gap: 7px; text-decoration: none; border: 1px solid rgba(255,255,255,.35); color: #fff; background: rgba(255,255,255,.06); white-space: nowrap; }
         .srp-tb:hover { background: rgba(255,255,255,.16); color: #fff; }
@@ -131,7 +131,7 @@ $kindIcons = ['rob' => 'fa-gas-pump', 'offhire' => 'fa-anchor-circle-xmark', 'on
         body.sr-public.sr-pv-open .sr-v4 .sr-pv { display: flex; flex-direction: column; position: fixed; z-index: 2000; background: #fff; inset: 0; top: 0; height: auto; border: 0; border-radius: 0; }
         .sr-public .sr-pv-x { display: inline-flex !important; }
         .srp-pv-btn { height: 38px; padding: 0 16px; border: 0; border-radius: 10px; font: 700 13.5px 'Lexend', system-ui, sans-serif; color: #fff;
-            background: linear-gradient(135deg, #00A3DF, #6C4CF1); box-shadow: 0 6px 16px rgba(108,76,241,.28); display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+            background: linear-gradient(135deg, #00A3DF, #4ccaf1); box-shadow: 0 6px 16px rgba(76,202,241,.28); display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
         @media (min-width: 992px) {
             body.sr-public.sr-pv-open::after { content: ''; position: fixed; inset: 0; background: rgba(15,23,42,.55); z-index: 1999; }
             body.sr-public.sr-pv-open .sr-v4 .sr-pv { inset: 3vh auto 3vh 50%; transform: translateX(-50%); width: min(980px, 94vw); border-radius: 14px; overflow: hidden; box-shadow: 0 24px 60px rgba(15,23,42,.35); }

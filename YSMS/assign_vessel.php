@@ -828,7 +828,7 @@ include 'includes/header.php';
         text-transform: none;
     }
     .form-group-custom input:focus, .form-group-custom select:focus, .form-group-custom textarea:focus {
-        border-color: #3b32b3;
+        border-color: #3295b3;
         background: white;
     }
     /* Searchable dropdown */
@@ -850,7 +850,7 @@ include 'includes/header.php';
         min-height: 48px;
         box-shadow: none;
     }
-    .searchable-select .ss-trigger:focus { outline: none; border-color: #3b32b3; background: #fff; }
+    .searchable-select .ss-trigger:focus { outline: none; border-color: #3295b3; background: #fff; }
     .searchable-select .ss-trigger-text {
         flex: 1 1 auto;
         overflow: hidden;
@@ -927,7 +927,7 @@ include 'includes/header.php';
         background: #f8fafc;
         outline: none;
     }
-    .searchable-select .ss-search-input:focus { border-color: #3b32b3; background: #fff; }
+    .searchable-select .ss-search-input:focus { border-color: #3295b3; background: #fff; }
     .searchable-select .ss-options { list-style: none; margin: 0; padding: 6px; max-height: 220px; overflow-y: auto; }
     .searchable-select .ss-option {
         padding: 10px 12px;
@@ -937,12 +937,12 @@ include 'includes/header.php';
         color: var(--text-dark);
     }
     .searchable-select .ss-option:hover,
-    .searchable-select .ss-option.ss-selected { background: #eef2ff; color: #3b32b3; }
-    .searchable-select .ss-option-other { color: #3b32b3; font-weight: 700; border-top: 1px dashed var(--border-color); margin-top: 4px; padding-top: 12px; }
+    .searchable-select .ss-option.ss-selected { background: #eef2ff; color: #3295b3; }
+    .searchable-select .ss-option-other { color: #3295b3; font-weight: 700; border-top: 1px dashed var(--border-color); margin-top: 4px; padding-top: 12px; }
     .searchable-select .ss-option-other i { width: 14px; text-align: center; margin-right: 2px; }
     .searchable-select .ss-option-empty { padding: 12px; color: #94a3b8; font-size: 12px; text-align: center; }
     .ss-add-new-box {
-        margin-top: 8px; padding: 10px; border: 1px dashed #3b32b3; border-radius: 10px;
+        margin-top: 8px; padding: 10px; border: 1px dashed #3295b3; border-radius: 10px;
         background: #f8f7ff;
     }
     .ss-add-new-box .ss-add-new-input,
@@ -952,12 +952,12 @@ include 'includes/header.php';
     }
     .ss-add-new-box .ss-add-new-input-extra { margin-top: 6px; }
     .ss-add-new-box .ss-add-new-input:focus,
-    .ss-add-new-box .ss-add-new-input-extra:focus { border-color: #3b32b3; }
+    .ss-add-new-box .ss-add-new-input-extra:focus { border-color: #3295b3; }
     .ss-add-new-actions { display: flex; gap: 8px; margin-top: 8px; }
     .ss-add-new-confirm, .ss-add-new-cancel {
         border: none; border-radius: 8px; padding: 7px 14px; font-size: 12.5px; font-weight: 650;
     }
-    .ss-add-new-confirm { background: #3b32b3; color: #fff; }
+    .ss-add-new-confirm { background: #3295b3; color: #fff; }
     .ss-add-new-confirm:disabled { opacity: .6; }
     .ss-add-new-cancel { background: #f1f5f9; color: var(--text-muted); }
     .ss-add-new-error { margin-top: 6px; font-size: 12px; color: #b91c1c; display: none; }
@@ -989,14 +989,14 @@ include 'includes/header.php';
         align-items: center;
         gap: 9px;
         min-height: 44px;
-        -webkit-tap-highlight-color: rgba(59, 50, 179, 0.15);
+        -webkit-tap-highlight-color: rgba(50,149,179, 0.15);
         touch-action: manipulation;
     }
     .ss-multi .ss-option-checkbox {
         width: 16px;
         height: 16px;
         flex-shrink: 0;
-        accent-color: #3b32b3;
+        accent-color: #3295b3;
         pointer-events: none;
     }
     .ss-multi .ss-option.ss-selected {
@@ -1056,10 +1056,10 @@ include 'includes/header.php';
 
         .vdd-hero {
             position: relative; overflow: hidden; border-radius: 22px;
-            background: linear-gradient(120deg, #0f172a 0%, #1E1B6B 48%, #4B2FD6 100%);
+            background: linear-gradient(120deg, #0f172a 0%, #1b586b 48%, #2fafd6 100%);
             padding: 26px 30px; margin-bottom: 4px;
             display: flex; align-items: center; gap: 16px;
-            box-shadow: 0 14px 34px rgba(30,27,107,.22);
+            box-shadow: 0 14px 34px rgba(27,88,107,.22);
         }
         .vdd-hero-icon-bg {
             position: absolute; right: -26px; top: -40px; font-size: 170px; color: rgba(255,255,255,.07);
@@ -1083,7 +1083,7 @@ include 'includes/header.php';
         }
         .vdd-form-card-head-icon {
             width: 30px; height: 30px; border-radius: 9px; flex: none;
-            background: linear-gradient(135deg, #8B7CF6, #4B2FD6); color: #fff;
+            background: linear-gradient(135deg, #7dd9f4, #2fafd6); color: #fff;
             display: flex; align-items: center; justify-content: center; font-size: 13px;
         }
         .vdd-form-card-head-title { font-size: 15.5px; font-weight: 800; color: #0f172a; }
@@ -1092,7 +1092,7 @@ include 'includes/header.php';
         .form-group-custom label {
             display: flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 700; color: #64748b;
         }
-        .form-group-custom label i.vdd-field-icon { display: inline-block; color: #A78BFA; font-size: 11px; width: 14px; text-align: center; }
+        .form-group-custom label i.vdd-field-icon { display: inline-block; color: #8fdef6; font-size: 11px; width: 14px; text-align: center; }
         .form-group-custom input,
         .form-group-custom select,
         .form-group-custom textarea,
@@ -1104,20 +1104,20 @@ include 'includes/header.php';
         .form-group-custom select:focus,
         .form-group-custom textarea:focus,
         .searchable-select .ss-trigger:focus {
-            outline: none !important; border-color: #A78BFA !important;
-            box-shadow: 0 0 0 4px rgba(91,45,238,.12) !important; background: #fff !important;
+            outline: none !important; border-color: #8fdef6 !important;
+            box-shadow: 0 0 0 4px rgba(45,193,238,.12) !important; background: #fff !important;
         }
         .searchable-select.open .ss-trigger {
-            border-color: #A78BFA !important; box-shadow: 0 0 0 4px rgba(91,45,238,.12) !important; background: #fff !important;
+            border-color: #8fdef6 !important; box-shadow: 0 0 0 4px rgba(45,193,238,.12) !important; background: #fff !important;
         }
         .searchable-select .ss-panel {
             border: 1.5px solid #e2e8f0; border-radius: 14px; box-shadow: 0 16px 36px rgba(15,23,42,.14);
         }
         .searchable-select .ss-option:hover, .searchable-select .ss-option.ss-selected {
-            background: #F3EEFE !important; color: #5B2DEE !important;
+            background: #eefafe !important; color: #2dc1ee !important;
         }
-        .ss-multi .ss-option.ss-selected { background: #F3EEFE !important; color: #5B2DEE !important; }
-        .ss-multi .ss-option-checkbox { accent-color: #5B2DEE !important; }
+        .ss-multi .ss-option.ss-selected { background: #eefafe !important; color: #2dc1ee !important; }
+        .ss-multi .ss-option-checkbox { accent-color: #2dc1ee !important; }
         .searchable-select .ss-search-input, .ss-country-wrap select.ss-country-filter {
             border: 1.5px solid #e2e8f0 !important; border-radius: 10px !important ;background: #F8FAFC !important;
         }
@@ -1125,7 +1125,7 @@ include 'includes/header.php';
             padding-left: 27px !important;
         }
         .searchable-select .ss-search-input:focus {
-            outline: none !important; border-color: #A78BFA !important; background: #fff !important;
+            outline: none !important; border-color: #8fdef6 !important; background: #fff !important;
         }
         #assignVesselForm .searchable-select .ss-search-input {
             padding:10px 230px 10px 32px !important;
@@ -1133,8 +1133,8 @@ include 'includes/header.php';
 
         .blue-action-btn {
             border: none !important; border-radius: 14px !important; height: 48px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6) !important; font-weight: 800 !important;
-            box-shadow: 0 10px 22px rgba(75,47,214,.3) !important; display: flex; align-items: center; justify-content: center; gap: 8px;
+            background: linear-gradient(120deg, #1b586b, #2fafd6) !important; font-weight: 800 !important;
+            box-shadow: 0 10px 22px rgba(47,175,214,.3) !important; display: flex; align-items: center; justify-content: center; gap: 8px;
         }
 
         #vesselNameField ~ .form-group-custom > div[style*="f8fafc"] {
@@ -1155,8 +1155,8 @@ include 'includes/header.php';
         #duplicateVesselModal .modal-footer { padding: 14px 22px; border-top: 1px solid #f1f5f9; }
         #duplicateVesselConfirmBtn {
             border-radius: 999px !important; padding: 0 20px !important; height: 40px;
-            background: linear-gradient(120deg, #1E1B6B, #4B2FD6) !important; border: none !important;
-            box-shadow: 0 8px 18px rgba(75,47,214,.28);
+            background: linear-gradient(120deg, #1b586b, #2fafd6) !important; border: none !important;
+            box-shadow: 0 8px 18px rgba(47,175,214,.28);
         }
     }
 
@@ -1204,7 +1204,7 @@ include 'includes/header.php';
 
     /* 🌟 Manual Form | Paste Email tabs + Paste Email panel — Assign Vessel
        (AI Email -> Auto Vessel Assignment). Same color scheme/typography as
-       the rest of this page (--accent-blue / #3b32b3 primary action color,
+       the rest of this page (--accent-blue / #3295b3 primary action color,
        var(--border-color), var(--text-muted)). */
     .vessel-input-tabs { display: flex; gap: 8px; }
     .vit-tab {
@@ -1213,7 +1213,7 @@ include 'includes/header.php';
         padding: 11px 10px; border-radius: 12px; border: 1px solid var(--border-color);
         background: #fff; color: var(--text-muted); font-size: 13px; font-weight: 650;
     }
-    .vit-tab.active { background: #3b32b3; border-color: #3b32b3; color: #fff; }
+    .vit-tab.active { background: #3295b3; border-color: #3295b3; color: #fff; }
 
     .paste-email-card {
         background: var(--card-bg); border: 1px solid var(--border-color);
@@ -1221,7 +1221,7 @@ include 'includes/header.php';
     }
     .pe-head { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 12px; }
     .pe-head-icon {
-        width: 36px; height: 36px; border-radius: 10px; background: #eef2ff; color: #3b32b3;
+        width: 36px; height: 36px; border-radius: 10px; background: #eef2ff; color: #3295b3;
         display: flex; align-items: center; justify-content: center; font-size: 15px; flex: 0 0 auto;
     }
     .pe-head-title { font-size: 14px; font-weight: 700; color: var(--text-dark); }
@@ -1230,17 +1230,17 @@ include 'includes/header.php';
         width: 100%; border: 1px solid var(--border-color); border-radius: 12px;
         padding: 12px; font-size: 13px; background: #f8fafc; outline: none; resize: vertical;
     }
-    #pasteEmailTextarea:focus { border-color: #3b32b3; background: #fff; }
+    #pasteEmailTextarea:focus { border-color: #3295b3; background: #fff; }
     .pe-actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
     .pe-btn {
         border: none; border-radius: 10px; padding: 11px 16px; font-size: 13px; font-weight: 650;
         display: inline-flex; align-items: center; gap: 7px;
     }
-    .pe-btn-primary { background: #3b32b3; color: #fff; flex: 1 1 auto; justify-content: center; }
+    .pe-btn-primary { background: #3295b3; color: #fff; flex: 1 1 auto; justify-content: center; }
     .pe-btn-ghost { background: #f1f5f9; color: var(--text-muted); }
     .pe-loading { margin-top: 12px; font-size: 12.5px; color: var(--text-muted); display: flex; align-items: center; gap: 8px; }
     .pe-spinner {
-        width: 15px; height: 15px; border-radius: 50%; border: 2px solid #dbe0f5; border-top-color: #3b32b3;
+        width: 15px; height: 15px; border-radius: 50%; border: 2px solid #dbe0f5; border-top-color: #3295b3;
         display: inline-block; animation: pe-spin .7s linear infinite;
     }
     @keyframes pe-spin { to { transform: rotate(360deg); } }
@@ -1255,14 +1255,14 @@ include 'includes/header.php';
         font-size: 12.5px; font-weight: 600; color: var(--text-dark);
     }
     .pe-multi-item button {
-        border: none; background: #3b32b3; color: #fff; border-radius: 8px; padding: 6px 12px;
+        border: none; background: #3295b3; color: #fff; border-radius: 8px; padding: 6px 12px;
         font-size: 11.5px; font-weight: 650;
     }
 
     .pe-result { margin-top: 14px; }
     .pe-result-head { font-size: 13.5px; font-weight: 700; color: #15803d; display: flex; align-items: center; gap: 7px; }
     .pe-confidence {
-        margin-left: auto; font-size: 11px; font-weight: 700; color: #3b32b3; background: #eef2ff;
+        margin-left: auto; font-size: 11px; font-weight: 700; color: #3295b3; background: #eef2ff;
         padding: 3px 9px; border-radius: 999px;
     }
     .pe-result-sub { font-size: 11.5px; color: var(--text-muted); margin: 4px 0 10px; }
@@ -1286,10 +1286,10 @@ include 'includes/header.php';
     /* AI-populated field highlight on the Manual Form itself, + the small
        "✓ AI" badge injected next to its label. Both clear the moment the
        admin edits the field (see JS), since at that point it's their value. */
-    .ai-filled { background: #eef2ff !important; border-color: #3b32b3 !important; }
+    .ai-filled { background: #eef2ff !important; border-color: #3295b3 !important; }
     .ai-badge {
         display: inline-flex; align-items: center; gap: 3px; font-size: 9.5px; font-weight: 700;
-        color: #3b32b3; background: #eef2ff; padding: 2px 7px; border-radius: 999px; margin-left: 6px;
+        color: #3295b3; background: #eef2ff; padding: 2px 7px; border-radius: 999px; margin-left: 6px;
         vertical-align: middle;
     }
 
@@ -1336,7 +1336,7 @@ include 'includes/header.php';
     }
     #assignVesselForm .form-group-custom label i.vdd-field-icon {
         display: inline-flex !important; align-items: center; justify-content: center;
-        width: 22px; height: 22px; border-radius: 7px; background: #F3EEFE; color: #7C3AED; font-size: 10.5px;
+        width: 22px; height: 22px; border-radius: 7px; background: #eefafe; color: #3ac3ed; font-size: 10.5px;
     }
     #assignVesselForm .form-group-custom input:not([type=checkbox]):not([type=hidden]):not([type=file]):not(.ss-search-input):not(.ss-add-new-input):not(.ss-add-new-input-extra),
     #assignVesselForm .form-group-custom textarea,
@@ -1354,11 +1354,11 @@ include 'includes/header.php';
     #assignVesselForm .form-group-custom textarea:focus,
     #assignVesselForm .searchable-select .ss-trigger:focus-visible,
     #assignVesselForm .searchable-select.open .ss-trigger {
-        outline: none !important; border-color: #8B5CF6 !important; background: #fff !important;
-        box-shadow: 0 0 0 4px rgba(139,92,246,.16) !important;
+        outline: none !important; border-color: #60d0f2 !important; background: #fff !important;
+        box-shadow: 0 0 0 4px rgba(96,208,242,.16) !important;
     }
     #assignVesselForm .form-group-custom input[readonly], #assignVesselForm .form-group-custom input:disabled {
-        background: linear-gradient(120deg, #F5F3FF, #EEF2FF) !important; border-style: dashed !important; color: #3730A3 !important; font-weight: 800 !important;
+        background: linear-gradient(120deg, #f4fcfe, #EEF2FF) !important; border-style: dashed !important; color: #3088a3 !important; font-weight: 800 !important;
     }
     #assignVesselForm .searchable-select .ss-trigger { display: flex; align-items: center; justify-content: space-between; text-align: left; }
     #assignVesselForm .searchable-select .ss-trigger-text:not(.placeholder) { color: #0f172a !important; font-weight: 700 !important; }
@@ -1368,7 +1368,7 @@ include 'includes/header.php';
         background: transparent !important; cursor: inherit; min-height: 0; vertical-align: baseline;
         color: #94a3b8 !important; font-weight: 500 !important; font-size: 15px !important;
     }
-    #assignVesselForm .searchable-select .ss-trigger .fa-chevron-down { color: #8B5CF6; transition: transform .2s ease; }
+    #assignVesselForm .searchable-select .ss-trigger .fa-chevron-down { color: #60d0f2; transition: transform .2s ease; }
     #assignVesselForm .searchable-select.open .ss-trigger .fa-chevron-down { transform: rotate(180deg); }
     #assignVesselForm .searchable-select .ss-panel {
         border: 1px solid #E4E7EF !important; border-radius: 16px !important;
@@ -1376,8 +1376,8 @@ include 'includes/header.php';
     }
     #assignVesselForm .searchable-select .ss-option { border-radius: 10px; margin: 2px 6px; }
     #assignVesselForm .searchable-select .ss-option:hover,
-    #assignVesselForm .searchable-select .ss-option.ss-selected { background: #F3EEFE !important; color: #5B2DEE !important; }
-    #assignVesselForm .ss-multi .ss-option-checkbox { accent-color: #7C3AED !important; }
+    #assignVesselForm .searchable-select .ss-option.ss-selected { background: #eefafe !important; color: #2dc1ee !important; }
+    #assignVesselForm .ss-multi .ss-option-checkbox { accent-color: #3ac3ed !important; }
     #assignVesselForm .searchable-select .ss-search-input { border-radius: 12px !important; }
     /* keep the search / country text clear of its icon (the desktop .form-group-custom input rule sets 14px !important) */
     .searchable-select .ss-search-wrap .ss-search-input,
@@ -1385,16 +1385,16 @@ include 'includes/header.php';
 
     /* file input as a drop zone */
     #assignVesselForm input[type="file"][name="assignment_attachment[]"] {
-        width: 100%; border: 2px dashed #C9C2F5 !important; border-radius: 18px !important;
-        padding: 18px !important; background: linear-gradient(135deg, #FAF8FF, #F5F7FF) !important;
+        width: 100%; border: 2px dashed #c2e9f5 !important; border-radius: 18px !important;
+        padding: 18px !important; background: linear-gradient(135deg, #f9fdfe, #F5F7FF) !important;
         cursor: pointer; font-size: 13px; color: #475569; min-height: 0 !important;
         transition: border-color .15s ease, background .15s ease;
     }
-    #assignVesselForm input[type="file"][name="assignment_attachment[]"]:hover { border-color: #8B5CF6 !important; background: #F5F3FF !important; }
+    #assignVesselForm input[type="file"][name="assignment_attachment[]"]:hover { border-color: #60d0f2 !important; background: #f4fcfe !important; }
     #assignVesselForm input[type="file"]::file-selector-button {
         border: none; border-radius: 12px; padding: 10px 16px; margin-right: 12px; cursor: pointer;
-        background: linear-gradient(120deg, #4B2FD6, #7C3AED); color: #fff; font-weight: 700; font-size: 13px;
-        box-shadow: 0 6px 14px rgba(91,45,238,.25);
+        background: linear-gradient(120deg, #2fafd6, #3ac3ed); color: #fff; font-weight: 700; font-size: 13px;
+        box-shadow: 0 6px 14px rgba(45,193,238,.25);
     }
     #assignVesselForm .avm-existing > div[style] { border: 1px solid #E9ECF5 !important; border-radius: 12px !important; background: #F9FAFC !important; padding: 10px 14px !important; }
 
@@ -1406,17 +1406,17 @@ include 'includes/header.php';
     }
     @media (min-width: 992px) { .avm-submit-bar { position: sticky; bottom: 16px; z-index: 30; } }
     .avm-submit-hint { font-size: 12px; color: #64748b; font-weight: 500; display: inline-flex; align-items: center; gap: 6px; }
-    .avm-submit-hint i { color: #A78BFA; }
+    .avm-submit-hint i { color: #8fdef6; }
     #assignVesselForm .blue-action-btn.avm-submit {
         width: auto !important; min-width: 240px; flex: 1 1 240px; max-width: 360px; margin: 0 !important; height: 52px;
         border: none !important; border-radius: 16px !important; color: #fff !important; font-weight: 800 !important; font-size: 15px !important;
         display: inline-flex !important; align-items: center; justify-content: center; gap: 10px;
-        background: linear-gradient(120deg, #1E1B6B 0%, #4B2FD6 50%, #7C3AED 100%) !important;
+        background: linear-gradient(120deg, #1b586b 0%, #2fafd6 50%, #3ac3ed 100%) !important;
         background-size: 200% 100% !important; background-position: 0% 0% !important;
-        box-shadow: 0 12px 26px rgba(75,47,214,.35) !important;
+        box-shadow: 0 12px 26px rgba(47,175,214,.35) !important;
         transition: background-position .4s ease, transform .15s ease, box-shadow .2s ease;
     }
-    #assignVesselForm .blue-action-btn.avm-submit:hover:not(:disabled) { background-position: 100% 0% !important; transform: translateY(-1px); box-shadow: 0 16px 32px rgba(75,47,214,.42) !important; }
+    #assignVesselForm .blue-action-btn.avm-submit:hover:not(:disabled) { background-position: 100% 0% !important; transform: translateY(-1px); box-shadow: 0 16px 32px rgba(47,175,214,.42) !important; }
     #assignVesselForm .blue-action-btn.avm-submit:active:not(:disabled) { transform: translateY(0); }
     @media (max-width: 575.98px) {
         .avm-submit-bar { padding: 12px; }
@@ -1823,7 +1823,7 @@ include 'includes/top_app_bar.php';
             </div>
             <div class="modal-footer">
                 <button type="button" class="btn btn-light border" data-bs-dismiss="modal" data-testid="duplicate-vessel-cancel">Cancel</button>
-                <button type="button" class="btn btn-primary" id="duplicateVesselConfirmBtn" style="background:#3b32b3;border-color:#3b32b3;" data-testid="duplicate-vessel-confirm">Yes, Add Anyway</button>
+                <button type="button" class="btn btn-primary" id="duplicateVesselConfirmBtn" style="background:#3295b3;border-color:#3295b3;" data-testid="duplicate-vessel-confirm">Yes, Add Anyway</button>
             </div>
         </div>
     </div>
@@ -2466,7 +2466,7 @@ $(document).ready(function() {
     function runExtraction() {
         var text = $.trim($('#pasteEmailTextarea').val());
         if (!text) {
-            Swal.fire({ icon: 'warning', title: 'Please paste the client email first.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'warning', title: 'Please paste the client email first.', confirmButtonColor: '#3295b3' });
             return;
         }
         resetResultUI();
@@ -2683,9 +2683,9 @@ $(document).ready(function() {
         }
 
         if (v.client_name && !v.matched_client_id) {
-            Swal.fire({ icon: 'info', title: 'Client "' + v.client_name + '" was not found in the existing client list — please select it manually.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'info', title: 'Client "' + v.client_name + '" was not found in the existing client list — please select it manually.', confirmButtonColor: '#3295b3' });
         } else if (v.port_name && !v.matched_port_id) {
-            Swal.fire({ icon: 'info', title: 'Port "' + v.port_name + '" was not found in the existing port list — please select it manually.', confirmButtonColor: '#3b32b3' });
+            Swal.fire({ icon: 'info', title: 'Port "' + v.port_name + '" was not found in the existing port list — please select it manually.', confirmButtonColor: '#3295b3' });
         }
     }
 
@@ -2693,7 +2693,7 @@ $(document).ready(function() {
         if (!currentVessel) return;
         applyAiVesselToForm(currentVessel);
         $('#tabBtnManual').trigger('click');
-        Swal.fire({ icon: 'success', title: 'Form filled from email — please review before assigning.', confirmButtonColor: '#3b32b3', timer: 2000, showConfirmButton: false });
+        Swal.fire({ icon: 'success', title: 'Form filled from email — please review before assigning.', confirmButtonColor: '#3295b3', timer: 2000, showConfirmButton: false });
         setTimeout(function() {
             try { document.getElementById('manualFormPanel').scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
         }, 150);

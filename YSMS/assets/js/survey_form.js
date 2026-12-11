@@ -269,7 +269,7 @@
         errs.forEach(function (id) { html += '<div class="sf-issue" data-testid="sf-issue-error"><i class="fa-solid fa-circle-xmark" style="color:#dc2626"></i><span>' + jumpLink(id, labelOf(id)) + ': ' + esc(S.errors[id]) + '</span></div>'; });
         missing.forEach(function (id) { html += '<div class="sf-issue" data-testid="sf-issue-missing"><i class="fa-solid fa-circle-exclamation" style="color:#dc2626"></i><span>' + jumpLink(id, labelOf(id)) + ' is missing</span></div>'; });
         unsure.forEach(function (id) { html += '<div class="sf-issue" data-testid="sf-issue-unsure"><i class="fa-solid fa-triangle-exclamation" style="color:#d97706"></i><span>' + jumpLink(id, labelOf(id)) + ': AI was not sure — check against the photo</span></div>'; });
-        sugg.forEach(function (id) { html += '<div class="sf-issue" data-testid="sf-issue-suggest"><i class="fa-solid fa-code-compare" style="color:#7c3aed"></i><span>' + jumpLink(id, labelOf(id)) + ': AI read a different value</span></div>'; });
+        sugg.forEach(function (id) { html += '<div class="sf-issue" data-testid="sf-issue-suggest"><i class="fa-solid fa-code-compare" style="color:#3ac3ed"></i><span>' + jumpLink(id, labelOf(id)) + ': AI read a different value</span></div>'; });
         tankGroups.forEach(function (t) {
             var parts = [];
             if (t.unsure.length) parts.push('AI was not sure about ' + t.unsure.length + ' value' + (t.unsure.length === 1 ? '' : 's'));

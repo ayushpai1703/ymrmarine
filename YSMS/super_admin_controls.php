@@ -173,7 +173,7 @@ include 'includes/header.php';
         background: rgba(59,50,179,.04);
         border-radius: 14px;
     }
-    .admin-merge-zone-title { color: #3b32b3; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
+    .admin-merge-zone-title { color: #3295b3; font-weight: 700; font-size: 13px; margin-bottom: 8px; }
     .admin-merge-zone-copy { font-size: 12px; color: var(--text-muted); margin-bottom: 14px; max-width: 640px; }
     .amz-group { border: 1px solid var(--border-color); border-radius: 10px; padding: 12px; margin-bottom: 10px; background: #fff; }
     .amz-company { font-weight: 700; font-size: 13px; margin-bottom: 8px; }

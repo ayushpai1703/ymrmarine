@@ -279,7 +279,7 @@ unset($_SESSION['show_format_popup']);
 .format-popup-icon{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#16a34a,#0ea5e9);color:#fff;font-size:24px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;}
 .format-popup-title{font-weight:700;font-size:17px;color:#0f172a;margin:0 0 8px;}
 .format-popup-msg{font-size:13.5px;color:#64748b;margin:0 0 18px;line-height:1.5;}
-.format-popup-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#4338ca,#0ea5e9);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 20px;border-radius:12px;}
+.format-popup-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#38a8ca,#0ea5e9);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 20px;border-radius:12px;}
 @keyframes fpFade{from{opacity:0}to{opacity:1}}
 @keyframes fpUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 </style>
@@ -291,12 +291,155 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
 <?php endif; ?>
 
 <link rel="stylesheet" href="assets/css/home-app.css?v=<?= @filemtime(__DIR__ . '/assets/css/home-app.css') ?>">
-<div class="scroll-content ha-page">
+<?php $adminDashboard = in_array($role, ['Admin', 'Super Admin'], true); ?>
+<?php if ($adminDashboard || in_array($role, ['Client', 'Surveyor'], true)): ?>
+<style>
+.admin-board .dash-header {
+    background: linear-gradient(145deg, #103d63, #082b4a);
+    color: white;
+    border-radius: 22px 22px 8px 8px;
+    padding: clamp(18px, 3vw, 36px);
+    margin-bottom: 16px;
+}
+.mobile-container:has(> .admin-board) {
+    width: 100%;
+    max-width: none;
+    border: 0;
+    border-radius: 0;
+    height: auto;
+    min-height: 100dvh;
+}
+.admin-board > .overview-section,
+.admin-board > .dashboard-action-links {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
+
+.admin-board.ha-page > .client-metrics {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #f5fafc;
+    padding-block: 6px;
+}
+@media (max-width: 700px), (max-height: 550px) {
+    .admin-board .client-metrics .ov-hl {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 5px;
+    }
+    .admin-board .client-metrics .ov-hl > a {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        min-height: 0;
+        padding: 8px 5px;
+    }
+    .admin-board .client-metrics .n { font-size: 22px; }
+    .admin-board .client-metrics .l { font-size: 12px; }
+    .admin-board .client-metrics :is(.go,.ic,.s) { display: none; }
+    .admin-board .client-metrics .cs-btn { top: 3px; right: 3px; width: 22px; height: 22px; }
+}
+.admin-board .mc-card { padding: clamp(12px, 1.5vw, 24px); }
+.admin-board {
+    --ymr-navy: #082b4a;
+    --ymr-cyan: #009bd3;
+    --ymr-ink-blue: #007398;
+    --ymr-border: #d7e8f1;
+    color: var(--ymr-navy);
+    background: #f5fafc;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+.admin-board.ha-page .dash-header,
+.admin-board.ha-page .ha-band {
+    background: linear-gradient(145deg, #103d63, #082b4a) !important;
+}
+.admin-board.ha-page .dash-header {
+    border-bottom: 3px solid var(--ymr-cyan);
+    border-radius: 12px;
+}
+.admin-board .user-welcome h2,
+.admin-board .section-title,
+.admin-board .report-metric h3 {
+    letter-spacing: -.025em;
+}
+.admin-board .dash-hl > a[class] {
+    --card-surface: #eaf6fc;
+    --card-ink: #082b4a;
+    --card-accent: #00536b;
+    color: var(--card-ink);
+    background: var(--card-surface);
+    border: 1px solid rgba(8,43,74,.14);
+    border-inline-start: 4px solid var(--card-accent);
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(8,43,74,.06);
+}
+.admin-board .dash-hl > a.pr {
+    --card-surface: #f7f7f2;
+    --card-ink: #192523;
+    --card-accent: #456459;
+}
+.admin-board .dash-hl > a.cv,
+.admin-board .dash-hl > a.c {
+    --card-surface: #004535;
+    --card-ink: white;
+    --card-accent: #b5ecce;
+}
+.admin-board .dash-hl > a.t {
+    --card-surface: #00536b;
+    --card-ink: white;
+    --card-accent: #98e6ff;
+}
+.admin-board .dash-hl > a[class]:hover { border-color: var(--card-accent); }
+.admin-board .dash-hl .n,
+.admin-board .dash-hl .go { color: var(--card-accent); }
+.admin-board .dash-hl .cs-btn { color: var(--card-ink); background: transparent; border: 1px solid currentColor; }
+.admin-board .mc-card[data-mc="appt"] { background: #f3faff; }
+.admin-board .mc-card[data-mc="rec"] { background: #f3f8f4; }
+.admin-board .od-h.cw-h.country { background: #00536b; }
+.admin-board .od-h.cw-h.client { background: #004535; }
+.admin-board .mc-card, .admin-board .report-metric, .admin-board .od-box {
+    border: 1px solid var(--ymr-border);
+    border-radius: 12px;
+}
+.admin-board .na-table thead th,
+.admin-board .na-table thead th:first-child { background: var(--ymr-navy); }
+.admin-board .report-week-track span { background: var(--ymr-ink-blue); }
+.admin-board [data-mc="appt"] .mc-bar { fill: var(--ymr-ink-blue); }
+.admin-board [data-mc="appt"] .mc-t b i { background: var(--ymr-ink-blue) !important; }
+.admin-board .user-welcome h2 { color: white; }
+.admin-board .user-welcome p { color: #c5e8ef; }
+.admin-board .dash-hl { gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.admin-board .dash-hl > a {
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 16px;
+    padding: 18px;
+    gap: 12px;
+    background: var(--card-surface);
+    box-shadow: 0 4px 12px rgba(16,46,73,.12);
+}
+.admin-board .dash-hl > a:last-child:nth-child(odd) { grid-column: auto; }
+.admin-board .dash-hl .n { border: 0; padding: 0; margin: 0; min-width: 0; font-size: clamp(28px, 4vw, 44px); }
+.admin-board .dash-hl .tx { padding: 0; }
+.admin-board .dash-hl .go { white-space: normal; }
+.admin-board .dash-hl a:focus-visible { outline: 3px solid #148fab; outline-offset: 3px; }
+@media (max-width: 700px) {
+    .admin-board .dash-hl { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .admin-board .dash-hl > a { flex-direction: row; align-items: center; min-height: 68px; padding: 12px 48px 12px 16px; }
+    .admin-board .dash-hl .n { min-width: 2ch; }
+    .admin-board .dash-hl .l { font-size: 15px; }
+    .admin-board .dash-hl .s { display: block; font-size: 12px; }
+    .admin-board .dash-hl .ic, .admin-board .dash-hl .go { display: none; }
+}
+</style>
+<?php endif; ?>
+<div class="scroll-content ha-page<?= ($adminDashboard || in_array($role, ['Client', 'Surveyor'], true)) ? ' admin-board' : '' ?>
     <div class="ha-band" aria-hidden="true"></div>
     <div class="dash-header">
         <div class="user-welcome">
             <h2>Hi, <?= sanitize($_SESSION['full_name']) ?> 👋</h2>
-            <p><?= getGreeting() ?>! Have a productive day.</p>
+            <p><?php if ($adminDashboard): ?>Survey operations &middot; <?= date('D, j M Y') ?><?php elseif ($role === 'Surveyor'): ?>My fieldwork &middot; <?= date('D, j M Y') ?><?php else: ?><?= getGreeting() ?>! Have a productive day.<?php endif; ?></p>
         </div>
         <div class="dash-header-right" style="display:flex;align-items:center;gap:8px;">
             <?php include 'includes/profile_dropdown.php'; ?>
@@ -321,14 +464,14 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     /* share-as-picture buttons */
     .cs-btn { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid #e2e8f0; background: #fff; color: #475569; font-size: 12.5px; display: inline-flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; box-shadow: 0 2px 6px rgba(15,23,42,.08); transition: background .15s, color .15s; }
     button.cs-btn.cs-btn[data-cs] { min-height: 0; min-width: 0; } /* beat header.php mobile button min-height */
-    .cs-btn:hover, .cs-btn:focus-visible { background: #1E1B6B; color: #fff; border-color: #1E1B6B; }
+    .cs-btn:hover, .cs-btn:focus-visible { background: #1b586b; color: #fff; border-color: #1b586b; }
     .cs-btn.busy i { animation: cs-spin 1s linear infinite; }
     @keyframes cs-spin { to { transform: rotate(360deg); } }
     .cs-btn.cs-abs { position: absolute; top: 8px; right: 8px; z-index: 2; }
     .stat-card[data-share], .recovery-row-card[data-share] { position: relative; }
     .stat-card[data-share] .stat-title { margin-right: 34px; }
     .cs-btn.cs-light { background: rgba(255,255,255,.2); border-color: rgba(255,255,255,.35); color: #fff; box-shadow: none; }
-    .cs-btn.cs-light:hover, .cs-btn.cs-light:focus-visible { background: #fff; color: #1E1B6B; border-color: #fff; }
+    .cs-btn.cs-light:hover, .cs-btn.cs-light:focus-visible { background: #fff; color: #1b586b; border-color: #fff; }
     .section-title-row .cs-btn { margin-left: 8px; }
     .cs-title-acts { display: inline-flex; align-items: center; gap: 4px; }
     /* the picture of a highlight card: its subtitle (date / month) is shown, the "Open ..." line is not */
@@ -345,7 +488,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     .dash-hl .pv { background: linear-gradient(120deg, #1e3a8a 0%, #3b82f6 100%); }
     .dash-hl .pr { background: linear-gradient(120deg, #c2410c 0%, #f59e0b 100%); }
     .dash-hl .cv { background: linear-gradient(120deg, #047857 0%, #10b981 100%); }
-    .dash-hl .t { background: linear-gradient(120deg, #4B2FD6 0%, #7C3AED 100%); }
+    .dash-hl .t { background: linear-gradient(120deg, #2fafd6 0%, #3ac3ed 100%); }
     .dash-hl .m { background: linear-gradient(120deg, #0f4cc0 0%, #1d6fe0 100%); }
     .dash-hl .c { background: linear-gradient(120deg, #047857 0%, #10b981 100%); }
     .dash-hl .ic { position: absolute; right: 14px; top: 46px; font-size: 58px; opacity: .14; pointer-events: none; } /* below the share button (top 8px, 30px tall) */
@@ -370,7 +513,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
         .dash-hl .ic { font-size: 44px; right: -6px; top: -8px; }
     }
     </style>
-    <div class="overview-section ha-ov">
+    <div class="overview-section ha-ov<?= in_array($role, ['Client', 'Surveyor'], true) ? ' client-metrics' : '' ?>">
         <div class="dash-hl ov-hl" style="margin-top:0" data-testid="dash-overview">
             <a class="pv" href="vessels.php" data-testid="dash-ov-pending-vessels" data-share="Pending Vessels">
                 <?= $csBtn('cs-abs cs-light') ?>
@@ -407,7 +550,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
         $hlMonth = date('Y-m');
     ?>
     <div class="overview-section mt-4" data-testid="dash-highlights">
-        <div class="section-title-row"><span class="section-title"><i class="fa-solid fa-calendar-days me-1" style="color:#5B2DEE"></i> Appointments &amp; Surveys Completed</span></div>
+        <div class="section-title-row"><span class="section-title"><i class="fa-solid fa-calendar-days me-1" style="color:#2dc1ee"></i> Appointments &amp; Surveys Completed</span></div>
         <div class="dash-hl">
             <a class="t" href="monthly_data.php?tab=appointments&amp;month=<?= $hlMonth ?>&amp;day=<?= $hlToday ?>" data-testid="dash-hl-today" data-share="Today's Appointments">
                 <?= $csBtn('cs-abs cs-light') ?>
@@ -693,12 +836,12 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     .od-h .n { margin-left: auto; font-size: 22px; font-weight: 800; }
     .od-list { max-height: 330px; overflow-y: auto; }
     .od-row { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid #f1f5f9; text-decoration: none; color: #0f172a; }
-    .od-row:hover { background: #FEF2F2; color: #0f172a; }
+    .od-row:hover { background: #edf5f7; color: #0f172a; }
     .od-row .v { flex: 1 1 auto; min-width: 0; font-size: 13.5px; font-weight: 800; text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .od-row .d { flex: none; font-size: 12px; font-weight: 800; color: #b91c1c; background: #FEE2E2; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
     .od-row.pr .d { color: #9a3412; background: #FFEDD5; }
     .od-colh { display: flex; justify-content: space-between; padding: 8px 14px; background: #F8FAFC; border-bottom: 1px solid #e2e8f0; font-size: 10.5px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .06em; }
-    .od-empty { padding: 18px 14px; font-size: 13px; color: #16a34a; font-weight: 600; }
+    .od-empty { padding: 18px 14px; font-size: 13px; color: #08785d; font-weight: 600; }
     </style>
     <div class="overview-section mt-4" data-testid="dash-overdue">
         <div class="od-grid">
@@ -754,7 +897,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     @media (max-width: 575.98px) { .dash-hl.sa-hl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     </style>
     <div class="overview-section mt-4" data-testid="dash-sa-analytics">
-        <div class="section-title-row"><span class="section-title"><i class="fa-solid fa-chart-line me-1" style="color:#4B2FD6"></i> Super Admin Analytics</span></div>
+        <div class="section-title-row"><span class="section-title"><i class="fa-solid fa-chart-line me-1" style="color:#2fafd6"></i> Super Admin Analytics</span></div>
         <div class="dash-hl sa-hl">
             <a class="pv" href="completed.php" data-testid="avg-ships-per-day-card" data-share="Average Ships Per Day">
                 <?= $csBtn('cs-abs cs-light') ?>
@@ -810,7 +953,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     ?>
     <style>
     .cw-h { background: linear-gradient(120deg, #1e3a8a 0%, #3b82f6 100%); }
-    .cw-h.client { background: linear-gradient(120deg, #4B2FD6 0%, #7C3AED 100%); }
+    .cw-h.client { background: linear-gradient(120deg, #2fafd6 0%, #3ac3ed 100%); }
     .cw-colh, .cw-row, .cw-tot { display: grid; grid-template-columns: minmax(0, 1fr) 64px 118px; gap: 10px; align-items: center; padding: 9px 14px; }
     .cw-colh { background: #F8FAFC; border-bottom: 1px solid #e2e8f0; font-size: 10.5px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: .06em; }
     .cw-colh span + span, .cw-row span + span, .cw-tot span + span { text-align: right; }
@@ -818,9 +961,9 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     .cw-row:hover { background: #F8FAFC; }
     .cw-row .v { font-weight: 800; text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .cw-row .sh { font-weight: 800; }
-    .cw-row .rc { font-weight: 800; color: #4B2FD6; white-space: nowrap; }
+    .cw-row .rc { font-weight: 800; color: #2fafd6; white-space: nowrap; }
     .cw-u { font-size: 10px; font-weight: 700; color: #94a3b8; margin-left: 2px; }
-    .cw-tot { margin-top: auto; background: #1E1B6B; color: #fff; font-weight: 800; font-size: 13px; }
+    .cw-tot { margin-top: auto; background: #1b586b; color: #fff; font-weight: 800; font-size: 13px; }
     .cw-tot .cw-u { color: rgba(255,255,255,.6); }
     .cs-snap .od-list { max-height: none !important; }
     @media (max-width: 575.98px) { .cw-colh, .cw-row, .cw-tot { grid-template-columns: minmax(0, 1fr) 44px 104px; gap: 8px; } .cw-row .v { white-space: normal; overflow-wrap: anywhere; } }
@@ -863,25 +1006,25 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
         .sp-table { width: 100%; border-collapse: collapse; min-width: 860px; font-size: 13px; }
         .sp-table thead th { background: #F8FAFC; color: #64748b; font-weight: 700; font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; padding: 13px 12px; text-align: right; border-bottom: 1px solid #e2e8f0; line-height: 1.35; vertical-align: bottom; }
         .sp-table thead th:first-child { text-align: left; }
-        .sp-table thead th.grp-rec { color: #5B2DEE; }
+        .sp-table thead th.grp-rec { color: #2dc1ee; }
         .sp-table tbody td { padding: 12px; border-bottom: 1px solid #f1f5f9; text-align: right; color: #334155; white-space: nowrap; vertical-align: middle; }
-        .sp-table tbody tr:hover td { background: #FAF8FF; }
+        .sp-table tbody tr:hover td { background: #f9fdfe; }
         .sp-table tbody tr:last-child td { border-bottom: none; }
         .sp-table td:first-child, .sp-table th:first-child { position: sticky; left: 0; z-index: 1; }
         .sp-table tbody td:first-child { text-align: left; background: #fff; }
         .sp-table thead th:first-child { background: #F8FAFC; }
         .sp-name { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #0f172a; font-weight: 700; font-size: 13.5px; }
-        .sp-name:hover { color: #5B2DEE; }
+        .sp-name:hover { color: #2dc1ee; }
         .sp-av { width: 32px; height: 32px; border-radius: 50%; color: #fff; font-size: 11px; font-weight: 800; display: flex; align-items: center; justify-content: center; flex: none; }
         .sp-inactive { font-size: 10px; font-weight: 700; color: #94a3b8; background: #F1F5F9; border-radius: 999px; padding: 1px 7px; margin-left: 4px; }
         .sp-n { font-weight: 800; color: #0f172a; font-size: 14px; }
         .sp-pill { display: inline-block; min-width: 28px; text-align: center; padding: 3px 10px; border-radius: 999px; font-weight: 800; font-size: 12.5px; background: #EFF6FF; color: #1D4ED8; }
         .sp-pill.zero { background: #F1F5F9; color: #94a3b8; }
-        .sp-rec { font-weight: 800; color: #4B2FD6; }
+        .sp-rec { font-weight: 800; color: #2fafd6; }
         .sp-rec-m { font-weight: 800; color: #047857; }
         .sp-avg { color: #475569; font-weight: 600; }
         .sp-u { font-size: 10.5px; font-weight: 700; color: #94a3b8; margin-left: 2px; }
-        .sp-table tfoot td { padding: 13px 12px; text-align: right; white-space: nowrap; font-weight: 800; color: #fff; background: #1E1B6B; }
+        .sp-table tfoot td { padding: 13px 12px; text-align: right; white-space: nowrap; font-weight: 800; color: #fff; background: #1b586b; }
         .sp-table tfoot td:first-child { text-align: left; position: sticky; left: 0; background: #0f172a; }
         .sp-table tfoot small { display: block; font-size: 10px; font-weight: 600; opacity: .65; }
         .sp-table tfoot .sp-u { color: rgba(255,255,255,.6); }
@@ -898,8 +1041,8 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
             .sp-table thead th { vertical-align: middle; padding: 10px 8px; letter-spacing: .03em; }
             .sp-th { display: flex; align-items: center; justify-content: flex-end; gap: 6px; }
             .sp-th-t { text-align: center; }
-            .sp-table button.sp-nav[data-sp-nav] { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 26px; height: 26px; min-height: 0; min-width: 0; padding: 0; border-radius: 50%; border: 1px solid #e2e8f0; background: #fff; color: #5B2DEE; font-size: 10px; cursor: pointer; }
-            .sp-table button.sp-nav[data-sp-nav]:active { background: #F3EEFE; }
+            .sp-table button.sp-nav[data-sp-nav] { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 26px; height: 26px; min-height: 0; min-width: 0; padding: 0; border-radius: 50%; border: 1px solid #e2e8f0; background: #fff; color: #2dc1ee; font-size: 10px; cursor: pointer; }
+            .sp-table button.sp-nav[data-sp-nav]:active { background: #eefafe; }
             .cs-snap .sp-table button.sp-nav[data-sp-nav] { display: none; } /* the picture shows the columns only */
         }
         </style>
@@ -969,30 +1112,30 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     .cm-table thead th:first-child { background: #F8FAFC; }
     .cm-table td.z { color: #cbd5e1; }
     .cm-table td.n b { display: inline-block; min-width: 26px; padding: 2px 8px; border-radius: 999px; background: #EFF6FF; color: #1d4ed8; font-weight: 800; }
-    .cm-table .cm-t { font-weight: 800; color: #4B2FD6; background: #FAF8FF; }
-    .cm-table tfoot td { background: #1E1B6B; color: #fff; font-weight: 800; border: 0; }
+    .cm-table .cm-t { font-weight: 800; color: #2fafd6; background: #f9fdfe; }
+    .cm-table tfoot td { background: #1b586b; color: #fff; font-weight: 800; border: 0; }
     .cm-table tfoot td:first-child { background: #0f172a; color: #fff; }
-    .cm-table tfoot .cm-t { background: #4B2FD6; color: #fff; }
-    .cm-table tbody tr:hover td { background: #FAF8FF; }
+    .cm-table tfoot .cm-t { background: #2fafd6; color: #fff; }
+    .cm-table tbody tr:hover td { background: #f9fdfe; }
     @media (max-width: 575.98px) { .cm-table { font-size: 12px; min-width: 700px; } .cm-table th:first-child, .cm-table td:first-child { min-width: 110px; } }
     .cm-th { display: flex; align-items: center; gap: 6px; }
     .cm-fbtn { border: 1px solid #e2e8f0; background: #fff; border-radius: 8px; width: 26px; height: 26px; display: inline-flex; align-items: center; justify-content: center; color: #64748b; font-size: 11px; cursor: pointer; padding: 0; position: relative; }
-    .cm-fbtn.on { background: #4B2FD6; border-color: #4B2FD6; color: #fff; }
+    .cm-fbtn.on { background: #2fafd6; border-color: #2fafd6; color: #fff; }
     .cm-fbtn .cm-fn { position: absolute; top: -6px; right: -7px; background: #dc2626; color: #fff; border-radius: 999px; font-size: 9px; font-weight: 800; min-width: 15px; height: 15px; line-height: 15px; padding: 0 3px; }
     .cm-panel { position: absolute; z-index: 30; margin-top: 6px; width: 290px; max-width: calc(100vw - 40px); background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; box-shadow: 0 14px 40px rgba(15,23,42,.18); padding: 10px; text-transform: none; letter-spacing: 0; font-weight: 600; }
     .cm-panel input[type=search] { width: 100%; border: 1.5px solid #e2e8f0; border-radius: 9px; padding: 7px 10px; font-size: 13px; margin-bottom: 8px; }
     .cm-plinks { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px; }
-    .cm-plinks button { border: 0; background: none; color: #4B2FD6; font-weight: 700; padding: 2px 4px; cursor: pointer; }
+    .cm-plinks button { border: 0; background: none; color: #2fafd6; font-weight: 700; padding: 2px 4px; cursor: pointer; }
     .cm-plist { max-height: 240px; overflow-y: auto; }
     .cm-plist label { display: flex; align-items: center; gap: 8px; padding: 6px 4px; font-size: 12.5px; color: #0f172a; border-radius: 8px; cursor: pointer; }
     .cm-plist label:hover { background: #F8FAFC; }
-    .cm-plist input { accent-color: #4B2FD6; width: 15px; height: 15px; }
+    .cm-plist input { accent-color: #2fafd6; width: 15px; height: 15px; }
     .cm-pfoot { display: flex; justify-content: flex-end; margin-top: 8px; }
-    .cm-pfoot button { border: 0; background: #4B2FD6; color: #fff; border-radius: 9px; padding: 6px 14px; font-size: 12.5px; font-weight: 700; }
+    .cm-pfoot button { border: 0; background: #2fafd6; color: #fff; border-radius: 9px; padding: 6px 14px; font-size: 12.5px; font-weight: 700; }
     .cm-note { font-size: 12px; color: #475569; font-weight: 600; padding: 9px 14px; border-bottom: 1px solid #f1f5f9; }
     .cm-note b { color: #0f172a; }
     .cm-dl { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #e2e8f0; background: #fff; border-radius: 999px; padding: 5px 12px; font-size: 12.5px; font-weight: 700; color: #0f172a; text-decoration: none; }
-    .cm-dl:hover { border-color: #4B2FD6; color: #4B2FD6; }
+    .cm-dl:hover { border-color: #2fafd6; color: #2fafd6; }
     .cs-snap .cm-fbtn, .cs-snap .cm-panel, .cs-snap .cm-dl, .cs-snap .cm-hide-snap { display: none !important; }
     .cm-back { position: fixed; inset: 0; background: rgba(15,23,42,.35); z-index: 100000; }
     @media (max-width: 575.98px) {
@@ -1003,7 +1146,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </style>
     <div class="overview-section mt-4" data-share="Client-wise Ships per Month <?= $cmSel ?>" data-testid="client-month-ships">
         <div class="section-title-row mc-head cm-hide-snap"><?php /* the share picture's own title already says this (with the year) */ ?>
-            <span class="section-title"><i class="fa-solid fa-building me-1" style="color:#7c3aed"></i> Client-wise Ships per Month</span>
+            <span class="section-title"><i class="fa-solid fa-building me-1" style="color:#3ac3ed"></i> Client-wise Ships per Month</span>
             <span class="cs-title-acts">
                 <?php if ($cmYears): ?><a class="cm-dl" href="export_client_month_ships.php" data-cm-dl data-testid="cm-download"><i class="fa-solid fa-file-excel" style="color:#16a34a"></i> Download</a><?php endif; ?>
                 <?php if ($cmYears): ?><select class="mc-year" data-cm-year aria-label="Year" data-testid="cm-year"><?php foreach ($cmYears as $y): ?><option value="<?= $y ?>"<?= $y === $cmSel ? ' selected' : '' ?>><?= $y ?></option><?php endforeach; ?></select><?php endif; ?>
@@ -1269,7 +1412,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
 .dm-dl { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 10px; background: #ECFDF5; border: 1px solid #A7F3D0; color: #047857; font-size: 12px; font-weight: 700; text-decoration: none; }
 .dm-dl:hover { background: #047857; color: #fff; }
 .dm-card.loading .stat-val { opacity: .4; }
-.sfr-link { font-size: 12.5px; font-weight: 700; color: #4B2FD6; text-decoration: none; white-space: nowrap; }
+.sfr-link { font-size: 12.5px; font-weight: 700; color: #2fafd6; text-decoration: none; white-space: nowrap; }
 .sfr-link i { font-size: 10px; }
 .sfr-total td { font-weight: 800; border-top: 2px solid #cbd5e1; background: #F8FAFC; }
 </style>
