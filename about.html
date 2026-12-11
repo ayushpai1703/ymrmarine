@@ -963,7 +963,7 @@ html {
 #navbar .nav-logo-sub{color:#d2e8f4}
 #mobile-menu .mobile-actions a{font-size:16px}
 
-
+  
 /* MEET OUR TEAM */
 .team-section{background:#f3f8fb}.team-section .section-title{margin-bottom:12px}.team-intro{max-width:580px;color:var(--muted);font-size:16px;line-height:1.8;margin:0 0 45px}.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}.team-card{background:#fff;border:1px solid #dfe9ee;border-radius:19px;padding:30px 22px 32px;text-align:center;display:flex;flex-direction:column;align-items:center;min-width:0;box-shadow:0 5px 20px rgba(8,43,74,.035);transition:transform .25s,border-color .25s,box-shadow .25s}.team-card:hover{transform:translateY(-5px);border-color:#9bdcf6;box-shadow:0 14px 28px rgba(8,43,74,.09)}.team-avatar{height:86px;width:86px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#009bd3,#0871a4);color:#fff;font-weight:800;font-size:25px;letter-spacing:.04em;margin:0 0 19px}.team-card h3{font-size:16px;line-height:1.35;margin:0 0 9px;color:#082b4a}.team-role{display:inline-block;max-width:100%;background:#eaf6fc;color:#009bd3;border-radius:30px;padding:7px 12px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.4}.team-card p{font-size:13px;line-height:1.8;color:#52718a;margin:20px 0 0;text-align:left}.team-card:focus-within{border-color:#009bd3}@media(max-width:1050px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.team-grid{grid-template-columns:1fr;gap:16px}.team-card{padding:28px 24px}.team-card p{text-align:center}.team-intro{margin-bottom:30px}}
 
@@ -1271,7 +1271,7 @@ html {
     margin: 0;
     font-size: 15px;
     line-height: 1.8;
-}
+}   
 
 /* =========================================
    WHO WE ARE — PREMIUM FEATURE CARDS
@@ -2305,6 +2305,7 @@ footer .footer-container {
         How We Work
     </a>
 
+    <a href="ygsn.html">YGSN</a>
 
     <a href="ymr7.html#testimonials">
         Testimonials
@@ -2369,12 +2370,13 @@ footer .footer-container {
         How We Work
     </a>
 
+    <a href="ygsn.html" onclick="toggleMenu()">YGSN</a>
 
     <a href="ymr7.html#testimonials" onclick="toggleMenu()">
         Testimonials
     </a>
 
-
+    
 
 
     <div class="mobile-actions">
@@ -3270,8 +3272,8 @@ footer .footer-container {
     </div>
 
 </footer>
-<script>
-
+<script> 
+    
     function toggleMenu(){
       const menu=document.getElementById('mobile-menu');
       const button=document.getElementById('hamburgerBtn');
@@ -3311,7 +3313,7 @@ footer .footer-container {
             "Additional Requirements:",
             data.get('message') || "None",
             "",
-            "Kind regards,",
+            "Kind regards,",    
             data.get('full_name')
         ].join('\r\n');
 
@@ -3328,7 +3330,7 @@ footer .footer-container {
 
 document.getElementById('footerYear').textContent =
     new Date().getFullYear();
-
+  
 (function(){const counters=document.querySelectorAll('.who-counter');if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(!entry.isIntersecting)return;const el=entry.target,target=Number(el.dataset.target),start=performance.now();function tick(now){let p=Math.min((now-start)/1600,1);el.textContent=Math.floor(target*(1-Math.pow(1-p,3))).toLocaleString('en-IN');if(p<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);observer.unobserve(el)})},{threshold:.25});counters.forEach(c=>observer.observe(c))})();
 
 
