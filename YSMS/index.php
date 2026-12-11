@@ -42,7 +42,7 @@ if (in_array($role, ['Admin', 'Super Admin'], true)) {
     // Completed). One row per vessel, so a vessel is counted once whatever stage it is in;
     // the stored value is the Excel-extracted or manually entered recovery.
     $total_recovery = $db->query("SELECT SUM(ABS(recovery_amount)) FROM surveys WHERE status IN ('Pending Report','Completed') AND recovery_amount IS NOT NULL AND " . recoveryAppliesSql('surveys') . "")->fetchColumn();
-    
+
     // This Month Recovery: same vessels, Survey Completed Date in the current calendar month.
     $month_recovery = $db->query("SELECT SUM(ABS(recovery_amount)) FROM surveys WHERE status IN ('Pending Report','Completed') AND recovery_amount IS NOT NULL AND " . recoveryAppliesSql('surveys') . " AND " . surveyCompletedDateSql('surveys') . " >= '$cm_start' AND " . surveyCompletedDateSql('surveys') . " < '$cm_end'")->fetchColumn();
 
@@ -441,7 +441,9 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
             <h2>Hi, <?= sanitize($_SESSION['full_name']) ?> 👋</h2>
             <p><?php if ($adminDashboard): ?>Survey operations &middot; <?= date('D, j M Y') ?><?php elseif ($role === 'Surveyor'): ?>My fieldwork &middot; <?= date('D, j M Y') ?><?php else: ?><?= getGreeting() ?>! Have a productive day.<?php endif; ?></p>
         </div>
+
         <div class="dash-header-right" style="display:flex;align-items:center;gap:8px;">
+            <?php if ($role === 'Client'): ?><a class="client-request" href="assign_vessel.php">Request survey</a><?php endif; ?>
             <?php include 'includes/profile_dropdown.php'; ?>
         </div>
     </div>
@@ -513,6 +515,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
         .dash-hl .ic { font-size: 44px; right: -6px; top: -8px; }
     }
     </style>
+
     <div class="overview-section ha-ov<?= in_array($role, ['Client', 'Surveyor'], true) ? ' client-metrics' : '' ?>">
         <div class="dash-hl ov-hl" style="margin-top:0" data-testid="dash-overview">
             <a class="pv" href="vessels.php" data-testid="dash-ov-pending-vessels" data-share="Pending Vessels">
@@ -533,6 +536,120 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
         </div>
     </div>
 
+    <?php if ($role === 'Client') include __DIR__ . '/includes/client_dashboard.php'; ?>
+<?php if ($role === 'Surveyor'):
+    require_once __DIR__ . '/includes/vessel_dates.php';
+    vesselDatesEnsure($db);
+    $fieldwork = $db->prepare("SELECT s.id, s.vessel_name, s.status, p.port_name,
+        s.eta_date, s.etb_date, s.etc_date, s.expected_supply_date,
+        DATEDIFF(?, s.survey_completed_date) AS report_days
+        FROM surveys s LEFT JOIN ports p ON p.id = s.port_id
+        WHERE (s.surveyor_id = ? OR EXISTS (SELECT 1 FROM survey_surveyors ss
+            WHERE ss.survey_id = s.id AND ss.surveyor_id = ?))
+        AND s.status IN ('Pending Vessel', 'Pending Report')
+        ORDER BY report_days DESC, s.vessel_name, s.id");
+    $today = date('Y-m-d');
+    $fieldwork->execute([$today, $user_id, $user_id]);
+    $assignments = $reportsDue = [];
+    $milestones = ['eta'=>'Expected arrival','etb'=>'Expected berthing','etc'=>'Expected completion','esd'=>'Expected supply'];
+    foreach ($fieldwork as $job) {
+        if ($job['status'] === 'Pending Report') {
+            $reportsDue[] = $job;
+            continue;
+        }
+        $job['next_date'] = null;
+        foreach (vesselDatesOf($job) as $key => $event) {
+            $day = $event['ymd'];
+            if ($day >= $today && ($job['next_date'] === null || $day < $job['next_date'])) {
+                $job['next_date'] = $day;
+                $job['event'] = $milestones[$key];
+            }
+        }
+        $assignments[] = $job;
+    }
+    usort($assignments, static fn($a,$b) => [$a['next_date'] ?? '9999', $a['vessel_name']] <=> [$b['next_date'] ?? '9999', $b['vessel_name']]);
+?>
+<style>
+#surveyor-work {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#surveyor-work article {min-width:0;background:white;border:1px solid #d7e8f1;border-top:3px solid #00536b;border-radius:12px;padding:clamp(16px,2vw,24px)}
+#surveyor-work article:last-child {background:#f7f7f2;border-top-color:#456459}
+#surveyor-work h2 {font-size:19px;color:#082b4a}
+#surveyor-work ul {max-height:320px;overflow:auto;list-style:none;margin:0;padding:0}
+#surveyor-work li {padding:10px 0;border-top:1px solid #d7e8f1;overflow-wrap:anywhere}
+#surveyor-work a {color:#00536b;font-weight:650}
+#surveyor-work small {display:block;color:#456459}
+@media(max-width:850px){#surveyor-work {grid-template-columns:minmax(0,1fr)}}
+#surveyor-work .fieldwork-filters {grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.fieldwork-filters label {display:grid;gap:6px;flex:1 1 180px;min-width:0;font-size:13px;color:#082b4a}
+.fieldwork-filters input,.fieldwork-filters select,.fieldwork-filters button {padding:10px 12px;min-height:42px;border:1px solid #c6dce7;border-radius:8px;background:white;color:#00536b;font:inherit;max-width:100%}
+.fieldwork-filters button {cursor:pointer}
+#assignmentCount,#pendingReportCount {font-size:13px;color:#456459}
+.admin-board:has(#surveyor-work) .user-welcome h2 {color:white!important}
+.admin-board:has(#surveyor-work) .user-welcome p {color:#c5e8ef!important}
+</style>
+<section id="surveyor-work" class="overview-section" aria-label="My fieldwork">
+    <div class="fieldwork-filters">
+        <label>Find my work<input type="search" id="fieldworkSearch" placeholder="Search vessel or port"></label>
+        <label>Vessel schedule<select id="fieldworkPeriod"><option value="all">All assignments</option><option value="today">Today</option><option value="week">Next 7 days</option><option value="undated">No upcoming date</option></select></label>
+        <button type="button" id="fieldworkReset">Reset filters</button>
+    </div>
+    <article><h2>My assigned vessels</h2><p id="assignmentCount" role="status"></p>
+        <?php if (!$assignments): ?><p>No vessels awaiting attendance.</p><?php endif; ?>
+        <ul><?php foreach ($assignments as $job): ?>
+            <li data-assignment data-date="<?= sanitize($job['next_date'] ?? '') ?>"><a href="vessel_detail.php?id=<?= (int)$job['id'] ?>"><?= sanitize($job['vessel_name']) ?></a>
+            <small><?= sanitize(implode(' · ', array_filter([$job['port_name'], $job['next_date'] ? $job['event'].' '.date('j M', strtotime($job['next_date'])) : 'No upcoming date recorded']))) ?></small></li>
+        <?php endforeach; ?></ul>
+    </article>
+    <article><h2>My pending reports</h2><p id="pendingReportCount" role="status"></p>
+        <?php if (!$reportsDue): ?><p>No reports awaiting upload.</p><?php endif; ?>
+        <ul><?php foreach ($reportsDue as $job): ?>
+            <li data-pending-report><a href="report_detail.php?id=<?= (int)$job['id'] ?>"><?= sanitize($job['vessel_name']) ?></a>
+            <small><?= sanitize($job['port_name'] ?? '') ?></small>
+            <small><?= $job['report_days'] !== null && $job['report_days'] >= 0 ? (int)$job['report_days'].' days since survey completion' : 'Check survey completion date' ?></small></li>
+        <?php endforeach; ?></ul>
+        <a href="survey_reports.php">Start or resume a survey report</a>
+    </article>
+</section>
+<script>
+(() => {
+    const search = document.getElementById('fieldworkSearch');
+    const period = document.getElementById('fieldworkPeriod');
+    const assignments = [...document.querySelectorAll('[data-assignment]')];
+    const reports = [...document.querySelectorAll('[data-pending-report]')];
+    const today = <?= json_encode($today) ?>;
+    const weekEnd = <?= json_encode(date('Y-m-d', strtotime($today . ' +7 days'))) ?>;
+    function filterWork() {
+        const term = search.value.trim().toLowerCase();
+        let count = 0;
+        for (const row of assignments) {
+            const day = row.dataset.date;
+            const matchesPeriod = period.value === 'all'
+                || (period.value === 'today' && day === today)
+                || (period.value === 'week' && day >= today && day < weekEnd)
+                || (period.value === 'undated' && day === '');
+            row.hidden = !matchesPeriod || !row.textContent.toLowerCase().includes(term);
+            if (!row.hidden) count++;
+        }
+        document.getElementById('assignmentCount').textContent = count + ' of ' + assignments.length + ' assignments match';
+        count = 0;
+        for (const row of reports) {
+            row.hidden = !row.textContent.toLowerCase().includes(term);
+            if (!row.hidden) count++;
+        }
+        document.getElementById('pendingReportCount').textContent = count + ' of ' + reports.length + ' reports match';
+    }
+    search.addEventListener('input', filterWork);
+    period.addEventListener('change', filterWork);
+    document.getElementById('fieldworkReset').addEventListener('click', () => {
+        search.value = '';
+        period.value = 'all';
+        filterWork();
+        search.focus();
+    });
+    filterWork();
+})();
+</script>
+<?php endif; ?>
     <?php if (in_array($role, ['Admin', 'Super Admin'], true)):
         // 🌟 Today's appointments, this month's appointments (Monthly Data rule: Appointment Date, else the
         //    Survey Assigned date) and this month's surveys completed (Monthly Data > Survey Completed).
@@ -569,52 +686,115 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
             </a>
         </div>
     </div>
+    <?php
+    $lastMonth = (new DateTimeImmutable('first day of this month'))->modify('-1 month');
+    $priorMonth = $lastMonth->modify('-1 month');
+    $trendMonthError = false;
+    foreach (['trend_month' => 'lastMonth', 'compare_month' => 'priorMonth'] as $param => $variable) {
+        if (!isset($_GET[$param])) continue;
+        $value = $_GET[$param];
+        if (!is_string($value) || !preg_match('/^(?!0000)[0-9]{4}-(0[1-9]|1[0-2])$/D', $value)) {
+            $trendMonthError = true;
+            continue;
+        }
+        ${$variable} = new DateTimeImmutable($value . '-01');
+    }
+    $periods = [];
+    try {
+        foreach ([$priorMonth, $lastMonth] as $month) {
+            $stats = dashboardMonthStats($db, $role, $user_id, 0, (int)$month->format('Y'), (int)$month->format('n'));
+            $stats['appointments'] = mdAppointmentCount($db, $month->format('Y-m-d'), $month->modify('+1 month')->format('Y-m-d'));
+            $periods[] = $stats;
+        }
+    } catch (Throwable $e) { error_log('Dashboard monthly trends: ' . $e->getMessage()); }
+    ?>
+    <style>
+    .trend-controls {display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:14px 0 18px}
+    .trend-controls label {display:grid;gap:6px;font-size:13px;color:#082b4a}
+    .trend-controls input {padding:9px 12px;border:1px solid #c6dce7;border-radius:8px;background:#fff;color:#082b4a;min-height:42px;max-width:100%;font:inherit}
+    .trend-controls button {padding:10px 18px;min-height:42px;border:0;border-radius:8px;background:#00566e;color:#fff;font:inherit;cursor:pointer}
+    .trend-controls input:focus-visible,.trend-controls button:focus-visible {outline:3px solid #67cbe6;outline-offset:2px}
+    @media(max-width:480px) {.trend-controls label {flex:1 1 140px;min-width:0}.trend-controls button {width:100%}}
+    .trend-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+    .trend-grid a {display:grid;gap:6px;padding:16px 20px;background:white;color:#082b4a;border:1px solid #d7e8f1;border-radius:12px;text-decoration:none}
+    .trend-grid a:hover,.trend-grid a:focus-visible {border-color:#007398}
+    .trend-grid strong {font-size:clamp(24px,3vw,36px)}
+    .trend-grid .rise {color:#126346}
+    .trend-grid .fall {color:#a12c29}
+    </style>
+    <section class="overview-section mt-4" aria-labelledby="monthly-trends">
+    <h2 class="section-title" id="monthly-trends">Monthly trends</h2>
+    <p><?= $lastMonth->format('F Y') ?> compared with <?= $priorMonth->format('F Y') ?></p>
+    <form class="trend-controls" method="get" action="index.php#monthly-trends">
+        <?php foreach ($_GET as $param => $value):
+            if (in_array($param, ['trend_month', 'compare_month'], true) || !is_scalar($value)) continue;
+        ?>
+        <input type="hidden" name="<?= htmlspecialchars($param, ENT_QUOTES, 'UTF-8') ?>" value="<?= htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8') ?>">
+        <?php endforeach; ?>
+        <label>Month<input type="month" name="trend_month" value="<?= $lastMonth->format('Y-m') ?>" required></label>
+        <label>Compare with<input type="month" name="compare_month" value="<?= $priorMonth->format('Y-m') ?>" required></label>
+        <button type="submit">Compare months</button>
+    </form>
+    <?php if ($trendMonthError): ?><p role="alert">Enter a valid month for each period. A default was used for the invalid selection.</p><?php endif; ?>
+    <?php if (count($periods) === 2): ?>
+    <div class="trend-grid">
+    <?php foreach (['ships'=>['Surveys completed','completed'], 'appointments'=>['Appointments','appointments'], 'recovery'=>['Recovery','recovery']] as $key=>[$label,$tab]):
+        $previous = $periods[0][$key];
+        $current = $periods[1][$key];
+        $precision = $key === 'recovery' ? 3 : 0;
+        $unit = $key === 'recovery' ? ' MT' : '';
+        $delta = round($current - $previous, $precision);
+        $change = $delta == 0 ? 'No change' : ($delta > 0 ? 'Up ' : 'Down ') . number_format(abs($delta), $precision) . $unit;
+        if ($previous > 0 && $delta != 0) $change .= ' (' . number_format(100 * abs($delta) / $previous, 1) . '%)';
+    ?>
+        <a href="monthly_data.php?tab=<?= $tab ?>&amp;month=<?= $lastMonth->format('Y-m') ?>">
+            <span><?= $label ?></span><strong><?= number_format($current, $precision) . $unit ?></strong>
+            <b class="<?= $delta > 0 ? 'rise' : ($delta < 0 ? 'fall' : '') ?>"><span aria-hidden="true"><?= $delta > 0 ? '↑' : ($delta < 0 ? '↓' : '―') ?></span> <?= $change ?></b>
+            <small><?= $priorMonth->format('M Y') ?> · <?= number_format($previous, $precision) . $unit ?></small>
+        </a>
+    <?php endforeach; ?></div>
+    <?php else: ?><p>Monthly comparison is temporarily unavailable.</p><?php endif; ?>
+    </section>
     <?php endif; ?>
 
     <?php
     // Surveyors see the month charts, Need Attention and the overdue boxes for their own vessels only
     // (assigned to them, or shared with them through survey_surveyors) — the same rule as their other pages.
-    // Clients see them for their own company's vessels only (no client record → nothing).
-    $dashScope = ''; $dashScopeP = [];
-    if ($role === 'Surveyor') {
-        $dashScope = ' AND (s.surveyor_id = ? OR s.id IN (SELECT survey_id FROM survey_surveyors WHERE surveyor_id = ?))';
-        $dashScopeP = [(int)$user_id, (int)$user_id];
-    } elseif ($role === 'Client') {
-        $dashScope = ' AND s.client_id = ?';
-        $dashScopeP = [(int)$client_row_id];
-    }
-    $mcClient = $role === 'Client'; // clients: Surveys Completed and Recovery charts (no Appointments)
+    $dashScope = $role === 'Surveyor' ? ' AND (s.surveyor_id = ? OR s.id IN (SELECT survey_id FROM survey_surveyors WHERE surveyor_id = ?))' : '';
+    $dashScopeP = $role === 'Surveyor' ? [(int)$user_id, (int)$user_id] : [];
     ?>
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true)):
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true)):
         // 🌟 Month-wise Appointments (Monthly Data rule) and Recovery (Pending Report + Completed by Survey
         //    Completed Date, NOT APPLICABLE types count 0 — same as Monthly Data / Recovery), Jan–Dec, from 2026.
-        //    Surveys Completed: the same vessels counted (the "Surveys Completed This Month" card's rule).
         require_once 'includes/monthly_data.php';
         $mcFirst = 2026;
         $mcLast = max($mcFirst, (int)date('Y'));
         $mcData = [];
-        for ($y = $mcFirst; $y <= $mcLast; $y++) $mcData[$y] = ['appt' => array_fill(0, 12, 0), 'rec' => array_fill(0, 12, 0.0), 'done' => array_fill(0, 12, 0)];
+        for ($y = $mcFirst; $y <= $mcLast; $y++) $mcData[$y] = ['done' => array_fill(0, 12, 0), 'appt' => array_fill(0, 12, 0), 'rec' => array_fill(0, 12, 0.0)];
         try {
             $from = $mcFirst . '-01-01'; $to = ($mcLast + 1) . '-01-01';
             $q = $db->prepare('SELECT YEAR(d) AS y, MONTH(d) AS m, COUNT(*) AS n FROM (SELECT ' . MD_APPT_DATE_SQL . ' AS d FROM surveys s WHERE 1 = 1' . $dashScope . ') x WHERE d >= ? AND d < ? GROUP BY y, m');
             $q->execute(array_merge($dashScopeP, [$from, $to]));
             foreach ($q->fetchAll(PDO::FETCH_ASSOC) as $r) $mcData[(int)$r['y']]['appt'][(int)$r['m'] - 1] = (int)$r['n'];
             $cd = surveyCompletedDateSql('s');
-            $q = $db->prepare("SELECT YEAR($cd) AS y, MONTH($cd) AS m, COALESCE(SUM(" . recoveryCountedSql('s') . "), 0) AS t, COUNT(*) AS n FROM surveys s
+            $q = $db->prepare("SELECT YEAR($cd) AS y, MONTH($cd) AS m, COUNT(*) AS n FROM surveys s
                 WHERE s.status IN ('Pending Report','Completed')$dashScope AND $cd >= ? AND $cd < ? GROUP BY y, m");
             $q->execute(array_merge($dashScopeP, [$from, $to]));
-            foreach ($q->fetchAll(PDO::FETCH_ASSOC) as $r) {
-                $mcData[(int)$r['y']]['rec'][(int)$r['m'] - 1] = round((float)$r['t'], 3);
-                $mcData[(int)$r['y']]['done'][(int)$r['m'] - 1] = (int)$r['n'];
-            }
+            foreach ($q->fetchAll(PDO::FETCH_ASSOC) as $r) $mcData[(int)$r['y']]['done'][(int)$r['m'] - 1] = (int)$r['n'];
+            $q = $db->prepare("SELECT YEAR($cd) AS y, MONTH($cd) AS m, COALESCE(SUM(" . recoveryCountedSql('s') . "), 0) AS t FROM surveys s
+                WHERE s.status IN ('Pending Report','Completed')$dashScope AND $cd >= ? AND $cd < ? GROUP BY y, m");
+            $q->execute(array_merge($dashScopeP, [$from, $to]));
+            foreach ($q->fetchAll(PDO::FETCH_ASSOC) as $r) $mcData[(int)$r['y']]['rec'][(int)$r['m'] - 1] = round((float)$r['t'], 3);
         } catch (Throwable $e) { error_log('dashboard month charts: ' . $e->getMessage()); }
     ?>
     <style>
     .mc-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
     .mc-year { border: 1px solid var(--border-color, #e2e8f0); border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 700; color: #0f172a; background: #fff; }
     .mc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
+    .mc-card[data-mc="done"] { grid-column: 1 / -1; order: 1; background: #f3faff; border-top: 3px solid #009bd3; }
+    .mc-card .mc-svg { height: clamp(170px, 18vw, 230px); }
+    .mc-t b small { font-size: 11px; color: #94a3b8; font-weight: 600; }
     @media (max-width: 767.98px) { .mc-grid { grid-template-columns: 1fr; } }
-    .mc-card.wide { grid-column: 1 / -1; }
     .mc-card { background: #fff; border: 1px solid var(--border-color, #e2e8f0); border-radius: 18px; padding: 14px 16px 10px; box-shadow: 0 4px 16px rgba(15,23,42,.05); position: relative; min-width: 0; }
     .mc-t { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
     .mc-t b { font-size: 14px; font-weight: 800; color: #0f172a; display: inline-flex; align-items: center; gap: 7px; }
@@ -631,47 +811,45 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </style>
     <div class="overview-section mt-4" data-testid="dash-month-charts">
         <div class="section-title-row mc-head">
-            <span class="section-title"><i class="fa-solid fa-chart-column me-1" style="color:#1d6fe0"></i> <?= $mcClient ? 'Month-wise Surveys Completed &amp; Recovery' : 'Month-wise Appointments, Recovery &amp; Surveys Completed' ?></span>
+            <span class="section-title"><i class="fa-solid fa-chart-column me-1" style="color:#1d6fe0"></i> Month-wise Surveys Completed, Appointments &amp; Recovery</span>
             <select class="mc-year" data-mc-year aria-label="Year" data-testid="dash-mc-year">
                 <?php for ($y = $mcLast; $y >= $mcFirst; $y--): ?><option value="<?= $y ?>"<?= $y === (int)date('Y') ? ' selected' : '' ?>><?= $y ?></option><?php endfor; ?>
             </select>
         </div>
         <div class="mc-grid">
-            <?php if (!$mcClient): ?>
+            <div class="mc-card" data-mc="done" data-testid="dash-mc-done" data-share="Surveys Completed by Survey Completed Date {year}">
+                <div class="mc-t"><b><i style="background:#009bd3"></i>Surveys Completed <small>by Survey Completed Date</small></b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
+                <svg class="mc-svg" viewBox="0 0 600 230" role="img" aria-label="Surveys completed by month, by survey completed date"></svg>
+                <div class="mc-tip"></div>
+            </div>
             <div class="mc-card" data-mc="appt" data-testid="dash-mc-appt" data-share="Month-wise Appointments {year}">
                 <div class="mc-t"><b><i style="background:#1d6fe0"></i>Appointments</b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
                 <svg class="mc-svg" viewBox="0 0 600 230" role="img" aria-label="Appointments per month"></svg>
                 <div class="mc-tip"></div>
             </div>
-            <?php endif; ?>
             <div class="mc-card" data-mc="rec" data-testid="dash-mc-rec" data-share="Month-wise Recovery {year}">
                 <div class="mc-t"><b><i style="background:#059669"></i>Recovery (MT)</b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
                 <svg class="mc-svg" viewBox="0 0 600 230" role="img" aria-label="Recovery per month"></svg>
-                <div class="mc-tip"></div>
-            </div>
-            <div class="mc-card<?= $mcClient ? '' : ' wide' ?>" data-mc="done" data-testid="dash-mc-done" data-share="Month-wise Surveys Completed {year}">
-                <div class="mc-t"><b><i style="background:#7c3aed"></i>Surveys Completed <small style="font-weight:600;color:#94a3b8;font-size:11px">by Survey Completed Date</small></b><span>Total <strong data-mc-total>0</strong></span><?= $csBtn() ?></div>
-                <svg class="mc-svg<?= $mcClient ? '' : ' mc-svg-wide' ?>" viewBox="0 0 <?= $mcClient ? 600 : 1200 ?> 230" role="img" aria-label="Surveys completed per month"></svg>
                 <div class="mc-tip"></div>
             </div>
         </div>
     </div>
     <script>
     (function () {
-      var LINK = <?= json_encode(in_array($role, ['Admin', 'Super Admin'], true)) ?>; // Monthly Data is Admin / Super Admin only
+      var LINK = <?= json_encode($role !== 'Surveyor') ?>; // Monthly Data is Admin / Super Admin only
       var DATA = <?= json_encode($mcData) ?>, MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-      var CFG = { appt: { color: '#1d6fe0', tab: 'appointments', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'appointment' : 'appointments'; } },
-                  done: { color: '#7c3aed', tab: 'completed', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'survey completed' : 'surveys completed'; } },
+      var CFG = { done: { color: '#007fa8', tab: 'completed', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'survey' : 'surveys'; } },
+                  appt: { color: '#1d6fe0', tab: 'appointments', fmt: function (v) { return String(v); }, unit: function (v) { return v === 1 ? 'appointment' : 'appointments'; } },
                   rec: { color: '#059669', tab: 'recovery', fmt: function (v) { return v.toLocaleString('en-US', { minimumFractionDigits: 3, maximumFractionDigits: 3 }); }, unit: function () { return 'MT recovery'; } } };
-      var sel = document.querySelector('[data-mc-year]'), NS = 'http://www.w3.org/2000/svg', WIDE = window.matchMedia('(min-width: 768px)');
+      var sel = document.querySelector('[data-mc-year]'), NS = 'http://www.w3.org/2000/svg';
       function el(n, a, t) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; }
       function nice(max) { if (max <= 0) return 1; var p = Math.pow(10, Math.floor(Math.log10(max))), f = max / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p; }
       function draw(card, key, year) {
         var c = CFG[key], vals = (DATA[year] || {})[key] || [], svg = card.querySelector('svg'), tip = card.querySelector('.mc-tip');
         while (svg.firstChild) svg.removeChild(svg.firstChild);
-        if (svg.classList.contains('mc-svg-wide')) svg.setAttribute('viewBox', '0 0 ' + (WIDE.matches ? 1200 : 600) + ' 230'); // full width on desktop, as the others on phones
-        var L = 44, R = 8, T = 18, B = 26, W = (svg.viewBox && svg.viewBox.baseVal && svg.viewBox.baseVal.width) || 600, H = 230, pw = W - L - R, ph = H - T - B, top = nice(Math.max.apply(null, vals.concat([0])));
-        if (key !== 'rec') top = Math.max(4, Math.ceil(top / 4) * 4); // whole numbers on the count axis
+        var L = 44, R = 8, T = 18, B = 26, W = Math.max(1, svg.clientWidth), H = Math.max(1, svg.clientHeight), pw = W - L - R, ph = H - T - B, top = nice(Math.max.apply(null, vals.concat([0])));
+        svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        if (key === 'appt' || key === 'done') top = Math.max(4, Math.ceil(top / 4) * 4); // whole numbers on the count axis
         var total = vals.reduce(function (a, b) { return a + b; }, 0);
         card.querySelector('[data-mc-total]').textContent = c.fmt(key === 'rec' ? Math.round(total * 1000) / 1000 : total) + (key === 'rec' ? ' MT' : '');
         for (var g = 0; g <= 4; g++) { // recessive grid + y labels
@@ -680,13 +858,25 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
           svg.appendChild(el('text', { x: L - 8, y: y + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#94a3b8' }, String(Math.round(v * 10) / 10)));
         }
         var slot = pw / 12, bw = Math.min(30, slot * 0.6), maxI = vals.indexOf(Math.max.apply(null, vals));
+        var trend = LINK && key === 'rec';
+        var months = year == <?= (int)date('Y') ?> ? <?= (int)date('n') ?> : 12;
+        if (trend) {
+          var points = vals.slice(0, months).map(function (value, i) {
+            return [L + slot * (i + 0.5), T + ph - ph * value / top];
+          });
+          var trace = points.map(function (point) { return point.join(','); }).join(' ');
+          svg.appendChild(el('polygon', { points: points[0][0] + ',' + (T + ph) + ' ' + trace + ' ' + points[points.length - 1][0] + ',' + (T + ph), fill: '#def4eb' }));
+          svg.appendChild(el('polyline', { points: trace, fill: 'none', stroke: c.color, 'stroke-width': 3, 'stroke-linejoin': 'round' }));
+        }
         vals.forEach(function (v, i) {
           var x = L + slot * i + (slot - bw) / 2, h = top ? ph * v / top : 0, y = T + ph - h;
-          if (h > 0) {
+          if (trend && i < months) {
+            svg.appendChild(el('circle', { cx: x + bw / 2, cy: y, r: 4, fill: 'white', stroke: c.color, 'stroke-width': 2 }));
+          } else if (!trend && h > 0) {
             var r = Math.min(4, h, bw / 2); // 4px rounded top, square on the baseline
             svg.appendChild(el('path', { class: 'mc-bar', fill: c.color, d: 'M' + x + ',' + (T + ph) + 'V' + (y + r) + 'Q' + x + ',' + y + ' ' + (x + r) + ',' + y + 'H' + (x + bw - r) + 'Q' + (x + bw) + ',' + y + ' ' + (x + bw) + ',' + (y + r) + 'V' + (T + ph) + 'Z' }));
           }
-          if (v > 0) { // every month's value; the highest one bold in the chart's colour
+          if (v > 0 && (!trend || i === maxI)) { // every month's value; the highest one bold in the chart's colour
             var top1 = i === maxI;
             svg.appendChild(el('text', { x: x + bw / 2, y: y - 6, 'text-anchor': 'middle', 'font-size': top1 ? 12.5 : 10.5, 'font-weight': top1 ? 800 : 600, fill: top1 ? c.color : '#64748b' },
               // big recovery figures are shortened to one decimal so neighbours don't touch (the tooltip has the exact value)
@@ -707,15 +897,16 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
           svg.appendChild(hit);
         });
       }
-      function all() { var y = sel.value; ['appt', 'rec', 'done'].forEach(function (k) { var c = document.querySelector('[data-mc="' + k + '"]'); if (c) draw(c, k, y); }); }
+      function all() { var y = sel.value; ['done', 'appt', 'rec'].forEach(function (k) { draw(document.querySelector('[data-mc="' + k + '"]'), k, y); }); }
       sel.addEventListener('change', all);
-      if (WIDE.addEventListener) WIDE.addEventListener('change', all);
+      var observer = new ResizeObserver(all);
+      document.querySelectorAll('.mc-svg').forEach(function (svg) { observer.observe(svg); });
       all();
     })();
     </script>
     <?php endif; ?>
 
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true)):
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true)):
         // 🌟 Need Attention: vessels whose ETA / ETB / ETC / Expected Supply Date (set on the vessel page) is today,
         //    tomorrow or the day after — a 3 x 4 table, red strongest for today. Pending Vessels only.
         require_once 'includes/vessel_dates.php';
@@ -803,7 +994,141 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </div>
     <?php endif; ?>
 
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true)):
+    <?php if ($adminDashboard):
+        $reportToday = new DateTimeImmutable('today');
+        $firstReportWeek = $reportToday->modify('monday this week')->modify('-7 weeks');
+        $reportWeeks = [];
+        for ($week = $firstReportWeek; $week <= $reportToday; $week = $week->modify('+1 week')) {
+            $reportWeeks[$week->format('o-W')] = ['label' => $week->format('j M'), 'days' => []];
+        }
+        $reportAges = [
+            'overdue' => ['label' => '16+ days · Overdue', 'color' => '#a83b32', 'rows' => []],
+            'waiting' => ['label' => '8–15 days', 'color' => '#95600e', 'rows' => []],
+            'recent' => ['label' => '0–7 days', 'color' => '#17665b', 'rows' => []],
+            'unknown' => ['label' => 'Date missing or invalid', 'color' => '#59677c', 'rows' => []],
+        ];
+        $agingAvailable = $turnaroundAvailable = true;
+        try {
+            $stmt = $db->prepare("SELECT id, vessel_name, DATEDIFF(?, survey_completed_date) AS age_days
+                FROM surveys WHERE status = 'Pending Report'
+                ORDER BY age_days DESC, id DESC");
+            $stmt->execute([$reportToday->format('Y-m-d')]);
+            while ($row = $stmt->fetch(PDO::FETCH_ASSOC)) {
+                $age = $row['age_days'];
+                $group = ($age === null || $age < 0) ? 'unknown' : ($age > 15 ? 'overdue' : ($age > 7 ? 'waiting' : 'recent'));
+                $reportAges[$group]['rows'][] = $row;
+            }
+        } catch (Throwable $e) {
+            $agingAvailable = false;
+            error_log('dashboard report aging: ' . $e->getMessage());
+        }
+
+        try {
+            $stmt = $db->prepare("SELECT YEARWEEK(report_uploaded_date, 3) AS report_week,
+                    DATEDIFF(report_uploaded_date, survey_completed_date) AS elapsed_days
+                FROM surveys
+                WHERE status = 'Completed' AND report_uploaded_date >= ? AND report_uploaded_date < ?
+                  AND YEAR(survey_completed_date) > 0
+                  AND DATE(survey_completed_date) <= DATE(report_uploaded_date)");
+            $stmt->execute([$firstReportWeek->format('Y-m-d'), $reportToday->modify('+1 day')->format('Y-m-d')]);
+            while ($row = $stmt->fetch(PDO::FETCH_ASSOC)) {
+                $weekKey = substr((string)$row['report_week'], 0, 4) . '-' . substr((string)$row['report_week'], -2);
+                $reportWeeks[$weekKey]['days'][] = (int)$row['elapsed_days'];
+            }
+        } catch (Throwable $e) {
+            $turnaroundAvailable = false;
+            error_log('dashboard report turnaround: ' . $e->getMessage());
+        }
+
+        $medianReportDays = static function (array $days): ?float {
+            $count = count($days);
+            if (!$count) return null;
+            sort($days, SORT_NUMERIC);
+            return ($days[intdiv($count - 1, 2)] + $days[intdiv($count, 2)]) / 2;
+        };
+        $reportAgeTotal = 0;
+        $reportMedians = [];
+        foreach ($reportAges as $bucket) $reportAgeTotal += count($bucket['rows']);
+        foreach ($reportWeeks as $key => $week) $reportMedians[$key] = $medianReportDays($week['days']);
+        $reportScale = max(1, ...array_values($reportMedians));
+    ?>
+    <style>
+    .report-metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 16px; margin-top: 12px; }
+    .report-metric { min-width: 0; background: #fff; border: 1px solid #dce5ed; border-radius: 18px; padding: clamp(14px, 2vw, 24px); }
+    .report-metric h3 { font-size: 19px; color: #102e49; margin: 0 0 6px; }
+    .report-metric p { font-size: 13px; color: #475569; margin: 0 0 14px; }
+    .report-age-bar { display: flex; height: 12px; overflow: hidden; border-radius: 99px; margin-bottom: 12px; }
+    .report-age-bar span { background: var(--bucket); flex: var(--count) 1 0px; }
+    .report-age-bucket { border-bottom: 1px solid #e7edf4; }
+    .report-age-bucket summary { cursor: pointer; padding: 10px 0; font-size: 13px; }
+    .report-age-bucket summary strong { float: right; color: var(--bucket); }
+    .report-age-bucket ul { list-style: none; padding: 0; margin: 0 0 8px; max-height: 220px; overflow: auto; }
+    .report-age-bucket a { display: flex; justify-content: space-between; gap: 12px; padding: 7px 4px; font-size: 13px; overflow-wrap: anywhere; }
+    .report-age-bucket a span:last-child { flex-shrink: 0; }
+    .report-week-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .report-week-list li { display: grid; grid-template-columns: 3.6rem minmax(12px, 1fr) 4.4rem; align-items: center; gap: 8px; font-size: 12px; }
+    .report-week-list strong { text-align: right; }
+    .report-week-list small { grid-column: 2 / -1; color: #475569; text-align: right; }
+    .report-week-track { background: #edf2f7; border-radius: 99px; height: 9px; }
+    .report-week-track span { display: block; background: #17665b; width: var(--bar-width); height: 100%; border-radius: inherit; }
+    </style>
+    <section class="overview-section mt-4" aria-labelledby="report-metrics-heading">
+        <div class="section-title-row"><h2 class="section-title" id="report-metrics-heading">Report operations</h2></div>
+        <div class="report-metrics-grid">
+            <article class="report-metric">
+                <h3>Report aging</h3>
+                <p>Calendar days since survey completion.</p>
+                <?php if (!$agingAvailable): ?>
+                    <p>Report aging is temporarily unavailable.</p>
+                <?php elseif (!$reportAgeTotal): ?>
+                    <p>No pending reports.</p>
+                <?php else: ?>
+                    <p><strong><?= $reportAgeTotal ?> pending</strong></p>
+                    <div class="report-age-bar" aria-hidden="true">
+                        <?php foreach ($reportAges as $bucket): ?>
+                            <span style="--bucket:<?= $bucket['color'] ?>;--count:<?= count($bucket['rows']) ?>"></span>
+                        <?php endforeach; ?>
+                    </div>
+                    <?php foreach ($reportAges as $bucket):
+                        if (!$bucket['rows']) continue; ?>
+                        <details class="report-age-bucket" style="--bucket:<?= $bucket['color'] ?>">
+                            <summary><?= $bucket['label'] ?> <strong><?= count($bucket['rows']) ?></strong></summary>
+                            <ul>
+                                <?php foreach ($bucket['rows'] as $row): ?>
+                                    <li><a href="report_detail.php?id=<?= (int)$row['id'] ?>"><span><?= sanitize($row['vessel_name']) ?></span><span><?= $row['age_days'] !== null && $row['age_days'] >= 0 ? (int)$row['age_days'] . ' days' : 'Check date' ?></span></a></li>
+                                <?php endforeach; ?>
+                            </ul>
+                        </details>
+                    <?php endforeach; ?>
+                <?php endif; ?>
+            </article>
+            <article class="report-metric">
+                <h3>Report turnaround</h3>
+                <p>Median calendar days from survey completion to report completion. Grouped by report completion week, Monday to Sunday.</p>
+                <?php if (!$turnaroundAvailable): ?>
+                    <p>Report turnaround is temporarily unavailable.</p>
+                <?php elseif (count(array_filter($reportMedians, static fn($value) => $value !== null)) === 0): ?>
+                    <p>No completed reports with valid dates in the last eight weeks.</p>
+                <?php else: ?>
+                    <ol class="report-week-list" aria-label="Weekly median report turnaround">
+                        <?php foreach ($reportWeeks as $key => $week):
+                            $median = $reportMedians[$key];
+                            $sample = count($week['days']); ?>
+                            <li>
+                                <span><?= $week['label'] ?></span>
+                                <span class="report-week-track" aria-hidden="true"><span style="--bar-width:<?= round(100 * ($median ?? 0) / $reportScale, 2) ?>%"></span></span>
+                                <strong><?= $median === null ? '—' : $median . ' days' ?></strong>
+                                <small><?= $sample ?> <?= $sample === 1 ? 'report' : 'reports' ?></small>
+                            </li>
+                        <?php endforeach; ?>
+                    </ol>
+                <?php endif; ?>
+            </article>
+        </div>
+    </section>
+    <?php endif; ?>
+
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true)):
         // 🌟 Overdue lists: Pending Vessels more than 30 days after their Appointment Date, and Pending Reports
         //    more than 15 days after their Survey Completed Date — oldest first, days counted as on the vessel
         //    pages' overdue alert (calendar days since that date). Vessels without that date are not listed.
@@ -828,8 +1153,8 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     .od-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
     @media (max-width: 767.98px) { .od-grid { grid-template-columns: 1fr; } }
     .od-box { background: #fff; border: 1px solid var(--border-color, #e2e8f0); border-radius: 18px; box-shadow: 0 4px 16px rgba(15,23,42,.05); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
-    .od-h { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: linear-gradient(120deg, #7f1d1d 0%, #dc2626 100%); color: #fff; }
-    .od-h.pr { background: linear-gradient(120deg, #9a3412 0%, #f97316 100%); }
+    .od-h { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: #0c304b; color: #fff; }
+    .od-h.pr { background: #00566e; }
     .od-h i { font-size: 18px; opacity: .9; }
     .od-h b { display: block; font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: .03em; }
     .od-h small { display: block; font-size: 11px; opacity: .85; }
