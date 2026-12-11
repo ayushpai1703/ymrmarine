@@ -434,7 +434,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
 }
 </style>
 <?php endif; ?>
-<div class="scroll-content ha-page<?= ($adminDashboard || in_array($role, ['Client', 'Surveyor'], true)) ? ' admin-board' : '' ?>
+<div class="scroll-content ha-page<?= ($adminDashboard || in_array($role, ['Client', 'Surveyor'], true)) ? ' admin-board' : '' ?>">
     <div class="ha-band" aria-hidden="true"></div>
     <div class="dash-header">
         <div class="user-welcome">
