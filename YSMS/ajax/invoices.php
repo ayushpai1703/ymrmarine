@@ -16,6 +16,8 @@
  *                                          number if it has one, so the vessel is not registered
  *                                          again and Restore brings it back as it was.
  *   POST a=restore id                    → brings a deleted entry back to the pending list
+ *   POST a=purge   id                    → permanently deletes a soft-deleted entry; linked
+ *                                          surveys remain, and are excluded from future backfill
  *   GET  a=file    id, mode=view|download, which=recovery (optional) → the stored PDF
  *   GET  a=list    view, status, q, type, month, client, port, vessel, scd_from, scd_to, sort
  *                  (JSON), page, per → grid rows, total, pages, per-status counts
@@ -366,7 +368,7 @@ $numberClash = function (?string $no) use ($db, $id, $row): ?string {
     return $other === null ? null : 'Invoice number ' . $no . ' is already used (' . $other . ').';
 };
 
-if (!empty($row['deleted_at']) && $action !== 'restore') invJson(409, ['ok' => false, 'error' => 'This entry was deleted from Invoices — restore it first.']);
+if (!empty($row['deleted_at']) && !in_array($action, ['restore', 'purge'], true)) invJson(409, ['ok' => false, 'error' => 'This entry was deleted from Invoices — restore it first.']);
 
 switch ($action) {
     case 'remove': {
@@ -389,6 +391,53 @@ switch ($action) {
         if (empty($row['deleted_at'])) invJson(409, ['ok' => false, 'error' => 'This entry is not deleted.']);
         $db->prepare('UPDATE invoices SET deleted_at = NULL, deleted_by = NULL, delete_reason = NULL WHERE id = ?')->execute([$id]);
         invJson(200, ['ok' => true, 'row' => invoiceGridRow($db, $load($id))]);
+
+    case 'purge': {
+        if (empty($row['deleted_at'])) invJson(409, ['ok' => false, 'error' => 'Only entries in Deleted can be permanently deleted.']);
+        try {
+            $db->beginTransaction();
+            $lock = $db->prepare('SELECT survey_id, deleted_at, file_path, rec_file_path FROM invoices WHERE id = ? FOR UPDATE');
+            $lock->execute([$id]);
+            $current = $lock->fetch(PDO::FETCH_ASSOC);
+            if (!$current || empty($current['deleted_at'])) {
+                $db->rollBack();
+                invJson(409, ['ok' => false, 'error' => 'This entry changed meanwhile — reload the page.']);
+            }
+            if (!empty($current['file_path']) || !empty($current['rec_file_path'])) {
+                $db->rollBack();
+                invJson(409, ['ok' => false, 'error' => 'Remove the invoice PDFs before permanently deleting this entry.']);
+            }
+            if ($db->query("SHOW TABLES LIKE 'invoice_payments'")->fetchColumn()) {
+                $payments = $db->prepare('SELECT id FROM invoice_payments WHERE invoice_id = ? LIMIT 1 FOR UPDATE');
+                $payments->execute([$id]);
+                if ($payments->fetchColumn()) {
+                    $db->rollBack();
+                    invJson(409, ['ok' => false, 'error' => 'This entry has payment records and cannot be permanently deleted.']);
+                }
+            }
+            if (!empty($current['survey_id'])) {
+                $db->prepare('INSERT IGNORE INTO invoice_purged_surveys (survey_id, purged_by) VALUES (?, ?)')
+                   ->execute([(int)$current['survey_id'], $uid ?: null]);
+            }
+            foreach (['invoice_activity', 'invoice_accounts'] as $table) {
+                if ($db->query("SHOW TABLES LIKE " . $db->quote($table))->fetchColumn()) {
+                    $db->prepare("DELETE FROM `$table` WHERE invoice_id = ?")->execute([$id]);
+                }
+            }
+            $delete = $db->prepare('DELETE FROM invoices WHERE id = ? AND deleted_at IS NOT NULL AND file_path IS NULL AND rec_file_path IS NULL');
+            $delete->execute([$id]);
+            if ($delete->rowCount() !== 1) {
+                $db->rollBack();
+                invJson(409, ['ok' => false, 'error' => 'This entry changed meanwhile — reload the page.']);
+            }
+            $db->commit();
+            invJson(200, ['ok' => true]);
+        } catch (Throwable $e) {
+            if ($db->inTransaction()) $db->rollBack();
+            error_log('invoices purge: ' . $e->getMessage());
+            invJson(500, ['ok' => false, 'error' => 'The entry could not be permanently deleted. Please try again.']);
+        }
+    }
 
     case 'update': {
         // Edit: the same invoice row is changed (id, survey link, PDFs and payments stay).
