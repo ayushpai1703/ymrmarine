@@ -90,6 +90,13 @@ function invoiceEnsureTable(PDO $db): void {
         KEY `idx_invoices_created` (`created_at`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci");
     invoiceEnsureGenColumns($db);
+    // A purged invoice linked to a survey must not be recreated by registration or backfill.
+    $db->exec("CREATE TABLE IF NOT EXISTS `invoice_purged_surveys` (
+        `survey_id` int(11) NOT NULL,
+        `purged_at` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
+        `purged_by` int(11) DEFAULT NULL,
+        PRIMARY KEY (`survey_id`)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci");
     $done = true;
 }
 
@@ -203,7 +210,8 @@ function invoiceRegister(PDO $db, int $surveyId, string $via = 'upload'): bool {
     if ($surveyId <= 0) return false;
     invoiceEnsureTable($db);
     $st = $db->prepare("INSERT IGNORE INTO invoices (survey_id, vessel_name, report_number, invoice_status, registered_via)
-        SELECT s.id, s.vessel_name, s.report_number, ?, ? FROM surveys s WHERE s.id = ?");
+        SELECT s.id, s.vessel_name, s.report_number, ?, ? FROM surveys s WHERE s.id = ?
+          AND NOT EXISTS (SELECT 1 FROM invoice_purged_surveys p WHERE p.survey_id = s.id)");
     $st->execute([INVOICE_DEFAULT_STATUS, $via === 'backfill' ? 'backfill' : 'upload', $surveyId]);
     return $st->rowCount() > 0;
 }
@@ -218,7 +226,8 @@ function invoiceBackfill(PDO $db): int {
     invoiceCleanupCompletedBackfill($db);
     $st = $db->prepare("INSERT IGNORE INTO invoices (survey_id, vessel_name, report_number, invoice_status, registered_via)
         SELECT s.id, s.vessel_name, s.report_number, ?, 'backfill' FROM surveys s
-        WHERE s.status = 'Pending Report'");
+        WHERE s.status = 'Pending Report'
+          AND NOT EXISTS (SELECT 1 FROM invoice_purged_surveys p WHERE p.survey_id = s.id)");
     $st->execute([INVOICE_DEFAULT_STATUS]);
     return $st->rowCount();
 }

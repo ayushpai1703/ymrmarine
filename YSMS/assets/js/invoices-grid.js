@@ -142,7 +142,8 @@
   function actionsCell(d) {
     var a = '';
     if (d.deleted) {
-      return '<span class="at-act inv-actions"><button type="button" class="rst" data-act="restore" data-testid="inv-restore-' + d.id + '"><i class="fa-solid fa-rotate-left"></i> Restore</button></span>';
+      return '<span class="at-act inv-actions"><button type="button" class="rst" data-act="restore" data-testid="inv-restore-' + d.id + '"><i class="fa-solid fa-rotate-left"></i> Restore</button>' +
+        '<button type="button" class="del" data-act="purge" data-testid="inv-purge-' + d.id + '"><i class="fa-solid fa-trash-can"></i> Permanently delete</button></span>';
     }
     if (S.view === 'completed') {
       a += '<a class="gen" href="invoice_pdf.php?id=' + d.id + '" data-testid="inv-modify-' + d.id + '"><i class="fa-solid fa-file-invoice-dollar"></i> Modify</a>' +
@@ -449,6 +450,22 @@
         if (S.openId === d.id) closePanel();
         toast('success', 'Entry restored to pending invoices'); load();
       });
+    } else if (act === 'purge') {
+      Swal.fire({ icon: 'warning', title: 'Permanently delete this entry?', width: 500,
+        html: '<b>' + esc(d.vessel || 'This vessel') + '</b>' + (d.invoice_no ? ' · ' + esc(d.invoice_no) : '') +
+          '<br>This removes the invoice entry and its saved details. It cannot be restored. The survey record is not changed.' +
+          '<br><small>If this survey is still in Pending Reports, the invoice entry will not be created again automatically. Its invoice number can become available for reuse.</small>',
+        input: 'text', inputPlaceholder: 'Type DELETE to confirm', showCancelButton: true,
+        confirmButtonText: 'Permanently delete', confirmButtonColor: '#b42318', showLoaderOnConfirm: true,
+        preConfirm: function (value) {
+          if (value !== 'DELETE') { Swal.showValidationMessage('Type DELETE to confirm.'); return false; }
+          return post(fd({ a: 'purge', id: d.id })).then(function (res) {
+            if (!res.ok) { Swal.showValidationMessage(res.error || 'Could not permanently delete.'); return false; }
+            return res;
+          }).catch(function () { Swal.showValidationMessage('The request failed. Please try again.'); return false; });
+        },
+        allowOutsideClick: function () { return !Swal.isLoading(); }
+      }).then(function (r) { if (r.isConfirmed && r.value && r.value.ok) { if (S.openId === d.id) closePanel(); toast('success', 'Entry permanently deleted'); load(); } });
     } else if (act === 'delete') {
       var html = S.view === 'completed'
         ? 'The invoice PDF' + (d.has_rec ? 's (vessel + recovery invoice)' : '') + ' and saved details will be removed and the vessel goes back to <b>pending invoices</b> to be made again (same invoice number).<br><small>Survey records are not touched.</small>'
@@ -570,7 +587,8 @@
       kv('Documents', docCell(d).replace(/data-testid="inv-/g, 'data-testid="inv-p-')) + '</div>';
     h += '<div class="at-p-actions at-act">';
     if (d.deleted) {
-      h += '<button type="button" class="at-btn" data-act="restore" data-testid="inv-p-restore"><i class="fa-solid fa-rotate-left"></i> Restore entry</button></div></div>';
+      h += '<button type="button" class="at-btn" data-act="restore" data-testid="inv-p-restore"><i class="fa-solid fa-rotate-left"></i> Restore entry</button>' +
+        '<button type="button" class="at-btn danger" data-act="purge" data-testid="inv-p-purge"><i class="fa-solid fa-trash-can"></i> Permanently delete</button></div></div>';
       body.innerHTML = h + '</div>';
       return;
     }
