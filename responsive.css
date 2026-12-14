@@ -709,3 +709,8 @@ body.ymr-public { overflow-x: hidden; max-width: 100%; }
         transition: none;
     }
 }
+/* Keep the mobile header in view when scrolling upward. */
+@media (max-width: 1050px) {
+    body.ymr-public { padding-top: calc(66px + var(--safe-top)); }
+    #navbar, #navbar.scrolled { position: fixed; top: 0; left: 0; right: 0; }
+}
