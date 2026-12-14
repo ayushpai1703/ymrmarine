@@ -23,8 +23,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $stmt->execute([$username]);
     $user = $stmt->fetch();
 
-    // ప్లెయిన్ టెక్స్ట్ లేదా హ్యాష్... ఏది మ్యాచ్ అయినా లాగిన్ అనుమతిస్తుంది
-    if ($user && ($password === $user['password'] || password_verify($password, $user['password']) || hash_equals($user['password'], crypt($password, $user['password'])))) {
+    // The stored value decides how the password is checked (a stored hash can't be typed in as
+    // the password); plain-text / older hashes are saved as password_hash() after this login.
+    require_once 'includes/password_check.php';
+    if ($user && ysmsPasswordMatches($password, (string)$user['password'])) {
+        ysmsPasswordUpgrade($db, (int)$user['id'], $password, (string)$user['password']);
+        session_regenerate_id(true); // a new session id once signed in (no session fixation)
         $_SESSION['user_id'] = $user['id'];
         $_SESSION['username'] = $user['username'];
         $_SESSION['role'] = $user['role_name'];
