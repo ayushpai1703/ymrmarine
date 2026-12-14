@@ -12,6 +12,7 @@ $siteDb = null;
 $siteSettings = [];
 $siteAbout = [];
 $siteWhy = [];
+$siteTeam = [];
 $formError = '';
 
 if (defined('LOCAL_DEV') && LOCAL_DEV) {
@@ -33,6 +34,7 @@ if ($siteDb) {
     $siteSettings = $siteDb->query('SELECT setting_key, setting_value FROM settings')->fetchAll(PDO::FETCH_KEY_PAIR);
     $siteAbout = $siteDb->query('SELECT * FROM about WHERE id = 1')->fetch(PDO::FETCH_ASSOC) ?: [];
     $siteWhy = $siteDb->query('SELECT * FROM why_us WHERE is_active = 1 ORDER BY sort_order, id')->fetchAll(PDO::FETCH_ASSOC);
+    $siteTeam = $siteDb->query('SELECT name, role, bio, avatar_initials, photo FROM team WHERE is_active = 1 ORDER BY sort_order, id')->fetchAll(PDO::FETCH_ASSOC);
     require_once __DIR__ . '/includes/analytics.php';
     trackVisit($siteDb);
 }
@@ -2392,7 +2394,7 @@ footer .footer-container {
         padding: 18px;
     }
 }
-</style><link rel="stylesheet" href="responsive.css?v=11">
+</style><link rel="stylesheet" href="responsive.css?v=12">
 </head><body class="ymr-public"><nav aria-label="Main navigation" id="navbar">
 <!-- COMPANY BRAND -->
 <a class="nav-logo" href="index.php">
@@ -2632,6 +2634,30 @@ footer .footer-container {
         <!-- TEAM MEMBERS -->
 
         <div class="team-grid">
+            <?php if ($siteTeam): foreach ($siteTeam as $member):
+                $teamName = (string)($member['name'] ?? '');
+                $teamPhoto = (string)($member['photo'] ?? '');
+                $teamInitials = (string)($member['avatar_initials'] ?: 'YM');
+            ?>
+            <article class="team-card">
+                <div class="team-photo">
+                    <span class="team-initials"><?= e($teamInitials) ?></span>
+                    <?php if ($teamPhoto !== ''): ?>
+                    <img src="<?= e($teamPhoto) ?>" alt="<?= e($teamName) ?>" loading="lazy" onerror="this.hidden=true">
+                    <?php endif; ?>
+                </div>
+                <div class="team-info">
+                    <h3><?= e($teamName) ?></h3>
+                    <span class="team-role"><?= e((string)($member['role'] ?? '')) ?></span>
+                    <?php if (trim((string)($member['bio'] ?? '')) !== ''): ?>
+                    <details class="team-bio">
+                        <summary>Read profile</summary>
+                        <p><?= e((string)$member['bio']) ?></p>
+                    </details>
+                    <?php endif; ?>
+                </div>
+            </article>
+            <?php endforeach; else: ?>
 
 
             <!-- 01 — JANGJIT -->
@@ -2874,7 +2900,7 @@ footer .footer-container {
 
             </article>
 
-
+            <?php endif; ?>
 </div>
 
     </div>
@@ -3747,5 +3773,5 @@ selectWhy(0, true);
         }
     });
 </script>
-<script src="mobile-header.js?v=1" defer></script>
+<script src="mobile-header.js?v=2" defer></script>
 </body></html>

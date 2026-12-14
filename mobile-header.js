@@ -10,12 +10,12 @@
         const currentY = window.scrollY;
         if (!mobile.matches || currentY < 70 || (menu && menu.classList.contains('open'))) {
             navbar.classList.remove('nav-hidden');
-        } else if (currentY > lastY + 4) {
+        } else if (currentY > lastY) {
             navbar.classList.add('nav-hidden');
-        } else if (currentY < lastY - 4) {
+        } else if (currentY < lastY) {
             navbar.classList.remove('nav-hidden');
         }
-        if (Math.abs(currentY - lastY) > 4) lastY = currentY;
+        lastY = currentY;
     };
 
     window.addEventListener('scroll', updateHeader, { passive: true });
