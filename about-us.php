@@ -24,7 +24,7 @@ if (defined('LOCAL_DEV') && LOCAL_DEV) {
             [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]
         );
     } catch (PDOException $exception) {
-        error_log('about.php local database connection failed: ' . $exception->getMessage());
+        error_log('about-us.php local database connection failed: ' . $exception->getMessage());
     }
 } elseif (getenv('YMR_DB_PASS') !== false && getenv('YMR_DB_PASS') !== '') {
     $siteDb = getDB();
@@ -73,10 +73,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
         try {
             $stmt = $siteDb->prepare('INSERT INTO contact_submissions (name, company, email, phone, service, port, message) VALUES (?, ?, ?, ?, ?, ?, ?)');
             $stmt->execute([$name, $company, $email, $phone, $service, $port, implode("\\n\\n", $messageParts)]);
-            header('Location: about.php?sent=1#contact', true, 303);
+            header('Location: about-us.php?sent=1#contact', true, 303);
             exit;
         } catch (PDOException $exception) {
-            error_log('about.php enquiry insert failed: ' . $exception->getMessage());
+            error_log('about-us.php enquiry insert failed: ' . $exception->getMessage());
             $formError = 'We could not save your request. Please email or call our operations team.';
         }
     }
@@ -2336,6 +2336,22 @@ footer .footer-container {
     footer .footer-bottom-bar { flex-direction: column; align-items: flex-start; gap: 12px; }
     footer .footer-watermark { font-size: 14vw; }
 }
+/* Employee access is a secondary action in the mobile menu. */
+#mobile-menu .mobile-login-link {
+    display: block;
+    padding: 17px 23px;
+    border: 1px solid #082B4A;
+    background: #FFFFFF;
+    color: #082B4A;
+    font-size: 16px;
+    font-weight: 600;
+}
+#mobile-menu .mobile-login-link:hover,
+#mobile-menu .mobile-login-link:focus-visible {
+    border-color: #009BD3;
+    background: #EAF6FC;
+    color: #082B4A;
+}
 </style><link rel="stylesheet" href="responsive.css?v=10">
 </head><body class="ymr-public"><nav aria-label="Main navigation" id="navbar">
 <!-- COMPANY BRAND -->
@@ -2430,15 +2446,15 @@ footer .footer-container {
 
 <div id="mobile-menu">
 
-    <a href="about.php#company" onclick="toggleMenu()">
+    <a href="about-us.php#company" onclick="toggleMenu()">
         About Us
     </a>
 
-    <a href="about.php#team" onclick="toggleMenu()">
+    <a href="about-us.php#team" onclick="toggleMenu()">
         Our Team
     </a>
 
-    <a href="about.php#why-ymr" onclick="toggleMenu()">
+    <a href="about-us.php#why-ymr" onclick="toggleMenu()">
         Why YMR
     </a>
 
@@ -2473,7 +2489,7 @@ footer .footer-container {
             Request a Survey →︎
         </a>
 
-        <a href="<?= e($siteEmployeeLogin) ?>" class="mobile-cta" target="_blank" rel="noopener noreferrer">Employee Login</a>
+        <a href="<?= e($siteEmployeeLogin) ?>" class="mobile-login-link" target="_blank" rel="noopener noreferrer">Employee Login</a>
 
             <a href="tel:<?= e($sitePhoneHref) ?>">
             Call Operations
@@ -3065,7 +3081,7 @@ footer .footer-container {
                     enquiry and coordinate further assistance.
                 </p>
 
-                <form id="surveyRequestForm" method="post" action="about.php#contact">
+                <form id="surveyRequestForm" method="post" action="about-us.php#contact">
                     <?= csrf_field() ?>
 
                     <div class="survey-form-grid">
@@ -3242,15 +3258,15 @@ footer .footer-container {
                 <ul class="footer-nav-links">
 
                     <li>
-                        <a href="about.php#company">About Us</a>
+                        <a href="about-us.php#company">About Us</a>
                     </li>
 
                     <li>
-                        <a href="about.php#team">Our Team</a>
+                        <a href="about-us.php#team">Our Team</a>
                     </li>
 
                     <li>
-                        <a href="about.php#why-ymr">Why YMR</a>
+                        <a href="about-us.php#why-ymr">Why YMR</a>
                     </li>
 
                     <li>
