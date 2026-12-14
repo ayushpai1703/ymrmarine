@@ -4926,7 +4926,7 @@ footer .footer-container {
     color: #082B4A;
 }
 </style>
-    <link rel="stylesheet" href="responsive.css?v=8">
+    <link rel="stylesheet" href="responsive.css?v=11">
 </head>
     <body class="ymr-public">
 
@@ -7121,5 +7121,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 </script>
+<script src="mobile-header.js?v=1" defer></script>
 </body>
 </html>

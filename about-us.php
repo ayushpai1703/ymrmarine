@@ -2352,7 +2352,47 @@ footer .footer-container {
     background: #EAF6FC;
     color: #082B4A;
 }
-</style><link rel="stylesheet" href="responsive.css?v=10">
+
+/* Match the index page's Get in Touch spacing without resetting the rest of About. */
+#contact h2,
+#contact h3,
+#contact p {
+    margin-top: 0;
+}
+@media (max-width: 1100px) {
+    #contact .contact-layout {
+        gap: 45px;
+    }
+    #contact .survey-form-panel {
+        padding: 35px;
+    }
+}
+@media (max-width: 600px) {
+    #contact .contact-heading {
+        margin-bottom: 35px;
+    }
+    #contact .contact-heading br {
+        display: none;
+    }
+    #contact .survey-form-panel {
+        padding: 24px;
+    }
+    #contact .survey-form-grid {
+        gap: 20px;
+    }
+    #contact .survey-form-title {
+        font-size: 26px;
+    }
+    #contact .contact-detail-value {
+        font-size: 18px;
+    }
+}
+@media (max-width: 380px) {
+    #contact .survey-form-panel {
+        padding: 18px;
+    }
+}
+</style><link rel="stylesheet" href="responsive.css?v=11">
 </head><body class="ymr-public"><nav aria-label="Main navigation" id="navbar">
 <!-- COMPANY BRAND -->
 <a class="nav-logo" href="index.php">
@@ -3707,4 +3747,5 @@ selectWhy(0, true);
         }
     });
 </script>
+<script src="mobile-header.js?v=1" defer></script>
 </body></html>

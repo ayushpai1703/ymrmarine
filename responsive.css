@@ -685,3 +685,27 @@ body.ymr-public { overflow-x: hidden; max-width: 100%; }
         margin: 16px 0 0;
     }
 }
+/* Mobile public-page navbar */
+@media (max-width: 1050px) {
+    #navbar,
+    #navbar.scrolled {
+        background: #082B4A;
+        border-bottom-color: rgba(255, 255, 255, .16);
+        transition: transform .24s ease;
+    }
+
+    #navbar.nav-hidden {
+        transform: translateY(-100%);
+    }
+
+    #navbar .hamburger {
+        border-left-color: rgba(255, 255, 255, .22);
+    }
+}
+
+@media (max-width: 1050px) and (prefers-reduced-motion: reduce) {
+    #navbar,
+    #navbar.scrolled {
+        transition: none;
+    }
+}
