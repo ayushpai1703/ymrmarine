@@ -2336,6 +2336,22 @@ footer .footer-container {
     footer .footer-bottom-bar { flex-direction: column; align-items: flex-start; gap: 12px; }
     footer .footer-watermark { font-size: 14vw; }
 }
+/* Employee access is a secondary action in the mobile menu. */
+#mobile-menu .mobile-login-link {
+    display: block;
+    padding: 17px 23px;
+    border: 1px solid #082B4A;
+    background: #FFFFFF;
+    color: #082B4A;
+    font-size: 16px;
+    font-weight: 600;
+}
+#mobile-menu .mobile-login-link:hover,
+#mobile-menu .mobile-login-link:focus-visible {
+    border-color: #009BD3;
+    background: #EAF6FC;
+    color: #082B4A;
+}
 </style><link rel="stylesheet" href="responsive.css?v=10">
 </head><body class="ymr-public"><nav aria-label="Main navigation" id="navbar">
 <!-- COMPANY BRAND -->
@@ -2473,7 +2489,7 @@ footer .footer-container {
             Request a Survey →︎
         </a>
 
-        <a href="<?= e($siteEmployeeLogin) ?>" class="mobile-cta" target="_blank" rel="noopener noreferrer">Employee Login</a>
+        <a href="<?= e($siteEmployeeLogin) ?>" class="mobile-login-link" target="_blank" rel="noopener noreferrer">Employee Login</a>
 
             <a href="tel:<?= e($sitePhoneHref) ?>">
             Call Operations

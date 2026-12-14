@@ -2379,6 +2379,22 @@ html {
         gap: 12px;
     }
 }
+/* Employee access is a secondary action in the mobile menu. */
+#mobile-menu .mobile-login-link {
+    display: block;
+    padding: 17px 23px;
+    border: 1px solid #082B4A;
+    background: #FFFFFF;
+    color: #082B4A;
+    font-size: 16px;
+    font-weight: 600;
+}
+#mobile-menu .mobile-login-link:hover,
+#mobile-menu .mobile-login-link:focus-visible {
+    border-color: #009BD3;
+    background: #EAF6FC;
+    color: #082B4A;
+}
 </style>
 <link rel="stylesheet" href="responsive.css">
 
@@ -2571,7 +2587,7 @@ html {
             Request a Survey →︎
         </a>
 
-        <a href="<?= e($empLogin) ?>" class="mobile-cta" target="_blank" rel="noopener noreferrer">Employee Login</a>
+        <a href="<?= e($empLogin) ?>" class="mobile-login-link" target="_blank" rel="noopener noreferrer">Employee Login</a>
 
             <a href="tel:<?= e($phoneHref) ?>">
             Call Operations
