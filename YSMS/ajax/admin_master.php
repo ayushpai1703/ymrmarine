@@ -17,6 +17,20 @@ if ($role !== 'Admin' && !($role === 'Super Admin' && $module === 'clients')) {
     exit;
 }
 
+if ($role === 'Admin') {
+    require_once __DIR__ . '/../includes/admin_access.php';
+    $allowed = ysmsAdminCan('admin_controls');
+    if ($module === 'clients' && !ysmsAdminCan('add_client')) $allowed = false;
+    if ($module === 'surveyors' && !ysmsAdminCan('add_surveyor')) $allowed = false;
+    // Assign Vessel has an inline Add Client action, separate from Admin Controls.
+    if (!$allowed && $module === 'clients' && $action === 'add' && ysmsAdminCan('add_client')) $allowed = true;
+    if (!$allowed) {
+        http_response_code(403);
+        echo json_encode(['success' => false, 'message' => 'Access denied by your Admin permissions.']);
+        exit;
+    }
+}
+
 $modules = require __DIR__ . '/../config/admin_modules.php';
 
 if ($module === '' || !isset($modules[$module])) {

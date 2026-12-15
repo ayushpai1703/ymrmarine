@@ -111,7 +111,7 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         // Admin, Super Admin and Client all get the FAB (its content in
         // includes/footer.php is role-aware per role: Super Admin sees Add
         // Client + Add Admin, Client sees Request Survey).
-        if (in_array($user_role, ['Admin', 'Super Admin', 'Client'], true)):
+        if (in_array($user_role, ['Super Admin', 'Client'], true) || ($user_role === 'Admin' && (ysmsAdminCan('assign_vessel') || ysmsAdminCan('add_surveyor') || ysmsAdminCan('add_client') || ysmsAdminCan('admin_controls')))):
         ?>
             <button class="center-fab-btn" id="globalFabTrigger" aria-label="Quick actions" aria-expanded="false" data-testid="global-add-menu-button">
                 <i class="fa-solid fa-plus"></i>
@@ -163,27 +163,39 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
             <i class="fa-solid fa-calendar-days"></i>
             <span>Monthly Data</span>
         </a>
+        <a href="surveyor_network.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= in_array($current_page, ['surveyor_network.php','surveyor_network_bids.php','surveyor_network_scores.php'], true) ? 'active' : '' ?>" data-testid="sidebar-surveyor-network-link">
+            <i class="fa-solid fa-globe"></i>
+            <span>Surveyor Network</span>
+        </a>
         <?php endif; ?>
         <?php if ($user_role === 'Admin'): ?>
         <!-- Desktop sidebar + mobile drawer. Sales Team, Word / Photo Templates, Possible Duplicates,
              Login Activity and Formats open from Admin Controls. -->
         <div class="desktop-sidebar-section-label desktop-only-nav drawer-reveal">Admin Access</div>
+        <?php if (ysmsAdminCan('assign_vessel')): ?>
         <a href="assign_vessel.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'assign_vessel.php') ? 'active' : '' ?>" data-testid="sidebar-assign-vessel-link">
             <i class="fa-solid fa-ship"></i>
             <span>Assign Vessel</span>
         </a>
+        <?php endif; ?>
+        <?php if (ysmsAdminCan('admin_controls')): ?>
         <a href="admin_controls.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'admin_controls.php') ? 'active' : '' ?>" data-testid="sidebar-admin-controls-link">
             <i class="fa-solid fa-user-shield"></i>
             <span>Admin Controls</span>
         </a>
+        <?php endif; ?>
+        <?php if (ysmsAdminCan('add_surveyor')): ?>
         <a href="add_surveyor.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'add_surveyor.php') ? 'active' : '' ?>" data-testid="sidebar-add-surveyor-link">
             <i class="fa-solid fa-user-gear"></i>
             <span>Add Surveyor</span>
         </a>
+        <?php endif; ?>
+        <?php if (ysmsAdminCan('add_client')): ?>
         <a href="add_client.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'add_client.php') ? 'active' : '' ?>" data-testid="sidebar-add-client-link">
             <i class="fa-solid fa-user-plus"></i>
             <span>Add Client</span>
         </a>
+        <?php endif; ?>
 
         <?php elseif ($user_role === 'Client'): ?>
         <!-- Desktop sidebar + mobile drawer: Client-only section. Request
@@ -207,6 +219,10 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         <a href="add_admin.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'add_admin.php') ? 'active' : '' ?>" data-testid="sidebar-add-admin-link">
             <i class="fa-solid fa-user-shield"></i>
             <span>Add Admin</span>
+        </a>
+        <a href="super_admin_access.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'super_admin_access.php') ? 'active' : '' ?>" data-testid="sidebar-admin-access-link">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Admin Access</span>
         </a>
         <a href="super_admin_clients.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'super_admin_clients.php') ? 'active' : '' ?>" data-testid="sidebar-manage-clients-link">
             <i class="fa-solid fa-building"></i>
