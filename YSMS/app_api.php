@@ -219,6 +219,7 @@ if ($role === 'Admin') {
         'admin_modules' => 'admin_controls', 'templates' => 'admin_controls',
         'duplicates' => 'admin_controls', 'surveyor_cards' => 'admin_controls',
         'daily_emails' => 'admin_controls',
+        'recovery' => 'recovery', 'month' => 'monthly_data',
     ];
     if (isset($adminApiAccess[$a]) && !ysmsAdminCan($adminApiAccess[$a])) appOut(['error' => 'not_allowed'], 403);
 }
@@ -244,7 +245,7 @@ if ($a === 'me') {
             'assign' => $role === 'Client' || ($role === 'Admin' && ysmsAdminCan('assign_vessel')),
             'inbox' => in_array($role, ['Admin', 'Surveyor'], true),
             'chat' => in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true),
-            'recovery' => $role !== 'Client',
+            'recovery' => $role !== 'Client' && ($role !== 'Admin' || ysmsAdminCan('recovery')),
             'report_generator' => in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true),
             // pages this server has (the same app opens staging and live)
             'survey_reports' => in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true) && is_file(__DIR__ . '/survey_reports.php'),
@@ -425,6 +426,7 @@ if ($a === 'insights') {
 if ($a === 'list') {
     $key = (string)($_GET['status'] ?? '');
     if (!isset(APP_STATUSES[$key])) appOut(['error' => 'status'], 400);
+    if ($role === 'Admin' && $key === 'pending_report' && !ysmsAdminCan('pending_reports')) appOut(['error' => 'not_allowed'], 403);
     $q = trim((string)($_GET['q'] ?? ''));
     $page = max(1, (int)($_GET['page'] ?? 1));
     $per = 30;
@@ -482,6 +484,7 @@ if ($a === 'survey') {
     $allowed = $s && ($fullAccess || isSurveyorAssignedToSurvey($db, $id, $userId)
         || ($role === 'Client' && (int)$s['client_id'] === $clientId && $clientId > 0));
     if (!$allowed) appOut(['error' => 'not_found'], 404);
+    if ($role === 'Admin' && $s['status'] === 'Pending Report' && !ysmsAdminCan('pending_reports')) appOut(['error' => 'not_allowed'], 403);
 
     $card = appPics($db, [appCard($db, $s, true, $role)])[0];
     $docs = [];
