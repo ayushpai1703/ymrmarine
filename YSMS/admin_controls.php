@@ -31,6 +31,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete_all_completed'
 // Module registry - add a new module here to have it automatically show up
 // in Admin Controls with full Add / Edit / Delete / Search support.
 $modules = require __DIR__ . '/config/admin_modules.php';
+if (!ysmsAdminCan('add_client')) unset($modules['clients']);
+if (!ysmsAdminCan('add_surveyor')) unset($modules['surveyors']);
 $module_keys = array_keys($modules);
 $default_module = $module_keys[0] ?? '';
 

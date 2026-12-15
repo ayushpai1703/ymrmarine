@@ -44,6 +44,12 @@ function prg_tpl_write_meta($metaPath, $data) {
 
 $action = $_GET['action'] ?? $_POST['action'] ?? 'info';
 $role = $_SESSION['role'] ?? '';
+if ($role === 'Admin' && in_array($action, ['upload', 'delete'], true) && !ysmsAdminCan('admin_controls')) {
+    http_response_code(403);
+    header('Content-Type: application/json; charset=utf-8');
+    echo json_encode(['ok' => false, 'error' => 'Access denied by your Admin permissions.']);
+    exit;
+}
 
 // ── Upload (Admin only) ──────────────────────────────────────────
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $action === 'upload') {
