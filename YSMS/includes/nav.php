@@ -120,11 +120,13 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         endif;
         ?>
 
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('pending_reports')): ?>
         <a href="reports.php" class="nav-item-btn <?= ($current_page == 'reports.php') ? 'active' : '' ?>" data-testid="navigation-reports-link">
             <i class="fa-solid fa-file-invoice"></i>
             <span class="bn-long">Pending Reports</span><span class="bn-short">Reports</span>
         </a>
-        <?php if ($user_role === 'Admin'): ?>
+        <?php endif; ?>
+        <?php if ($user_role === 'Admin' && ysmsAdminCan('invoices')): ?>
         <!-- Invoices (Admin): sidebar + drawer only, so the phone bottom bar keeps its 5 slots -->
         <a href="invoices.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'invoices.php') ? 'active' : '' ?>" data-testid="navigation-invoices-link">
             <i class="fa-solid fa-file-invoice-dollar"></i>
@@ -153,20 +155,26 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
             <i class="fa-solid fa-ban"></i>
             <span>Cancelled</span>
         </a>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('recovery')): ?>
         <a href="recovery.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'recovery.php') ? 'active' : '' ?>" data-testid="navigation-recovery-link">
             <i class="fa-solid fa-gas-pump"></i>
             <span>Recovery</span>
         </a>
+        <?php endif; ?>
         <?php if (in_array($user_role, ['Admin', 'Super Admin'], true)): ?>
         <!-- Monthly Data (Appointments / Survey Completed / Recovery of a month): sidebar + drawer only -->
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('monthly_data')): ?>
         <a href="monthly_data.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'monthly_data.php') ? 'active' : '' ?>" data-testid="navigation-monthly-data-link">
             <i class="fa-solid fa-calendar-days"></i>
             <span>Monthly Data</span>
         </a>
+        <?php endif; ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('surveyor_network')): ?>
         <a href="surveyor_network.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= in_array($current_page, ['surveyor_network.php','surveyor_network_bids.php','surveyor_network_scores.php'], true) ? 'active' : '' ?>" data-testid="sidebar-surveyor-network-link">
             <i class="fa-solid fa-globe"></i>
             <span>Surveyor Network</span>
         </a>
+        <?php endif; ?>
         <?php endif; ?>
         <?php if ($user_role === 'Admin'): ?>
         <!-- Desktop sidebar + mobile drawer. Sales Team, Word / Photo Templates, Possible Duplicates,
