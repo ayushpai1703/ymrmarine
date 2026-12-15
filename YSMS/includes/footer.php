@@ -16,28 +16,36 @@ $fab_user_role = $user_role ?? ($_SESSION['role'] ?? '');
 
         <?php if ($fab_user_role === 'Admin'): ?>
         <!-- 1. Assign Vessel -->
+        <?php if (ysmsAdminCan('assign_vessel')): ?>
         <a href="assign_vessel.php" class="fab-option-item" data-testid="fab-assign-vessel-link">
             <i class="fa-solid fa-ship text-primary" style="width: 24px; text-align: center;"></i>
             <span>Assign Vessel</span>
         </a>
+        <?php endif; ?>
 
         <!-- 2. Add Surveyor -->
+        <?php if (ysmsAdminCan('add_surveyor')): ?>
         <a href="add_surveyor.php" class="fab-option-item" data-testid="fab-add-surveyor-link">
             <i class="fa-solid fa-user-gear text-warning" style="width: 24px; text-align: center;"></i>
             <span>Add Surveyor</span>
         </a>
+        <?php endif; ?>
 
         <!-- 3. Add Client -->
+        <?php if (ysmsAdminCan('add_client')): ?>
         <a href="add_client.php" class="fab-option-item" data-testid="fab-add-client-link">
             <i class="fa-solid fa-user-plus text-success" style="width: 24px; text-align: center;"></i>
             <span>Add Client</span>
         </a>
+        <?php endif; ?>
 
         <!-- 4. Admin Controls -->
+        <?php if (ysmsAdminCan('admin_controls')): ?>
         <a href="admin_controls.php" class="fab-option-item" data-testid="fab-admin-controls-link">
             <i class="fa-solid fa-user-shield text-primary" style="width: 24px; text-align: center;"></i>
             <span>Admin Controls</span>
         </a>
+        <?php endif; ?>
         <?php elseif ($fab_user_role === 'Super Admin'): ?>
         <!-- Super Admin: Add Client + Add Admin only — matches the desktop
              sidebar Quick Actions in includes/nav.php. -->
@@ -48,6 +56,10 @@ $fab_user_role = $user_role ?? ($_SESSION['role'] ?? '');
         <a href="add_admin.php" class="fab-option-item" data-testid="fab-add-admin-link">
             <i class="fa-solid fa-user-shield text-primary" style="width: 24px; text-align: center;"></i>
             <span>Add Admin</span>
+        </a>
+        <a href="super_admin_access.php" class="fab-option-item" data-testid="fab-admin-access-link">
+            <i class="fa-solid fa-sliders text-primary" style="width: 24px; text-align: center;"></i>
+            <span>Admin Access</span>
         </a>
         <a href="super_admin_clients.php" class="fab-option-item" data-testid="fab-manage-clients-link">
             <i class="fa-solid fa-building text-success" style="width: 24px; text-align: center;"></i>
