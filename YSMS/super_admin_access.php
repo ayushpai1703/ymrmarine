@@ -50,7 +50,7 @@ include 'includes/header.php';
 .access-card{background:#fff;border:1px solid #dce8ef;border-radius:16px;padding:24px;box-shadow:0 8px 25px rgba(8,43,74,.04)}
 .access-card h1{font-size:22px;color:#082b4a;margin:0 0 8px}.access-intro{color:#526b7d;font-size:13px;line-height:1.6;margin-bottom:20px}
 .access-select{width:100%;max-width:440px;padding:12px;border:1px solid #b9ceda;border-radius:9px;color:#082b4a;background:#fff}
-.access-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
+.access-group-title{font-size:16px;color:#082b4a;margin:26px 0 10px}.access-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
 .access-item{display:flex;justify-content:space-between;gap:16px;align-items:center;border:1px solid #dce8ef;border-radius:12px;padding:16px;cursor:pointer}
 .access-item strong{display:block;color:#082b4a;font-size:14px}.access-item small{display:block;color:#526b7d;margin-top:5px;line-height:1.5}
 .access-item input{appearance:none;flex:none;width:44px;height:26px;border-radius:20px;background:#a9b9c4;position:relative;cursor:pointer;transition:background .2s}
@@ -64,7 +64,7 @@ include 'includes/header.php';
 <?php $page_title = 'Admin Access'; $back_url = 'index.php'; $page_testid = 'super-admin-access'; include 'includes/top_app_bar.php'; ?>
 <main class="access-wrap"><div class="access-card">
     <h1>Admin access</h1>
-    <p class="access-intro">Select an Admin account and choose which administrative actions it can use. Existing Admin accounts start with all four enabled. These settings do not change a Surveyor or Client role.</p>
+    <p class="access-intro">Select an Admin account and choose which pages and dashboard sections it can see. Existing Admin accounts start with every option enabled. Pages blocked in Navigation are also hidden from dashboard links. These settings do not change a Surveyor or Client role.</p>
     <?php if ($message): ?><div class="alert alert-success"><?= sanitize($message) ?></div><?php endif; ?>
     <?php if ($error): ?><div class="alert alert-danger"><?= sanitize($error) ?></div><?php endif; ?>
     <?php if ($admins): ?>
@@ -75,8 +75,10 @@ include 'includes/header.php';
     <form method="post">
         <?= csrf_field() ?>
         <input type="hidden" name="admin_id" value="<?= $selectedId ?>">
-        <div class="access-list">
-            <?php foreach (ysmsAdminAccessOptions() as $key => $option): ?>
+        <?php $accessGroup = null; foreach (ysmsAdminAccessOptions() as $key => $option): ?>
+        <?php if ($accessGroup !== $option['group']): if ($accessGroup !== null): ?></div><?php endif; $accessGroup = $option['group']; ?>
+        <h2 class="access-group-title"><?= sanitize($accessGroup) ?></h2><div class="access-list">
+        <?php endif; ?>
             <label class="access-item"><span><strong><?= sanitize($option['label']) ?></strong><small><?= sanitize($option['help']) ?></small></span><input type="checkbox" name="permissions[<?= sanitize($key) ?>]" value="1" <?= $access[$key] ? 'checked' : '' ?> aria-label="Allow <?= sanitize($option['label']) ?>"></label>
             <?php endforeach; ?>
         </div>
