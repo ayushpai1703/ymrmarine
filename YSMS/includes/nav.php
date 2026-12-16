@@ -100,11 +100,15 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
             <i class="fa-solid fa-house"></i>
             <span>Dashboard</span>
         </a>
+        <?php if ($user_role !== 'Admin' || array_filter([...array_values(YSMS_STATUS_ACCESS), 'invoices', 'recovery', 'monthly_data', 'surveyor_network'], 'ysmsAdminCan')): ?>
         <div class="desktop-sidebar-section-label drawer-reveal">Vessels Data</div>
+        <?php endif; ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('pending_vessels')): ?>
         <a href="vessels.php" class="nav-item-btn <?= ($current_page == 'vessels.php') ? 'active' : '' ?>" data-testid="navigation-vessels-link">
             <i class="fa-solid fa-ship"></i>
             <span class="bn-long">Pending Vessels</span><span class="bn-short">Vessels</span>
         </a>
+        <?php endif; ?>
 
         <?php
         // Mobile only FAB — desktop uses expanded sidebar links below.
@@ -133,16 +137,20 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
             <span>Invoices</span>
         </a>
         <?php endif; ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('completed_vessels')): ?>
         <a href="completed.php" class="nav-item-btn <?= ($current_page == 'completed.php') ? 'active' : '' ?>" data-testid="navigation-completed-link">
             <i class="fa-solid fa-circle-check"></i>
             <span>Completed</span>
         </a>
+        <?php endif; ?>
         <?php if (in_array($user_role, ['Admin', 'Super Admin', 'Surveyor'], true)): ?>
         <!-- Missed Vessels (includes/missed_vessels.php): sidebar + drawer only, so the phone bottom bar keeps its slots -->
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('missed_vessels')): ?>
         <a href="missed.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'missed.php') ? 'active' : '' ?>" data-testid="navigation-missed-link">
             <i class="fa-solid fa-triangle-exclamation"></i>
             <span>Missed Vessels</span>
         </a>
+        <?php endif; ?>
         <?php endif; ?>
         <?php
         // Admin, Super Admin and Client: hide Cancelled on mobile bottom bar
@@ -151,10 +159,12 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         // desktop). Surveyor: always show (same as before).
         $cancelled_bn_class = in_array($user_role, ['Admin', 'Super Admin', 'Client'], true) ? ' hide-cancelled-on-mobile-bn' : '';
         ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('cancelled_vessels')): ?>
         <a href="cancelled.php" class="nav-item-btn<?= $cancelled_bn_class ?> <?= ($current_page == 'cancelled.php') ? 'active' : '' ?>" data-testid="navigation-cancelled-link">
             <i class="fa-solid fa-ban"></i>
             <span>Cancelled</span>
         </a>
+        <?php endif; ?>
         <?php if ($user_role !== 'Admin' || ysmsAdminCan('recovery')): ?>
         <a href="recovery.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'recovery.php') ? 'active' : '' ?>" data-testid="navigation-recovery-link">
             <i class="fa-solid fa-gas-pump"></i>
@@ -179,7 +189,9 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         <?php if ($user_role === 'Admin'): ?>
         <!-- Desktop sidebar + mobile drawer. Sales Team, Word / Photo Templates, Possible Duplicates,
              Login Activity and Formats open from Admin Controls. -->
+        <?php if ($user_role !== 'Admin' || array_filter(['assign_vessel', 'admin_controls', 'add_surveyor', 'add_client'], 'ysmsAdminCan')): ?>
         <div class="desktop-sidebar-section-label desktop-only-nav drawer-reveal">Admin Access</div>
+        <?php endif; ?>
         <?php if (ysmsAdminCan('assign_vessel')): ?>
         <a href="assign_vessel.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'assign_vessel.php') ? 'active' : '' ?>" data-testid="sidebar-assign-vessel-link">
             <i class="fa-solid fa-ship"></i>

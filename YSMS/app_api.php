@@ -262,6 +262,7 @@ if ($a === 'dashboard') {
     require_once 'includes/recovery_list.php';
     $counts = [];
     foreach (APP_STATUSES as $key => $status) {
+        if ($role === 'Admin' && !ysmsCanViewStatus($status)) continue;
         $st = $db->prepare("SELECT COUNT(*) FROM surveys s WHERE s.status = ? AND $scopeSql");
         $st->execute(array_merge([$status], $scopeParams));
         $counts[$key] = (int)$st->fetchColumn();
@@ -295,6 +296,7 @@ if ($a === 'dashboard') {
             ORDER BY s.id DESC LIMIT 60");
         $st->execute(array_merge($scopeParams, [date('Y-m-d', strtotime('-7 days')), date('Y-m-d', strtotime('-4 days'))]));
         foreach ($st->fetchAll(PDO::FETCH_ASSOC) as $row) {
+            if ($role === 'Admin' && !ysmsCanViewStatus($row['status'])) continue;
             $over = appOverdue($row, $role);
             if (!$over) continue;
             $attention[] = ['id' => (int)$row['id'], 'vessel' => (string)$row['vessel_name'], 'status' => (string)$row['status'],
@@ -429,7 +431,7 @@ if ($a === 'insights') {
 if ($a === 'list') {
     $key = (string)($_GET['status'] ?? '');
     if (!isset(APP_STATUSES[$key])) appOut(['error' => 'status'], 400);
-    if ($role === 'Admin' && $key === 'pending_report' && !ysmsAdminCan('pending_reports')) appOut(['error' => 'not_allowed'], 403);
+    if ($role === 'Admin' && !ysmsCanViewStatus(APP_STATUSES[$key])) appOut(['error' => 'not_allowed'], 403);
     $q = trim((string)($_GET['q'] ?? ''));
     $page = max(1, (int)($_GET['page'] ?? 1));
     $per = 30;
@@ -487,7 +489,7 @@ if ($a === 'survey') {
     $allowed = $s && ($fullAccess || isSurveyorAssignedToSurvey($db, $id, $userId)
         || ($role === 'Client' && (int)$s['client_id'] === $clientId && $clientId > 0));
     if (!$allowed) appOut(['error' => 'not_found'], 404);
-    if ($role === 'Admin' && $s['status'] === 'Pending Report' && !ysmsAdminCan('pending_reports')) appOut(['error' => 'not_allowed'], 403);
+    if ($role === 'Admin' && !ysmsCanViewStatus($s['status'])) appOut(['error' => 'not_allowed'], 403);
 
     $card = appPics($db, [appCard($db, $s, true, $role)])[0];
     $docs = [];
