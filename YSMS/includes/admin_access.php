@@ -3,7 +3,10 @@
 
 function ysmsAdminAccessOptions(): array {
     return [
-        // Navigation access; the four vessel status pages remain available to every Admin.
+        'pending_vessels' => ['group' => 'Navigation', 'label' => 'Pending Vessels', 'help' => 'View vessels with status Pending Vessel and open their details.'],
+        'completed_vessels' => ['group' => 'Navigation', 'label' => 'Completed', 'help' => 'View vessels with status Completed and open their details.'],
+        'missed_vessels' => ['group' => 'Navigation', 'label' => 'Missed Vessels', 'help' => 'View vessels with status Missed and open their details.'],
+        'cancelled_vessels' => ['group' => 'Navigation', 'label' => 'Cancelled', 'help' => 'View vessels with status Cancelled and open their details.'],
         'pending_reports' => ['group' => 'Navigation', 'label' => 'Pending Reports', 'help' => 'Open pending report lists and report details.'],
         'invoices' => ['group' => 'Navigation', 'label' => 'Invoices', 'help' => 'Open invoice pages, PDFs, exports and invoice actions.'],
         'recovery' => ['group' => 'Navigation', 'label' => 'Recovery', 'help' => 'Open recovery lists, details and exports.'],
@@ -78,6 +81,19 @@ function ysmsAdminCan(string $permission): bool {
     return $access[$permission] ?? false;
 }
 
+const YSMS_STATUS_ACCESS = [
+    'Pending Vessel' => 'pending_vessels',
+    'Pending Report' => 'pending_reports',
+    'Completed' => 'completed_vessels',
+    'Missed' => 'missed_vessels',
+    'Cancelled' => 'cancelled_vessels',
+];
+
+function ysmsCanViewStatus(string $status): bool {
+    return ($_SESSION['role'] ?? '') !== 'Admin' || !isset(YSMS_STATUS_ACCESS[$status])
+        || ysmsAdminCan(YSMS_STATUS_ACCESS[$status]);
+}
+
 function ysmsAdminAccessGuardPage(): void {
     if (($_SESSION['role'] ?? '') !== 'Admin') return;
     $root = realpath(dirname(__DIR__));
@@ -85,6 +101,16 @@ function ysmsAdminAccessGuardPage(): void {
     if (!$root || !$file || !str_starts_with($file, $root . DIRECTORY_SEPARATOR)) return;
     $path = str_replace(DIRECTORY_SEPARATOR, '/', substr($file, strlen($root) + 1));
     $routes = [
+        'vessels.php' => 'pending_vessels',
+        'export_vessels.php' => 'pending_vessels',
+        'completed.php' => 'completed_vessels',
+        'completed_detail.php' => 'completed_vessels',
+        'export_completed.php' => 'completed_vessels',
+        'missed.php' => 'missed_vessels',
+        'ajax/missed_vessels.php' => 'missed_vessels',
+        'cancelled.php' => 'cancelled_vessels',
+        'export_cancelled.php' => 'cancelled_vessels',
+        'ajax/cancelled_list.php' => 'cancelled_vessels',
         'assign_vessel.php' => 'assign_vessel',
         'add_surveyor.php' => 'add_surveyor',
         'add_client.php' => 'add_client',
@@ -140,6 +166,18 @@ function ysmsAdminAccessGuardPage(): void {
         'ajax/sales.php' => 'admin_controls',
     ];
     $permission = $routes[$path] ?? null;
+    if ($path === 'ajax/admin_surveys.php') {
+        $lists = ['assigned_vessels' => 'pending_vessels', 'pending_reports' => 'pending_reports', 'completed_surveys' => 'completed_vessels'];
+        $list = $lists[trim((string)($_REQUEST['type'] ?? ''))] ?? null;
+        if ($list && !ysmsAdminCan($list)) $permission = $list;
+    } elseif ($path === 'ajax/search_handler.php') {
+        $permission = ['vessel' => 'pending_vessels', 'report' => 'pending_reports', 'completed' => 'completed_vessels'][(string)($_GET['type'] ?? 'vessel')] ?? null;
+    } elseif ($path === 'vessel_detail.php') {
+        // The same detail page serves several vessel lists.
+        $stmt = getDB()->prepare('SELECT status FROM surveys WHERE id = ?');
+        $stmt->execute([(int)($_GET['id'] ?? 0)]);
+        $permission = YSMS_STATUS_ACCESS[$stmt->fetchColumn()] ?? null;
+    }
     if ($permission === null || ysmsAdminCan($permission)) return;
     http_response_code(403);
     header('Cache-Control: no-store');

@@ -343,6 +343,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     <style>
     /* Dashboard highlight cards: Pending Vessels / Reports / Completed and Appointments & Surveys Completed */
     .dash-hl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 10px; }
+    .dash-hl.ov-hl.one-card { grid-template-columns: minmax(0, 1fr); }
     .dash-hl.ov-hl.two-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     /* card: big number | divider | title, subtitle, OPEN ... link */
     .dash-hl a { position: relative; overflow: hidden; display: flex; flex-direction: row; align-items: stretch; padding: 20px 22px; min-height: 124px; border-radius: 20px; color: #fff; text-decoration: none; box-shadow: 0 12px 26px rgba(15,23,42,.16); transition: transform .15s ease, box-shadow .15s ease; min-width: 0; }
@@ -376,14 +377,17 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
         .dash-hl .ic { font-size: 44px; right: -6px; top: -8px; }
     }
     </style>
-    <?php if ($adminShow('dash_overview')): ?>
+    <?php $overviewCount = count(array_filter(['pending_vessels', 'pending_reports', 'completed_vessels'], $adminShow));
+    if ($adminShow('dash_overview') && $overviewCount): ?>
     <div class="overview-section ha-ov">
-        <div class="dash-hl ov-hl<?= $adminShow('pending_reports') ? '' : ' two-cards' ?>" style="margin-top:0" data-testid="dash-overview">
+        <div class="dash-hl ov-hl<?= $overviewCount === 1 ? ' one-card' : ($overviewCount === 2 ? ' two-cards' : '') ?>" style="margin-top:0" data-testid="dash-overview">
+            <?php if ($adminShow('pending_vessels')): ?>
             <a class="pv" href="vessels.php" data-testid="dash-ov-pending-vessels" data-share="Pending Vessels">
                 <?= $csBtn('cs-abs cs-light') ?>
                 <i class="fa-solid fa-ship ic" aria-hidden="true"></i>
                 <span class="n"><?= (int)$pending_vessels ?></span><span class="tx"><span class="l">Pending Vessels</span><span class="s">Waiting for survey</span><span class="go">Open Pending Vessels <i class="fa-solid fa-chevron-right"></i></span></span>
             </a>
+            <?php endif; ?>
             <?php if ($adminShow('pending_reports')): ?>
             <a class="pr" href="reports.php" data-testid="dash-ov-pending-reports" data-share="Pending Reports">
                 <?= $csBtn('cs-abs cs-light') ?>
@@ -391,11 +395,13 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
                 <span class="n"><?= (int)$pending_reports ?></span><span class="tx"><span class="l">Pending Reports</span><span class="s">Survey done, report to upload</span><span class="go">Open Pending Reports <i class="fa-solid fa-chevron-right"></i></span></span>
             </a>
             <?php endif; ?>
+            <?php if ($adminShow('completed_vessels')): ?>
             <a class="cv" href="completed.php" data-testid="dash-ov-completed" data-share="Completed Vessels">
                 <?= $csBtn('cs-abs cs-light') ?>
                 <i class="fa-solid fa-circle-check ic" aria-hidden="true"></i>
                 <span class="n"><?= (int)$completed_vessels ?></span><span class="tx"><span class="l">Completed Vessels</span><span class="s">Report uploaded</span><span class="go">Open Completed <i class="fa-solid fa-chevron-right"></i></span></span>
             </a>
+            <?php endif; ?>
         </div>
     </div>
 
@@ -583,7 +589,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </script>
     <?php endif; ?>
 
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true) && $adminShow('dash_attention')):
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true) && $adminShow('dash_attention') && $adminShow('pending_vessels')):
         // 🌟 Need Attention: vessels whose ETA / ETB / ETC / Expected Supply Date (set on the vessel page) is today,
         //    tomorrow or the day after — a 3 x 4 table, red strongest for today. Pending Vessels only.
         require_once 'includes/vessel_dates.php';
@@ -671,7 +677,7 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
     </div>
     <?php endif; ?>
 
-    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true) && $adminShow('dash_overdue') && $adminShow('pending_reports')):
+    <?php if (in_array($role, ['Admin', 'Super Admin', 'Surveyor', 'Client'], true) && $adminShow('dash_overdue') && ($adminShow('pending_vessels') || $adminShow('pending_reports'))):
         // 🌟 Overdue lists: Pending Vessels more than 30 days after their Appointment Date, and Pending Reports
         //    more than 15 days after their Survey Completed Date — oldest first, days counted as on the vessel
         //    pages' overdue alert (calendar days since that date). Vessels without that date are not listed.
@@ -684,15 +690,18 @@ document.getElementById('formatPopupClose').addEventListener('click', function()
                 $q->execute(array_merge([$today, $status, $today, $days], $dashScopeP));
                 return $q->fetchAll(PDO::FETCH_ASSOC);
             };
-            $odLists['pv'] = $odSql('Pending Vessel', 'appointment_date', 30);
-            $odLists['pr'] = $odSql('Pending Report', 'survey_completed_date', 15);
+            if ($adminShow('pending_vessels')) $odLists['pv'] = $odSql('Pending Vessel', 'appointment_date', 30);
+            if ($adminShow('pending_reports')) $odLists['pr'] = $odSql('Pending Report', 'survey_completed_date', 15);
         } catch (Throwable $e) { error_log('dashboard overdue lists: ' . $e->getMessage()); }
         $odBoxes = [
             'pv' => ['title' => 'Pending Vessels Overdue', 'sub' => 'More than 30 days since the Appointment Date', 'icon' => 'fa-ship', 'page' => 'vessel_detail.php', 'col' => 'Days since appointment'],
             'pr' => ['title' => 'Pending Reports Overdue', 'sub' => 'More than 15 days since the Survey Completed Date', 'icon' => 'fa-file-lines', 'page' => 'report_detail.php', 'col' => 'Days since survey'],
         ];
+        if (!$adminShow('pending_vessels')) unset($odBoxes['pv']);
+        if (!$adminShow('pending_reports')) unset($odBoxes['pr']);
     ?>
     <style>
+    .od-box:only-child { grid-column: 1 / -1; }
     .od-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 10px; }
     @media (max-width: 767.98px) { .od-grid { grid-template-columns: 1fr; } }
     .od-box { background: #fff; border: 1px solid var(--border-color, #e2e8f0); border-radius: 18px; box-shadow: 0 4px 16px rgba(15,23,42,.05); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
