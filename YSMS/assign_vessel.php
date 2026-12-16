@@ -1542,7 +1542,7 @@ include 'includes/top_app_bar.php';
                             <?php foreach($clients as $client): ?>
                                 <li class="ss-option<?= ($prefill_mode && (int)$client['id'] === $edit_client_id) ? ' ss-selected' : '' ?>" data-value="<?= $client['id'] ?>" data-name="<?= strtolower(sanitize($client['company_name'])) ?>" data-short="<?= sanitize(strtoupper(trim($client['short_code'] ?? ''))) ?>"><?= sanitize($client['company_name']) ?><?php if (!empty($client['short_code'])): ?> <span style="color:#64748b;font-weight:600;">(<?= sanitize(strtoupper($client['short_code'])) ?>)</span><?php endif; ?></li>
                             <?php endforeach; ?>
-                            <?php if (!$is_sales_role): ?><li class="ss-option ss-option-other" data-value="__add_new__"><i class="fa-solid fa-plus"></i> Add New Client</li><?php endif; ?>
+                            <?php if (!$is_sales_role && ysmsAdminCan('add_client')): ?><li class="ss-option ss-option-other" data-value="__add_new__"><i class="fa-solid fa-plus"></i> Add New Client</li><?php endif; ?>
                         </ul>
                     </div>
                 </div>
@@ -1636,7 +1636,7 @@ include 'includes/top_app_bar.php';
                                 <li class="ss-option<?= ($prefill_mode && (int)$port['id'] === $edit_port_id) ? ' ss-selected' : '' ?>" data-value="<?= $port['id'] ?>" data-name="<?= strtolower(sanitize($port['port_name'])) ?>" data-country="<?= strtolower(sanitize($port['country'] ?? 'India')) ?>"><?= sanitize($port['port_name']) ?> <span class="ss-option-country"><?= sanitize($port['country'] ?? 'India') ?></span></li>
                             <?php endforeach; ?>
                             <?php if (!$is_requester): ?>
-                            <li class="ss-option ss-option-other" data-value="__add_new__"><i class="fa-solid fa-plus"></i> Add New Port</li>
+                            <?php if (ysmsAdminCan('admin_controls')): ?><li class="ss-option ss-option-other" data-value="__add_new__"><i class="fa-solid fa-plus"></i> Add New Port</li><?php endif; ?>
                             <?php endif; ?>
                         </ul>
                     </div>
@@ -1681,7 +1681,7 @@ include 'includes/top_app_bar.php';
                                 </li>
                             <?php endforeach; ?>
                             <?php if (!$is_requester): ?>
-                            <li class="ss-option ss-option-other" data-value="__add_new__"><i class="fa-solid fa-plus"></i> Add New Survey Type</li>
+                            <?php if (ysmsAdminCan('admin_controls')): ?><li class="ss-option ss-option-other" data-value="__add_new__"><i class="fa-solid fa-plus"></i> Add New Survey Type</li><?php endif; ?>
                             <?php endif; ?>
                         </ul>
                     </div>

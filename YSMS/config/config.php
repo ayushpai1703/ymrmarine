@@ -174,6 +174,8 @@ function checkAuth() {
         exit();
     }
     csrf_require();
+    require_once __DIR__ . '/../includes/admin_access.php';
+    ysmsAdminAccessGuardPage();
 }
 
 /** Verify the stored credential using its hash format. */

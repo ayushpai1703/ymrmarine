@@ -100,18 +100,22 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
             <i class="fa-solid fa-house"></i>
             <span>Dashboard</span>
         </a>
+        <?php if ($user_role !== 'Admin' || array_filter([...array_values(YSMS_STATUS_ACCESS), 'invoices', 'recovery', 'monthly_data', 'surveyor_network'], 'ysmsAdminCan')): ?>
         <div class="desktop-sidebar-section-label drawer-reveal">Vessels Data</div>
+        <?php endif; ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('pending_vessels')): ?>
         <a href="vessels.php" class="nav-item-btn <?= ($current_page == 'vessels.php') ? 'active' : '' ?>" data-testid="navigation-vessels-link">
             <i class="fa-solid fa-ship"></i>
             <span class="bn-long">Pending Vessels</span><span class="bn-short">Vessels</span>
         </a>
+        <?php endif; ?>
 
         <?php
         // Mobile only FAB — desktop uses expanded sidebar links below.
         // Admin, Super Admin and Client all get the FAB (its content in
         // includes/footer.php is role-aware per role: Super Admin sees Add
         // Client + Add Admin, Client sees Request Survey).
-        if (in_array($user_role, ['Admin', 'Super Admin', 'Client'], true)):
+        if (in_array($user_role, ['Super Admin', 'Client'], true) || ($user_role === 'Admin' && (ysmsAdminCan('assign_vessel') || ysmsAdminCan('add_surveyor') || ysmsAdminCan('add_client') || ysmsAdminCan('admin_controls')))):
         ?>
             <button class="center-fab-btn" id="globalFabTrigger" aria-label="Quick actions" aria-expanded="false" data-testid="global-add-menu-button">
                 <i class="fa-solid fa-plus"></i>
@@ -120,27 +124,33 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         endif;
         ?>
 
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('pending_reports')): ?>
         <a href="reports.php" class="nav-item-btn <?= ($current_page == 'reports.php') ? 'active' : '' ?>" data-testid="navigation-reports-link">
             <i class="fa-solid fa-file-invoice"></i>
             <span class="bn-long">Pending Reports</span><span class="bn-short">Reports</span>
         </a>
-        <?php if ($user_role === 'Admin'): ?>
+        <?php endif; ?>
+        <?php if ($user_role === 'Admin' && ysmsAdminCan('invoices')): ?>
         <!-- Invoices (Admin): sidebar + drawer only, so the phone bottom bar keeps its 5 slots -->
         <a href="invoices.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'invoices.php') ? 'active' : '' ?>" data-testid="navigation-invoices-link">
             <i class="fa-solid fa-file-invoice-dollar"></i>
             <span>Invoices</span>
         </a>
         <?php endif; ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('completed_vessels')): ?>
         <a href="completed.php" class="nav-item-btn <?= ($current_page == 'completed.php') ? 'active' : '' ?>" data-testid="navigation-completed-link">
             <i class="fa-solid fa-circle-check"></i>
             <span>Completed</span>
         </a>
+        <?php endif; ?>
         <?php if (in_array($user_role, ['Admin', 'Super Admin', 'Surveyor'], true)): ?>
         <!-- Missed Vessels (includes/missed_vessels.php): sidebar + drawer only, so the phone bottom bar keeps its slots -->
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('missed_vessels')): ?>
         <a href="missed.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'missed.php') ? 'active' : '' ?>" data-testid="navigation-missed-link">
             <i class="fa-solid fa-triangle-exclamation"></i>
             <span>Missed Vessels</span>
         </a>
+        <?php endif; ?>
         <?php endif; ?>
         <?php
         // Admin, Super Admin and Client: hide Cancelled on mobile bottom bar
@@ -149,45 +159,63 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         // desktop). Surveyor: always show (same as before).
         $cancelled_bn_class = in_array($user_role, ['Admin', 'Super Admin', 'Client'], true) ? ' hide-cancelled-on-mobile-bn' : '';
         ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('cancelled_vessels')): ?>
         <a href="cancelled.php" class="nav-item-btn<?= $cancelled_bn_class ?> <?= ($current_page == 'cancelled.php') ? 'active' : '' ?>" data-testid="navigation-cancelled-link">
             <i class="fa-solid fa-ban"></i>
             <span>Cancelled</span>
         </a>
+        <?php endif; ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('recovery')): ?>
         <a href="recovery.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'recovery.php') ? 'active' : '' ?>" data-testid="navigation-recovery-link">
             <i class="fa-solid fa-gas-pump"></i>
             <span>Recovery</span>
         </a>
+        <?php endif; ?>
         <?php if (in_array($user_role, ['Admin', 'Super Admin'], true)): ?>
         <!-- Monthly Data (Appointments / Survey Completed / Recovery of a month): sidebar + drawer only -->
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('monthly_data')): ?>
         <a href="monthly_data.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'monthly_data.php') ? 'active' : '' ?>" data-testid="navigation-monthly-data-link">
             <i class="fa-solid fa-calendar-days"></i>
             <span>Monthly Data</span>
         </a>
+        <?php endif; ?>
+        <?php if ($user_role !== 'Admin' || ysmsAdminCan('surveyor_network')): ?>
         <a href="surveyor_network.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= in_array($current_page, ['surveyor_network.php','surveyor_network_bids.php','surveyor_network_scores.php'], true) ? 'active' : '' ?>" data-testid="sidebar-surveyor-network-link">
             <i class="fa-solid fa-globe"></i>
             <span>Surveyor Network</span>
         </a>
         <?php endif; ?>
+        <?php endif; ?>
         <?php if ($user_role === 'Admin'): ?>
         <!-- Desktop sidebar + mobile drawer. Sales Team, Word / Photo Templates, Possible Duplicates,
              Login Activity and Formats open from Admin Controls. -->
+        <?php if ($user_role !== 'Admin' || array_filter(['assign_vessel', 'admin_controls', 'add_surveyor', 'add_client'], 'ysmsAdminCan')): ?>
         <div class="desktop-sidebar-section-label desktop-only-nav drawer-reveal">Admin Access</div>
+        <?php endif; ?>
+        <?php if (ysmsAdminCan('assign_vessel')): ?>
         <a href="assign_vessel.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'assign_vessel.php') ? 'active' : '' ?>" data-testid="sidebar-assign-vessel-link">
             <i class="fa-solid fa-ship"></i>
             <span>Assign Vessel</span>
         </a>
+        <?php endif; ?>
+        <?php if (ysmsAdminCan('admin_controls')): ?>
         <a href="admin_controls.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'admin_controls.php') ? 'active' : '' ?>" data-testid="sidebar-admin-controls-link">
             <i class="fa-solid fa-user-shield"></i>
             <span>Admin Controls</span>
         </a>
+        <?php endif; ?>
+        <?php if (ysmsAdminCan('add_surveyor')): ?>
         <a href="add_surveyor.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'add_surveyor.php') ? 'active' : '' ?>" data-testid="sidebar-add-surveyor-link">
             <i class="fa-solid fa-user-gear"></i>
             <span>Add Surveyor</span>
         </a>
+        <?php endif; ?>
+        <?php if (ysmsAdminCan('add_client')): ?>
         <a href="add_client.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'add_client.php') ? 'active' : '' ?>" data-testid="sidebar-add-client-link">
             <i class="fa-solid fa-user-plus"></i>
             <span>Add Client</span>
         </a>
+        <?php endif; ?>
 
         <?php elseif ($user_role === 'Client'): ?>
         <!-- Desktop sidebar + mobile drawer: Client-only section. Request
@@ -211,6 +239,10 @@ $sidebar_has_logo = is_file(__DIR__ . '/../' . $sidebar_logo_path);
         <a href="add_admin.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'add_admin.php') ? 'active' : '' ?>" data-testid="sidebar-add-admin-link">
             <i class="fa-solid fa-user-shield"></i>
             <span>Add Admin</span>
+        </a>
+        <a href="super_admin_access.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'super_admin_access.php') ? 'active' : '' ?>" data-testid="sidebar-admin-access-link">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Admin Access</span>
         </a>
         <a href="super_admin_clients.php" class="nav-item-btn desktop-only-nav drawer-reveal <?= ($current_page == 'super_admin_clients.php') ? 'active' : '' ?>" data-testid="sidebar-manage-clients-link">
             <i class="fa-solid fa-building"></i>

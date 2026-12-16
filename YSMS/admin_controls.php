@@ -31,6 +31,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['delete_all_completed'
 // Module registry - add a new module here to have it automatically show up
 // in Admin Controls with full Add / Edit / Delete / Search support.
 $modules = require __DIR__ . '/config/admin_modules.php';
+if (!ysmsAdminCan('add_client')) unset($modules['clients']);
+if (!ysmsAdminCan('add_surveyor')) unset($modules['surveyors']);
 $module_keys = array_keys($modules);
 $default_module = $module_keys[0] ?? '';
 
@@ -43,7 +45,9 @@ $survey_modules = [
     'pending_reports'   => ['label' => 'Pending Reports',   'icon' => 'fa-file-invoice'],
     'completed_surveys' => ['label' => 'Completed Surveys', 'icon' => 'fa-circle-check'],
 ];
-
+if (!ysmsAdminCan('pending_vessels')) unset($survey_modules['assigned_vessels']);
+if (!ysmsAdminCan('pending_reports')) unset($survey_modules['pending_reports']);
+if (!ysmsAdminCan('completed_vessels')) unset($survey_modules['completed_surveys']);
 include 'includes/header.php';
 ?>
 <link rel="stylesheet" href="assets/css/app-pages.css?v=<?= @filemtime(__DIR__ . '/assets/css/app-pages.css') ?>">

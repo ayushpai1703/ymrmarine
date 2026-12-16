@@ -5,12 +5,12 @@
  * Cloud Run + Google Cloud SQL (MySQL)
  */
 
-define('DB_HOST', getenv('YMR_DB_HOST') ?: '/cloudsql/ymr-sms:asia-south1:ymrmarine');
-define('DB_USER', getenv('YMR_DB_USER') ?: 'ymrmarine');
+define('DB_HOST', getenv('YMR_DB_HOST') ?: '127.0.0.1');
+define('DB_USER', getenv('YMR_DB_USER') ?: 'root');
 define('DB_PASS', getenv('YMR_DB_PASS') ?: '');
-define('DB_NAME', getenv('YMR_DB_NAME') ?: 'ymrmarine');
+define('DB_NAME', getenv('YMR_DB_NAME') ?: 'ymr_marine');
 define('DB_CHARSET', 'utf8mb4');
-
+define('LOCAL_DEV', getenv('YMR_LOCAL_DEV') === '1');
 function getDB(): PDO
 {
     static $pdo = null;
@@ -28,7 +28,7 @@ function getDB(): PDO
         die('Database configuration error: YMR_DB_USER is not set.');
     }
 
-    if (empty(DB_PASS)) {
+    if (!LOCAL_DEV && empty(DB_PASS)) {
         die('Database configuration error: YMR_DB_PASS is not set.');
     }
 
@@ -44,11 +44,22 @@ function getDB(): PDO
      * Example:
      * /cloudsql/ymr-sms:asia-south1:ymrmarine
      */
-   $socketPath = DB_HOST;
+   if (LOCAL_DEV) {
 
-    $dsn = 'mysql:unix_socket=' . $socketPath .
-           ';dbname=' . DB_NAME .
-           ';charset=' . DB_CHARSET;
+            // Local XAMPP connection
+            $dsn = 'mysql:host=' . DB_HOST .
+                ';port=3306' .
+                ';dbname=' . DB_NAME .
+                ';charset=' . DB_CHARSET;
+
+        } else {
+
+            // Google Cloud SQL connection
+            $dsn = 'mysql:unix_socket=' . DB_HOST .
+                ';dbname=' . DB_NAME .
+                ';charset=' . DB_CHARSET;
+
+        }
 
     $options = [
         PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,

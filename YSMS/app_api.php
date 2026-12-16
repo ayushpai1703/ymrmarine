@@ -215,6 +215,17 @@ function appRemarks(PDO $db, array $s, string $role, int $userId): array
 }
 
 $a = (string)($_GET['a'] ?? '');
+if ($role === 'Admin') {
+    require_once __DIR__ . '/includes/admin_access.php';
+    $adminApiAccess = [
+        'assign_form' => 'assign_vessel', 'surveyor' => 'add_surveyor',
+        'admin_modules' => 'admin_controls', 'templates' => 'admin_controls',
+        'duplicates' => 'admin_controls', 'surveyor_cards' => 'admin_controls',
+        'daily_emails' => 'admin_controls',
+        'recovery' => 'recovery', 'month' => 'monthly_data',
+    ];
+    if (isset($adminApiAccess[$a]) && !ysmsAdminCan($adminApiAccess[$a])) appOut(['error' => 'not_allowed'], 403);
+}
 [$scopeSql, $scopeParams] = appScope($role, $fullAccess, $userId, $clientId);
 
 if ($a === 'me') {
@@ -234,15 +245,15 @@ if ($a === 'me') {
         'unread' => $unread,
         'csrf' => $csrf,
         'can' => [
-            'assign' => in_array($role, ['Admin', 'Client'], true),
+            'assign' => $role === 'Client' || ($role === 'Admin' && ysmsAdminCan('assign_vessel')),
             'inbox' => in_array($role, ['Admin', 'Surveyor'], true),
             'chat' => in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true),
-            'recovery' => $role !== 'Client',
+            'recovery' => $role !== 'Client' && ($role !== 'Admin' || ysmsAdminCan('recovery')),
             'report_generator' => in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true),
             // pages this server has (the same app opens staging and live)
             'survey_reports' => in_array($role, ['Admin', 'Super Admin', 'Surveyor'], true) && is_file(__DIR__ . '/survey_reports.php'),
             'live_survey' => $role === 'Admin' && is_file(__DIR__ . '/live_survey_reports.php'),
-            'report_templates' => $role === 'Admin' && is_file(__DIR__ . '/admin_report_templates.php'),
+            'report_templates' => $role === 'Admin' && ysmsAdminCan('admin_controls') && is_file(__DIR__ . '/admin_report_templates.php'),
         ],
     ]);
 }
@@ -251,6 +262,7 @@ if ($a === 'dashboard') {
     require_once 'includes/recovery_list.php';
     $counts = [];
     foreach (APP_STATUSES as $key => $status) {
+        if ($role === 'Admin' && !ysmsCanViewStatus($status)) continue;
         $st = $db->prepare("SELECT COUNT(*) FROM surveys s WHERE s.status = ? AND $scopeSql");
         $st->execute(array_merge([$status], $scopeParams));
         $counts[$key] = (int)$st->fetchColumn();
@@ -284,6 +296,7 @@ if ($a === 'dashboard') {
             ORDER BY s.id DESC LIMIT 60");
         $st->execute(array_merge($scopeParams, [date('Y-m-d', strtotime('-7 days')), date('Y-m-d', strtotime('-4 days'))]));
         foreach ($st->fetchAll(PDO::FETCH_ASSOC) as $row) {
+            if ($role === 'Admin' && !ysmsCanViewStatus($row['status'])) continue;
             $over = appOverdue($row, $role);
             if (!$over) continue;
             $attention[] = ['id' => (int)$row['id'], 'vessel' => (string)$row['vessel_name'], 'status' => (string)$row['status'],
@@ -418,6 +431,7 @@ if ($a === 'insights') {
 if ($a === 'list') {
     $key = (string)($_GET['status'] ?? '');
     if (!isset(APP_STATUSES[$key])) appOut(['error' => 'status'], 400);
+    if ($role === 'Admin' && !ysmsCanViewStatus(APP_STATUSES[$key])) appOut(['error' => 'not_allowed'], 403);
     $q = trim((string)($_GET['q'] ?? ''));
     $page = max(1, (int)($_GET['page'] ?? 1));
     $per = 30;
@@ -475,6 +489,7 @@ if ($a === 'survey') {
     $allowed = $s && ($fullAccess || isSurveyorAssignedToSurvey($db, $id, $userId)
         || ($role === 'Client' && (int)$s['client_id'] === $clientId && $clientId > 0));
     if (!$allowed) appOut(['error' => 'not_found'], 404);
+    if ($role === 'Admin' && !ysmsCanViewStatus($s['status'])) appOut(['error' => 'not_allowed'], 403);
 
     $card = appPics($db, [appCard($db, $s, true, $role)])[0];
     $docs = [];
@@ -699,6 +714,8 @@ if ($a === 'admin_modules') {
     $mods = [];
     foreach (require __DIR__ . '/config/admin_modules.php' as $key => $m) {
         if ($role !== 'Admin' && $key !== 'clients') continue;
+        if ($role === 'Admin' && $key === 'clients' && !ysmsAdminCan('add_client')) continue;
+        if ($role === 'Admin' && $key === 'surveyors' && !ysmsAdminCan('add_surveyor')) continue;
         $mods[] = ['key' => $key, 'label' => $m['label'], 'singular' => $m['singular'], 'name_field' => $m['name_field'],
             'fields' => array_map(function ($f) { return array_intersect_key($f, array_flip(['name', 'label', 'type', 'required', 'options', 'hint', 'readonly'])); }, $m['fields'])];
     }
