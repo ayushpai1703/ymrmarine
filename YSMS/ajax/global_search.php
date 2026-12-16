@@ -34,7 +34,14 @@ $sql = "
     WHERE (s.vessel_name LIKE ? OR s.agent_name LIKE ? OR c.company_name LIKE ? OR p.port_name LIKE ?)
 ";
 
-if ($role === 'Client') {
+if ($role === 'Admin') {
+    foreach (YSMS_STATUS_ACCESS as $status => $permission) {
+        if (!ysmsAdminCan($permission)) {
+            $sql .= " AND s.status <> ?";
+            $params[] = $status;
+        }
+    }
+} elseif ($role === 'Client') {
     $sql .= " AND s.client_id = ?";
     $params[] = getClientIdForUser($db, $user_id);
 } elseif (!in_array($role, ['Admin', 'Super Admin'], true)) {
