@@ -45,6 +45,9 @@ $survey_modules = [
     'pending_reports'   => ['label' => 'Pending Reports',   'icon' => 'fa-file-invoice'],
     'completed_surveys' => ['label' => 'Completed Surveys', 'icon' => 'fa-circle-check'],
 ];
+if (!ysmsAdminCan('pending_vessels')) unset($survey_modules['assigned_vessels']);
+if (!ysmsAdminCan('pending_reports')) unset($survey_modules['pending_reports']);
+if (!ysmsAdminCan('completed_vessels')) unset($survey_modules['completed_surveys']);
 
 include 'includes/header.php';
 ?>
