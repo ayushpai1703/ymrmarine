@@ -1,0 +1,284 @@
+{
+  "48840": {
+    "authority": "Mumbai Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "Mumbai Port handles multiple cargo categories, including bulk and packaged cargo.",
+    "source": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1750685347.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48845": {
+    "authority": "Jawaharlal Nehru Port Authority",
+    "kind": "Container and multipurpose port",
+    "cargo": [
+      "Containers",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Navi Mumbai’s container gateway also has facilities for coastal, general and liquid cargo.",
+    "source": "https://www.jnport.gov.in/page/about-us/TFE5ZFErYlJLRTExcHdrbDVHV2x5QT09",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48617": {
+    "authority": "Adani Ports and SEZ — Mundra",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk",
+      "Project cargo",
+      "Vehicles"
+    ],
+    "description": "The operator’s port booklet covers container, bulk, project and vehicle-handling facilities.",
+    "source": "https://www.adaniports.com/-/media/Project/Ports/PortsAndTerminals/Mundra-Documents/Marine-Documents/port-information-booklet.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48630": {
+    "authority": "Deendayal Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "The port lies in Kandla Creek near Gandhidham, Gujarat.",
+    "source": "https://www.deendayalport.gov.in/wp-content/uploads/2025/04/EG-WK-4751-Part-3-remaining-facilities-II-57.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48790": {
+    "authority": "Adani Hazira Port",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "The operator describes container berths and multipurpose cargo facilities.",
+    "source": "https://www.adaniports.com/-/media/project/ports/portsandterminals/hazira-port-documents/documents/port-information-book.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48730": {
+    "authority": "APM Terminals Pipavav",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "The operator describes dedicated liquid cargo facilities, including LPG handling.",
+    "source": "https://www2.apmterminals.com/en/pipavav/about/our-terminal",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48674": {
+    "authority": "Adani Petronet (Dahej) Port — terminal profile",
+    "kind": "Bulk and project cargo terminal",
+    "cargo": [
+      "Dry bulk",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "The named terminal handles dry bulk and non-containerised cargo. Confirm the specific terminal for each call.",
+    "source": "https://www.adaniports.com/-/media/Project/Ports/PortsAndTerminals/Dahej-Port/Marine-Documents/Port-Information-Booklet.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48970": {
+    "authority": "Mormugao Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo",
+      "Containers"
+    ],
+    "description": "The port on India’s west coast has diversified from iron ore into multiple cargo segments.",
+    "source": "https://mptgoa.gov.in/admin/tender-documents/1773654788678886TENDER%20DOCUMENT%20FOR%20INSURANCE%20OF%20PORT%20PROPERTIES%20W.E.F%2010.04.2026_compressed.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49030": {
+    "authority": "New Mangalore Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "General cargo"
+    ],
+    "description": "The authority’s facilities documentation includes general cargo, coal, container and crude oil facilities.",
+    "source": "https://newmangaloreport.gov.in/sites/default/files/2022-08/RFP-TA-B13-29042022%20with%20Corrigendum.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49130": {
+    "authority": "Cochin Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Liquid bulk",
+      "Dry bulk"
+    ],
+    "description": "Port documentation describes crude oil, LNG, container, cement and fertiliser handling.",
+    "source": "https://www.cochinport.gov.in/sites/default/files/2021-02/Press%20Release%20%E2%80%93%20Inauguration%20of%20Sagarika%20and%20SCB%2C%20Cochin%20Port.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49320": {
+    "authority": "V.O. Chidambaranar Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "The port handles cargo including coal, fertilisers, food grains and petroleum products.",
+    "source": "https://www.vocport.gov.in/api/files/tenders/tender-1778161314044-908783475.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49450": {
+    "authority": "Chennai Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Vehicles",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "The land-use plan identifies facilities for automotive exports, containers and oil products.",
+    "source": "https://chennaiport.gov.in/api/static/default/events/lup2022.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49454": {
+    "authority": "Kamarajar Port Limited",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Vehicles",
+      "Containers"
+    ],
+    "description": "Originally developed for coal, the port has expanded into several cargo segments.",
+    "source": "https://www.kamarajarport.in/about/genesis",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49480": {
+    "authority": "Visakhapatnam Port Authority",
+    "kind": "Bulk cargo port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Major commodities include coal, petroleum products and iron ore.",
+    "source": "https://vpt.shipping.gov.in/Template/navigateTemplate/gnt/T3VyIEJ1c2luZXNz",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49535": {
+    "authority": "Paradip Port Authority",
+    "kind": "Bulk and multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Project cargo"
+    ],
+    "description": "The authority lists coal, crude oil, ores, steel, fertilisers and other cargo.",
+    "source": "https://paradipport.gov.in/know-your-port/",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49555": {
+    "authority": "Syama Prasad Mookerjee Port, Kolkata",
+    "kind": "Riverine dock system",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Breakbulk"
+    ],
+    "description": "Haldia is one of the two dock systems of the riverine Port of Kolkata. The source describes cargo capabilities across the overall port.",
+    "source": "https://smportkolkata.shipping.gov.in/smpk/en/citizens-corner/",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49560": {
+    "authority": "Syama Prasad Mookerjee Port, Kolkata",
+    "kind": "Riverine dock system",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Breakbulk"
+    ],
+    "description": "Kolkata Dock System and Haldia Dock Complex form the wider port. Check facilities with the relevant dock.",
+    "source": "https://smportkolkata.shipping.gov.in/smpk/en/citizens-corner/",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "49240": {
+    "authority": "Sri Lanka Ports Authority",
+    "kind": "Container transshipment hub",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "The port plays a major role in South Asian container transshipment.",
+    "source": "https://www.slpa.lk/uploads/article_attachment/attachment_2026_05_10_17784005271778400564.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "50000": {
+    "authority": "Maritime and Port Authority of Singapore",
+    "kind": "Port of Singapore — regional profile",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "Singapore’s port system includes container and other commercial cargo terminals. Confirm the terminal for your call.",
+    "source": "https://www.mpa.gov.sg/port-marine-ops/operations/port-infrastructure/terminals",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "48276": {
+    "authority": "DP World — Jebel Ali",
+    "kind": "Container and general cargo port",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "The operator describes container logistics facilities and a general cargo terminal.",
+    "source": "https://dpw-prod-cd-1.dpworld.com/en/uae/ports-and-terminals/jebel-ali-port",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  },
+  "16080": {
+    "authority": "Port of Los Angeles",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Vehicles",
+      "Breakbulk",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "The port in San Pedro Bay has both passenger and commercial cargo terminals.",
+    "source": "https://portoflosangeles.org/about",
+    "reviewed": "2026-12-18",
+    "ymrServices": []
+  }
+}

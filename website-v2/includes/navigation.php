@@ -1,0 +1,118 @@
+<?php
+// Shared public navigation. Set $baseUrl on each page (e.g. './' or '../').
+$navBase = $baseUrl ?? './';
+$navUrl = static function (string $path) use ($navBase): string {
+    return htmlspecialchars($navBase . $path, ENT_QUOTES, 'UTF-8');
+};
+$navCore = [
+    ['Bunker Survey', 'bunkersurvey.jpg', 'bunker-survey', 'Independent fuel quantity verification.'],
+    ['Pre-Purchase Inspection', 'prepurchase.jpg', 'pre-purchase-inspection', 'Understand vessel condition before acquisition.'],
+    ['Cargo Survey', 'cargosurvey.jpg', 'cargo-survey', 'Independent cargo quantity and condition assessment.'],
+];
+$navGlobalPages = [
+    'global-presence.php' => 'Global Coverage Map',
+    'port-directory.php' => 'Port & Service Directory',
+    'commercial-offerings.php' => 'Commercial Offerings',
+    'surveyor-network.php' => 'Global Surveyor Network',
+];
+$navGlobalLinks = [];
+$navCurrentGlobalPage = null;
+$navCurrentScript = isset($_SERVER['SCRIPT_FILENAME']) ? realpath($_SERVER['SCRIPT_FILENAME']) : false;
+foreach ($navGlobalPages as $file => $name) {
+    $destination = dirname(__DIR__) . '/' . $file;
+    $available = is_file($destination);
+    $navGlobalLinks[] = [$name, $available ? $file : null];
+    if ($available && $navCurrentScript && realpath($destination) === $navCurrentScript) {
+        $navCurrentGlobalPage = $file;
+    }
+}
+
+// Null destinations are intentionally not clickable until their pages exist.
+$navMenus = [
+    'About Us' => [
+        'Discover YMR' => [
+            ['Who We Are', 'about.php#who-we-are'],
+            ['Our Journey', 'about.php#our-journey'],
+            ['Leadership & Team', 'about.php#leadership-team'],
+            ['Why YMR', 'about.php#why-ymr'],
+            ['Quality & Integrity', 'about.php#quality-integrity'],
+            ['Technology & Innovation', 'about.php#technology-innovation'],
+        ],
+    ],
+    'Services' => [
+        'Additional Services' => [['ROB Survey', null], ['On-Hire / Off-Hire Survey', null], ['Draft Survey', null], ['Vessel Condition Survey', null], ['Other Marine Services', null]],
+    ],
+    'Global Presence' => [
+        'Our Network' => $navGlobalLinks,
+    ],
+    'News & Insights' => [
+        'YMR Newsroom' => [['What’s New at YMR', null], ['YMR in Action', null], ['Events & Partnerships', null], ['Company Milestones', null], ['Case Studies', null]],
+        'Maritime Intelligence' => [['Regulatory Tracker', null], ['Regulatory Calendar', null], ['Maritime Industry News', null]],
+    ],
+    'Resource Centre' => [
+        'Knowledge Library' => [['Technical Articles', null], ['Survey Guides', null], ['Infographics', null], ['Sample Survey Reports', null], ['Brochures & Downloads', null]],
+        'Maritime Explained' => [['Vessel & Cargo Glossary', null], ['Interactive Vessel Explorer', null], ['Useful Maritime Links', null]],
+        'Interactive Tools' => [['Pre-Survey Checklists', null], ['Commercial Exposure Calculator', null], ['Find Your Survey', null]],
+    ],
+];
+?>
+<header class="site-header">
+    <div class="wrap nav-inner">
+        <a class="brand" href="<?= $navUrl('index.php') ?>" aria-label="YMR homepage">
+            <?php if (is_file(__DIR__ . '/../assets/images/logo.png')): ?>
+                <img src="<?= $navUrl('assets/images/logo.png') ?>" alt="YMR Marine Solutions LLP">
+            <?php else: ?>
+                <span class="brand-fallback">YMR<span>MARINE SOLUTIONS LLP</span></span>
+            <?php endif; ?>
+        </a>
+        <button type="button" class="mobile-toggle" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true">☰</span></button>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <?php $navId = 0; foreach ($navMenus as $label => $groups):
+                $navId++;
+                $isService = $label === 'Services';
+                $isMega = $isService || count($groups) > 1;
+                $isCurrentGlobalMenu = $label === 'Global Presence' && $navCurrentGlobalPage !== null;
+            ?>
+                <div class="nav-item<?= $isMega ? ' nav-mega' : '' ?>">
+                    <button class="nav-trigger<?= $isCurrentGlobalMenu ? ' is-current' : '' ?>" type="button" aria-expanded="false" aria-controls="menu-<?= $navId ?>"><?= htmlspecialchars($label) ?> <span class="nav-chevron" aria-hidden="true"></span></button>
+                    <div class="nav-panel<?= $isService ? ' service-menu' : '' ?>" id="menu-<?= $navId ?>" hidden>
+                        <div class="nav-panel-inner<?= $isService ? ' service-menu-inner' : '' ?>">
+                            <?php if ($isService): ?>
+                                <div class="nav-core">
+                                    <p class="menu-heading">OUR CORE EXPERTISE</p>
+                                    <div class="nav-core-grid">
+                                        <?php foreach ($navCore as [$name, $image, $slug, $desc]): ?>
+                                            <a class="nav-service-card" href="<?= $navUrl('service.php?service=' . rawurlencode($slug)) ?>">
+                                                <div class="nav-service-photo">
+                                                    <?php if (is_file(__DIR__ . '/../assets/images/' . $image)): ?>
+                                                        <img src="<?= $navUrl('assets/images/' . $image) ?>" alt="" loading="lazy">
+                                                    <?php endif; ?>
+                                                </div>
+                                                <div class="nav-service-text"><strong><?= htmlspecialchars($name) ?> <span aria-hidden="true">↗</span></strong><p><?= htmlspecialchars($desc) ?></p></div>
+                                            </a>
+                                        <?php endforeach; ?>
+                                    </div>
+                                    <a class="menu-overview" href="<?= $navUrl('service.php') ?>">Explore all services <span aria-hidden="true">→</span></a>
+                                </div>
+                            <?php endif; ?>
+                            <?php foreach ($groups as $heading => $entries): ?>
+                                <div class="nav-group">
+                                    <p class="menu-heading"><?= htmlspecialchars($heading) ?></p>
+                                    <?php foreach ($entries as [$name, $path]): ?>
+                                        <?php if ($path !== null): ?>
+                                            <a class="nav-sub-link" href="<?= $navUrl($path) ?>"<?= $label === 'About Us' ? ' data-about-section' : '' ?><?= $isCurrentGlobalMenu && $path === $navCurrentGlobalPage ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($name) ?> <span aria-hidden="true">→</span></a>
+                                        <?php else: ?>
+                                            <span class="planned-link" title="Page planned for a later stage"><?= htmlspecialchars($name) ?></span>
+                                        <?php endif; ?>
+                                    <?php endforeach; ?>
+                                </div>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                </div>
+            <?php endforeach; ?>
+            <a class="nav-contact" href="<?= $navUrl('contact.php') ?>">Contact Us</a>
+            
+        </nav>
+    </div>
+</header>
