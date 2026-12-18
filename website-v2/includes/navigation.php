@@ -46,7 +46,13 @@ $navMenus = [
         'Our Network' => $navGlobalLinks,
     ],
     'News & Insights' => [
-        'YMR Newsroom' => [['What’s New at YMR', null], ['YMR in Action', null], ['Events & Partnerships', null], ['Company Milestones', null], ['Case Studies', null]],
+        'YMR Newsroom' => [
+            ['What’s New at YMR', 'newsroom.php?category=whats-new#nr-stories'],
+            ['YMR in Action', 'newsroom.php?category=in-action#nr-stories'],
+            ['Events & Partnerships', 'newsroom.php?category=events-partnerships#nr-stories'],
+            ['Company Milestones', 'newsroom.php?category=milestones#nr-stories'],
+            ['Case Studies', 'newsroom.php?category=case-studies#nr-stories'],
+        ],
         'Maritime Intelligence' => [['Regulatory Tracker', null], ['Regulatory Calendar', null], ['Maritime Industry News', null]],
     ],
     'Resource Centre' => [
