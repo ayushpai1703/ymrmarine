@@ -1,0 +1,139 @@
+/* YMR fuel quantity measurement panel. Load after service.css. 
+   The vertical tracks are relative comparison gauges, not physical tank levels. */
+.ys-insight-page .ys-calculator.ys-fuel-console {
+    --console-bg:#081e32;
+    --console-cyan:#6bd8ef;
+    --console-muted:#b0c7d6;
+    --console-rule:#37546a;
+    --gauge-height:clamp(138px,12vw,192px);
+    --gauge-width:clamp(48px,5vw,82px);
+    background:linear-gradient(125deg,#102c44 0%,#081e32 62%);
+    border:0;
+    border-top:3px solid #68d3eb;
+    box-shadow:0 14px 36px rgba(8,30,50,.12);
+    color:#fff;
+    padding:clamp(18px,2.25vw,36px);
+    container-type:inline-size;
+    min-width:0;
+}
+.ys-fuel-console .ys-console-head {
+    display:flex;align-items:flex-start;justify-content:space-between;
+    gap:14px;padding-bottom:17px;border-bottom:1px solid var(--console-rule);
+}
+.ys-fuel-console .ys-console-head h3 {
+    margin:0 0 4px;color:#fff;font-size:clamp(1.1rem,1.6vw,1.45rem);
+    line-height:1.18;font-weight:700;letter-spacing:-.02em;
+}
+.ys-fuel-console .ys-console-head p {
+    color:var(--console-muted);font-size:.77rem;margin:0;
+}
+.ys-fuel-console .ys-calc-reset {
+    padding:4px 0;flex-shrink:0;color:var(--console-cyan);
+    font-size:.8rem;white-space:nowrap;
+}
+.ys-fuel-console .ys-calc-reset:hover{color:white}
+.ys-fuel-console .ys-calc-reset span{font-size:1.05em;margin-left:5px}
+.ys-fuel-console .ys-console-main {
+    display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);
+    gap:clamp(16px,2vw,30px);align-items:center;padding:24px 0;
+}
+.ys-fuel-console .ys-gauge-chart {
+    display:grid;grid-template-columns:auto minmax(0,1fr);
+    align-items:start;gap:0 12px;min-width:0;
+}
+.ys-fuel-console .ys-gauge-scale {
+    height:var(--gauge-height);display:flex;flex-direction:column;justify-content:space-between;
+    text-align:right;color:var(--console-muted);font-size:.65rem;line-height:1;
+    font-variant-numeric:tabular-nums;
+}
+.ys-fuel-console .ys-gauge-pair {
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;
+}
+.ys-fuel-console .ys-gauge-reading {min-width:0;text-align:center}
+.ys-fuel-console .ys-gauge-window {
+    position:relative;height:var(--gauge-height);width:min(var(--gauge-width),100%);
+    margin:0 auto 13px;background:#18344c;outline:1px solid #7391a6;
+    outline-offset:2px;overflow:hidden;
+}
+/* Rotate the measured track so the original JS width updates become vertical fill levels. */
+.ys-fuel-console .ys-gauge-window .ys-bar-track {
+    position:absolute;left:50%;top:50%;width:var(--gauge-height);height:var(--gauge-width);
+    margin:0;background:#18344c;transform:translate(-50%,-50%) rotate(-90deg);
+    overflow:hidden;
+}
+.ys-fuel-console .ys-gauge-window::after{
+    content:'';position:absolute;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(to top,transparent 0,transparent calc(10% - 1px),rgba(8,30,50,.38) calc(10% - 1px),rgba(8,30,50,.38) 10%);
+}
+.ys-fuel-console .ys-bar-ordered {background:linear-gradient(0deg,#7195ad,#b4cbd9)}
+.ys-fuel-console .ys-bar-measured {background:linear-gradient(0deg,#1785aa,#6bd8ef)}
+.ys-fuel-console .ys-gauge-reading strong {
+    display:block;color:#fff;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2;
+    font-size:clamp(.8rem,1.1vw,1rem);overflow-wrap:anywhere;
+}
+.ys-fuel-console .ys-gauge-reading>span {
+    display:block;color:var(--console-muted);font-size:.74rem;margin-top:4px;
+}
+.ys-fuel-console .ys-gauge-caption {
+    grid-column:1/-1;color:var(--console-muted);font-size:.68rem;line-height:1.4;
+    margin:12px 0 0;
+}
+.ys-fuel-console .ys-calc-result {
+    display:flex;flex-direction:column;gap:18px;min-width:0;padding:0 0 0 22px;
+    border-left:1px solid var(--console-rule);background:none;
+}
+.ys-fuel-console .ys-calc-result>div+div {
+    border:0;border-top:1px solid var(--console-rule);padding:18px 0 0;
+}
+.ys-fuel-console .ys-calc-result span {
+    color:var(--console-muted);font-weight:500;font-size:.77rem;
+    line-height:1.35;margin-bottom:7px;
+}
+.ys-fuel-console .ys-calc-result strong {
+    color:#fff;font-size:clamp(1.6rem,2.9vw,2.85rem);line-height:1.05;
+    font-weight:700;letter-spacing:-.04em;font-variant-numeric:tabular-nums;
+    overflow-wrap:anywhere;
+}
+.ys-fuel-console .ys-calc-result>div:last-child strong {
+    color:var(--console-cyan);font-size:clamp(1.4rem,2.5vw,2.5rem);
+}
+.ys-fuel-console .ys-calc-fields {
+    grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--console-rule);
+    padding:18px 0 0;margin:0 0 14px;gap:12px;
+}
+.ys-fuel-console .ys-calc-fields label {
+    position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;
+    align-items:baseline;gap:6px;color:#fff;font-size:.72rem;
+    font-weight:600;line-height:1.35;
+}
+.ys-fuel-console .ys-calc-fields label span{color:var(--console-muted);font-size:.66rem}
+.ys-fuel-console .ys-calc-fields input {
+    grid-column:1/-1;width:100%;font:inherit;font-size:1rem;font-weight:700;
+    font-variant-numeric:tabular-nums;color:#fff;min-height:44px;padding:8px 10px;
+    border:1px solid #536f80;border-radius:2px;background:#18344a;
+    color-scheme:dark;
+}
+.ys-fuel-console .ys-calc-fields input:focus-visible{
+    outline:2px solid var(--console-cyan);outline-offset:2px;
+}
+.ys-fuel-console .ys-calc-warning {
+    margin:0!important;font-size:.72rem!important;line-height:1.5!important;
+    color:var(--console-muted)!important;
+}
+@container (max-width:440px) {
+    .ys-fuel-console .ys-console-main{grid-template-columns:1fr;gap:18px}
+    .ys-fuel-console .ys-gauge-chart{max-width:330px;width:100%;margin:0 auto}
+    .ys-fuel-console .ys-calc-result{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border-left:0;border-top:1px solid var(--console-rule);padding:16px 0 0}
+    .ys-fuel-console .ys-calc-result>div+div{border-top:0;border-left:1px solid var(--console-rule);padding:0 0 0 13px}
+    .ys-fuel-console .ys-calc-result strong{font-size:1.8rem}
+    .ys-fuel-console .ys-calc-result>div:last-child strong{font-size:1.6rem}
+    .ys-fuel-console .ys-calc-fields label{grid-template-columns:1fr;gap:3px}
+}
+@container (max-width:260px) {
+    .ys-fuel-console .ys-calc-fields{grid-template-columns:1fr;gap:10px}
+    .ys-fuel-console .ys-calc-result{grid-template-columns:1fr}
+    .ys-fuel-console .ys-calc-result>div+div{border-left:0;border-top:1px solid var(--console-rule);padding:12px 0 0}
+}
+@media(prefers-reduced-motion:reduce){
+    .ys-fuel-console .ys-bar{transition:none!important}
+}

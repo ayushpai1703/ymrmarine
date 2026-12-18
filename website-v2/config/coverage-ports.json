@@ -1,0 +1,644 @@
+[
+  {
+    "port": "Mumbai",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 18.967,
+    "lng": 72.867,
+    "aliases": [
+      "Bombay"
+    ],
+    "wpi": 48840
+  },
+  {
+    "port": "Jawaharlal Nehru Port",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 18.95,
+    "lng": 72.95,
+    "aliases": [
+      "Nhava Sheva",
+      "JNPT",
+      "JNPA"
+    ],
+    "wpi": 48845
+  },
+  {
+    "port": "Mundra",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.728,
+    "lng": 69.707,
+    "aliases": [],
+    "wpi": 48617
+  },
+  {
+    "port": "Deendayal (Kandla)",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 23.033,
+    "lng": 70.217,
+    "aliases": [],
+    "wpi": 48630
+  },
+  {
+    "port": "Hazira",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 21.083,
+    "lng": 72.633,
+    "aliases": [],
+    "wpi": 48790
+  },
+  {
+    "port": "Pipavav",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 20.917,
+    "lng": 71.517,
+    "aliases": [],
+    "wpi": 48730
+  },
+  {
+    "port": "Dahej",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 21.7,
+    "lng": 72.533,
+    "aliases": [],
+    "wpi": 48674
+  },
+  {
+    "port": "Mormugao",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 15.418,
+    "lng": 73.795,
+    "aliases": [
+      "Marmagao"
+    ],
+    "wpi": 48970
+  },
+  {
+    "port": "New Mangalore",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 12.917,
+    "lng": 74.817,
+    "aliases": [],
+    "wpi": 49030
+  },
+  {
+    "port": "Kochi",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 9.967,
+    "lng": 76.233,
+    "aliases": [
+      "Cochin"
+    ],
+    "wpi": 49130
+  },
+  {
+    "port": "V.O. Chidambaranar",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 8.8,
+    "lng": 78.167,
+    "aliases": [
+      "Tuticorin",
+      "Thoothukudi"
+    ],
+    "wpi": 49320
+  },
+  {
+    "port": "Chennai",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 13.1,
+    "lng": 80.3,
+    "aliases": [
+      "Madras"
+    ],
+    "wpi": 49450
+  },
+  {
+    "port": "Kamarajar",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 13.261,
+    "lng": 80.343,
+    "aliases": [
+      "Ennore"
+    ],
+    "wpi": 49454
+  },
+  {
+    "port": "Visakhapatnam",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 17.683,
+    "lng": 83.3,
+    "aliases": [
+      "Vizag"
+    ],
+    "wpi": 49480
+  },
+  {
+    "port": "Paradip",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 20.267,
+    "lng": 86.683,
+    "aliases": [],
+    "wpi": 49535
+  },
+  {
+    "port": "Haldia Port",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.017,
+    "lng": 88.083,
+    "aliases": [],
+    "wpi": 49555
+  },
+  {
+    "port": "Kolkata",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.55,
+    "lng": 88.333,
+    "aliases": [
+      "Calcutta"
+    ],
+    "wpi": 49560
+  },
+  {
+    "port": "Chattogram",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "lat": 22.317,
+    "lng": 91.817,
+    "aliases": [
+      "Chittagong"
+    ],
+    "wpi": 49590
+  },
+  {
+    "port": "Mongla",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "lat": 22.467,
+    "lng": 89.6,
+    "aliases": [],
+    "wpi": 49580
+  },
+  {
+    "port": "Colombo",
+    "country": "Sri Lanka",
+    "region": "South Asia",
+    "lat": 6.95,
+    "lng": 79.85,
+    "aliases": [],
+    "wpi": 49240
+  },
+  {
+    "port": "Hambantota",
+    "country": "Sri Lanka",
+    "region": "South Asia",
+    "lat": 6.117,
+    "lng": 81.133,
+    "aliases": [],
+    "wpi": 49255
+  },
+  {
+    "port": "Trincomalee",
+    "country": "Sri Lanka",
+    "region": "South Asia",
+    "lat": 8.55,
+    "lng": 81.217,
+    "aliases": [],
+    "wpi": 49290
+  },
+  {
+    "port": "Port Klang",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 3.0,
+    "lng": 101.4,
+    "aliases": [
+      "Kelang"
+    ],
+    "wpi": 49930
+  },
+  {
+    "port": "Tanjung Pelepas",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 1.35,
+    "lng": 103.55,
+    "aliases": [],
+    "wpi": 51587
+  },
+  {
+    "port": "Bintulu Port",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 3.267,
+    "lng": 113.067,
+    "aliases": [],
+    "wpi": 51585
+  },
+  {
+    "port": "Keppel Harbour",
+    "country": "Singapore",
+    "region": "East & Southeast Asia",
+    "lat": 1.283,
+    "lng": 103.85,
+    "aliases": [
+      "Singapore"
+    ],
+    "wpi": 50000
+  },
+  {
+    "port": "Jurong Island",
+    "country": "Singapore",
+    "region": "East & Southeast Asia",
+    "lat": 1.283,
+    "lng": 103.733,
+    "aliases": [],
+    "wpi": 50017
+  },
+  {
+    "port": "Jakarta",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -6.1,
+    "lng": 106.883,
+    "aliases": [
+      "Tanjung Priok"
+    ],
+    "wpi": 50970
+  },
+  {
+    "port": "Surabaya",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -7.2,
+    "lng": 112.733,
+    "aliases": [
+      "Tanjung Perak"
+    ],
+    "wpi": 51130
+  },
+  {
+    "port": "Belawan",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 3.783,
+    "lng": 98.683,
+    "aliases": [],
+    "wpi": 50730
+  },
+  {
+    "port": "Manila",
+    "country": "Philippines",
+    "region": "East & Southeast Asia",
+    "lat": 14.583,
+    "lng": 120.967,
+    "aliases": [],
+    "wpi": 58370
+  },
+  {
+    "port": "Cebu",
+    "country": "Philippines",
+    "region": "East & Southeast Asia",
+    "lat": 10.3,
+    "lng": 123.9,
+    "aliases": [],
+    "wpi": 58960
+  },
+  {
+    "port": "Davao",
+    "country": "Philippines",
+    "region": "East & Southeast Asia",
+    "lat": 7.067,
+    "lng": 125.617,
+    "aliases": [],
+    "wpi": 59430
+  },
+  {
+    "port": "Shanghai",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 31.217,
+    "lng": 121.5,
+    "aliases": [],
+    "wpi": 59970
+  },
+  {
+    "port": "Ningbo",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 29.883,
+    "lng": 121.55,
+    "aliases": [],
+    "wpi": 59940
+  },
+  {
+    "port": "Qingdao",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 36.033,
+    "lng": 120.267,
+    "aliases": [],
+    "wpi": 60140
+  },
+  {
+    "port": "Tianjin",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 38.967,
+    "lng": 117.833,
+    "aliases": [],
+    "wpi": 60190
+  },
+  {
+    "port": "Shekou",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 22.467,
+    "lng": 113.867,
+    "aliases": [
+      "Shenzhen"
+    ],
+    "wpi": 57777
+  },
+  {
+    "port": "Jebel Ali",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 25.017,
+    "lng": 55.05,
+    "aliases": [
+      "Dubai",
+      "Jabal Ali",
+      "UAE"
+    ],
+    "wpi": 48276
+  },
+  {
+    "port": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 25.267,
+    "lng": 55.3,
+    "aliases": [
+      "Dubayy",
+      "UAE"
+    ],
+    "wpi": 48275
+  },
+  {
+    "port": "Salalah",
+    "country": "Oman",
+    "region": "Middle East",
+    "lat": 16.951,
+    "lng": 54.029,
+    "aliases": [
+      "Mina Raysut"
+    ],
+    "wpi": 48230
+  },
+  {
+    "port": "Sohar",
+    "country": "Oman",
+    "region": "Middle East",
+    "lat": 24.517,
+    "lng": 56.633,
+    "aliases": [],
+    "wpi": 48257
+  },
+  {
+    "port": "Duqm",
+    "country": "Oman",
+    "region": "Middle East",
+    "lat": 19.673,
+    "lng": 57.717,
+    "aliases": [],
+    "wpi": 48235
+  },
+  {
+    "port": "Doha",
+    "country": "Qatar",
+    "region": "Middle East",
+    "lat": 25.283,
+    "lng": 51.533,
+    "aliases": [],
+    "wpi": 48290
+  },
+  {
+    "port": "Hamad",
+    "country": "Qatar",
+    "region": "Middle East",
+    "lat": 25.017,
+    "lng": 51.6,
+    "aliases": [],
+    "wpi": 48288
+  },
+  {
+    "port": "Ras Laffan",
+    "country": "Qatar",
+    "region": "Middle East",
+    "lat": 25.917,
+    "lng": 51.583,
+    "aliases": [],
+    "wpi": 48297
+  },
+  {
+    "port": "Mombasa",
+    "country": "Kenya",
+    "region": "Africa",
+    "lat": -4.067,
+    "lng": 39.667,
+    "aliases": [],
+    "wpi": 47100
+  },
+  {
+    "port": "Durban",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -29.867,
+    "lng": 31.067,
+    "aliases": [],
+    "wpi": 46850
+  },
+  {
+    "port": "Dar es Salaam",
+    "country": "Tanzania",
+    "region": "Africa",
+    "lat": -6.817,
+    "lng": 39.3,
+    "aliases": [],
+    "wpi": 47010
+  },
+  {
+    "port": "Djibouti",
+    "country": "Djibouti",
+    "region": "Africa",
+    "lat": 11.6,
+    "lng": 43.133,
+    "aliases": [],
+    "wpi": 47850
+  },
+  {
+    "port": "Cape Town",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -33.917,
+    "lng": 18.417,
+    "aliases": [],
+    "wpi": 46770
+  },
+  {
+    "port": "Tema",
+    "country": "Ghana",
+    "region": "Africa",
+    "lat": 5.632,
+    "lng": 0.016,
+    "aliases": [],
+    "wpi": 46070
+  },
+  {
+    "port": "Lagos",
+    "country": "Nigeria",
+    "region": "Africa",
+    "lat": 6.4,
+    "lng": 3.4,
+    "aliases": [],
+    "wpi": 46130
+  },
+  {
+    "port": "Fremantle",
+    "country": "Australia",
+    "region": "Australia",
+    "lat": -32.05,
+    "lng": 115.75,
+    "aliases": [],
+    "wpi": 54520
+  },
+  {
+    "port": "Brisbane",
+    "country": "Australia",
+    "region": "Australia",
+    "lat": -27.4,
+    "lng": 153.152,
+    "aliases": [],
+    "wpi": 53490
+  },
+  {
+    "port": "Port Hedland",
+    "country": "Australia",
+    "region": "Australia",
+    "lat": -20.319,
+    "lng": 118.572,
+    "aliases": [],
+    "wpi": 54620
+  },
+  {
+    "port": "Melbourne",
+    "country": "Australia",
+    "region": "Australia",
+    "lat": -37.833,
+    "lng": 144.967,
+    "aliases": [],
+    "wpi": 54030
+  },
+  {
+    "port": "Sydney",
+    "country": "Australia",
+    "region": "Australia",
+    "lat": -33.867,
+    "lng": 151.2,
+    "aliases": [],
+    "wpi": 53650
+  },
+  {
+    "port": "Houston",
+    "country": "United States",
+    "region": "United States",
+    "lat": 29.75,
+    "lng": -95.283,
+    "aliases": [
+      "US",
+      "USA",
+      "America"
+    ],
+    "wpi": 9240
+  },
+  {
+    "port": "New Orleans",
+    "country": "United States",
+    "region": "United States",
+    "lat": 29.95,
+    "lng": -90.05,
+    "aliases": [
+      "US",
+      "USA",
+      "America"
+    ],
+    "wpi": 8860
+  },
+  {
+    "port": "Savannah",
+    "country": "United States",
+    "region": "United States",
+    "lat": 32.083,
+    "lng": -81.083,
+    "aliases": [
+      "US",
+      "USA",
+      "America"
+    ],
+    "wpi": 8530
+  },
+  {
+    "port": "Seattle",
+    "country": "United States",
+    "region": "United States",
+    "lat": 47.6,
+    "lng": -122.333,
+    "aliases": [
+      "US",
+      "USA",
+      "America"
+    ],
+    "wpi": 17730
+  },
+  {
+    "port": "Los Angeles",
+    "country": "United States",
+    "region": "United States",
+    "lat": 33.75,
+    "lng": -118.25,
+    "aliases": [
+      "US",
+      "USA",
+      "America"
+    ],
+    "wpi": 16080
+  },
+  {
+    "port": "Long Beach",
+    "country": "United States",
+    "region": "United States",
+    "lat": 33.767,
+    "lng": -118.183,
+    "aliases": [
+      "US",
+      "USA",
+      "America"
+    ],
+    "wpi": 16070
+  }
+]
