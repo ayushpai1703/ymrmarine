@@ -390,6 +390,9 @@ include 'includes/header.php';
                     <a href="assign_vessel.php" class="admin-add-btn text-decoration-none d-inline-flex align-items-center justify-content-center" data-testid="admin-add-<?= sanitize($key) ?>"><i class="fa-solid fa-plus"></i>&nbsp; Assign</a>
                 <?php elseif ($key === 'completed_surveys'): ?>
                     <a href="assign_vessel.php?completed=1" class="admin-add-btn text-decoration-none d-inline-flex align-items-center justify-content-center" style="white-space:nowrap" data-testid="admin-add-completed-vessel"><i class="fa-solid fa-plus"></i>&nbsp; Add Completed Vessel</a>
+                    <?php if (($_SESSION['role'] ?? '') !== 'Admin' || ysmsAdminCan('assign_vessel')): ?>
+                    <a href="completed_import.php" class="admin-bulk-btn" data-testid="admin-bulk-completed"><i class="fa-solid fa-file-arrow-up"></i> Bulk Upload</a>
+                    <?php endif; ?>
                 <?php endif; ?>
             </div>
             <div class="admin-list-container" data-testid="admin-list-<?= sanitize($key) ?>">
