@@ -353,6 +353,8 @@ include 'includes/header.php';
                 <input type="text" class="admin-search-input" placeholder="Search <?= sanitize(strtolower($mod['label'])) ?>..." data-testid="admin-search-<?= sanitize($key) ?>">
                 <?php if ($key === 'assigned_vessels'): ?>
                     <a href="assign_vessel.php" class="admin-add-btn text-decoration-none d-inline-flex align-items-center justify-content-center" data-testid="admin-add-<?= sanitize($key) ?>"><i class="fa-solid fa-plus"></i>&nbsp; Assign</a>
+                <?php elseif ($key === 'completed_surveys' && (($_SESSION['role'] ?? '') !== 'Admin' || ysmsAdminCan('assign_vessel'))): ?>
+                    <a href="completed_import.php" class="admin-bulk-btn" data-testid="admin-bulk-completed"><i class="fa-solid fa-file-arrow-up"></i> Bulk Upload</a>
                 <?php endif; ?>
             </div>
             <div class="admin-list-container" data-testid="admin-list-<?= sanitize($key) ?>">
