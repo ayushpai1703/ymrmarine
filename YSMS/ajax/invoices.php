@@ -71,7 +71,7 @@ if ($action === 'list') {
     [$f, $where, $params] = invoiceListFilters($_GET);
     $from = invoiceFromSql();
     $per = (int)($_GET['per'] ?? 50);
-    if (!in_array($per, [25, 50, 100, 200], true)) $per = 50;
+    if (!in_array($per, [25, 50, 100, 200, 500, 1000], true)) $per = 50;
     $cnt = $db->prepare("SELECT COUNT(*) $from WHERE $where");
     $cnt->execute($params);
     $total = (int)$cnt->fetchColumn();
@@ -100,7 +100,7 @@ if ($action === 'prefs' && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
         'order' => array_values(array_intersect(array_map('strval', (array)($p['order'] ?? [])), $cols)),
         'hidden' => array_values(array_intersect(array_map('strval', (array)($p['hidden'] ?? [])), $cols)),
         'widths' => [], 'sort' => [],
-        'per' => in_array((int)($p['per'] ?? 50), [25, 50, 100, 200], true) ? (int)$p['per'] : 50,
+        'per' => in_array((int)($p['per'] ?? 50), [25, 50, 100, 200, 500, 1000], true) ? (int)$p['per'] : 50,
     ];
     foreach ((array)($p['widths'] ?? []) as $k => $w) if (in_array($k, $cols, true) || $k === 'invoice_no') $clean['widths'][$k] = max(60, min(600, (int)$w));
     foreach (array_slice((array)($p['sort'] ?? []), 0, 3) as $x) {

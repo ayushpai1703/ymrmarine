@@ -217,3 +217,26 @@
     .fnotes-window.fnotes-transition { transition: none; }
     .fnotes-fab, .fnotes-min-bar, .fnotes-header-btn { transition: none; }
 }
+/* Draggable floating notes button */
+#fnotesFab {
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+#fnotesFab.is-dragging {
+    cursor: grabbing;
+    transition: none !important;
+    transform: none !important;
+}
+
+#fnotesFab:hover,
+#fnotesFab:active {
+    transform: none;
+}
+
+/* Custom placement takes precedence over the mobile navigation inset. */
+#fnotesFab.has-custom-position {
+    bottom: auto !important;
+}

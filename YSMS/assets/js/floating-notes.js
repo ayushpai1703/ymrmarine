@@ -25,7 +25,8 @@
     var userId = root.getAttribute('data-user-id') || '0';
     var STORAGE_KEY = 'ysms_floating_notes_' + userId;
     var STATE_KEY = 'ysms_floating_notes_state_' + userId;
-    var POS_KEY = 'ysms_floating_notes_pos_' + userId;
+    var WINDOW_POS_KEY = 'ysms_floating_notes_pos_' + userId;
+    var FAB_POS_KEY = 'ysms_floating_notes_fab_pos_' + userId;
     var VALID_STATES = ['closed', 'open', 'minimized', 'maximized'];
 
     var fab = document.getElementById('fnotesFab');
@@ -165,7 +166,173 @@
         }
     }
 
-    fab.addEventListener('click', function () { setState('open'); });
+    // ── Floating button dragging ──
+
+    var fabDrag = null;
+    var suppressFabClick = false;
+
+    function clampFabPosition(left, top) {
+        var margin = 10;
+        var width = fab.offsetWidth || 56;
+        var height = fab.offsetHeight || 56;
+
+        var bottomSpace = window.innerWidth <= 991 ? 86 : 10;
+
+        var maxLeft = Math.max(
+            margin,
+            window.innerWidth - width - margin
+        );
+
+        var maxTop = Math.max(
+            margin,
+            window.innerHeight - height - bottomSpace
+        );
+
+        return {
+            left: Math.min(Math.max(left, margin), maxLeft),
+            top: Math.min(Math.max(top, margin), maxTop)
+        };
+    }
+
+    function applyFabPosition(left, top) {
+        var pos = clampFabPosition(left, top);
+
+        fab.style.left = pos.left + 'px';
+        fab.style.top = pos.top + 'px';
+        fab.style.right = 'auto';
+        fab.classList.add('has-custom-position');
+    }
+
+    fab.addEventListener('pointerdown', function (e) {
+        if (!e.isPrimary || e.button !== 0 || fabDrag) {
+            return;
+        }
+
+        var rect = fab.getBoundingClientRect();
+
+        suppressFabClick = false;
+
+        fabDrag = {
+            pointerId: e.pointerId,
+            startX: e.clientX,
+            startY: e.clientY,
+            startLeft: rect.left,
+            startTop: rect.top,
+            moved: false
+        };
+
+        try {
+            fab.setPointerCapture(e.pointerId);
+        } catch (err) {}
+    });
+
+    fab.addEventListener('pointermove', function (e) {
+        if (!fabDrag || fabDrag.pointerId !== e.pointerId) {
+            return;
+        }
+
+        // Stop dragging if the mouse button has been released
+        if (e.pointerType === 'mouse' && e.buttons === 0) {
+            endFabDrag(e);
+            return;
+        }
+
+        var dx = e.clientX - fabDrag.startX;
+        var dy = e.clientY - fabDrag.startY;
+
+        // Distinguish a click from a drag
+        if (!fabDrag.moved && Math.hypot(dx, dy) < 6) {
+            return;
+        }
+
+        fabDrag.moved = true;
+        fab.classList.add('is-dragging');
+
+        applyFabPosition(
+            fabDrag.startLeft + dx,
+            fabDrag.startTop + dy
+        );
+    });
+
+    function endFabDrag(e) {
+        if (!fabDrag || fabDrag.pointerId !== e.pointerId) {
+            return;
+        }
+
+        suppressFabClick = fabDrag.moved;
+
+        if (fabDrag.moved) {
+            var pos = clampFabPosition(
+                parseFloat(fab.style.left),
+                parseFloat(fab.style.top)
+            );
+
+            safeSet(FAB_POS_KEY, JSON.stringify(pos));
+        }
+
+        fabDrag = null;
+        fab.classList.remove('is-dragging');
+
+        try {
+            if (fab.hasPointerCapture(e.pointerId)) {
+                fab.releasePointerCapture(e.pointerId);
+            }
+        } catch (err) {}
+    }
+
+    fab.addEventListener('pointerup', endFabDrag);
+    fab.addEventListener('pointercancel', endFabDrag);
+    fab.addEventListener('lostpointercapture', endFabDrag);
+
+    // Stop dragging even if released outside the button
+    window.addEventListener('pointerup', endFabDrag, true);
+    window.addEventListener('pointercancel', endFabDrag, true);
+
+    // Stop dragging if the browser loses focus
+    window.addEventListener('blur', function () {
+        if (fabDrag) {
+            endFabDrag({ pointerId: fabDrag.pointerId });
+        }
+    });
+
+    // Open notes only when clicked, not dragged
+    fab.addEventListener('click', function (e) {
+        if (suppressFabClick && e.detail !== 0) {
+            suppressFabClick = false;
+            e.preventDefault();
+            return;
+        }
+
+        suppressFabClick = false;
+        setState('open');
+    });
+
+    // Restore the saved floating button position
+    function restoreFabPosition() {
+        var saved = safeGet(FAB_POS_KEY);
+
+        if (!saved) {
+            return;
+        }
+
+        try {
+            var pos = JSON.parse(saved);
+
+            if (
+                pos && Number.isFinite(pos.left) &&
+                Number.isFinite(pos.top)
+            ) {
+                applyFabPosition(pos.left, pos.top);
+            }
+        } catch (err) {}
+    }
+
+    restoreFabPosition();
+
+    // Keep the button inside the screen after resizing
+    window.addEventListener('resize', function () {
+        restoreFabPosition();
+    });
     minBar.addEventListener('click', function () { setState('open'); });
     minBar.addEventListener('keydown', function (e) {
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setState('open'); }
@@ -269,7 +436,7 @@
         if (e && drag.pointerId !== e.pointerId) { return; }
         header.classList.remove('fnotes-dragging');
         var rect = win.getBoundingClientRect();
-        safeSet(POS_KEY, JSON.stringify({ left: rect.left, top: rect.top }));
+        safeSet(WINDOW_POS_KEY, JSON.stringify({ left: rect.left, top: rect.top }));
         drag = null;
     }
     header.addEventListener('pointerup', endDrag);
@@ -277,7 +444,7 @@
 
     // ── Restore last dragged position (desktop only) ──
     if (isDesktop()) {
-        var savedPos = safeGet(POS_KEY);
+        var savedPos = safeGet(WINDOW_POS_KEY);
         if (savedPos) {
             try {
                 var pos = JSON.parse(savedPos);
