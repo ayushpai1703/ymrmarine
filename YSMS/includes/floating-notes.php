@@ -21,7 +21,7 @@ $__fnotes_user_id = (int)($_SESSION['user_id'] ?? 0);
 
 <div class="fnotes" id="fnotesRoot" data-state="closed" data-user-id="<?= $__fnotes_user_id ?>">
     <!-- CLOSED state: floating trigger button -->
-    <button type="button" class="fnotes-fab" id="fnotesFab" title="Notes" aria-label="Open Notes" data-testid="fnotes-fab">
+    <button type="button" class="fnotes-fab" id="fnotesFab" title="Click to open notes or drag to move" aria-label="Open Notes" data-testid="fnotes-fab">
         <i class="fa-solid fa-note-sticky" aria-hidden="true"></i>
     </button>
 

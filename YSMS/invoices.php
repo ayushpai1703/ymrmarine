@@ -201,7 +201,7 @@ include 'includes/header.php';
         <div class="at-pager" data-testid="inv-pager">
             <div data-count-text class="at-count" data-testid="inv-meta">Loading…</div>
             <div class="at-pg">
-                <select data-per aria-label="Rows per page"><option>25</option><option selected>50</option><option>100</option><option>200</option></select>
+                <select data-per aria-label="Rows per page"><option>25</option><option selected>50</option><option>100</option><option>200</option><option>500</option><option>1000</option></select>
                 <button type="button" data-pg="-1" aria-label="Previous page" data-testid="inv-prev"><i class="fa-solid fa-chevron-left"></i></button>
                 <span data-pginfo>1 / 1</span>
                 <button type="button" data-pg="1" aria-label="Next page" data-testid="inv-next"><i class="fa-solid fa-chevron-right"></i></button>
