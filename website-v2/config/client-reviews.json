@@ -1,0 +1,24 @@
+[
+    {
+        "name": "Mr. Sathisha Setty",
+        "role": "Operation Manager, Opulence Voyage",
+        "quote": "YMR Marine provided exceptional service during our recent bunker survey in Visakhapatnam. Their professionalism and accuracy were outstanding — report was in our hands within four hours of completion.",
+        "logo": "opulence-voyage"
+    },
+    {
+        "name": "Kodanda Sriram",
+        "role": "Vessel Operator, Aequor Shipping",
+        "quote": "Fast turnaround and a highly detailed draft survey report. We've been using YMR as our go-to partner for all East Coast surveys for three years. Consistent, reliable, no surprises.",
+        "logo": "aequor-shipping"
+    },
+    {
+        "name": "Arun Kumar",
+        "role": "Director, Sunrise Maritime",
+        "quote": "The pre-purchase inspection saved us from a costly mistake. YMR's surveyor flagged structural concerns our own team had missed. Invaluable service."
+    },
+    {
+        "name": "Suresh Venkat",
+        "role": "Chartering Manager, Indo Bulk Carriers",
+        "quote": "We rely on YMR for all our bunker surveys at India & Malaysia. Their team understands the pressures of port operations and never causes delays."
+    }
+]
