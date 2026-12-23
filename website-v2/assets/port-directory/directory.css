@@ -191,3 +191,168 @@
 .pd-region-filter{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 15px;padding:8px 11px;background:#174a60;color:#d8faff;font-size:13px}
 #ymr-directory #pd-region-clear{color:var(--cyan);font-size:23px;line-height:1.2;min-width:30px;min-height:30px}
 @media(max-width:840px){#ymr-directory #pd-head{font-size:clamp(42px,9.6vw,75px)}#pd-directory{padding-top:34px}}
+/* COMPACT DESKTOP PORT DIRECTORY */
+@media (min-width: 1100px) {
+
+    #ymr-directory #pd-directory {
+        padding-block: 24px;
+    }
+
+    /* Directory heading */
+    #ymr-directory .pd-mast {
+        margin-bottom: 20px;
+    }
+
+    #ymr-directory .pd-mast h2 {
+        font-size: clamp(36px, 4vw, 64px);
+        line-height: 1;
+    }
+
+    /* Main workspace */
+    #ymr-directory .pd-workspace {
+        gap: 24px;
+        align-items: stretch;
+    }
+
+    /* Left sidebar */
+    #ymr-directory .pd-browser {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    #ymr-directory .pd-browser-head {
+        padding: 20px 24px 12px;
+    }
+
+    #ymr-directory .pd-browser-head h2 {
+        margin-bottom: 14px;
+        font-size: 20px;
+    }
+
+    #ymr-directory .pd-search {
+        margin-bottom: 12px;
+        min-height: 40px;
+    }
+
+    #ymr-directory .pd-tabs button {
+        padding-block: 10px;
+    }
+
+    #ymr-directory #pd-directory .pd-cargo-label select {
+        height: 37px;
+        min-height: 37px;
+    }
+
+    #ymr-directory .pd-table-head {
+        padding: 12px 24px;
+    }
+
+    #ymr-directory .pd-row {
+        min-height: 58px;
+        padding: 10px 24px;
+    }
+
+    #ymr-directory .pd-paging {
+        margin-top: auto;
+        padding: 12px 24px;
+    }
+
+    /* Port photograph and heading */
+    #ymr-directory .pd-port-header {
+        height: auto;
+        min-height: clamp(200px, 27vh, 260px);
+        padding: 28px 36px;
+    }
+
+    #ymr-directory #pd-name {
+        font-size: clamp(38px, 4.2vw, 76px);
+        line-height: 1;
+        margin-block: 10px;
+    }
+
+    #ymr-directory .pd-coords {
+        margin-top: 14px;
+        padding-top: 12px;
+    }
+
+    /* Port information */
+    #ymr-directory .pd-facts {
+        min-height: 0;
+    }
+
+    #ymr-directory .pd-fact-copy,
+    #ymr-directory .pd-cargo-manifest {
+        padding: 24px 30px;
+        min-height: 0;
+    }
+
+    #ymr-directory #pd-authority {
+        font-size: 24px;
+        line-height: 1.25;
+    }
+
+    #ymr-directory #pd-description {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-block: 14px;
+    }
+
+    /* Compact cargo tiles */
+    #ymr-directory #pd-tags {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    #ymr-directory .pd-cargo-box {
+        height: auto;
+        min-height: 82px;
+        padding: 8px;
+        gap: 4px;
+    }
+
+    #ymr-directory .pd-cargo-box canvas {
+        max-width: 65px;
+        height: auto;
+    }
+
+    #ymr-directory .pd-cargo-box strong {
+        font-size: 12px;
+    }
+
+    /* Arrange attendance */
+    #ymr-directory .pd-survey-strip {
+        min-height: 0;
+        padding: 20px 30px;
+        gap: 20px;
+    }
+
+    #ymr-directory .pd-survey-strip h4 {
+        font-size: 24px;
+        margin-block: 0 8px;
+    }
+
+    #ymr-directory .pd-survey-action {
+        gap: 8px;
+    }
+
+    #ymr-directory #pd-survey,
+    #ymr-directory #pd-enquire {
+        min-height: 38px;
+        padding-block: 8px;
+    }
+
+    #ymr-directory .pd-notes {
+        margin-top: 14px;
+    }
+}
+
+/* Four cargo tiles per row on wider monitors */
+@media (min-width: 1500px) {
+
+    #ymr-directory #pd-tags {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+} 

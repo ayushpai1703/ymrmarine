@@ -18,7 +18,8 @@
             <?php if (adm_can($user, 'media')): ?><a href="media.php">Media Library</a><?php endif; ?>
             <?php if (adm_can($user, 'publish')): ?>
                 <a href="homepage.php"<?= basename($_SERVER['SCRIPT_NAME']) === 'homepage.php' ? ' aria-current="page"' : '' ?>>Homepage Management</a>
-                <span aria-disabled="true">Regulatory Management <small>Planned</small></span>
+                <a href="regulatory.php"<?= basename($_SERVER['SCRIPT_NAME']) === 'regulatory.php' ? ' aria-current="page"' : '' ?>>Regulatory Management</a>
+                <a href="industry-news.php"<?= basename($_SERVER['SCRIPT_NAME']) === 'industry-news.php' ? ' aria-current="page"' : '' ?>>Maritime Industry News</a>
             <?php endif; ?>
             <a href="profile.php">My Profile</a>
             <?php if (adm_can($user, 'users')): ?><a href="users.php">User Management</a><a href="activity.php">Activity Logs</a><?php endif; ?>

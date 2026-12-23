@@ -40,6 +40,16 @@
         status.textContent = matches ? matches + ' of ' + total + ' services' : 'No matching services. Try another search.';
     };
     input.addEventListener('input', update);
+    document.querySelectorAll('.service-menu .nav-sub-link[href*="#ys-group-"]').forEach(link => {
+        link.addEventListener('click', event => {
+            if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            if (link.pathname !== location.pathname || link.search !== location.search) return;
+            const group = document.getElementById(link.hash.slice(1));
+            if (!group?.querySelector('[data-ys-service][hidden]')) return;
+            input.value = '';
+            update();
+        });
+    });
     update();
 })();
 

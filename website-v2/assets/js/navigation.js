@@ -23,6 +23,9 @@
     if (nav.classList.contains('is-open')) closeMobile();
     else { nav.classList.add('is-open'); toggle.setAttribute('aria-expanded','true'); }
   });
+  nav.addEventListener('click', e => {
+    if (e.target.closest('.service-menu .nav-sub-link') && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) closeMobile();
+  });
   document.addEventListener('click', e => { if (!e.target.closest('.site-header')) closeMobile(); });
   document.addEventListener('keydown', e => {
     if (e.key !== 'Escape') return;

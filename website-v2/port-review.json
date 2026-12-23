@@ -1,0 +1,288 @@
+{
+  "Ambiguous location or source-country assignment; kept for internal review": [
+    {
+      "port": "BADHODOPI",
+      "country": "INDIA"
+    },
+    {
+      "port": "BADHODOPI ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "BARCARENA",
+      "country": "INDIA"
+    },
+    {
+      "port": "BARCARENA ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "BATAM, INDONESIA",
+      "country": "INDIA"
+    },
+    {
+      "port": "BATAM, INDONESIA ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "COEGA",
+      "country": "AFRICA"
+    },
+    {
+      "port": "COEGA ANCHORAGE",
+      "country": "AFRICA"
+    },
+    {
+      "port": "DAKAR",
+      "country": "WEST AFRICA"
+    },
+    {
+      "port": "DAKAR ANCHORAGE",
+      "country": "WEST AFRICA"
+    },
+    {
+      "port": "DAVAO",
+      "country": "INDIA"
+    },
+    {
+      "port": "DAVAO ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "DIBBA",
+      "country": "EGYPT"
+    },
+    {
+      "port": "DIBBA ANCHORAGE",
+      "country": "EGYPT"
+    },
+    {
+      "port": "DJIBOUTI",
+      "country": "AFRICA"
+    },
+    {
+      "port": "DJIBOUTI ANCHORAGE",
+      "country": "AFRICA"
+    },
+    {
+      "port": "EAST LONDON",
+      "country": "INDIA"
+    },
+    {
+      "port": "EAST LONDON ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "GOA",
+      "country": "INDIA"
+    },
+    {
+      "port": "GOA ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "HARCOURT",
+      "country": "NIGERIA"
+    },
+    {
+      "port": "HARCOURT ANCHORAGE",
+      "country": "NIGERIA"
+    },
+    {
+      "port": "KAP, KING ABDULLAH",
+      "country": "INDIA"
+    },
+    {
+      "port": "KAP, KING ABDULLAH ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "KHORFAKKAN",
+      "country": "INDIA"
+    },
+    {
+      "port": "KHORFAKKAN ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "LAS PALMAS",
+      "country": "INDIA"
+    },
+    {
+      "port": "LAS PALMAS ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "LAUNDA",
+      "country": "INDIA"
+    },
+    {
+      "port": "LAUNDA ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "LOME",
+      "country": "INDIA"
+    },
+    {
+      "port": "LOME ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "LOUIS",
+      "country": "MAURITIUS"
+    },
+    {
+      "port": "LOUIS ANCHORAGE",
+      "country": "MAURITIUS"
+    },
+    {
+      "port": "LUDERITZ",
+      "country": "INDIA"
+    },
+    {
+      "port": "LUDERITZ ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "MALTA",
+      "country": "MALTA"
+    },
+    {
+      "port": "MALTA ANCHORAGE",
+      "country": "MALTA"
+    },
+    {
+      "port": "MUSCAT",
+      "country": "INDIA"
+    },
+    {
+      "port": "MUSCAT ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "NACALA",
+      "country": "INDIA"
+    },
+    {
+      "port": "NACALA ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "OWENDO",
+      "country": "INDIA"
+    },
+    {
+      "port": "OWENDO ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "TAIZHOU",
+      "country": "CHINA"
+    },
+    {
+      "port": "TAIZHOU ANCHORAGE",
+      "country": "CHINA"
+    },
+    {
+      "port": "TANJUNG KAMPHE",
+      "country": "INDONESIA"
+    },
+    {
+      "port": "TANJUNG KAMPHE ANCHORAGE",
+      "country": "INDONESIA"
+    },
+    {
+      "port": "TANJUNG KAMPUNG",
+      "country": "INDONESIA"
+    },
+    {
+      "port": "TANJUNG KAMPUNG ANCHORAGE",
+      "country": "INDONESIA"
+    },
+    {
+      "port": "TANJUNG KEMPEH",
+      "country": "INDONESIA"
+    },
+    {
+      "port": "TANJUNG KEMPEH ANCHORAGE",
+      "country": "INDONESIA"
+    },
+    {
+      "port": "UBE, JAPAN",
+      "country": "INDIA"
+    },
+    {
+      "port": "UBE, JAPAN ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "WILMINGTON",
+      "country": "USA"
+    },
+    {
+      "port": "WILMINGTON ANCHORAGE",
+      "country": "USA"
+    },
+    {
+      "port": "YOSU",
+      "country": "KOREA"
+    },
+    {
+      "port": "YOSU ANCHORAGE",
+      "country": "KOREA"
+    }
+  ],
+  "Country entered instead of port": [
+    {
+      "port": "EGYPT",
+      "country": "EGYPT"
+    },
+    {
+      "port": "EGYPT ANCHORAGE",
+      "country": "EGYPT"
+    },
+    {
+      "port": "ITALY",
+      "country": "ITALY"
+    },
+    {
+      "port": "ITALY ANCHORAGE",
+      "country": "ITALY"
+    },
+    {
+      "port": "OMAN",
+      "country": "OMAN"
+    },
+    {
+      "port": "OMAN ANCHORAGE",
+      "country": "OMAN"
+    },
+    {
+      "port": "THAILAND",
+      "country": "THAILAND"
+    },
+    {
+      "port": "THAILAND ANCHORAGE",
+      "country": "THAILAND"
+    }
+  ],
+  "Non-port placeholder": [
+    {
+      "port": "INVOICE",
+      "country": "INDIA"
+    },
+    {
+      "port": "INVOICE ANCHORAGE",
+      "country": "INDIA"
+    },
+    {
+      "port": "XXXX",
+      "country": "INDIA"
+    },
+    {
+      "port": "XXXX ANCHORAGE",
+      "country": "INDIA"
+    }
+  ]
+}

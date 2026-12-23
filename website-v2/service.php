@@ -20,6 +20,26 @@ if (in_array($key, ['on-off-hire','on-hire-off-hire','onhire-offhire'], true)) {
 $key = $aliases[$key] ?? $key;
 $isOverview = $key === '';
 $selected = $catalogue[$key] ?? null;
+$isRemainingSpecialist = $selected !== null &&
+    !empty($selected['remaining_specialist']);
+$isCargoSpecialist = $selected !== null &&
+    isset(
+        $selected['family'],
+        $selected['visual'],
+        $selected['stages']
+    );
+$isFuelSpecialist = $selected !== null && in_array(
+    $key,
+    ['bunker-quantity-survey', 'rob-survey'],
+    true
+);
+
+if ($isFuelSpecialist && (
+    empty($selected['image']) ||
+    !is_file(__DIR__ . '/assets/images/' . $selected['image'])
+)) {
+    $selected['image'] = 'fuel/vessel-reference.jpg';
+}
 if (!$isOverview && !$selected) http_response_code(404);
 $pageTitle = ($selected['name'] ?? 'Marine Survey Services') . ' | YMR Marine Solutions LLP';
 $svcEscape = static fn($value) => htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
@@ -58,7 +78,19 @@ $hasPhoto = $selected && !empty($selected['image']) && is_file(__DIR__ . '/asset
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/navigation.php';
 ?>
-<?php if ($isCargo): ?>
+<?php if ($isRemainingSpecialist): ?>
+<link rel="stylesheet" href="assets/css/remaining-specialists.css">
+<script defer src="assets/js/remaining-specialists.js"></script>
+
+<?php elseif ($isCargoSpecialist): ?>
+<link rel="stylesheet" href="assets/css/cargo-specialists.css">
+<script defer src="assets/js/cargo-specialists.js"></script>
+
+<?php elseif ($isFuelSpecialist): ?>
+<link rel="stylesheet" href="assets/css/fuel-surveys.css">
+<script defer src="assets/js/fuel-surveys.js"></script>
+
+<?php elseif ($isCargo): ?>
 <link rel="stylesheet" href="assets/css/cargo-survey.css">
 <script defer src="assets/js/cargo-survey.js"></script>
 <?php elseif ($isPurchase): ?>
@@ -124,7 +156,16 @@ require __DIR__ . '/includes/navigation.php';
         <?php if ($hasPhoto): ?><div class="ys-detail-photo"><img src="assets/images/<?= $svcEscape($selected['image']) ?>" alt="" fetchpriority="high"></div><?php endif; ?>
       </div>
     </section>
-    <?php if ($isCargo): ?>
+    <?php if ($isRemainingSpecialist): ?>
+      <?php require __DIR__ . '/includes/remaining-specialist.php'; ?>
+
+    <?php elseif ($isCargoSpecialist): ?>
+        <?php require __DIR__ . '/includes/cargo-specialist.php'; ?>
+
+    <?php elseif ($isFuelSpecialist): ?>
+      <?php require __DIR__ . '/includes/fuel-specialist.php'; ?>
+
+    <?php elseif ($isCargo): ?>
       <?php require __DIR__ . '/includes/cargo-survey.php'; ?>
     <?php elseif ($isPurchase): ?>
       <?php require __DIR__ . '/includes/pre-purchase.php'; ?>
@@ -148,7 +189,7 @@ require __DIR__ . '/includes/navigation.php';
       <?php if ($group['parent'] && $group['parent']!==$key): ?><a href="<?= $svcEscape($svcUrl($group['parent'])) ?>"><h3><?= $svcEscape($catalogue[$group['parent']]['name']) ?> overview</h3><span aria-hidden="true">↗</span></a><?php endif; ?>
       </div></div></section>
     <?php endif; ?>
-    <?php if ($hasFullContent): ?><section class="ys-field-link"><div class="ys-wrap"><h2>YMR in Action</h2><a href="index.php#ymr-in-action">Explore our operational stories →</a></div></section><?php endif; ?>
+    <!-- <?php if ($hasFullContent): ?><section class="ys-field-link"><div class="ys-wrap"><h2>YMR in Action</h2><a href="index.php#ymr-in-action">Explore our operational stories →</a></div></section><?php endif; ?> -->
     <?php if (!empty($selected['checklist'])): ?>
     <!-- <section id="survey-checklist" class="ys-section ys-wrap ys-check-section"><div><h2>Prepare for your survey</h2><p>Use this indicative checklist to prepare for an enquiry. Confirm final requirements with our operations team.</p><p class="ys-check-status" aria-live="polite" hidden></p><button type="reset" form="ys-checkform" class="ys-reset">Reset checklist</button></div><form id="ys-checkform" class="ys-checklist" aria-label="Pre-survey preparation checklist"><?php foreach ($selected['checklist'] as $i=>$item): ?><label><input type="checkbox" name="ready[]" value="<?= $i ?>"><span><?= $svcEscape($item) ?></span></label><?php endforeach; ?></form></section> -->
     <?php endif; ?>
