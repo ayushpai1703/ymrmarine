@@ -30,6 +30,26 @@ if (!is_array($profiles)) $profiles = [];
           <span class="yc-beacon"></span>
           <div><span id="yc-region-label">Explore the world</span><small id="yc-region-desc">Choose a region below to turn the globe.</small></div>
         </div>
+        <div class="yc-coverage-stats">
+    <div class="yc-stat">
+        <strong><?= count($portRows) ?></strong>
+        <span>Listed ports</span>
+    </div>
+
+    <div class="yc-stat">
+        <strong>
+            <?= count(array_unique(array_column($portRows, 'country'))) ?>
+        </strong>
+        <span>Countries</span>
+    </div>
+
+    <div class="yc-stat">
+        <strong>
+            <?= count(array_unique(array_column($portRows, 'region'))) ?>
+        </strong>
+        <span>Global regions</span>
+    </div>
+</div>
         <a class="yc-explore" href="#pd-directory"><b id="yc-explore-text">Explore all ports</b> <span aria-hidden="true">↓</span></a>
       </div>
       <div class="yc-visual">

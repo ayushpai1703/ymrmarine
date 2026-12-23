@@ -1,0 +1,1425 @@
+{
+  "bunker-quantity-survey": {
+    "group": "bunker",
+    "headline": "Verify the fuel received.",
+    "tagline": "An independent record of the amount of fuel transferred during bunkering.",
+    "overview": "A BQS establishes the delivered quantity using the appropriate measurement basis and available supporting records. Differences between the nominated, recorded and independently assessed quantities can then be investigated without assuming a shortage.",
+    "scope": [
+      [
+        "Delivery basis",
+        "Confirm grades, nominated quantities and the agreed measurement approach"
+      ],
+      [
+        "Measurement records",
+        "Review applicable readings and delivery documents"
+      ],
+      [
+        "Reconciliation",
+        "Record significant differences and limitations"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm the transfer",
+        "Agree vessel, supplier, fuel grades and delivery schedule"
+      ],
+      [
+        "Attend the delivery",
+        "Record relevant observations and measurement evidence"
+      ],
+      [
+        "Reconcile and report",
+        "Compare figures and explain the measurement basis"
+      ]
+    ],
+    "deliverables": [
+      "Delivered quantity statement",
+      "Supporting readings and reconciliation",
+      "Record of observed discrepancies"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Fuel purchasers and suppliers"
+    ],
+    "faq": [
+      [
+        "What is the difference between BQS and ROB?",
+        "BQS concerns fuel delivered during a transfer. ROB concerns the stock retained on board at an agreed time."
+      ],
+      [
+        "Does BQS verify fuel quality?",
+        "Quantity verification is distinct from quality testing. Confirm any sampling or laboratory requirements separately."
+      ]
+    ],
+    "checklist": [
+      "Vessel and supplier details",
+      "Grades and nominated quantity",
+      "Expected time of bunkering"
+    ],
+    "visual_concept": "Delivery quantity comparison (hypothetical)",
+    "name": "Bunker Quantity Survey (BQS)",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=bunker-survey"
+    ],
+    "short": "Bunker Quantity Survey (BQS)"
+  },
+  "rob-survey": {
+    "group": "bunker",
+    "headline": "Establish the fuel on board.",
+    "tagline": "An independent snapshot of retained fuel quantities at a specified time.",
+    "overview": "Remaining-on-board surveys document the quantity of fuel held by a vessel at the agreed reference time. The information can support stock reconciliation, consumption reviews and charter handovers.",
+    "scope": [
+      [
+        "Fuel inventory",
+        "Identify the grades and applicable tanks in scope"
+      ],
+      [
+        "Measurement basis",
+        "Review available measurements and relevant tank data"
+      ],
+      [
+        "Reference time",
+        "Record the time and operational circumstances of the inventory"
+      ]
+    ],
+    "process": [
+      [
+        "Agree the inventory time",
+        "Confirm the quantities and grades to be established"
+      ],
+      [
+        "Collect evidence",
+        "Review relevant onboard records and agreed measurements"
+      ],
+      [
+        "Present findings",
+        "Consolidate the inventory by grade and document limitations"
+      ]
+    ],
+    "deliverables": [
+      "Fuel inventory by grade",
+      "Measurement and calculation record",
+      "Time-stamped observations"
+    ],
+    "clients": [
+      "Vessel operators",
+      "Charterers",
+      "Shipowners"
+    ],
+    "faq": [
+      [
+        "Can ROB be combined with on-hire or off-hire?",
+        "Yes, the scope can be agreed alongside a charter handover, subject to availability."
+      ],
+      [
+        "Does an ROB result show fuel delivered?",
+        "It describes the retained quantity at the reference time. A delivery quantity requires additional evidence."
+      ]
+    ],
+    "checklist": [
+      "Fuel grades",
+      "Inventory reference time",
+      "Available tank records"
+    ],
+    "visual_concept": "Fuel inventory by grade (illustrative)",
+    "name": "Remaining on Board (ROB) Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=bunker-survey"
+    ],
+    "short": "Remaining on Board (ROB) Survey"
+  },
+  "draft-survey": {
+    "group": "cargo",
+    "headline": "Understand the weight behind the cargo.",
+    "tagline": "Independent cargo weight assessment using vessel displacement.",
+    "overview": "A draft survey compares the vessel's displacement at relevant stages of loading or discharge. Changes in ballast, fuel, stores and other variables must be accounted for when estimating cargo weight.",
+    "scope": [
+      [
+        "Displacement evidence",
+        "Review draft readings and appropriate vessel particulars"
+      ],
+      [
+        "Correction data",
+        "Account for water density and relevant changes in non-cargo weights"
+      ],
+      [
+        "Weight reconciliation",
+        "Calculate and document the cargo estimate with assumptions"
+      ]
+    ],
+    "process": [
+      [
+        "Agree survey stages",
+        "Confirm loading or discharge, initial and final attendance"
+      ],
+      [
+        "Collect records",
+        "Review relevant vessel data and readings at each stage"
+      ],
+      [
+        "Document the estimate",
+        "Reconcile the initial and final assessments and report limitations"
+      ]
+    ],
+    "deliverables": [
+      "Cargo weight estimate",
+      "Supporting draft calculations",
+      "Recorded assumptions and limitations"
+    ],
+    "clients": [
+      "Shippers",
+      "Receivers",
+      "Commodity traders",
+      "Charterers"
+    ],
+    "faq": [
+      [
+        "Does it replace shore-scale records?",
+        "It provides an independent estimate. Differences should be reconciled against applicable commercial documents."
+      ],
+      [
+        "Can initial and final surveys be booked together?",
+        "Yes, subject to the planned operation and attendance arrangements."
+      ]
+    ],
+    "checklist": [
+      "Vessel particulars",
+      "Cargo and operation schedule",
+      "Available hydrostatic records"
+    ],
+    "visual_concept": "Initial vs final displacement diagram",
+    "name": "Draft Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=draft-survey",
+      "https://www.sgs.com/en-in/services/draft-survey-and-marine-services"
+    ],
+    "short": "Draft Survey"
+  },
+  "tally-survey": {
+    "group": "cargo",
+    "headline": "Count cargo where it changes hands.",
+    "tagline": "Independent recording of cargo units at agreed handling points.",
+    "overview": "A tally survey records the numbers of identifiable cargo units handled at a defined stage. The count and associated observations provide a basis for reconciling cargo documents and investigating differences.",
+    "scope": [
+      [
+        "Unit identification",
+        "Agree cargo descriptions, marks and counting basis"
+      ],
+      [
+        "Count records",
+        "Record units at the designated stages of handling"
+      ],
+      [
+        "Reconciliation",
+        "Compare tally totals with available cargo documentation"
+      ]
+    ],
+    "process": [
+      [
+        "Set the counting basis",
+        "Agree units, handling points and reference records"
+      ],
+      [
+        "Record movements",
+        "Maintain the agreed tally during attendance"
+      ],
+      [
+        "Reconcile totals",
+        "Identify differences and produce a dated count record"
+      ]
+    ],
+    "deliverables": [
+      "Tally record by unit or lot",
+      "Summary of count discrepancies",
+      "Relevant observations"
+    ],
+    "clients": [
+      "Cargo owners",
+      "Receivers",
+      "Freight forwarders",
+      "Shipowners"
+    ],
+    "faq": [
+      [
+        "Can tally establish the weight of bulk cargo?",
+        "Counting units and measuring bulk weight are different tasks. A draft or other quantity survey may be appropriate."
+      ],
+      [
+        "Does a count difference prove loss?",
+        "No. It identifies an issue requiring reconciliation and supporting evidence."
+      ]
+    ],
+    "checklist": [
+      "Packing list",
+      "Cargo marks and units",
+      "Handling schedule"
+    ],
+    "visual_concept": "Interactive cargo tally example",
+    "name": "Tally Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries",
+      "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/the-carriage-of-rice/"
+    ],
+    "short": "Tally Survey"
+  },
+  "ullage-survey": {
+    "group": "cargo",
+    "headline": "Compare liquid cargo at the agreed stages.",
+    "tagline": "Documented initial and final liquid cargo quantities.",
+    "overview": "An initial and final ullage survey records liquid cargo tank measurements at defined points in an operation. Appropriate tank data and relevant cargo properties underpin the quantity calculations.",
+    "scope": [
+      [
+        "Tank measurements",
+        "Record the relevant measurement information for tanks in scope"
+      ],
+      [
+        "Cargo data",
+        "Review available tank calibration and cargo property records"
+      ],
+      [
+        "Initial/final comparison",
+        "Consolidate quantities on a consistent measurement basis"
+      ]
+    ],
+    "process": [
+      [
+        "Agree tank scope",
+        "Confirm cargo, tanks and attendance stages"
+      ],
+      [
+        "Collect measurements",
+        "Review applicable readings and supporting documents"
+      ],
+      [
+        "Report the difference",
+        "Compare initial and final results and explain limitations"
+      ]
+    ],
+    "deliverables": [
+      "Tank-level quantity record",
+      "Initial and final comparison",
+      "Calculation basis and observations"
+    ],
+    "clients": [
+      "Liquid cargo interests",
+      "Shipowners",
+      "Charterers"
+    ],
+    "faq": [
+      [
+        "Is ullage the same as sounding?",
+        "Ullage describes the space above the liquid. Sounding is a measurement of liquid depth. The applicable method depends on the tank system."
+      ],
+      [
+        "Can this determine cargo quality?",
+        "Quality testing is a separate scope."
+      ]
+    ],
+    "checklist": [
+      "Cargo description",
+      "Tank and calibration records",
+      "Loading or discharge schedule"
+    ],
+    "visual_concept": "Liquid tank comparison illustration",
+    "name": "Initial & Final Ullage Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries",
+      "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/the-carriage-of-rice/"
+    ],
+    "short": "Initial & Final Ullage Survey"
+  },
+  "pre-loading-cargo-condition": {
+    "group": "cargo",
+    "headline": "Establish condition before shipment.",
+    "tagline": "A dated record of the visible condition of cargo and packaging before loading.",
+    "overview": "A pre-loading condition survey documents the apparent state of goods before they enter the next transport stage. A contemporaneous record can help distinguish pre-existing observations from those reported later.",
+    "scope": [
+      [
+        "Cargo identification",
+        "Identify the cargo and individual lots within scope"
+      ],
+      [
+        "Visible condition",
+        "Record observable defects, staining or packaging damage"
+      ],
+      [
+        "Evidence records",
+        "Capture relevant photographs and available documents"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm the cargo",
+        "Agree what lots are to be seen and when"
+      ],
+      [
+        "Attend before loading",
+        "Document accessible cargo condition and relevant exceptions"
+      ],
+      [
+        "Provide the baseline",
+        "Organise findings for future comparisons"
+      ]
+    ],
+    "deliverables": [
+      "Pre-loading condition record",
+      "Photographic evidence where permitted",
+      "List of observed exceptions"
+    ],
+    "clients": [
+      "Cargo owners",
+      "Shippers",
+      "Underwriters"
+    ],
+    "faq": [
+      [
+        "Does a visual inspection reveal hidden defects?",
+        "No. It addresses accessible and observable condition unless additional assessment is arranged."
+      ],
+      [
+        "Can the record be compared at discharge?",
+        "Yes, if the cargo can be matched to the earlier documentation."
+      ]
+    ],
+    "checklist": [
+      "Packing list and cargo marks",
+      "Storage location",
+      "Expected loading time"
+    ],
+    "visual_concept": "Before-loading photo comparison",
+    "name": "Pre-Loading Cargo Condition Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries",
+      "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/the-carriage-of-rice/"
+    ],
+    "short": "Pre-Loading Cargo Condition Survey"
+  },
+  "cargo-contamination-water-ingress": {
+    "group": "cargo",
+    "headline": "Document the evidence of affected cargo.",
+    "tagline": "Independent investigation support for suspected contamination or water-related damage.",
+    "overview": "Where contamination or moisture damage is suspected, a survey can document the observed affected areas, relevant circumstances and available records. Findings support further assessment of extent and possible contributing factors.",
+    "scope": [
+      [
+        "Affected cargo",
+        "Identify visible patterns and the locations of affected goods"
+      ],
+      [
+        "Event evidence",
+        "Review relevant handling, storage and voyage records if available"
+      ],
+      [
+        "Supporting analysis",
+        "Coordinate any separately instructed specialist assessment or sampling"
+      ]
+    ],
+    "process": [
+      [
+        "Clarify the concern",
+        "Establish reported damage, location and available evidence"
+      ],
+      [
+        "Record observations",
+        "Document the affected and comparable areas within scope"
+      ],
+      [
+        "Consolidate evidence",
+        "Present findings and identify questions requiring further investigation"
+      ]
+    ],
+    "deliverables": [
+      "Condition and extent record",
+      "Photographic evidence",
+      "Summary of circumstances and limitations"
+    ],
+    "clients": [
+      "Cargo interests",
+      "Claims handlers",
+      "Insurers",
+      "Shipowners"
+    ],
+    "faq": [
+      [
+        "Does a survey prove the source of contamination?",
+        "It can document observations and relevant circumstances. Further analysis may be needed."
+      ],
+      [
+        "Is laboratory analysis included?",
+        "Confirm testing, sample custody and laboratory arrangements separately."
+      ]
+    ],
+    "checklist": [
+      "Cargo and affected lots",
+      "Reported event and timeline",
+      "Available photographs and records"
+    ],
+    "visual_concept": "Evidence timeline",
+    "name": "Cargo Contamination & Water Ingress Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries",
+      "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/the-carriage-of-rice/"
+    ],
+    "short": "Cargo Contamination & Water Ingress Survey"
+  },
+  "hold-inspection": {
+    "group": "cargo",
+    "headline": "Understand cargo-space condition.",
+    "tagline": "A documented assessment of accessible cargo-hold areas.",
+    "overview": "Hold inspection records visible condition and relevant features of the vessel's cargo spaces against the instructed scope. It can provide a baseline for later comparisons and identify items requiring specialist consideration.",
+    "scope": [
+      [
+        "Accessible structure",
+        "Observe relevant visible surfaces and apparent damage"
+      ],
+      [
+        "Cargo-space features",
+        "Record relevant fittings and visible condition"
+      ],
+      [
+        "Limitations",
+        "Identify inaccessible areas and findings outside the agreed inspection scope"
+      ]
+    ],
+    "process": [
+      [
+        "Agree holds and access",
+        "Confirm the spaces to be assessed and the approved arrangements"
+      ],
+      [
+        "Document condition",
+        "Record accessible observations and photographs where permitted"
+      ],
+      [
+        "Report findings",
+        "Describe the inspected areas and outstanding points"
+      ]
+    ],
+    "deliverables": [
+      "Hold-by-hold observations",
+      "Supporting photographs",
+      "Access and scope limitations"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Cargo interests"
+    ],
+    "faq": [
+      [
+        "Is this a structural or class survey?",
+        "It is a condition record within the instruction. Class or specialist structural assessments require the appropriate separate arrangements."
+      ],
+      [
+        "How does it differ from hold cleanliness?",
+        "Condition inspection records physical condition. Cleanliness focuses on readiness against the intended cargo requirements."
+      ]
+    ],
+    "checklist": [
+      "Hold numbers",
+      "Vessel and cargo details",
+      "Access arrangements"
+    ],
+    "visual_concept": "Cargo hold zone map",
+    "name": "Hold Inspection",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries",
+      "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/the-carriage-of-rice/"
+    ],
+    "short": "Hold Inspection"
+  },
+  "hold-cleanliness": {
+    "group": "cargo",
+    "headline": "Assess readiness for the intended cargo.",
+    "tagline": "A cleanliness assessment against the agreed cargo requirements.",
+    "overview": "Hold cleanliness work focuses on the observable state of cargo spaces relative to the next cargo and specified acceptance criteria. Findings may include visible residue, loose material, moisture or other relevant observations.",
+    "scope": [
+      [
+        "Cargo requirements",
+        "Confirm the intended cargo and applicable acceptance criteria"
+      ],
+      [
+        "Observable cleanliness",
+        "Record accessible cleanliness and relevant visible residue or moisture"
+      ],
+      [
+        "Readiness observations",
+        "Document exceptions and any requested follow-up"
+      ]
+    ],
+    "process": [
+      [
+        "Agree criteria",
+        "Clarify the intended cargo and requirements"
+      ],
+      [
+        "Attend the prepared holds",
+        "Record the observable condition of agreed spaces"
+      ],
+      [
+        "Document the result",
+        "State findings against the agreed criteria and limitations"
+      ]
+    ],
+    "deliverables": [
+      "Hold cleanliness observations",
+      "Exceptions and supporting evidence",
+      "Record of agreed assessment criteria"
+    ],
+    "clients": [
+      "Charterers",
+      "Shipowners",
+      "Shippers"
+    ],
+    "faq": [
+      [
+        "Does one cleanliness standard apply to all cargoes?",
+        "No. The criteria depend on the next cargo and agreed requirements."
+      ],
+      [
+        "Is a cleanliness result a guarantee?",
+        "The findings relate to the condition and access at the time assessed."
+      ]
+    ],
+    "checklist": [
+      "Next cargo",
+      "Previous cargo information if available",
+      "Required cleanliness criteria"
+    ],
+    "visual_concept": "Readiness observations by hold",
+    "name": "Hold Cleanliness Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries",
+      "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/the-carriage-of-rice/"
+    ],
+    "short": "Hold Cleanliness Survey"
+  },
+  "unsealing-of-hatches": {
+    "group": "cargo",
+    "headline": "Record the seal condition before opening.",
+    "tagline": "Independent witnessing and documentation of the agreed unsealing event.",
+    "overview": "Witnessing hatch unsealing helps establish the recorded state of designated seals at arrival or another specified event. The record may be compared with earlier seal identification and sealing documentation.",
+    "scope": [
+      [
+        "Seal identification",
+        "Compare accessible seal identifiers with supplied records"
+      ],
+      [
+        "Apparent condition",
+        "Record the seal state and visible exceptions before opening"
+      ],
+      [
+        "Witness record",
+        "Document the agreed removal event and participants where relevant"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm seals and timing",
+        "Identify designated hatches and available earlier records"
+      ],
+      [
+        "Witness the event",
+        "Record the observable seal condition before authorised removal"
+      ],
+      [
+        "Issue the record",
+        "Document identifiers, circumstances and relevant limitations"
+      ]
+    ],
+    "deliverables": [
+      "Seal identification and condition record",
+      "Witnessed event record",
+      "Photographic evidence where permitted"
+    ],
+    "clients": [
+      "Shipowners",
+      "Receivers",
+      "Charterers",
+      "Cargo interests"
+    ],
+    "faq": [
+      [
+        "Does an intact seal establish weathertightness?",
+        "No. Seal integrity and hatch-cover sealing performance are different matters."
+      ],
+      [
+        "Does the survey authorise opening?",
+        "Opening arrangements remain with the responsible parties. The survey documents the agreed witnessed event."
+      ]
+    ],
+    "checklist": [
+      "Hatch and seal references",
+      "Previous sealing records",
+      "Planned opening schedule"
+    ],
+    "visual_concept": "Seal record comparison",
+    "name": "Unsealing of Hatches",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries",
+      "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/the-carriage-of-rice/"
+    ],
+    "short": "Unsealing of Hatches"
+  },
+  "loading-supervision": {
+    "group": "operations",
+    "headline": "Keep loading activity documented.",
+    "tagline": "Independent observation of agreed stages of cargo loading.",
+    "overview": "Loading supervision provides an independent account of the cargo-handling activities within an agreed instruction. It helps the instructing party review operational progress, apparent condition and exceptions.",
+    "scope": [
+      [
+        "Loading progress",
+        "Record relevant stages and progress against agreed information"
+      ],
+      [
+        "Cargo handling",
+        "Document observed handling and visible cargo condition"
+      ],
+      [
+        "Exceptions",
+        "Report observations that may require the responsible team's review"
+      ]
+    ],
+    "process": [
+      [
+        "Agree scope",
+        "Confirm cargo, planned activities and reporting arrangements"
+      ],
+      [
+        "Attend loading",
+        "Record the agreed stages of the operation"
+      ],
+      [
+        "Summarise attendance",
+        "Present progress, observations and exceptions"
+      ]
+    ],
+    "deliverables": [
+      "Operational attendance record",
+      "Cargo observations",
+      "Summary of relevant exceptions"
+    ],
+    "clients": [
+      "Cargo owners",
+      "Shippers",
+      "Charterers",
+      "Logistics teams"
+    ],
+    "faq": [
+      [
+        "Does supervision replace the terminal or vessel's operational authority?",
+        "No. Responsibilities and decision authority remain with the designated parties."
+      ],
+      [
+        "Can it be combined with tally?",
+        "A tally may be included if agreed explicitly."
+      ]
+    ],
+    "checklist": [
+      "Cargo and loading plan",
+      "Operation schedule",
+      "Reporting requirements"
+    ],
+    "visual_concept": "Loading progress timeline",
+    "name": "Loading Supervision",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey"
+    ],
+    "short": "Loading Supervision"
+  },
+  "discharge-supervision": {
+    "group": "operations",
+    "headline": "Document cargo as it leaves the vessel.",
+    "tagline": "Independent observation of agreed cargo discharge activities.",
+    "overview": "Discharge supervision records relevant handling stages and apparent cargo condition as goods are removed from a vessel. The dated record can support operational review and comparison with prior shipment information.",
+    "scope": [
+      [
+        "Discharge progress",
+        "Record agreed handling stages and observed interruptions"
+      ],
+      [
+        "Cargo observations",
+        "Document apparent condition and visible exceptions"
+      ],
+      [
+        "Records",
+        "Compare relevant available operational or quantity documentation"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm instruction",
+        "Agree cargo, discharge points and reporting arrangements"
+      ],
+      [
+        "Attend discharge",
+        "Record the activities falling within the scope"
+      ],
+      [
+        "Report observations",
+        "Summarise progress, condition and exceptions"
+      ]
+    ],
+    "deliverables": [
+      "Discharge attendance record",
+      "Condition observations",
+      "Relevant progress and exception summary"
+    ],
+    "clients": [
+      "Receivers",
+      "Cargo owners",
+      "Charterers",
+      "Logistics teams"
+    ],
+    "faq": [
+      [
+        "Can supervision include damaged cargo records?",
+        "Yes, if included in the agreed instruction. A detailed damage survey can be arranged separately."
+      ],
+      [
+        "Is completion of discharge guaranteed?",
+        "No. The survey documents observations and does not guarantee terminal performance."
+      ]
+    ],
+    "checklist": [
+      "Discharge plan",
+      "Cargo particulars",
+      "Available loading condition records"
+    ],
+    "visual_concept": "Discharge progress timeline",
+    "name": "Discharge Supervision",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey"
+    ],
+    "short": "Discharge Supervision"
+  },
+  "port-captaincy": {
+    "group": "operations",
+    "headline": "Bring clarity to a complex port call.",
+    "tagline": "Technical and operational attendance tailored to the agreed vessel and cargo activities.",
+    "overview": "Port captaincy support may bring together operational review, coordination and attendance reporting on behalf of the instructing party. The exact responsibilities, authority and deliverables must be agreed for each assignment.",
+    "scope": [
+      [
+        "Port-call preparation",
+        "Review the relevant plans and attendance requirements"
+      ],
+      [
+        "Operational liaison",
+        "Support agreed information exchange among relevant parties"
+      ],
+      [
+        "Attendance reporting",
+        "Document progress, observations and issues requiring review"
+      ]
+    ],
+    "process": [
+      [
+        "Define responsibilities",
+        "Agree the role, reporting lines and scope"
+      ],
+      [
+        "Attend and coordinate",
+        "Support the agreed operational activities"
+      ],
+      [
+        "Conclude attendance",
+        "Provide an overview of the activities and outstanding matters"
+      ]
+    ],
+    "deliverables": [
+      "Port-call attendance summary",
+      "Progress and exception record",
+      "Agreed coordination reports"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Cargo interests",
+      "Project logistics teams"
+    ],
+    "faq": [
+      [
+        "Is the port captain the vessel's master?",
+        "No. Vessel command and statutory responsibilities remain with the responsible parties."
+      ],
+      [
+        "Is the role the same for every port call?",
+        "No. The specific role depends on the cargo, vessel and agreed responsibilities."
+      ]
+    ],
+    "checklist": [
+      "Vessel and port-call schedule",
+      "Cargo plan",
+      "Scope and reporting authority"
+    ],
+    "visual_concept": "Port-call coordination map",
+    "name": "Port Captaincy",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey"
+    ],
+    "short": "Port Captaincy"
+  },
+  "on-hire-survey": {
+    "group": "charter",
+    "headline": "Establish a handover baseline.",
+    "tagline": "Independent condition and/or fuel quantity observations at charter commencement.",
+    "overview": "An on-hire survey provides a record at the beginning of a charter or other agreed handover. The instruction determines whether bunker quantities, accessible vessel condition or both are covered.",
+    "scope": [
+      [
+        "Handover details",
+        "Confirm vessel, reference time and relevant instruction"
+      ],
+      [
+        "Fuel inventory",
+        "Record quantities if bunker scope is included"
+      ],
+      [
+        "Condition baseline",
+        "Document agreed accessible areas and visible findings"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm handover scope",
+        "Agree timing, parties and required observations"
+      ],
+      [
+        "Attend commencement",
+        "Collect evidence within the agreed scope"
+      ],
+      [
+        "Issue baseline",
+        "Present the condition and/or fuel record"
+      ]
+    ],
+    "deliverables": [
+      "Dated handover findings",
+      "Condition and/or fuel quantity records",
+      "Supporting evidence and limitations"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Vessel operators"
+    ],
+    "faq": [
+      [
+        "Are all on-hire surveys bunker surveys?",
+        "No. Bunker quantity, condition or a combined scope may be agreed."
+      ],
+      [
+        "Does the report change the charter terms?",
+        "No. The report documents findings. The contract and responsible parties govern acceptance."
+      ]
+    ],
+    "checklist": [
+      "Charter handover time",
+      "Vessel and port",
+      "Required bunker and condition scope"
+    ],
+    "visual_concept": "Charter start baseline",
+    "name": "On-Hire Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/index.php",
+      "https://ymrmarine.com/service.php?slug=bunker-survey"
+    ],
+    "short": "On-Hire Survey"
+  },
+  "off-hire-survey": {
+    "group": "charter",
+    "headline": "Record condition at redelivery.",
+    "tagline": "Independent fuel and/or condition observations at the agreed charter redelivery time.",
+    "overview": "An off-hire survey at redelivery can provide a factual record of retained fuel and observable condition. Earlier records, where available, can assist in reviewing changes over the charter period.",
+    "scope": [
+      [
+        "Redelivery details",
+        "Confirm the agreed reference time and scope"
+      ],
+      [
+        "Fuel inventory",
+        "Assess retained fuel if included in the instruction"
+      ],
+      [
+        "Condition comparison",
+        "Record observable findings and relevant earlier records"
+      ]
+    ],
+    "process": [
+      [
+        "Agree redelivery attendance",
+        "Confirm time, location and areas in scope"
+      ],
+      [
+        "Collect records",
+        "Document agreed bunker and condition observations"
+      ],
+      [
+        "Present findings",
+        "Provide the redelivery record and relevant limitations"
+      ]
+    ],
+    "deliverables": [
+      "Redelivery findings",
+      "Fuel and/or condition records",
+      "Documented comparison where evidence permits"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Vessel operators"
+    ],
+    "faq": [
+      [
+        "Can this determine liability for changes?",
+        "It can document observations and compare records. Liability is determined separately."
+      ],
+      [
+        "Does this cover all off-hire claims?",
+        "No. This scope concerns agreed survey attendance and does not calculate charter-party time or monetary claims."
+      ]
+    ],
+    "checklist": [
+      "Redelivery reference time",
+      "On-hire report where available",
+      "Agreed inspection scope"
+    ],
+    "visual_concept": "Charter start versus redelivery comparison",
+    "name": "Off-Hire Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/index.php",
+      "https://ymrmarine.com/service.php?slug=bunker-survey"
+    ],
+    "short": "Off-Hire Survey"
+  },
+  "condition-survey": {
+    "group": "technical",
+    "headline": "Understand the vessel's observable condition.",
+    "tagline": "Independent assessment of accessible structure, machinery and equipment.",
+    "overview": "A vessel condition survey records relevant observations at a given time. It can assist asset review, handover or a defined commercial assessment, with the inspected areas and limitations clearly stated.",
+    "scope": [
+      [
+        "Structure",
+        "Review agreed accessible structural areas for apparent deterioration or defects"
+      ],
+      [
+        "Equipment",
+        "Observe relevant visible machinery and deck equipment"
+      ],
+      [
+        "Documentation",
+        "Review agreed available maintenance and inspection records"
+      ]
+    ],
+    "process": [
+      [
+        "Define inspection scope",
+        "Confirm the purpose, spaces and access requirements"
+      ],
+      [
+        "Attend the vessel",
+        "Record accessible observations and documents"
+      ],
+      [
+        "Summarise findings",
+        "Identify observations and items requiring further review"
+      ]
+    ],
+    "deliverables": [
+      "Condition report",
+      "Photographs where permitted",
+      "Details of inspected and inaccessible areas"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Asset managers",
+      "Insurers"
+    ],
+    "faq": [
+      [
+        "Does this replace a class inspection?",
+        "No. The survey does not confer classification or statutory certification."
+      ],
+      [
+        "Is operational testing included?",
+        "Testing must be agreed separately and authorised by the responsible parties."
+      ]
+    ],
+    "checklist": [
+      "Vessel particulars",
+      "Target inspection areas",
+      "Available maintenance and condition records"
+    ],
+    "visual_concept": "Vessel inspection zone overview",
+    "name": "Condition Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=condition-survey",
+      "https://www.dnv.com/services/certification-materials-components/marine-components-and-systems/lifting-appliances-and-deck-equipment/",
+      "https://www.dnv.com/maritime/utm/"
+    ],
+    "short": "Condition Survey"
+  },
+  "crane-inspection": {
+    "group": "technical",
+    "headline": "Document the observable state of cargo cranes.",
+    "tagline": "An equipment condition review within a defined inspection scope.",
+    "overview": "A crane inspection may record the apparent condition of designated cargo-handling equipment and relevant available records. Any formal testing or certification must be defined separately and performed by the appropriate authorised parties.",
+    "scope": [
+      [
+        "Equipment identification",
+        "Confirm crane identifiers and equipment in scope"
+      ],
+      [
+        "Visible condition",
+        "Document accessible observable components and relevant defects"
+      ],
+      [
+        "Available records",
+        "Review agreed maintenance and examination documentation"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm equipment scope",
+        "Agree crane identifiers, purpose and access"
+      ],
+      [
+        "Collect observations",
+        "Review accessible equipment and available documents"
+      ],
+      [
+        "Report findings",
+        "Record observed condition, exceptions and limitations"
+      ]
+    ],
+    "deliverables": [
+      "Equipment-specific observation report",
+      "Photographic evidence where permitted",
+      "Record of documents reviewed"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Terminal and cargo interests"
+    ],
+    "faq": [
+      [
+        "Does the report certify safe working load?",
+        "No. Load certification requires appropriate formal arrangements."
+      ],
+      [
+        "Is load testing included?",
+        "Do not assume it is included. Confirm separately with the responsible and authorised parties."
+      ]
+    ],
+    "checklist": [
+      "Crane identifiers",
+      "Available inspection and maintenance records",
+      "Required assessment purpose"
+    ],
+    "visual_concept": "Annotated crane equipment overview",
+    "name": "Crane Inspection",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=condition-survey",
+      "https://www.dnv.com/services/certification-materials-components/marine-components-and-systems/lifting-appliances-and-deck-equipment/",
+      "https://www.dnv.com/maritime/utm/"
+    ],
+    "short": "Crane Inspection"
+  },
+  "grab-inspection": {
+    "group": "technical",
+    "headline": "Review the condition of cargo-handling grabs.",
+    "tagline": "Independent documentation of accessible grab equipment and relevant records.",
+    "overview": "Grab inspection focuses on designated cargo-handling attachments and their apparent condition. An agreed assessment can support equipment handover or further review of observed wear and damage.",
+    "scope": [
+      [
+        "Identification",
+        "Record designated grab equipment details"
+      ],
+      [
+        "Visible condition",
+        "Document relevant accessible surfaces and components"
+      ],
+      [
+        "Supporting records",
+        "Review agreed available maintenance and equipment records"
+      ]
+    ],
+    "process": [
+      [
+        "Agree assessment",
+        "Confirm equipment, location and purpose"
+      ],
+      [
+        "Record observations",
+        "Document accessible condition and visible exceptions"
+      ],
+      [
+        "Report findings",
+        "State recorded observations and any limitations"
+      ]
+    ],
+    "deliverables": [
+      "Grab equipment condition notes",
+      "Supporting photographs",
+      "Record of relevant reviewed documentation"
+    ],
+    "clients": [
+      "Shipowners",
+      "Charterers",
+      "Handling equipment operators"
+    ],
+    "faq": [
+      [
+        "Does a visual inspection establish safe operation?",
+        "No. The report does not certify fitness for use or replace formal examination."
+      ],
+      [
+        "Can grabs be assessed alongside cranes?",
+        "A combined instruction can be discussed if both equipment types are in scope."
+      ]
+    ],
+    "checklist": [
+      "Equipment identifiers",
+      "Prior condition records",
+      "Inspection purpose and access"
+    ],
+    "visual_concept": "Grab equipment zones",
+    "name": "Grab Inspection",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=condition-survey",
+      "https://www.dnv.com/services/certification-materials-components/marine-components-and-systems/lifting-appliances-and-deck-equipment/",
+      "https://www.dnv.com/maritime/utm/"
+    ],
+    "short": "Grab Inspection"
+  },
+  "ultrasonic-thickness-survey": {
+    "group": "technical",
+    "headline": "Make thickness findings traceable.",
+    "tagline": "A defined assessment of material thickness using ultrasonic measurement where appropriate.",
+    "overview": "Ultrasonic thickness measurement provides readings at specified locations for assessing the remaining thickness of material. The measurement plan, equipment, personnel qualifications and intended use of the report must be confirmed before attendance.",
+    "scope": [
+      [
+        "Measurement locations",
+        "Confirm the material and specific areas requested"
+      ],
+      [
+        "Measurement records",
+        "Document readings and their location references where included"
+      ],
+      [
+        "Reporting basis",
+        "State scope, measurement limitations and any agreed reference data"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm requirements",
+        "Agree measurement scope and applicable personnel or approval requirements"
+      ],
+      [
+        "Record measurements",
+        "Collect and document readings through the authorised arrangement"
+      ],
+      [
+        "Present results",
+        "Provide traceable readings and clearly stated limitations"
+      ]
+    ],
+    "deliverables": [
+      "Location-referenced thickness readings",
+      "Relevant measurement documentation",
+      "Summary of limits and exceptions"
+    ],
+    "clients": [
+      "Shipowners",
+      "Asset managers",
+      "Repair planning teams"
+    ],
+    "faq": [
+      [
+        "Is a thickness reading a structural fitness decision?",
+        "No. The result must be evaluated by the appropriate competent parties for its intended use."
+      ],
+      [
+        "Can readings be used for class decisions?",
+        "Confirm the required class-approved provider and reporting arrangements in advance."
+      ]
+    ],
+    "checklist": [
+      "Vessel and material details",
+      "Requested measurement locations",
+      "Intended report use and approval requirements"
+    ],
+    "visual_concept": "Thickness reading map (illustrative)",
+    "name": "Ultrasonic Thickness Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=condition-survey",
+      "https://www.dnv.com/services/certification-materials-components/marine-components-and-systems/lifting-appliances-and-deck-equipment/",
+      "https://www.dnv.com/maritime/utm/"
+    ],
+    "short": "Ultrasonic Thickness Survey"
+  },
+  "damage-survey": {
+    "group": "claims",
+    "headline": "Establish a factual record of damage.",
+    "tagline": "Independent documentation of observed damage and relevant circumstances.",
+    "overview": "A damage survey records the apparent nature, extent and circumstances of a reported incident or defect at an agreed inspection stage. It can support further review by the instructing parties, technical advisers or claims handlers.",
+    "scope": [
+      [
+        "Affected areas",
+        "Identify relevant damage and accessible extent"
+      ],
+      [
+        "Evidence record",
+        "Collect permitted photographs and available event documentation"
+      ],
+      [
+        "Further assessment",
+        "Identify observations and matters requiring specialist review"
+      ]
+    ],
+    "process": [
+      [
+        "Clarify the incident",
+        "Confirm reported damage and relevant timelines"
+      ],
+      [
+        "Attend assessment",
+        "Record visible damage and available supporting evidence"
+      ],
+      [
+        "Report findings",
+        "Distinguish observations, reported information and limitations"
+      ]
+    ],
+    "deliverables": [
+      "Damage observation report",
+      "Photographic evidence",
+      "Summary of relevant circumstances and limitations"
+    ],
+    "clients": [
+      "Shipowners",
+      "Cargo interests",
+      "Insurers",
+      "Claims handlers"
+    ],
+    "faq": [
+      [
+        "Does a damage survey determine liability?",
+        "No. It provides factual findings for separate technical or claims decisions."
+      ],
+      [
+        "Can hidden damage be assessed?",
+        "Additional investigation may be required where areas are inaccessible or defects are concealed."
+      ]
+    ],
+    "checklist": [
+      "Incident description",
+      "Affected vessel or cargo",
+      "Available evidence and access"
+    ],
+    "visual_concept": "Damage evidence timeline",
+    "name": "Damage Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries"
+    ],
+    "short": "Damage Survey"
+  },
+  "pi-survey": {
+    "group": "claims",
+    "headline": "Support evidence-led claims review.",
+    "tagline": "Independent factual attendance for an agreed P&I-related instruction.",
+    "overview": "A Protection and Indemnity survey may document relevant facts and observations when instructed in connection with a marine claim or concern. The specific incident, requested reporting scope and confidentiality arrangements define the attendance.",
+    "scope": [
+      [
+        "Instruction details",
+        "Confirm the matter and who requires the report"
+      ],
+      [
+        "Factual observations",
+        "Document relevant accessible condition and records"
+      ],
+      [
+        "Evidence handling",
+        "Maintain a clear record of sources and agreed reporting boundaries"
+      ]
+    ],
+    "process": [
+      [
+        "Confirm the request",
+        "Agree the matter, relevant parties and reporting instructions"
+      ],
+      [
+        "Attend and document",
+        "Gather observations and available records within scope"
+      ],
+      [
+        "Submit findings",
+        "Present a factual account and identify limitations"
+      ]
+    ],
+    "deliverables": [
+      "Factual attendance report",
+      "Relevant permitted photographs and records",
+      "Summary of observations and unresolved matters"
+    ],
+    "clients": [
+      "P&I correspondents",
+      "Claims handlers",
+      "Shipowners",
+      "Insurers"
+    ],
+    "faq": [
+      [
+        "Does a P&I survey decide insurance coverage?",
+        "No. Coverage and liability decisions are separate from factual survey attendance."
+      ],
+      [
+        "Can the report be shared publicly?",
+        "Any disclosure must follow the agreed confidentiality and reporting arrangements."
+      ]
+    ],
+    "checklist": [
+      "Nature of the matter",
+      "Instructing party and contacts",
+      "Relevant available records"
+    ],
+    "visual_concept": "Claim evidence summary",
+    "name": "P&I Survey",
+    "review_status": "draft",
+    "editorial_references": [
+      "https://ymrmarine.com/service.php?slug=cargo-survey",
+      "https://www.westpandi.com/Loss-Prevention/Cargo-Queries"
+    ],
+    "short": "P&I Survey"
+  }
+}

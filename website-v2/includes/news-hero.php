@@ -1,27 +1,34 @@
 <?php
-require __DIR__ . '/../config/homepage-news.php';
-$heroEscape = static fn($value): string => htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
-$heroUrl = static function (string $path) use ($baseUrl): string {
-    if (preg_match('~^https://~i', $path)) { return $path; }
-    if ($path === '' || preg_match('~^(?:[a-z][a-z0-9+.-]*:|//|/|\\\\)~i', $path)) { return ''; }
-    return $baseUrl . $path;
-};
+require_once __DIR__ . '/homepage-cms.php';
+$heroStories = hp_stories('slideshow');
+$usingHomepagePreviews = !$heroStories;
+if ($usingHomepagePreviews) {
+    $heroStories = (static function (): array {
+        require __DIR__ . '/../config/homepage-news.php';
+        return $newsPreviews;
+    })();
+}
+$carousel = count($heroStories) > 1;
 ?>
-<section class="news-hero" id="news-hero" aria-label="What's new at YMR" aria-roledescription="carousel" data-news-hero>
+<section class="news-hero" id="news-hero" aria-label="What’s new at YMR"<?= $carousel ? ' aria-roledescription="carousel"' : '' ?> data-news-hero>
     <h1 class="news-visually-hidden">YMR Marine Solutions LLP — Independent marine surveying and inspection</h1>
     <div class="news-hero-stage">
         <?php foreach ($heroStories as $i => $story): ?>
-            <?php $photo = $heroUrl($story['image']); $destination = $heroUrl($story['url']); ?>
-            <article class="news-slide<?= $i === 0 ? ' is-active' : '' ?>" data-news-slide role="group" aria-roledescription="slide" aria-label="<?= $i+1 ?> of <?= count($heroStories) ?>" <?= $i !== 0 ? 'aria-hidden="true" inert' : '' ?>>
-                <?php if ($photo !== ''): ?><img class="news-slide-image" src="<?= $heroEscape($photo) ?>" alt="" <?= $i === 0 ? 'fetchpriority="high"' : 'loading="eager"' ?> decoding="async"><?php endif; ?>
+            <?php
+            $photo = $usingHomepagePreviews ? (cms_image_path($story['image']) ?? CMS_IMAGE_FALLBACK) : nr_image($story, 'slideshow');
+            $destination = $usingHomepagePreviews ? $story['url'] : nr_link($story);
+            $category = $usingHomepagePreviews ? $story['category'] : $story['category_name'];
+            ?>
+            <article class="news-slide<?= $i === 0 ? ' is-active' : '' ?>" data-news-slide<?= $carousel ? ' role="group" aria-roledescription="slide" aria-label="' . ($i + 1) . ' of ' . count($heroStories) . '"' : '' ?> <?= $i !== 0 ? 'aria-hidden="true" inert' : '' ?>>
+                <img class="news-slide-image" src="<?= nr_h($baseUrl . $photo) ?>" alt="<?= nr_h($photo === CMS_IMAGE_FALLBACK ? '' : ($story['alt'] ?? '')) ?>" <?= $i === 0 ? 'fetchpriority="high"' : 'loading="lazy"' ?> decoding="async">
                 <div class="news-slide-shade"></div>
                 <div class="wrap news-slide-layout">
                     <div class="news-slide-copy">
                         <p class="news-hero-label"><span></span> WHAT'S NEW AT YMR</p>
-                        <p class="news-story-meta"><?= $heroEscape($story['category']) ?><?php if ($isNewsPreview): ?> <span>·</span> Illustrative preview<?php elseif (!empty($story['date'])): ?> <span>·</span> <?= $heroEscape($story['date']) ?><?php endif; ?></p>
-                        <h2><?= $heroEscape($story['title']) ?></h2>
-                        <p class="news-story-summary"><?= $heroEscape($story['summary']) ?></p>
-                        <?php if ($destination !== ''): ?><a class="button button-primary news-story-link" href="<?= $heroEscape($destination) ?>"><?= $isNewsPreview ? 'Read more' : 'Read full story' ?> <span aria-hidden="true">↗</span></a><?php endif; ?>
+                        <p class="news-story-meta"><?= nr_h($category) ?> <span>·</span> <?= $usingHomepagePreviews ? 'Illustrative preview' : nr_h(nr_date($story)) ?></p>
+                        <h2><?= nr_h($story['title']) ?></h2>
+                        <p class="news-story-summary"><?= nr_h($story['summary']) ?></p>
+                        <a class="button button-primary news-story-link" href="<?= nr_h($baseUrl . $destination) ?>"><?= $usingHomepagePreviews ? 'Read more' : 'Read full story' ?> <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
             </article>

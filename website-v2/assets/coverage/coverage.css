@@ -36,9 +36,9 @@
 .yc-globe-tools button span{font-size:12px;margin-left:4px}
 #coverage-map .yc-hint{padding:12px 0 22px;text-transform:uppercase;font-size:10px;letter-spacing:.17em;color:#b3d0da;text-align:center}
 .yc-hint span{font-size:20px;vertical-align:middle;color:var(--cyan);margin-right:5px}
-.yc-regions{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid #6595a655;border-bottom:1px solid #6595a655;padding:0;margin:0 0 25px}
+.yc-regions{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #6595a655;border-bottom:1px solid #6595a655;padding:0;margin:0 0 25px}
 #coverage-map .yc-region{position:relative;border-right:1px solid #6595a655;padding:19px 14px 19px 20px;text-align:left;min-height:94px;color:#b0c9d5;display:flex;flex-direction:column;justify-content:space-between;gap:10px;transition:background .25s,color .25s;line-height:1.2}
-#coverage-map .yc-region:first-child{border-left:1px solid #6595a655}
+#coverage-map .yc-region:first-child(4n+1){border-left:1px solid #6595a655}
 #coverage-map .yc-region::after{content:"↗";position:absolute;right:12px;top:14px;font-size:18px;color:#8bb6c7}
 #coverage-map .yc-region strong{color:white;font-size:clamp(14px,1.25vw,20px);padding-right:10px}
 #coverage-map .yc-region small{font-size:11px;letter-spacing:.015em}
@@ -134,4 +134,165 @@ body:has(#coverage-map) .site-header :is(.nav-trigger:hover,.nav-trigger[aria-ex
 #coverage-map{--pad:4.3vw}
 #coverage-map .yc-mobile-continue{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;margin-bottom:17px;color:#071e30;background:var(--cyan);font-weight:700}
 #coverage-map .yc-map-credits{text-align:left}
+}
+/* GLOBAL COVERAGE STATISTICS */
+
+#coverage-map .yc-coverage-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    max-width: 520px;
+    gap: 0;
+    margin: 22px 0;
+    padding: 18px 0;
+    border-top: 1px solid rgba(119, 238, 255, 0.18);
+    border-bottom: 1px solid rgba(119, 238, 255, 0.18);
+}
+
+#coverage-map .yc-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 0 20px;
+    border-right: 1px solid rgba(119, 238, 255, 0.18);
+}
+
+#coverage-map .yc-stat:first-child {
+    padding-left: 0;
+}
+
+#coverage-map .yc-stat:last-child {
+    border-right: none;
+}
+
+#coverage-map .yc-stat strong {
+    display: block;
+    font-size: clamp(28px, 3vw, 44px);
+    font-weight: 700;
+    line-height: 1;
+    color: #77eeff;
+    letter-spacing: -1px;
+}
+
+#coverage-map .yc-stat span {
+    display: block;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #a5c4d3;
+}
+
+@media (max-width: 600px) {
+    #coverage-map .yc-stat {
+        padding: 0 10px;
+    }
+
+    #coverage-map .yc-stat span {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+}
+.yc-regions .yc-region {
+    min-height: 105px;
+    padding: 22px;
+    border: 1px solid rgba(156, 216, 231, 0.15);
+    transition: background 0.25s ease;
+}
+
+.yc-regions .yc-region:hover {
+    background: rgba(105, 229, 255, 0.08);
+}
+
+.yc-regions .yc-region[aria-pressed="true"] {
+    background: rgba(105, 229, 255, 0.12);
+    border-color: #69e5ff;
+}
+@media (max-width: 900px) {
+    .yc-regions {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* FULL-SCREEN GLOBAL COVERAGE */
+
+@media (min-width: 851px) {
+
+    #coverage-map .yc-hero {
+        min-height: calc(100svh - 74px);
+        display: flex;
+        flex-direction: column;
+    }
+
+    #coverage-map .yc-stage {
+        flex: 1;
+        min-height: 0;
+    }
+
+    #coverage-map .yc-story {
+        padding: 18px 0;
+    }
+
+    #coverage-map h1 {
+        font-size: clamp(44px, min(5.8vw, 9.4vh), 108px);
+        margin: 15px 0;
+        line-height: 1.02;
+    }
+
+    #coverage-map .yc-copy {
+        font-size: clamp(14px, 1.1vw, 18px);
+        line-height: 1.45;
+    }
+
+    #coverage-map .yc-readout {
+        margin-top: 20px;
+        padding-top: 13px;
+    }
+
+    #coverage-map .yc-coverage-stats {
+        margin: 14px 0;
+        padding: 12px 0;
+    }
+
+    #coverage-map .yc-explore {
+        margin-top: 12px;
+    }
+
+    #coverage-map .yc-hint {
+        padding: 8px 0 12px;
+    }
+
+    #coverage-map .yc-map-credits {
+        padding: 0 0 12px;
+    }
+
+}
+
+/* REGION GRID */
+
+@media (min-width: 851px) {
+
+    #coverage-map .yc-regions {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        border: 1px solid #6595a655;
+        gap: 0;
+        margin-bottom: 12px;
+    }
+
+    #coverage-map .yc-regions .yc-region {
+        min-height: 78px;
+        padding: 13px 20px;
+        border: 0;
+        border-right: 1px solid #6595a655;
+    }
+
+    #coverage-map .yc-regions .yc-region:nth-child(4n) {
+        border-right: 0;
+    }
+
+    #coverage-map .yc-regions .yc-region:nth-child(n+5) {
+        border-top: 1px solid #6595a655;
+    }
+
 }

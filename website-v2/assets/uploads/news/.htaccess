@@ -1,0 +1,4 @@
+Options -Indexes -ExecCGI
+<FilesMatch "(?i)^(?![a-f0-9]{32}(?:-(?:thumb|listing|hero|slideshow))?\.(?:jpg|png|webp)$).+">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,360 @@
+[
+  {
+    "slug": "imo-cii",
+    "title": "IMO Carbon Intensity Indicator (CII)",
+    "category": "Emissions & energy",
+    "jurisdiction": "International",
+    "authority": "IMO",
+    "instrument": "MARPOL Annex VI, regulation 28",
+    "legal_status": "in-force",
+    "summary": "Ships in scope receive an annual A–E rating based on their operational carbon intensity.",
+    "applicability": "Ships of 5,000 GT and above in the vessel categories listed in regulation 28 of MARPOL Annex VI.",
+    "requirements": "Calculate and report attained annual CII to the flag Administration or its recognised organisation. A single E rating, or a D rating for three consecutive years, requires a corrective action plan in the ship’s SEEMP.",
+    "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.328%2876%29.pdf#page=45",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "cii-first-period",
+        "title": "First CII reporting period begins",
+        "event_type": "implementation",
+        "event_date": "2023-01-01",
+        "repeats_annually": false,
+        "description": "The first reporting period covered the 2023 calendar year.",
+        "source_url": null
+      },
+      {
+        "event_key": "cii-annual-report",
+        "title": "Annual IMO CII report",
+        "event_type": "reporting",
+        "event_date": "2024-03-31",
+        "repeats_annually": true,
+        "description": "Submit attained annual CII within three months after the preceding calendar year.",
+        "source_url": null
+      },
+      {
+        "event_key": "cii-2027-factors",
+        "title": "Updated CII reduction factors start",
+        "event_type": "amendment",
+        "event_date": "2027-01-01",
+        "repeats_annually": false,
+        "description": "IMO’s updated guidance sets year-specific reduction factors for 2027–2030.",
+        "source_url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MEPCDocuments/MEPC.400%2883%29.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "imo-eexi",
+    "title": "Energy Efficiency Existing Ship Index (EEXI)",
+    "category": "Emissions & energy",
+    "jurisdiction": "International",
+    "authority": "IMO",
+    "instrument": "MARPOL Annex VI, regulations 23 and 25",
+    "legal_status": "in-force",
+    "summary": "EEXI measures a ship’s technical energy efficiency against a required limit for its type and size.",
+    "applicability": "Existing ships of 400 GT and above in applicable MARPOL Annex VI categories, subject to the scope of regulations 23 and 25.",
+    "requirements": "Calculate the attained EEXI, prepare an EEXI technical file, and verify compliance at the first applicable annual, intermediate or renewal survey for the IAPP Certificate, or initial IEE survey, whichever is first, on or after 1 January 2023.",
+    "source_url": "https://www.imo.org/en/ourwork/environment/pages/short-term-ghg-reduction-measure.aspx",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "eexi-survey-start",
+        "title": "EEXI survey requirements begin",
+        "event_type": "implementation",
+        "event_date": "2023-01-01",
+        "repeats_annually": false,
+        "description": "The verification date depends on each ship’s first applicable survey.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "eu-ets-maritime",
+    "title": "EU ETS for maritime transport",
+    "category": "Emissions & energy",
+    "jurisdiction": "European Union",
+    "authority": "European Commission",
+    "instrument": "Directive 2003/87/EC, as amended",
+    "legal_status": "amended",
+    "summary": "Shipping companies surrender allowances for covered voyages and port emissions. The system phases in by reporting year.",
+    "applicability": "Cargo and passenger ships of 5,000 GT and above since 2024, and offshore ships of 5,000 GT and above from the 2027 reporting year. Voyage coverage and derogations depend on the rules for the route.",
+    "requirements": "Maintain an approved monitoring plan, submit verified emissions data and surrender allowances in the Union Registry. The 100% phase-in applies to covered 2026 emissions surrendered in 2027, with methane and nitrous oxide included in ETS scope from 2026.",
+    "source_url": "https://climate.ec.europa.eu/areas-action/transport-decarbonisation/reducing-emissions-shipping-sector/faq-maritime-transport-eu-emissions-trading-system-ets_en",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "ets-start",
+        "title": "EU ETS extends to maritime transport",
+        "event_type": "implementation",
+        "event_date": "2024-01-01",
+        "repeats_annually": false,
+        "description": "The initial phase covered carbon dioxide emissions for ships in scope.",
+        "source_url": null
+      },
+      {
+        "event_key": "ets-gases",
+        "title": "Methane and nitrous oxide enter ETS scope",
+        "event_type": "amendment",
+        "event_date": "2026-01-01",
+        "repeats_annually": false,
+        "description": "Covered methane and nitrous oxide emissions count from the 2026 reporting year.",
+        "source_url": null
+      },
+      {
+        "event_key": "ets-offshore",
+        "title": "Large offshore ships enter ETS scope",
+        "event_type": "amendment",
+        "event_date": "2027-01-01",
+        "repeats_annually": false,
+        "description": "Applies from reporting year 2027 to covered offshore ships of 5,000 GT and above.",
+        "source_url": null
+      },
+      {
+        "event_key": "ets-mrv",
+        "title": "Verified EU maritime emissions reports due",
+        "event_type": "reporting",
+        "event_date": "2025-03-31",
+        "repeats_annually": true,
+        "description": "Submit verified emissions data. An administering authority may request an earlier deadline.",
+        "source_url": "https://climate.ec.europa.eu/areas-action/carbon-markets/eu-emissions-trading-system-eu-ets/monitoring-reporting-and-verification_en"
+      },
+      {
+        "event_key": "ets-allowances",
+        "title": "EU ETS allowances surrender deadline",
+        "event_type": "compliance",
+        "event_date": "2025-09-30",
+        "repeats_annually": true,
+        "description": "Surrender allowances for covered emissions from the previous calendar year.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "fueleu-maritime",
+    "title": "FuelEU Maritime",
+    "category": "Emissions & energy",
+    "jurisdiction": "European Union",
+    "authority": "European Commission",
+    "instrument": "Regulation (EU) 2023/1805",
+    "legal_status": "in-force",
+    "summary": "FuelEU Maritime limits the annual greenhouse gas intensity of energy used on board ships trading with the EU.",
+    "applicability": "Generally applies to commercial passenger and cargo ships above 5,000 GT calling at EU ports, regardless of flag. Article 2 specifies exceptions and the share of voyage energy covered.",
+    "requirements": "Monitor energy use and its lifecycle greenhouse gas intensity against the annual limits. Submit ship-specific data to an accredited verifier and obtain the FuelEU document of compliance.",
+    "source_url": "https://eur-lex.europa.eu/eli/reg/2023/1805/oj/eng",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "fueleu-applies",
+        "title": "First FuelEU monitoring period begins",
+        "event_type": "implementation",
+        "event_date": "2025-01-01",
+        "repeats_annually": false,
+        "description": "Ships in scope begin collecting data for the initial reporting period.",
+        "source_url": null
+      },
+      {
+        "event_key": "fueleu-report",
+        "title": "Ship-specific FuelEU report due",
+        "event_type": "reporting",
+        "event_date": "2026-01-31",
+        "repeats_annually": true,
+        "description": "Submit the preceding year’s FuelEU report to the verifier under Article 15(3).",
+        "source_url": null
+      },
+      {
+        "event_key": "fueleu-doc",
+        "title": "FuelEU document of compliance deadline",
+        "event_type": "compliance",
+        "event_date": "2026-06-30",
+        "repeats_annually": true,
+        "description": "Article 22 sets the deadline for issue of the document by the verifier or the competent authority, as applicable.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "marpol-sulphur",
+    "title": "MARPOL sulphur limits",
+    "category": "Pollution prevention",
+    "jurisdiction": "International",
+    "authority": "IMO",
+    "instrument": "MARPOL Annex VI, regulation 14",
+    "legal_status": "in-force",
+    "summary": "MARPOL limits sulphur in marine fuel and sets a lower limit in designated emission control areas.",
+    "applicability": "Ships using fuel oil on board, subject to applicable rules for the waters in which they operate and any approved equivalent method.",
+    "requirements": "Use fuel at or below 0.50% sulphur by mass outside sulphur emission control areas and 0.10% inside them, or use an approved equivalent such as an exhaust gas cleaning system. Plan fuel changeover where required.",
+    "source_url": "https://www.imo.org/en/ourwork/environment/pages/sulphur-oxides-(sox)-%E2%80%93-regulation-14.aspx",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "marpol-global-cap",
+        "title": "Global 0.50% sulphur cap begins",
+        "event_type": "implementation",
+        "event_date": "2020-01-01",
+        "repeats_annually": false,
+        "description": "The global limit applies outside designated sulphur emission control areas.",
+        "source_url": null
+      },
+      {
+        "event_key": "marpol-med",
+        "title": "Mediterranean 0.10% sulphur limit applies",
+        "event_type": "amendment",
+        "event_date": "2025-05-01",
+        "repeats_annually": false,
+        "description": "The Mediterranean Sea emission control area applies the lower sulphur limit.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "ballast-water-management",
+    "title": "Ballast Water Management Convention",
+    "category": "Biosecurity",
+    "jurisdiction": "International",
+    "authority": "IMO",
+    "instrument": "BWM Convention, regulations B-1, B-2 and D-2",
+    "legal_status": "in-force",
+    "summary": "The convention seeks to prevent the transfer of invasive aquatic organisms in ships’ ballast water and sediments.",
+    "applicability": "Ships in scope that take up and discharge ballast water, subject to flag and port State rules, exclusions and exemptions.",
+    "requirements": "Follow an approved ship-specific plan, maintain a ballast water record book and hold a certificate where required. Meet the applicable discharge standard, generally D-2 following the phase-in.",
+    "source_url": "https://www.imo.org/en/mediacentre/hottopics/pages/implementing-the-bwm-convention.aspx",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "bwm-entry",
+        "title": "BWM Convention enters into force",
+        "event_type": "implementation",
+        "event_date": "2017-09-08",
+        "repeats_annually": false,
+        "description": "The treaty introduced ballast water management, documentation and certification requirements.",
+        "source_url": null
+      },
+      {
+        "event_key": "bwm-d2",
+        "title": "D-2 phase-in endpoint",
+        "event_type": "compliance",
+        "event_date": "2024-09-08",
+        "repeats_annually": false,
+        "description": "The IMO implementation timetable phased in D-2 for existing ships by this date, subject to applicable provisions.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "ballast-water-revised-annex",
+    "title": "Revised Ballast Water Management Annex",
+    "category": "Biosecurity",
+    "jurisdiction": "International",
+    "authority": "IMO",
+    "instrument": "BWM Convention Annex, adopted at MEPC 85",
+    "legal_status": "upcoming",
+    "summary": "IMO adopted a revised Annex following its experience-building review of the ballast water treaty.",
+    "applicability": "The revised Annex concerns ships covered by the BWM Convention. Check the adopted text and flag State implementation before applying changes to a vessel.",
+    "requirements": "Continue meeting current requirements and review the adopted revisions ahead of their expected entry into force. The date is subject to the IMO treaty acceptance process.",
+    "source_url": "https://www.imo.org/en/mediacentre/meetingsummaries/pages/mepc-85-meeting-summary.aspx",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "bwm-revised-adopted",
+        "title": "Revised BWM Annex adopted at MEPC 85",
+        "event_type": "amendment",
+        "event_date": "2026-12-04",
+        "repeats_annually": false,
+        "description": "The IMO session concluded with the revised Annex adopted.",
+        "source_url": null
+      },
+      {
+        "event_key": "bwm-revised-expected",
+        "title": "Revised BWM Annex expected to enter into force",
+        "event_type": "implementation",
+        "event_date": "2029-05-01",
+        "repeats_annually": false,
+        "description": "IMO identifies this as the expected date, subject to treaty acceptance.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "solas-lost-containers",
+    "title": "SOLAS reporting of lost containers",
+    "category": "Safety & operations",
+    "jurisdiction": "International",
+    "authority": "IMO",
+    "instrument": "SOLAS V/31 and V/32; MSC.550(108)",
+    "legal_status": "amended",
+    "summary": "Amendments to SOLAS and MARPOL introduced mandatory reporting of freight containers lost at sea.",
+    "applicability": "Masters of ships involved in a loss and ships observing drifting containers, with reporting duties that differ by circumstance.",
+    "requirements": "Promptly notify vessels in the vicinity and the nearest coastal State. For an actual loss, also notify the flag State so it can report to IMO. Include the coordinates, number of containers and other prescribed particulars.",
+    "source_url": "https://www.imo.org/en/mediacentre/pressbriefings/pages/raft-of-shipping-rules-in-force-from-1-january-2026.aspx",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "solas-containers",
+        "title": "SOLAS lost-container reporting enters into force",
+        "event_type": "amendment",
+        "event_date": "2026-01-01",
+        "repeats_annually": false,
+        "description": "Coordinate incident reporting under the amended SOLAS and MARPOL provisions.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "imo-biofouling",
+    "title": "IMO biofouling guidelines and proposed framework",
+    "category": "Biosecurity",
+    "jurisdiction": "International",
+    "authority": "IMO",
+    "instrument": "MEPC.378(80) and the IMO work programme",
+    "legal_status": "proposed",
+    "summary": "IMO’s 2023 biofouling guidelines are voluntary. The IMO is developing a separate legally binding framework.",
+    "applicability": "Shipowners and operators managing hull and niche-area fouling. Some flag or port jurisdictions may impose their own requirements.",
+    "requirements": "Use the guidelines to inform biofouling management, inspection, cleaning and records. Follow applicable local rules for in-water cleaning. The proposed IMO framework has no confirmed compliance date.",
+    "source_url": "https://www.imo.org/en/ourwork/environment/pages/biofouling.aspx",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "biofouling-guidance",
+        "title": "IMO adopts revised biofouling guidelines",
+        "event_type": "amendment",
+        "event_date": "2023-07-07",
+        "repeats_annually": false,
+        "description": "The voluntary guidelines were adopted at MEPC 80.",
+        "source_url": null
+      }
+    ]
+  },
+  {
+    "slug": "india-ship-recycling",
+    "title": "India’s ship recycling regulations",
+    "category": "Ship recycling",
+    "jurisdiction": "India",
+    "authority": "Ministry of Ports, Shipping and Waterways",
+    "instrument": "Recycling of Ships Act, 2019 and Regulations, 2026",
+    "legal_status": "in-force",
+    "summary": "India’s ship recycling framework regulates hazardous materials on ships and the authorisation and operation of ship recycling facilities.",
+    "applicability": "Indian-registered ships, ship recycling facilities in India and specified foreign ships entering Indian ports, shipyards or related facilities, subject to statutory exceptions.",
+    "requirements": "Check applicable inventory of hazardous materials, survey and certification obligations. Before recycling, confirm the facility’s authorisation and the ship-specific recycling plan required by the Indian framework.",
+    "source_url": "https://egazette.gov.in/WriteReadData/2026/269345.pdf#page=79",
+    "reviewed_on": "2026-12-23",
+    "events": [
+      {
+        "event_key": "india-act-commencement",
+        "title": "Specified sections of India’s recycling Act commence",
+        "event_type": "implementation",
+        "event_date": "2025-12-24",
+        "repeats_annually": false,
+        "description": "The Gazette brings the sections listed in S.O. 5942(E) into force.",
+        "source_url": "https://egazette.gov.in/WriteReadData/2025/268753.pdf#page=2"
+      },
+      {
+        "event_key": "india-regulations-published",
+        "title": "Ship Recycling Regulations, 2026 Gazette issue",
+        "event_type": "implementation",
+        "event_date": "2026-01-12",
+        "repeats_annually": false,
+        "description": "Date of the Official Gazette issue containing G.S.R. 19(E). The regulations specify commencement on publication.",
+        "source_url": null
+      }
+    ]
+  }
+]

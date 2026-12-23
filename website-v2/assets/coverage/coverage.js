@@ -2,15 +2,18 @@
   'use strict';
   const $=id=>document.getElementById('yc-'+id), root=document.querySelector('#coverage-map');
   if(!root) return;
+  const portKey=p=>p?.wpi!=null?String(p.wpi):String(p?.id||'');
   let ports=[];
-  try{ports=JSON.parse($('ports').textContent).filter(p=>p && p.port && p.country && p.region && Number.isFinite(p.lat)&&Number.isFinite(p.lng));}catch(e){}
+  try{ports=JSON.parse($('ports').textContent).filter(p=>p && p.port && p.country && p.region && Number.isFinite(p.lat)&&Number.isFinite(p.lng)&&!!portKey(p));}catch(e){}
   const cfg={
-    'South Asia':{lat:17,lng:78,sub:'India · Sri Lanka · Bangladesh'},
-    'East & Southeast Asia':{lat:15,lng:113,sub:'China · ASEAN'},
-    'Middle East':{lat:25,lng:54,sub:'Dubai · Oman · Qatar'},
-    'Africa':{lat:0,lng:24,sub:'East, West & Southern Africa'},
-    'Australia':{lat:-25,lng:134,sub:'Australian ports'},
-    'United States':{lat:35,lng:-98,sub:'US ports'}
+    'South Asia':{lat:17,lng:78,sub:'Indian Subcontinent'},
+    'East & Southeast Asia':{lat:15,lng:113,sub:'East Asia · ASEAN'},
+    'Middle East':{lat:25,lng:54,sub:'Arabian Gulf · Middle East'},
+    'Africa':{lat:0,lng:24,sub:'African ports'},
+    'Europe':{lat:48,lng:10,sub:'European ports'},
+    'North America':{lat:35,lng:-98,sub:'USA · Canada · Mexico'},
+    'South & Central America':{lat:-12,lng:-60,sub:'Latin American ports'},
+    'Oceania':{lat:-25,lng:145,sub:'Australia · New Zealand'}
   };
   const regions=[...new Set(ports.map(p=>p.region))];
   const rad=Math.PI/180, clamp=(x,a,b)=>Math.min(b,Math.max(a,x)), delta=(a,b)=>((a-b+540)%360+360)%360-180;
@@ -24,7 +27,7 @@
   for(let lng=-180;lng<180;lng+=15)graticules.push(Array.from({length:91},(_,i)=>vector(-90+i*2,lng)));
   const canvas=$('globe'),ctx=canvas.getContext('2d'),label=$('map-label');
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  let region='',selected=null,view={lat:14,lng:61},W=0,H=0,R=0,CX=0,CY=0,frameId=0,transition=null,spinning=false,drag=null,hits=[],last=0,shown=ports;
+  let region='',country='',selected=null,view={lat:14,lng:61,zoom:1},W=0,H=0,baseR=0,R=0,CX=0,CY=0,frameId=0,transition=null,spinning=false,drag=null,hits=[],last=0,shown=ports;
   const elem=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
   const notify=(name,detail)=>document.dispatchEvent(new CustomEvent(name,{detail}));
   function setSpin(on){
@@ -32,16 +35,53 @@
     $('spin').innerHTML=on?'Ⅱ <span>Pause</span>':'▷ <span>Rotate</span>';
     if(on){transition=null;last=0;requestDraw()}
   }
-  function fly(lat,lng){
+  function fly(lat,lng,zoom=view.zoom){
     setSpin(false);lat=clamp(lat,-78,78);
-    if(motion.matches){transition=null;view={lat,lng};requestDraw();return;}
-    transition={at:performance.now(),from:{...view},lat,lng:view.lng+delta(lng,view.lng)};
+    zoom=clamp(zoom,1,9);
+    if(motion.matches){transition=null;view={lat,lng,zoom};requestDraw();return;}
+    transition={at:performance.now(),from:{...view},lat,lng:view.lng+delta(lng,view.lng),zoom};
     requestDraw();
   }
+  // Fit every matching marker inside the view, with padding, using the same
+  // orthographic projection as render(). Spherical mean avoids dateline jumps.
+  function focus(matches,fallback={lat:14,lng:61}){
+    if(!matches.length){fly(fallback.lat,fallback.lng,1);return;}
+    const vs=matches.map(p=>vector(p.lat,p.lng)),v=vs.reduce((a,b)=>a.map((x,i)=>x+b[i]),[0,0,0]);
+    const norm=Math.hypot(...v);
+    const lat=norm>1e-8?Math.atan2(v[2],Math.hypot(v[0],v[1]))/rad:fallback.lat;
+    const lng=norm>1e-8?Math.atan2(v[1],v[0])/rad:fallback.lng;
+    const a=clamp(lat,-78,78)*rad,b=lng*rad,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b);
+    let maxX=0,maxY=0,back=false;
+    for(const p of vs){
+      const h=cb*p[0]+sb*p[1],x=-sb*p[0]+cb*p[1],y=ca*p[2]-sa*h,z=ca*h+sa*p[2];
+      maxX=Math.max(maxX,Math.abs(x));maxY=Math.max(maxY,Math.abs(y));if(z<=0)back=true;
+    }
+    const r=baseR||Math.min((W||600)*.425,((H||600)-78)*.465);
+    const zoom=back?1:clamp(Math.min((W||600)*.39/(r*Math.max(maxX,.02)),(H||600)*.35/(r*Math.max(maxY,.02))),1,5);
+    fly(lat,lng,zoom);
+  }
+  function stepZoom(dir){
+    const current=transition?.zoom??view.zoom;
+    // Finish neither the old zoom nor the old pan; zoom about the current center.
+    fly(view.lat,view.lng,clamp(current*Math.pow(1.38,dir),1,9));
+  }
+  const tools=$('spin').parentElement;
+  function zoomButton(id,mark,description,dir){
+    const button=elem('button',mark);button.type='button';button.id='yc-'+id;
+    button.title=description;button.setAttribute('aria-label',description);
+    button.addEventListener('click',()=>stepZoom(dir));tools.insertBefore(button,$('reset'));
+    return button;
+  }
+  const zoomOut=zoomButton('zoom-out','−','Zoom out',-1),zoomIn=zoomButton('zoom-in','+','Zoom in',1);
+  const zoomLevel=elem('span','1×','yc-zoom-value');zoomLevel.setAttribute('aria-hidden','true');
+  zoomLevel.style.cssText='color:#b1e1e7;font-size:12px;align-self:center;white-space:nowrap';
+  tools.insertBefore(zoomLevel,$('reset'));
+  const hint=root.querySelector('.yc-hint');
+  if(hint)hint.textContent='↔ Drag to explore · + / − to zoom · Select a port';
   function readout(){
-    $('region-label').textContent=selected?selected.port:region||'Explore the world';
-    $('region-desc').textContent=selected?selected.country+' · Reference port':region?((cfg[region]||{}).sub||'Explore reference ports'):'Choose a region below to turn the globe.';
-    const linkText=selected?'View port profile':region?'Explore regional ports':'Explore all ports';
+    $('region-label').textContent=selected?selected.port:country||region||'Explore the world';
+    $('region-desc').textContent=selected?selected.country+' · Reference port':country?(shown.length?shown.length+' mapped reference '+(shown.length===1?'port':'ports'):'No mapped reference ports yet'):region?shown.length+' mapped reference ports · '+((cfg[region]||{}).sub||'Explore reference ports'):'Choose a region below to turn the globe.';
+    const linkText=selected?'View port profile':country?'Explore country ports':region?'Explore regional ports':'Explore all ports';
     $('explore-text').textContent=linkText;$('mobile-explore').textContent=linkText;
     for(const b of $('regions').querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.region===region));
   }
@@ -51,30 +91,38 @@
     b.addEventListener('click',()=>setRegion(name));
     $('regions').append(b);
   }
-  function update(){shown=region?ports.filter(p=>p.region===region):ports;readout();requestDraw()}
+  function update(){shown=country?ports.filter(p=>p.country===country):region?ports.filter(p=>p.region===region):ports;readout();requestDraw()}
   function setRegion(name,emit=true){
-    region=name;selected=null;
+    region=name;country='';selected=null;
     const p=ports.find(x=>x.region===name),dest=cfg[name]||p||{lat:14,lng:61};
-    fly(dest.lat,dest.lng);update();
+    if(name)focus(ports.filter(p=>p.region===name),dest);else fly(dest.lat,dest.lng,1);update();
     if(emit)notify('ymr:globe-region',{region:name});
   }
   function pick(port,emit=true){
-    selected=port;region=port.region;
-    fly(port.lat,port.lng);update();
-    if(emit)notify('ymr:globe-port',{wpi:port.wpi,region:port.region});
+    selected=port;region=port.region;if(emit||country!==port.country)country='';
+    fly(port.lat,port.lng,Math.max(4,transition?.zoom??view.zoom));update();
+    if(emit)notify('ymr:globe-port',{wpi:port.wpi,portId:portKey(port),region:port.region});
   }
   document.addEventListener('ymr:directory-port',e=>{
-    const port=ports.find(p=>String(p.wpi)===String(e.detail?.wpi));
+    const key=e.detail?.portId??e.detail?.wpi;
+    const port=key==null?null:ports.find(p=>portKey(p)===String(key));
     if(port)pick(port,false);
   });
   document.addEventListener('ymr:directory-clear-region',()=>setRegion('',false));
+  document.addEventListener('ymr:directory-country',e=>{
+    country=String(e.detail?.country||'');region='';selected=null;
+    if(!country){setRegion('',false);return;}
+    const matches=ports.filter(p=>p.country===country);
+    if(matches.length)focus(matches);else setSpin(false);
+    update();
+  });
   $('reset').onclick=()=>setRegion('');
   $('spin').onclick=()=>setSpin(!spinning);
   function size(){
     if(!ctx)return;
     const box=canvas.getBoundingClientRect();W=box.width;H=box.height;if(W<1||H<1)return;
     const dpr=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(W*dpr);canvas.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
-    R=Math.max(20,Math.min(W*.425,(H-78)*.465));CX=W*.5;CY=H*.5-2;requestDraw();
+    baseR=Math.max(20,Math.min(W*.425,(H-78)*.465));R=baseR*view.zoom;CX=W*.5;CY=H*.5-2;requestDraw();
   }
   function requestDraw(){if(ctx&&!frameId)frameId=requestAnimationFrame(render)}
   function render(now){
@@ -83,8 +131,12 @@
       const t=clamp((now-transition.at)/940,0,1),e=1-Math.pow(1-t,3);
       view.lat=transition.from.lat+(transition.lat-transition.from.lat)*e;
       view.lng=transition.from.lng+(transition.lng-transition.from.lng)*e;
+      view.zoom=transition.from.zoom+(transition.zoom-transition.from.zoom)*e;
       if(t===1)transition=null;
     }else if(spinning){if(last)view.lng+=Math.min(now-last,50)*.009;last=now;}
+    R=baseR*view.zoom;
+    zoomLevel.textContent=view.zoom.toFixed(1).replace(/\.0$/,'')+'×';
+    zoomOut.disabled=view.zoom<=1.001&&!transition;zoomIn.disabled=view.zoom>=8.999&&!transition;
     const a=view.lat*rad,b=view.lng*rad,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b);
     function project(v){
       const h=cb*v[0]+sb*v[1],x=-sb*v[0]+cb*v[1],y=ca*v[2]-sa*h,z=ca*h+sa*v[2];
@@ -113,23 +165,24 @@
     for(const line of graticules){let prev=false;for(const v of line){const o=project(v);if(o.z<0){prev=false;continue}if(prev)ctx.lineTo(o.x,o.y);else ctx.moveTo(o.x,o.y);prev=true}}
     ctx.stroke();
     const bucket=[[],[],[],[],[]];
-    for(const v of land){const o=project(v);if(o.z<=0)continue;bucket[Math.min(4,Math.floor(o.z*5))].push(o);}
+    for(const v of land){const o=project(v);if(o.z<=0||o.x< -3||o.x>W+3||o.y< -3||o.y>H+3)continue;bucket[Math.min(4,Math.floor(o.z*5))].push(o);}
     const colors=['#347286','#4d91a4','#65a8bb','#83c8d6','#b1e1e7'];
-    for(let i=0;i<bucket.length;i++){ctx.fillStyle=colors[i];ctx.beginPath();for(const o of bucket[i]){const s=clamp(R*.0041,.8,1.65)*(.65+.35*o.z);ctx.moveTo(o.x+s,o.y);ctx.arc(o.x,o.y,s,0,Math.PI*2)}ctx.fill()}
+    for(let i=0;i<bucket.length;i++){ctx.fillStyle=colors[i];ctx.beginPath();for(const o of bucket[i]){const s=clamp(baseR*.0041,.8,1.65)*(.65+.35*o.z);ctx.moveTo(o.x+s,o.y);ctx.arc(o.x,o.y,s,0,Math.PI*2)}ctx.fill()}
     hits=[];
-    const filtered=new Set(shown);
+    const filtered=new Set(shown), dense=shown.length>100;
     for(const n of nodes){
-      const o=project(n.v);if(o.z<.025)continue;
+      const o=project(n.v);if(o.z<.025||o.x< -15||o.x>W+15||o.y< -15||o.y>H+15)continue;
       const active=filtered.has(n.p),chosen=selected===n.p;
-      circle(o.x,o.y,active?3.1:1.9);ctx.fillStyle=active?'#77eeff':'#81b5c96a';ctx.fill();
-      if(active){circle(o.x,o.y,6);ctx.strokeStyle='#69e5ff60';ctx.lineWidth=1;ctx.stroke();hits.push({...o,p:n.p});}
+      if(!active&&view.zoom>1.35)continue;
+      circle(o.x,o.y,active?(dense||view.zoom>1.5?2.35:3.1):1.6);ctx.fillStyle=active?'#77eeff':'#81b5c94a';ctx.fill();
+      if(active){circle(o.x,o.y,dense||view.zoom>1.5?4.1:6);ctx.strokeStyle='#69e5ff60';ctx.lineWidth=1;ctx.stroke();hits.push({...o,p:n.p});}
       if(chosen){circle(o.x,o.y,10);ctx.strokeStyle='#e2ffff';ctx.stroke();circle(o.x,o.y,15);ctx.strokeStyle='#6ee6ff50';ctx.stroke();}
     }
     ctx.restore();
     circle(CX,CY,R);ctx.strokeStyle='#87dff288';ctx.lineWidth=1.2;ctx.stroke();
     if(selected){
       const pos=project(vector(selected.lat,selected.lng));label.textContent=selected.port+' · '+selected.country;
-      label.hidden=pos.z<=.05;
+      label.hidden=pos.z<=.05||pos.x<0||pos.x>W||pos.y<0||pos.y>H;
       if(!label.hidden){
         const left=clamp(pos.x+15,5,W-label.offsetWidth-5),top=clamp(pos.y-36,54,H-label.offsetHeight-34);
         label.style.left=left+'px';label.style.top=top+'px';
@@ -137,6 +190,14 @@
     }else label.hidden=true;
     if(transition||spinning)requestDraw();
   }
+  canvas.tabIndex=0;
+  canvas.addEventListener('keydown',e=>{
+    if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();stepZoom(e.key==='-'?-1:1);}
+  });
+  canvas.addEventListener('wheel',e=>{
+    if(!e.ctrlKey&&!e.altKey)return;
+    e.preventDefault();stepZoom(e.deltaY<0?1:-1);
+  },{passive:false});
   canvas.addEventListener('pointerdown',e=>{
     if(e.button!==0)return;setSpin(false);transition=null;drag={x:e.clientX,y:e.clientY,lat:view.lat,lng:view.lng,id:e.pointerId,moved:false};canvas.setPointerCapture(e.pointerId);
   });
@@ -153,6 +214,6 @@
   canvas.addEventListener('pointercancel',()=>{drag=null;canvas.classList.remove('dragging')});
   if(ctx){if('ResizeObserver' in window)new ResizeObserver(size).observe(canvas);else addEventListener('resize',size);size();}
   const queryPort=new URLSearchParams(location.search).get('port');
-  const initial=queryPort&&ports.find(p=>String(p.wpi)===queryPort);
+  const initial=queryPort&&ports.find(p=>portKey(p)===queryPort);
   if(initial)pick(initial,false);else update();
 })();

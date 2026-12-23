@@ -18,6 +18,12 @@ $navGlobalPages = [
 $navGlobalLinks = [];
 $navCurrentGlobalPage = null;
 $navCurrentScript = isset($_SERVER['SCRIPT_FILENAME']) ? realpath($_SERVER['SCRIPT_FILENAME']) : false;
+$navRegulatoryPage = 'regulatory-intelligence.php';
+$navRegulatoryFile = realpath(__DIR__ . '/../' . $navRegulatoryPage);
+$navCurrentRegulatory = $navRegulatoryFile !== false && $navRegulatoryFile === $navCurrentScript;
+$navIndustryNewsPage = 'maritime-industry-news.php';
+$navIndustryNewsFile = realpath(__DIR__ . '/../' . $navIndustryNewsPage);
+$navCurrentIndustryNews = $navIndustryNewsFile !== false && $navIndustryNewsFile === $navCurrentScript;
 foreach ($navGlobalPages as $file => $name) {
     $destination = dirname(__DIR__) . '/' . $file;
     $available = is_file($destination);
@@ -40,14 +46,26 @@ $navMenus = [
         ],
     ],
     'Services' => [
-        'Additional Services' => [['ROB Survey', null], ['On-Hire / Off-Hire Survey', null], ['Draft Survey', null], ['Vessel Condition Survey', null], ['Other Marine Services', null]],
+        'Additional Services' => [
+            ['ROB Survey', 'service.php?service=rob-survey'],
+            ['On-Hire / Off-Hire Survey', 'service.php#ys-group-charter'],
+            ['Draft Survey', 'service.php?service=draft-survey'],
+            ['Vessel Condition Survey', 'service.php?service=condition-survey'],
+            ['Other Marine Services', 'service.php#ys-group-other'],
+        ],
     ],
     'Global Presence' => [
         'Our Network' => $navGlobalLinks,
     ],
     'News & Insights' => [
-        'YMR Newsroom' => [['What’s New at YMR', null], ['YMR in Action', null], ['Events & Partnerships', null], ['Company Milestones', null], ['Case Studies', null]],
-        'Maritime Intelligence' => [['Regulatory Tracker', null], ['Regulatory Calendar', null], ['Maritime Industry News', null]],
+        'YMR Newsroom' => [
+            ['What’s New at YMR', 'newsroom.php?category=whats-new#nr-stories'],
+            ['YMR in Action', 'newsroom.php?category=in-action#nr-stories'],
+            ['Events & Partnerships', 'newsroom.php?category=events-partnerships#nr-stories'],
+            ['Company Milestones', 'newsroom.php?category=milestones#nr-stories'],
+            ['Case Studies', 'newsroom.php?category=case-studies#nr-stories'],
+        ],
+        'Maritime Intelligence' => [['Regulatory Intelligence', $navRegulatoryPage], ['Maritime Industry News', $navIndustryNewsPage]],
     ],
     'Resource Centre' => [
         'Knowledge Library' => [['Technical Articles', null], ['Survey Guides', null], ['Infographics', null], ['Sample Survey Reports', null], ['Brochures & Downloads', null]],
@@ -71,10 +89,14 @@ $navMenus = [
                 $navId++;
                 $isService = $label === 'Services';
                 $isMega = $isService || count($groups) > 1;
-                $isCurrentGlobalMenu = $label === 'Global Presence' && $navCurrentGlobalPage !== null;
+                $navCurrentPath = match ($label) {
+                    'Global Presence' => $navCurrentGlobalPage,
+                    'News & Insights' => $navCurrentRegulatory ? $navRegulatoryPage : ($navCurrentIndustryNews ? $navIndustryNewsPage : null),
+                    default => null,
+                };
             ?>
                 <div class="nav-item<?= $isMega ? ' nav-mega' : '' ?>">
-                    <button class="nav-trigger<?= $isCurrentGlobalMenu ? ' is-current' : '' ?>" type="button" aria-expanded="false" aria-controls="menu-<?= $navId ?>"><?= htmlspecialchars($label) ?> <span class="nav-chevron" aria-hidden="true"></span></button>
+                    <button class="nav-trigger<?= $navCurrentPath !== null ? ' is-current' : '' ?>" type="button" aria-expanded="false" aria-controls="menu-<?= $navId ?>"><?= htmlspecialchars($label) ?> <span class="nav-chevron" aria-hidden="true"></span></button>
                     <div class="nav-panel<?= $isService ? ' service-menu' : '' ?>" id="menu-<?= $navId ?>" hidden>
                         <div class="nav-panel-inner<?= $isService ? ' service-menu-inner' : '' ?>">
                             <?php if ($isService): ?>
@@ -100,7 +122,7 @@ $navMenus = [
                                     <p class="menu-heading"><?= htmlspecialchars($heading) ?></p>
                                     <?php foreach ($entries as [$name, $path]): ?>
                                         <?php if ($path !== null): ?>
-                                            <a class="nav-sub-link" href="<?= $navUrl($path) ?>"<?= $label === 'About Us' ? ' data-about-section' : '' ?><?= $isCurrentGlobalMenu && $path === $navCurrentGlobalPage ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($name) ?> <span aria-hidden="true">→</span></a>
+                                            <a class="nav-sub-link" href="<?= $navUrl($path) ?>"<?= $label === 'About Us' ? ' data-about-section' : '' ?><?= $path === $navCurrentPath ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($name) ?> <span aria-hidden="true">→</span></a>
                                         <?php else: ?>
                                             <span class="planned-link" title="Page planned for a later stage"><?= htmlspecialchars($name) ?></span>
                                         <?php endif; ?>

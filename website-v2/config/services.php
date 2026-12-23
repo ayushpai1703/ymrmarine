@@ -86,7 +86,15 @@ $catalogue = [
         'source' => 'https://ymrmarine.com/service.php?slug=cargo-survey',
     ],
 ];
-
+foreach ((require __DIR__ . '/fuel-specialists.php') as $slug => $record) {
+    $catalogue[$slug] = $record;
+}
+foreach ((require __DIR__ . '/cargo-specialists.php') as $slug => $record) {
+    $catalogue[$slug] = $record;
+}
+foreach ((require __DIR__ . '/remaining-specialists.php') as $slug => $record) {
+    $catalogue[$slug] = $record;
+}
 // Add directory entries as lightweight detail pages; do not invent specific methods,
 // turnaround times or credentials. Expand their content once operations approves it.
 foreach ((require __DIR__ . '/service-directory.php') as $groupKey => $group) {

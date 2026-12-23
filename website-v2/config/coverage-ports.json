@@ -6,9 +6,18 @@
     "lat": 18.967,
     "lng": 72.867,
     "aliases": [
-      "Bombay"
+      "Bombay",
+      "MUMBAI ANCHORAGE",
+      "MUMBAI PORT"
     ],
-    "wpi": 48840
+    "wpi": 48840,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Jawaharlal Nehru Port",
@@ -19,9 +28,18 @@
     "aliases": [
       "Nhava Sheva",
       "JNPT",
-      "JNPA"
+      "JNPA",
+      "MUMBAI (NHAVA SHEVA/JNPT)",
+      "MUMBAI (NHAVA SHEVA/JNPT) ANCHORAGE"
     ],
-    "wpi": 48845
+    "wpi": 48845,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Mundra",
@@ -29,8 +47,18 @@
     "region": "South Asia",
     "lat": 22.728,
     "lng": 69.707,
-    "aliases": [],
-    "wpi": 48617
+    "aliases": [
+      "MUNDRA ANCHORAGE",
+      "MUNDRA PORT"
+    ],
+    "wpi": 48617,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Deendayal (Kandla)",
@@ -38,8 +66,21 @@
     "region": "South Asia",
     "lat": 23.033,
     "lng": 70.217,
-    "aliases": [],
-    "wpi": 48630
+    "aliases": [
+      "KANDLA ANCHORAGE",
+      "KANDLA OPL",
+      "KANDLA OPL ANCHORAGE",
+      "KANDLA PORT"
+    ],
+    "wpi": 48630,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port",
+      "OPL"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Hazira",
@@ -47,8 +88,18 @@
     "region": "South Asia",
     "lat": 21.083,
     "lng": 72.633,
-    "aliases": [],
-    "wpi": 48790
+    "aliases": [
+      "HAZIRA",
+      "HAZIRA ANCHORAGE"
+    ],
+    "wpi": 48790,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Pipavav",
@@ -57,7 +108,11 @@
     "lat": 20.917,
     "lng": 71.517,
     "aliases": [],
-    "wpi": 48730
+    "wpi": 48730,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Dahej",
@@ -65,8 +120,18 @@
     "region": "South Asia",
     "lat": 21.7,
     "lng": 72.533,
-    "aliases": [],
-    "wpi": 48674
+    "aliases": [
+      "DAHEJ",
+      "DAHEJ ANCHORAGE"
+    ],
+    "wpi": 48674,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Mormugao",
@@ -77,7 +142,11 @@
     "aliases": [
       "Marmagao"
     ],
-    "wpi": 48970
+    "wpi": 48970,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "New Mangalore",
@@ -85,8 +154,19 @@
     "region": "South Asia",
     "lat": 12.917,
     "lng": 74.817,
-    "aliases": [],
-    "wpi": 49030
+    "aliases": [
+      "NEW MANGALORE",
+      "NEW MANGALORE ANCHORAGE",
+      "NEW MANGALORE PORT"
+    ],
+    "wpi": 49030,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Kochi",
@@ -95,9 +175,20 @@
     "lat": 9.967,
     "lng": 76.233,
     "aliases": [
-      "Cochin"
+      "Cochin",
+      "COCHIN ANCHORAGE",
+      "COCHIN PORT",
+      "KOCHIN",
+      "KOCHIN ANCHORAGE"
     ],
-    "wpi": 49130
+    "wpi": 49130,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "V.O. Chidambaranar",
@@ -107,9 +198,18 @@
     "lng": 78.167,
     "aliases": [
       "Tuticorin",
-      "Thoothukudi"
+      "Thoothukudi",
+      "TUTICORIN ANCHORAGE",
+      "TUTICORIN PORT"
     ],
-    "wpi": 49320
+    "wpi": 49320,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Chennai",
@@ -118,9 +218,18 @@
     "lat": 13.1,
     "lng": 80.3,
     "aliases": [
-      "Madras"
+      "Madras",
+      "CHENNAI ANCHORAGE",
+      "CHENNAI PORT"
     ],
-    "wpi": 49450
+    "wpi": 49450,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Kamarajar",
@@ -129,9 +238,18 @@
     "lat": 13.261,
     "lng": 80.343,
     "aliases": [
-      "Ennore"
+      "Ennore",
+      "ENNORE ANCHORAGE",
+      "ENNORE PORT"
     ],
-    "wpi": 49454
+    "wpi": 49454,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Visakhapatnam",
@@ -140,9 +258,20 @@
     "lat": 17.683,
     "lng": 83.3,
     "aliases": [
-      "Vizag"
+      "Vizag",
+      "VISAKHAPATNAM ANCHORAGE",
+      "VISAKHAPATNAM PORT",
+      "VIZAG",
+      "VIZAG ANCHORAGE"
     ],
-    "wpi": 49480
+    "wpi": 49480,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Paradip",
@@ -150,8 +279,18 @@
     "region": "South Asia",
     "lat": 20.267,
     "lng": 86.683,
-    "aliases": [],
-    "wpi": 49535
+    "aliases": [
+      "PARADIP ANCHORAGE",
+      "PARADIP PORT"
+    ],
+    "wpi": 49535,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Haldia Port",
@@ -159,8 +298,18 @@
     "region": "South Asia",
     "lat": 22.017,
     "lng": 88.083,
-    "aliases": [],
-    "wpi": 49555
+    "aliases": [
+      "HALDIA",
+      "HALDIA ANCHORAGE"
+    ],
+    "wpi": 49555,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Kolkata",
@@ -169,9 +318,18 @@
     "lat": 22.55,
     "lng": 88.333,
     "aliases": [
-      "Calcutta"
+      "Calcutta",
+      "KOLKATA ANCHORAGE",
+      "KOLKATA PORT"
     ],
-    "wpi": 49560
+    "wpi": 49560,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Chattogram",
@@ -180,9 +338,20 @@
     "lat": 22.317,
     "lng": 91.817,
     "aliases": [
-      "Chittagong"
+      "Chittagong",
+      "CHATTOGRAM ANCHORAGE",
+      "CHATTOGRAM PORT",
+      "CHITTAGONG",
+      "CHITTAGONG ANCHORAGE"
     ],
-    "wpi": 49590
+    "wpi": 49590,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Mongla",
@@ -190,8 +359,18 @@
     "region": "South Asia",
     "lat": 22.467,
     "lng": 89.6,
-    "aliases": [],
-    "wpi": 49580
+    "aliases": [
+      "MONGLA ANCHORAGE",
+      "MONGLA PORT"
+    ],
+    "wpi": 49580,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Colombo",
@@ -199,8 +378,18 @@
     "region": "South Asia",
     "lat": 6.95,
     "lng": 79.85,
-    "aliases": [],
-    "wpi": 49240
+    "aliases": [
+      "COLOMBO ANCHORAGE",
+      "COLOMBO PORT"
+    ],
+    "wpi": 49240,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Hambantota",
@@ -208,8 +397,18 @@
     "region": "South Asia",
     "lat": 6.117,
     "lng": 81.133,
-    "aliases": [],
-    "wpi": 49255
+    "aliases": [
+      "HAMBANTOTA ANCHORAGE",
+      "HAMBANTOTA PORT"
+    ],
+    "wpi": 49255,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Trincomalee",
@@ -217,8 +416,18 @@
     "region": "South Asia",
     "lat": 8.55,
     "lng": 81.217,
-    "aliases": [],
-    "wpi": 49290
+    "aliases": [
+      "TRINCOMALEE",
+      "TRINCOMALEE ANCHORAGE"
+    ],
+    "wpi": 49290,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Port Klang",
@@ -227,9 +436,18 @@
     "lat": 3.0,
     "lng": 101.4,
     "aliases": [
-      "Kelang"
+      "Kelang",
+      "PORT KLANG",
+      "PORT KLANG ANCHORAGE"
     ],
-    "wpi": 49930
+    "wpi": 49930,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Tanjung Pelepas",
@@ -237,8 +455,18 @@
     "region": "East & Southeast Asia",
     "lat": 1.35,
     "lng": 103.55,
-    "aliases": [],
-    "wpi": 51587
+    "aliases": [
+      "TANJUNG PELEPAS ANCHORAGE",
+      "TANJUNG PELEPAS PORT"
+    ],
+    "wpi": 51587,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Bintulu Port",
@@ -247,7 +475,11 @@
     "lat": 3.267,
     "lng": 113.067,
     "aliases": [],
-    "wpi": 51585
+    "wpi": 51585,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Keppel Harbour",
@@ -256,9 +488,19 @@
     "lat": 1.283,
     "lng": 103.85,
     "aliases": [
-      "Singapore"
+      "Singapore",
+      "PORT OF SINGAPORE",
+      "SINGAPORE ANCHORAGE",
+      "SINGAPORE PORT"
     ],
-    "wpi": 50000
+    "wpi": 50000,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Jurong Island",
@@ -266,8 +508,18 @@
     "region": "East & Southeast Asia",
     "lat": 1.283,
     "lng": 103.733,
-    "aliases": [],
-    "wpi": 50017
+    "aliases": [
+      "JURONG ANCHORAGE",
+      "JURONG PORT"
+    ],
+    "wpi": 50017,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Jakarta",
@@ -276,9 +528,18 @@
     "lat": -6.1,
     "lng": 106.883,
     "aliases": [
-      "Tanjung Priok"
+      "Tanjung Priok",
+      "TANJUNG PRIOK ANCHORAGE (JAKARTA)",
+      "TANJUNG PRIOK PORT (JAKARTA)"
     ],
-    "wpi": 50970
+    "wpi": 50970,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Surabaya",
@@ -287,9 +548,18 @@
     "lat": -7.2,
     "lng": 112.733,
     "aliases": [
-      "Tanjung Perak"
+      "Tanjung Perak",
+      "TANJUNG PERAK ANCHORAGE (SURABAYA)",
+      "TANJUNG PERAK PORT (SURABAYA)"
     ],
-    "wpi": 51130
+    "wpi": 51130,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Belawan",
@@ -297,8 +567,18 @@
     "region": "East & Southeast Asia",
     "lat": 3.783,
     "lng": 98.683,
-    "aliases": [],
-    "wpi": 50730
+    "aliases": [
+      "BELAWAN ANCHORAGE",
+      "BELAWAN PORT"
+    ],
+    "wpi": 50730,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Manila",
@@ -306,8 +586,18 @@
     "region": "East & Southeast Asia",
     "lat": 14.583,
     "lng": 120.967,
-    "aliases": [],
-    "wpi": 58370
+    "aliases": [
+      "MANILA ANCHORAGE",
+      "MANILA PORT"
+    ],
+    "wpi": 58370,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Cebu",
@@ -315,8 +605,18 @@
     "region": "East & Southeast Asia",
     "lat": 10.3,
     "lng": 123.9,
-    "aliases": [],
-    "wpi": 58960
+    "aliases": [
+      "CEBU ANCHORAGE",
+      "CEBU PORT"
+    ],
+    "wpi": 58960,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Davao",
@@ -325,7 +625,11 @@
     "lat": 7.067,
     "lng": 125.617,
     "aliases": [],
-    "wpi": 59430
+    "wpi": 59430,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Shanghai",
@@ -333,8 +637,18 @@
     "region": "East & Southeast Asia",
     "lat": 31.217,
     "lng": 121.5,
-    "aliases": [],
-    "wpi": 59970
+    "aliases": [
+      "SHANGHAI ANCHORAGE",
+      "SHANGHAI PORT"
+    ],
+    "wpi": 59970,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Ningbo",
@@ -343,7 +657,11 @@
     "lat": 29.883,
     "lng": 121.55,
     "aliases": [],
-    "wpi": 59940
+    "wpi": 59940,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Qingdao",
@@ -351,8 +669,18 @@
     "region": "East & Southeast Asia",
     "lat": 36.033,
     "lng": 120.267,
-    "aliases": [],
-    "wpi": 60140
+    "aliases": [
+      "QINGDAO ANCHORAGE",
+      "QINGDAO PORT"
+    ],
+    "wpi": 60140,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Tianjin",
@@ -360,8 +688,18 @@
     "region": "East & Southeast Asia",
     "lat": 38.967,
     "lng": 117.833,
-    "aliases": [],
-    "wpi": 60190
+    "aliases": [
+      "TIANJIN ANCHORAGE",
+      "TIANJIN PORT"
+    ],
+    "wpi": 60190,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Shekou",
@@ -370,9 +708,18 @@
     "lat": 22.467,
     "lng": 113.867,
     "aliases": [
-      "Shenzhen"
+      "Shenzhen",
+      "SHENZHEN ANCHORAGE",
+      "SHENZHEN PORT"
     ],
-    "wpi": 57777
+    "wpi": 57777,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Jebel Ali",
@@ -383,9 +730,18 @@
     "aliases": [
       "Dubai",
       "Jabal Ali",
-      "UAE"
+      "UAE",
+      "JEBEL ALI ANCHORAGE",
+      "JEBEL ALI PORT"
     ],
-    "wpi": 48276
+    "wpi": 48276,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Dubai",
@@ -397,7 +753,11 @@
       "Dubayy",
       "UAE"
     ],
-    "wpi": 48275
+    "wpi": 48275,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Salalah",
@@ -406,9 +766,18 @@
     "lat": 16.951,
     "lng": 54.029,
     "aliases": [
-      "Mina Raysut"
+      "Mina Raysut",
+      "PORT OF SALALAH",
+      "SALALAH ANCHORAGE"
     ],
-    "wpi": 48230
+    "wpi": 48230,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Sohar",
@@ -416,8 +785,18 @@
     "region": "Middle East",
     "lat": 24.517,
     "lng": 56.633,
-    "aliases": [],
-    "wpi": 48257
+    "aliases": [
+      "SOHAR",
+      "SOHAR ANCHORAGE"
+    ],
+    "wpi": 48257,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Duqm",
@@ -425,8 +804,18 @@
     "region": "Middle East",
     "lat": 19.673,
     "lng": 57.717,
-    "aliases": [],
-    "wpi": 48235
+    "aliases": [
+      "DUQM",
+      "DUQM ANCHORAGE"
+    ],
+    "wpi": 48235,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Doha",
@@ -434,8 +823,18 @@
     "region": "Middle East",
     "lat": 25.283,
     "lng": 51.533,
-    "aliases": [],
-    "wpi": 48290
+    "aliases": [
+      "DOHA",
+      "DOHA ANCHORAGE"
+    ],
+    "wpi": 48290,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Hamad",
@@ -443,8 +842,18 @@
     "region": "Middle East",
     "lat": 25.017,
     "lng": 51.6,
-    "aliases": [],
-    "wpi": 48288
+    "aliases": [
+      "HAMAD ANCHORAGE",
+      "HAMAD PORT"
+    ],
+    "wpi": 48288,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Ras Laffan",
@@ -453,7 +862,11 @@
     "lat": 25.917,
     "lng": 51.583,
     "aliases": [],
-    "wpi": 48297
+    "wpi": 48297,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Mombasa",
@@ -461,8 +874,18 @@
     "region": "Africa",
     "lat": -4.067,
     "lng": 39.667,
-    "aliases": [],
-    "wpi": 47100
+    "aliases": [
+      "MOMBASA ANCHORAGE",
+      "MOMBASA PORT"
+    ],
+    "wpi": 47100,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Durban",
@@ -470,8 +893,18 @@
     "region": "Africa",
     "lat": -29.867,
     "lng": 31.067,
-    "aliases": [],
-    "wpi": 46850
+    "aliases": [
+      "DURBAN ANCHORAGE",
+      "PORT OF DURBAN"
+    ],
+    "wpi": 46850,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Dar es Salaam",
@@ -479,8 +912,18 @@
     "region": "Africa",
     "lat": -6.817,
     "lng": 39.3,
-    "aliases": [],
-    "wpi": 47010
+    "aliases": [
+      "DAR ES SALAAM",
+      "DAR ES SALAAM ANCHORAGE"
+    ],
+    "wpi": 47010,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Djibouti",
@@ -489,7 +932,11 @@
     "lat": 11.6,
     "lng": 43.133,
     "aliases": [],
-    "wpi": 47850
+    "wpi": 47850,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Cape Town",
@@ -497,8 +944,18 @@
     "region": "Africa",
     "lat": -33.917,
     "lng": 18.417,
-    "aliases": [],
-    "wpi": 46770
+    "aliases": [
+      "CAPE TOWN ANCHORAGE",
+      "PORT OF CAPE TOWN"
+    ],
+    "wpi": 46770,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Tema",
@@ -506,8 +963,18 @@
     "region": "Africa",
     "lat": 5.632,
     "lng": 0.016,
-    "aliases": [],
-    "wpi": 46070
+    "aliases": [
+      "TEMA",
+      "TEMA ANCHORAGE"
+    ],
+    "wpi": 46070,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Lagos",
@@ -516,96 +983,171 @@
     "lat": 6.4,
     "lng": 3.4,
     "aliases": [],
-    "wpi": 46130
+    "wpi": 46130,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Fremantle",
     "country": "Australia",
-    "region": "Australia",
+    "region": "Oceania",
     "lat": -32.05,
     "lng": 115.75,
-    "aliases": [],
-    "wpi": 54520
+    "aliases": [
+      "FREMANTLE ANCHORAGE",
+      "PORT OF FREMANTLE"
+    ],
+    "wpi": 54520,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Brisbane",
     "country": "Australia",
-    "region": "Australia",
+    "region": "Oceania",
     "lat": -27.4,
     "lng": 153.152,
-    "aliases": [],
-    "wpi": 53490
+    "aliases": [
+      "BRISBANE ANCHORAGE",
+      "PORT OF BRISBANE"
+    ],
+    "wpi": 53490,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Port Hedland",
     "country": "Australia",
-    "region": "Australia",
+    "region": "Oceania",
     "lat": -20.319,
     "lng": 118.572,
     "aliases": [],
-    "wpi": 54620
+    "wpi": 54620,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Melbourne",
     "country": "Australia",
-    "region": "Australia",
+    "region": "Oceania",
     "lat": -37.833,
     "lng": 144.967,
-    "aliases": [],
-    "wpi": 54030
+    "aliases": [
+      "MELBOURNE ANCHORAGE",
+      "PORT OF MELBOURNE"
+    ],
+    "wpi": 54030,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Sydney",
     "country": "Australia",
-    "region": "Australia",
+    "region": "Oceania",
     "lat": -33.867,
     "lng": 151.2,
-    "aliases": [],
-    "wpi": 53650
+    "aliases": [
+      "PORT OF SYDNEY",
+      "SYDNEY ANCHORAGE"
+    ],
+    "wpi": 53650,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Houston",
     "country": "United States",
-    "region": "United States",
+    "region": "North America",
     "lat": 29.75,
     "lng": -95.283,
     "aliases": [
       "US",
       "USA",
-      "America"
+      "America",
+      "HOUSTON ANCHORAGE",
+      "PORT OF HOUSTON"
     ],
-    "wpi": 9240
+    "wpi": 9240,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "New Orleans",
     "country": "United States",
-    "region": "United States",
+    "region": "North America",
     "lat": 29.95,
     "lng": -90.05,
     "aliases": [
       "US",
       "USA",
-      "America"
+      "America",
+      "NEW ORLEANS",
+      "NEW ORLEANS ANCHORAGE"
     ],
-    "wpi": 8860
+    "wpi": 8860,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Savannah",
     "country": "United States",
-    "region": "United States",
+    "region": "North America",
     "lat": 32.083,
     "lng": -81.083,
     "aliases": [
       "US",
       "USA",
-      "America"
+      "America",
+      "PORT OF SAVANNAH",
+      "SAVANNAH ANCHORAGE"
     ],
-    "wpi": 8530
+    "wpi": 8530,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Seattle",
     "country": "United States",
-    "region": "United States",
+    "region": "North America",
     "lat": 47.6,
     "lng": -122.333,
     "aliases": [
@@ -613,32 +1155,5201 @@
       "USA",
       "America"
     ],
-    "wpi": 17730
+    "wpi": 17730,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [],
+    "source": "Existing website directory",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Los Angeles",
     "country": "United States",
-    "region": "United States",
+    "region": "North America",
     "lat": 33.75,
     "lng": -118.25,
     "aliases": [
       "US",
       "USA",
-      "America"
+      "America",
+      "LOS ANGELES ANCHORAGE",
+      "PORT OF LOS ANGELES"
     ],
-    "wpi": 16080
+    "wpi": 16080,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
   },
   {
     "port": "Long Beach",
     "country": "United States",
-    "region": "United States",
+    "region": "North America",
     "lat": 33.767,
     "lng": -118.183,
     "aliases": [
       "US",
       "USA",
-      "America"
+      "America",
+      "LONG BEACH ANCHORAGE",
+      "PORT OF LONG BEACH"
     ],
-    "wpi": 16070
+    "wpi": 16070,
+    "coordinateStatus": "existing-reference",
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "source": "Existing website directory; YSMS export",
+    "coverageStatus": "subject_to_confirmation"
+  },
+  {
+    "id": "ysms-buenos-aires-argentina",
+    "port": "Buenos Aires",
+    "country": "Argentina",
+    "region": "South & Central America",
+    "lat": -34.6,
+    "lng": -58.366667,
+    "aliases": [
+      "BUENOS AIRES ANCHORAGE",
+      "PORT OF BUENOS AIRES"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 13760,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Buenos Aires",
+    "wpiCountry": "Argentina",
+    "unlocode": "AR BUE"
+  },
+  {
+    "id": "ysms-adelaide-australia",
+    "port": "Adelaide",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -34.85,
+    "lng": 138.5,
+    "aliases": [
+      "ADELAIDE",
+      "ADELAIDE ANCHORAGE",
+      "Port Adelaide"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 54220,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Port Adelaide",
+    "wpiCountry": "Australia",
+    "unlocode": "AU PAE"
+  },
+  {
+    "id": "ysms-bunbury-australia",
+    "port": "Bunbury",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -33.316667,
+    "lng": 115.633333,
+    "aliases": [
+      "BUNBURY",
+      "BUNBURY ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 54500,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bunbury",
+    "wpiCountry": "Australia",
+    "unlocode": "AU BUY"
+  },
+  {
+    "id": "ysms-esperance-australia",
+    "port": "Esperance",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -33.866667,
+    "lng": 121.9,
+    "aliases": [
+      "ESPERANCE",
+      "ESPERANCE ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 54450,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Esperance",
+    "wpiCountry": "Australia",
+    "unlocode": "AU EPR"
+  },
+  {
+    "id": "ysms-geelong-australia",
+    "port": "Geelong",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -38.15,
+    "lng": 144.366667,
+    "aliases": [
+      "GEELONG",
+      "GEELONG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 54050,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Geelong",
+    "wpiCountry": "Australia",
+    "unlocode": "AU GEX"
+  },
+  {
+    "id": "ysms-kwinana-australia",
+    "port": "Kwinana",
+    "country": "Australia",
+    "region": "Oceania",
+    "lat": -32.25,
+    "lng": 115.75,
+    "aliases": [
+      "KWINANA",
+      "KWINANA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.wilhelmsen.com/contacts-locations/locations/oceania/australia/ports/kwinana/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-khalifa-bin-salman-bahrain",
+    "port": "Khalifa Bin Salman",
+    "country": "Bahrain",
+    "region": "Middle East",
+    "lat": 26.183333,
+    "lng": 50.7,
+    "aliases": [
+      "KHALIFA BIN SALMAN ANCHORAGE",
+      "KHALIFA BIN SALMAN PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48327,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Khalifa Bin Salman",
+    "wpiCountry": "Bahrain",
+    "unlocode": "BH KBS"
+  },
+  {
+    "id": "ysms-sitra-bahrain",
+    "port": "Sitra",
+    "country": "Bahrain",
+    "region": "Middle East",
+    "lat": 26.166667,
+    "lng": 50.666667,
+    "aliases": [
+      "SITRA",
+      "SITRA ANCHORAGE",
+      "Sitrah",
+      "Jazirat Sitrah"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48320,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Sitrah",
+    "wpiCountry": "Bahrain",
+    "unlocode": "BH SIT"
+  },
+  {
+    "id": "ysms-matarbari-bangladesh",
+    "port": "Matarbari",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "lat": 21.6914,
+    "lng": 91.859,
+    "aliases": [
+      "MATARBARI",
+      "MATARBARI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://msabweb.com/wp-content/uploads/2024/03/BEACON_Marine-Journal_MSAB.pdf#page=111",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-payra-bangladesh",
+    "port": "Payra",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "lat": 21.98956,
+    "lng": 90.27813,
+    "aliases": [
+      "PAYRA",
+      "PAYRA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.geonames.org/12495389",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-antwerp-belgium",
+    "port": "Antwerp",
+    "country": "Belgium",
+    "region": "Europe",
+    "lat": 51.216667,
+    "lng": 4.4,
+    "aliases": [
+      "ANTWERP ANCHORAGE",
+      "PORT OF ANTWERP",
+      "Antwerpen",
+      "Anvers"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 31250,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Antwerpen",
+    "wpiCountry": "Belgium",
+    "unlocode": "BE ANR"
+  },
+  {
+    "id": "ysms-zeebrugge-belgium",
+    "port": "Zeebrugge",
+    "country": "Belgium",
+    "region": "Europe",
+    "lat": 51.333333,
+    "lng": 3.2,
+    "aliases": [
+      "PORT OF ZEEBRUGGE",
+      "ZEEBRUGGE ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 31280,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Zeebrugge",
+    "wpiCountry": "Belgium",
+    "unlocode": "BE ZEE"
+  },
+  {
+    "id": "ysms-alumar-brazil",
+    "port": "Alumar",
+    "country": "Brazil",
+    "region": "South & Central America",
+    "lat": -2.6778,
+    "lng": -44.36026,
+    "aliases": [
+      "ALUMAR",
+      "ALUMAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.wilhelmsen.com/contacts-locations/locations/south-america/brazil/ports/alumar/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-paranagua-brazil",
+    "port": "Paranagua",
+    "country": "Brazil",
+    "region": "South & Central America",
+    "lat": -25.5,
+    "lng": -48.516667,
+    "aliases": [
+      "PARANAGUA ANCHORAGE",
+      "PORT OF PARANAGUA"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 12980,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Paranagua",
+    "wpiCountry": "Brazil",
+    "unlocode": "BR PNG"
+  },
+  {
+    "id": "ysms-rio-de-janeiro-brazil",
+    "port": "Rio De Janeiro",
+    "country": "Brazil",
+    "region": "South & Central America",
+    "lat": -22.9,
+    "lng": -43.166667,
+    "aliases": [
+      "PORT OF RIO DE JANEIRO",
+      "RIO DE JANEIRO ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 12920,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Rio De Janeiro",
+    "wpiCountry": "Brazil",
+    "unlocode": "BR RIO"
+  },
+  {
+    "id": "ysms-santos-brazil",
+    "port": "Santos",
+    "country": "Brazil",
+    "region": "South & Central America",
+    "lat": -23.95,
+    "lng": -46.3,
+    "aliases": [
+      "PORT OF SANTOS",
+      "SANTOS ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 12970,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Santos",
+    "wpiCountry": "Brazil",
+    "unlocode": "BR SSZ"
+  },
+  {
+    "id": "ysms-montreal-canada",
+    "port": "Montreal",
+    "country": "Canada",
+    "region": "North America",
+    "lat": 45.516667,
+    "lng": -73.55,
+    "aliases": [
+      "MONTREAL ANCHORAGE",
+      "PORT OF MONTREAL"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 2235,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Montreal",
+    "wpiCountry": "Canada",
+    "unlocode": "CA MTR"
+  },
+  {
+    "id": "ysms-vancouver-canada",
+    "port": "Vancouver",
+    "country": "Canada",
+    "region": "North America",
+    "lat": 49.283333,
+    "lng": -123.116667,
+    "aliases": [
+      "PORT OF VANCOUVER",
+      "VANCOUVER",
+      "VANCOUVER / CANADA ANCHORAGE",
+      "VANCOUVER ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 18150,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Vancouver",
+    "wpiCountry": "Canada",
+    "unlocode": "CA VAN"
+  },
+  {
+    "id": "ysms-san-antonio-chile",
+    "port": "San Antonio",
+    "country": "Chile",
+    "region": "South & Central America",
+    "lat": -33.583333,
+    "lng": -71.616667,
+    "aliases": [
+      "PORT OF SAN ANTONIO",
+      "SAN ANTONIO ANCHORAGE",
+      "Puerto San Antonio"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 14470,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Puerto San Antonio",
+    "wpiCountry": "Chile",
+    "unlocode": "CL SAI"
+  },
+  {
+    "id": "ysms-valparaiso-chile",
+    "port": "Valparaiso",
+    "country": "Chile",
+    "region": "South & Central America",
+    "lat": -33.033333,
+    "lng": -71.616667,
+    "aliases": [
+      "PORT OF VALPARAISO",
+      "VALPARAISO ANCHORAGE",
+      "Bahia De Valparaiso"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 14500,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bahia De Valparaiso",
+    "wpiCountry": "Chile",
+    "unlocode": "CLVAP"
+  },
+  {
+    "id": "ysms-caofeidian-china",
+    "port": "Caofeidian",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 38.9341,
+    "lng": 118.53226,
+    "aliases": [
+      "CAOFEIDIAN",
+      "CAOFEIDIAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.geonames.org/12547003/caofeidian-port.html",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-dongguan-china",
+    "port": "Dongguan",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 22.92799,
+    "lng": 113.6116,
+    "aliases": [
+      "DONGGUAN",
+      "DONGGUAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/dong-guan",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-guangzhou-china",
+    "port": "Guangzhou",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 23.116667,
+    "lng": 113.233333,
+    "aliases": [
+      "GUANGZHOU ANCHORAGE",
+      "GUANGZHOU PORT",
+      "Canton",
+      "Kuaung Fhou"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57830,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Guangzhou",
+    "wpiCountry": "China",
+    "unlocode": "CN GGZ"
+  },
+  {
+    "id": "ysms-hong-kong-china",
+    "port": "Hong Kong",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 22.266667,
+    "lng": 114.2,
+    "aliases": [
+      "HONG KONG ANCHORAGE",
+      "HONG KONG PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57840,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Hong Kong",
+    "wpiCountry": "Hong Kong",
+    "unlocode": "HK HKG"
+  },
+  {
+    "id": "ysms-huangpu-china",
+    "port": "Huangpu",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 23.083333,
+    "lng": 113.416667,
+    "aliases": [
+      "HUANGPU",
+      "HUANGPU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57822,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Huangpu",
+    "wpiCountry": "China",
+    "unlocode": "CN HUA"
+  },
+  {
+    "id": "ysms-jinzhou-china",
+    "port": "Jinzhou",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 40.8,
+    "lng": 121.06667,
+    "aliases": [
+      "JINZHOU",
+      "JINZHOU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.searates.com/port/jinzhou_cn",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-lanqiao-china",
+    "port": "Lanqiao",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 35.11,
+    "lng": 119.36,
+    "aliases": [
+      "LANQIAO",
+      "LANQIAO ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://seahazards.com/port/lanqiao-port-chn",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-lanshan-china",
+    "port": "Lanshan",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 35.08,
+    "lng": 119.366667,
+    "aliases": [
+      "LANSHAN",
+      "LANSHAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60125,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Lanshan",
+    "wpiCountry": "China",
+    "unlocode": "CNLSN"
+  },
+  {
+    "id": "ysms-longkou-china",
+    "port": "Longkou",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 37.633333,
+    "lng": 120.283333,
+    "aliases": [
+      "LONGKOU",
+      "LONGKOU ANCHORAGE",
+      "Longkou Gang",
+      "Lungkow"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60170,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Longkou Gang",
+    "wpiCountry": "China",
+    "unlocode": "CN LKU"
+  },
+  {
+    "id": "ysms-nanjing-china",
+    "port": "Nanjing",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 32.083333,
+    "lng": 118.75,
+    "aliases": [
+      "NANJING",
+      "NANJING ANCHORAGE",
+      "Nanking"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60000,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Nanjing",
+    "wpiCountry": "China",
+    "unlocode": "CN NJI"
+  },
+  {
+    "id": "ysms-nansha-china",
+    "port": "Nansha",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 22.74306,
+    "lng": 113.57556,
+    "aliases": [
+      "NANSHA",
+      "NANSHA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.searates.com/port/nansha_cn",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-nantong-china",
+    "port": "Nantong",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 32.0,
+    "lng": 120.8,
+    "aliases": [
+      "NANTONG",
+      "NANTONG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 59991,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Nantong",
+    "wpiCountry": "China",
+    "unlocode": "CN NTG"
+  },
+  {
+    "id": "ysms-ningbo-zhoushan-china",
+    "port": "Ningbo-Zhoushan",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 29.933,
+    "lng": 121.833,
+    "aliases": [
+      "NINGBO-ZHOUSHAN ANCHORAGE",
+      "NINGBO-ZHOUSHAN PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Port_of_Ningbo-Zhoushan",
+    "coordinateNote": "Complex-wide reference, not a specific terminal"
+  },
+  {
+    "id": "ysms-qinzhou-china",
+    "port": "Qinzhou",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 21.733333,
+    "lng": 108.583333,
+    "aliases": [
+      "QINZHOU",
+      "QINZHOU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57820,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Qinzhou",
+    "wpiCountry": "China",
+    "unlocode": "CN QZH"
+  },
+  {
+    "id": "ysms-rizhao-china",
+    "port": "Rizhao",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 35.383333,
+    "lng": 119.566667,
+    "aliases": [
+      "RIZHAO",
+      "RIZHAO ANCHORAGE",
+      "Shijiu Zui",
+      "Shijiusuo"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60133,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Rizhao",
+    "wpiCountry": "China",
+    "unlocode": "CNRZH"
+  },
+  {
+    "id": "ysms-taicang-china",
+    "port": "Taicang",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 31.65,
+    "lng": 121.2,
+    "aliases": [
+      "TAICANG",
+      "TAICANG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 59976,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Taicang",
+    "wpiCountry": "China",
+    "unlocode": "CN TAC"
+  },
+  {
+    "id": "ysms-weihai-china",
+    "port": "Weihai",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 37.5,
+    "lng": 122.1,
+    "aliases": [
+      "WEIHAI",
+      "WEIHAI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60150,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Weihai",
+    "wpiCountry": "China",
+    "unlocode": "CN WEG"
+  },
+  {
+    "id": "ysms-xiamen-china",
+    "port": "Xiamen",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 24.45,
+    "lng": 118.066667,
+    "aliases": [
+      "XIAMEN",
+      "XIAMEN ANCHORAGE",
+      "Amoy"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57870,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Xiamen",
+    "wpiCountry": "China",
+    "unlocode": "CN XMG"
+  },
+  {
+    "id": "ysms-xingang-china",
+    "port": "Xingang",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": null,
+    "lng": null,
+    "aliases": [
+      "XINGANG",
+      "XINGANG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "pending",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation"
+  },
+  {
+    "id": "ysms-yizheng-china",
+    "port": "Yizheng",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 32.25,
+    "lng": 119.17,
+    "aliases": [
+      "YIZHENG",
+      "YIZHENG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.nauticnexus.com/port/china/cnyiz/yizheng",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-zhoushan-china",
+    "port": "Zhoushan",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": 30.0,
+    "lng": 122.1,
+    "aliases": [
+      "ZHOUSHAN",
+      "ZHOUSHAN ANCHORAGE",
+      "Dinghai"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 59960,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Zhoushan",
+    "wpiCountry": "China",
+    "unlocode": "CN ZOS"
+  },
+  {
+    "id": "ysms-zhoushan-drydock-china",
+    "port": "Zhoushan Drydock",
+    "country": "China",
+    "region": "East & Southeast Asia",
+    "lat": null,
+    "lng": null,
+    "aliases": [
+      "ZHOUSHAN DRYDOCK"
+    ],
+    "attendanceTypes": [
+      "Port"
+    ],
+    "coordinateStatus": "pending",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation"
+  },
+  {
+    "id": "ysms-abidjan-cote-d-ivoire",
+    "port": "Abidjan",
+    "country": "Cote d'Ivoire",
+    "region": "Africa",
+    "lat": 5.25,
+    "lng": -4.016667,
+    "aliases": [
+      "ABIDJAN",
+      "ABIDJAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46000,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Abidjan",
+    "wpiCountry": "Cote D'Ivoire",
+    "unlocode": "CI ABJ"
+  },
+  {
+    "id": "ysms-ain-sukhna-egypt",
+    "port": "Ain Sukhna",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 29.65,
+    "lng": 32.366667,
+    "aliases": [
+      "AIN SUKHNA",
+      "AIN SUKHNA ANCHORAGE",
+      "North Ain Sukhna Port",
+      "Sokhna Port"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48030,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "North Ain Sukhna Port",
+    "wpiCountry": "Egypt",
+    "unlocode": "EG AIS"
+  },
+  {
+    "id": "ysms-alexandria-egypt",
+    "port": "Alexandria",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 31.166667,
+    "lng": 29.833333,
+    "aliases": [
+      "ALEXANDRIA ANCHORAGE",
+      "ALEXANDRIA PORT",
+      "Al Iskandariyh (Alexandria)"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45165,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Al Iskandariyh (Alexandria)",
+    "wpiCountry": "Egypt",
+    "unlocode": "EG ALY"
+  },
+  {
+    "id": "ysms-damietta-egypt",
+    "port": "Damietta",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 31.483333,
+    "lng": 31.75,
+    "aliases": [
+      "DAMIETTA",
+      "DAMIETTA ANCHORAGE",
+      "DAMIETTA PORT"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45151,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Damietta",
+    "wpiCountry": "Egypt",
+    "unlocode": "EG DAM"
+  },
+  {
+    "id": "ysms-port-said-egypt",
+    "port": "Port Said",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 31.266667,
+    "lng": 32.3,
+    "aliases": [
+      "PORT SAID",
+      "PORT SAID ANCHORAGE",
+      "Bur Sa'id",
+      "Bur Said"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45140,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bur Sa'id",
+    "wpiCountry": "Egypt",
+    "unlocode": "EG PSD"
+  },
+  {
+    "id": "ysms-safaga-egypt",
+    "port": "Safaga",
+    "country": "Egypt",
+    "region": "Africa",
+    "lat": 26.733333,
+    "lng": 33.95,
+    "aliases": [
+      "SAFAGA",
+      "SAFAGA ANCHORAGE",
+      "Safaja",
+      "Bur Safajah",
+      "Port Safaga",
+      "Bur Safaga"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 47980,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Safaja",
+    "wpiCountry": "Egypt",
+    "unlocode": "EG SGA"
+  },
+  {
+    "id": "ysms-le-havre-france",
+    "port": "Le Havre",
+    "country": "France",
+    "region": "Europe",
+    "lat": 49.483333,
+    "lng": 0.116667,
+    "aliases": [
+      "LE HAVRE ANCHORAGE",
+      "PORT OF LE HAVRE",
+      "Port Of Le Havre"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 35840,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Port Of Le Havre",
+    "wpiCountry": "France",
+    "unlocode": "FR LEH"
+  },
+  {
+    "id": "ysms-marseille-france",
+    "port": "Marseille",
+    "country": "France",
+    "region": "Europe",
+    "lat": 43.316667,
+    "lng": 5.366667,
+    "aliases": [
+      "MARSEILLE ANCHORAGE",
+      "PORT OF MARSEILLE"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 38810,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Marseille",
+    "wpiCountry": "France",
+    "unlocode": "FR MRS"
+  },
+  {
+    "id": "ysms-rouen-france",
+    "port": "Rouen",
+    "country": "France",
+    "region": "Europe",
+    "lat": 49.45,
+    "lng": 1.066667,
+    "aliases": [
+      "ROUEN",
+      "ROUEN ANCHORAGE",
+      "Port Of Rouen"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 35850,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Port Of Rouen",
+    "wpiCountry": "France",
+    "unlocode": "FR URO"
+  },
+  {
+    "id": "ysms-brake-germany",
+    "port": "Brake",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 53.333333,
+    "lng": 8.483333,
+    "aliases": [
+      "BRAKE",
+      "BRAKE ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 30850,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Brake",
+    "wpiCountry": "Germany",
+    "unlocode": "DE BKE"
+  },
+  {
+    "id": "ysms-bremen-germany",
+    "port": "Bremen",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 53.133333,
+    "lng": 8.766667,
+    "aliases": [
+      "BREMEN",
+      "BREMEN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 30900,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bremen",
+    "wpiCountry": "Germany",
+    "unlocode": "DE BRE"
+  },
+  {
+    "id": "ysms-bremerhaven-germany",
+    "port": "Bremerhaven",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 53.533333,
+    "lng": 8.583333,
+    "aliases": [
+      "BREMERHAVEN ANCHORAGE",
+      "PORT OF BREMERHAVEN"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 30810,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bremerhaven",
+    "wpiCountry": "Germany",
+    "unlocode": "DE BRV"
+  },
+  {
+    "id": "ysms-cuxhaven-germany",
+    "port": "Cuxhaven",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 53.866667,
+    "lng": 8.716667,
+    "aliases": [
+      "CUXHAVEN",
+      "CUXHAVEN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 30800,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Cuxhaven",
+    "wpiCountry": "Germany",
+    "unlocode": "DE CUX"
+  },
+  {
+    "id": "ysms-hamburg-germany",
+    "port": "Hamburg",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 53.55,
+    "lng": 9.933333,
+    "aliases": [
+      "HAMBURG ANCHORAGE",
+      "PORT OF HAMBURG"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 30780,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Hamburg",
+    "wpiCountry": "Germany",
+    "unlocode": "DE HAM"
+  },
+  {
+    "id": "ysms-takoradi-ghana",
+    "port": "Takoradi",
+    "country": "Ghana",
+    "region": "Africa",
+    "lat": 4.883333,
+    "lng": -1.733333,
+    "aliases": [
+      "TAKORADI",
+      "TAKORADI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46040,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Takoradi",
+    "wpiCountry": "Ghana",
+    "unlocode": "GH TKD"
+  },
+  {
+    "id": "ysms-gibraltar-gibraltar",
+    "port": "Gibraltar",
+    "country": "Gibraltar",
+    "region": "Europe",
+    "lat": 36.13093,
+    "lng": -5.35441,
+    "aliases": [
+      "GIBRALTAR",
+      "GIBRALTAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.geonames.org/13607647/gibraltar-port.html",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-piraeus-greece",
+    "port": "Piraeus",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 37.933333,
+    "lng": 23.65,
+    "aliases": [
+      "PIRAEUS ANCHORAGE",
+      "PORT OF PIRAEUS",
+      "Piraievs",
+      "Athens",
+      "Dhrapetsdna"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 42230,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Piraievs",
+    "wpiCountry": "Greece",
+    "unlocode": "GR PIR"
+  },
+  {
+    "id": "ysms-conakry-guinea",
+    "port": "Conakry",
+    "country": "Guinea",
+    "region": "Africa",
+    "lat": 9.519444,
+    "lng": -13.716667,
+    "aliases": [
+      "CONAKRY",
+      "CONAKRY ANCHORAGE",
+      "Conakri",
+      "Konakri"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45855,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Conakry",
+    "wpiCountry": "Guinea",
+    "unlocode": "GN CKY"
+  },
+  {
+    "id": "ysms-kamsar-guinea",
+    "port": "Kamsar",
+    "country": "Guinea",
+    "region": "Africa",
+    "lat": 10.633333,
+    "lng": -14.616667,
+    "aliases": [
+      "KAMSAR",
+      "KAMSAR ANCHORAGE",
+      "Kakande"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45850,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Kamsar",
+    "wpiCountry": "Guinea",
+    "unlocode": "GN KMC"
+  },
+  {
+    "id": "ysms-amns-hazira-india",
+    "port": "AMNS Hazira",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 21.09567,
+    "lng": 72.65767,
+    "aliases": [
+      "AMNS HAZIRA",
+      "AMNS HAZIRA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://hydrography.paknavy.gov.pk/wp-content/plugins/weekly-notices-to-mariners/custom_uploaded_warnings_for_mariners/20240302NTM%20%2809%20OF%202024%29.pdf#page=8",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-bedi-india",
+    "port": "Bedi",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.573056,
+    "lng": 70.045556,
+    "aliases": [
+      "BEDI",
+      "BEDI ANCHORAGE",
+      "Bed"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48650,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bedi",
+    "wpiCountry": "India",
+    "unlocode": "IN BED"
+  },
+  {
+    "id": "ysms-bhavnagar-india",
+    "port": "Bhavnagar",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 21.766667,
+    "lng": 72.233333,
+    "aliases": [
+      "BHAVNAGAR",
+      "BHAVNAGAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48760,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bhavnagar",
+    "wpiCountry": "India",
+    "unlocode": "IN BHU"
+  },
+  {
+    "id": "ysms-dhamra-india",
+    "port": "Dhamra",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 20.816667,
+    "lng": 86.966667,
+    "aliases": [
+      "DHAMRA ANCHORAGE",
+      "DHAMRA PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49540,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Dhamra",
+    "wpiCountry": "India",
+    "unlocode": "INDMQ"
+  },
+  {
+    "id": "ysms-dharamtar-india",
+    "port": "Dharamtar",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 18.7034,
+    "lng": 73.02887,
+    "aliases": [
+      "DHARAMTAR",
+      "DHARAMTAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.wilhelmsen.com/contacts-locations/locations/asia/india/ports/dharamtar/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-diamond-harbor-india",
+    "port": "Diamond Harbor",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.1845,
+    "lng": 88.1895,
+    "aliases": [
+      "DIAMOND HARBOR",
+      "DIAMOND HARBOR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://mbi-prh.s3.ap-south-1.amazonaws.com/2024/NOV/13-Nov-24/2024_UPJOZ_4260/Revised-ms_UPJOZ_4260_v1.pdf#page=3",
+    "coordinateNote": "Diamond Harbour geographic station reference, not a berth"
+  },
+  {
+    "id": "ysms-gangavaram-india",
+    "port": "Gangavaram",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 17.633333,
+    "lng": 83.25,
+    "aliases": [
+      "GANGAVARAM ANCHORAGE",
+      "GANGAVARAM PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49479,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Gangavaram",
+    "wpiCountry": "India",
+    "unlocode": "INGGV"
+  },
+  {
+    "id": "ysms-gopalpur-india",
+    "port": "Gopalpur",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 19.301944,
+    "lng": 84.966667,
+    "aliases": [
+      "GOPALPUR",
+      "GOPALPUR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49500,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Gopalpur",
+    "wpiCountry": "India",
+    "unlocode": "IN GPR"
+  },
+  {
+    "id": "ysms-hazira-adani-india",
+    "port": "Hazira Adani",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 21.1,
+    "lng": 72.61667,
+    "aliases": [
+      "HAZIRA ADANI",
+      "HAZIRA ADANI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.adaniports.com/-/media/project/ports/portsandterminals/hazira-port-documents/documents/port-information-book.pdf#page=23",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-jaigarh-india",
+    "port": "Jaigarh",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 17.3,
+    "lng": 73.216667,
+    "aliases": [
+      "JAIGHAR",
+      "JAIGHAR ANCHORAGE",
+      "Jaigarh Bay"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48895,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Jaigarh Bay",
+    "wpiCountry": "India",
+    "unlocode": "INJGD"
+  },
+  {
+    "id": "ysms-jakhau-india",
+    "port": "Jakhau",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 23.23333,
+    "lng": 68.58333,
+    "aliases": [
+      "JAKHAU",
+      "JAKHAU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://gmbports.org//jakhau-port",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-kakinada-india",
+    "port": "Kakinada",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 17.0,
+    "lng": 82.316667,
+    "aliases": [
+      "KAKINADA ANCHORAGE",
+      "KAKINADA PORT",
+      "Kakinada Bay"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49470,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Kakinada Bay",
+    "wpiCountry": "India",
+    "unlocode": "IN KAK"
+  },
+  {
+    "id": "ysms-karanja-india",
+    "port": "Karanja",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 18.85611,
+    "lng": 72.96556,
+    "aliases": [
+      "KARANJA",
+      "KARANJA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://environmentclearance.nic.in/writereaddata/Online/TOR/04_Jul_2019_114437180X9KI26EAPreFeasiblityReportkaranjaeastport.pdf#page=10",
+    "coordinateNote": "Port project site reference"
+  },
+  {
+    "id": "ysms-karikal-india",
+    "port": "Karikal",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 10.833333,
+    "lng": 79.866667,
+    "aliases": [
+      "KARIKAL",
+      "KARIKAL ANCHORAGE",
+      "Karaikal Port"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49370,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Karaikal Port",
+    "wpiCountry": "India",
+    "unlocode": "IN KRK"
+  },
+  {
+    "id": "ysms-karwar-india",
+    "port": "Karwar",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 14.816667,
+    "lng": 74.116667,
+    "aliases": [
+      "KARWAR",
+      "KARWAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48990,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Karwar",
+    "wpiCountry": "India",
+    "unlocode": "IN KRW"
+  },
+  {
+    "id": "ysms-kattupalli-india",
+    "port": "Kattupalli",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 13.306944,
+    "lng": 80.352222,
+    "aliases": [
+      "KATTUPALLI",
+      "KATTUPALLI ANCHORAGE",
+      "Kattupalli Port"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49455,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Kattupalli Port",
+    "wpiCountry": "India",
+    "unlocode": "INKRI"
+  },
+  {
+    "id": "ysms-krishnapatnam-india",
+    "port": "Krishnapatnam",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 14.25,
+    "lng": 80.133333,
+    "aliases": [
+      "KRISHNAPATNAM",
+      "KRISHNAPATNAM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49457,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Krishnapatnam",
+    "wpiCountry": "India",
+    "unlocode": "INKRI"
+  },
+  {
+    "id": "ysms-magdalla-india",
+    "port": "Magdalla",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 21.15,
+    "lng": 72.75,
+    "aliases": [
+      "MAGDALLA",
+      "MAGDALLA ANCHORAGE",
+      "Hazira"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48770,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Magdalla",
+    "wpiCountry": "India",
+    "unlocode": "IN MDA"
+  },
+  {
+    "id": "ysms-navlakhi-india",
+    "port": "Navlakhi",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.956389,
+    "lng": 70.447583,
+    "aliases": [
+      "NAVLAKHI, GUJARAT",
+      "NAVLAKHI, GUJRAT ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48635,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Navlakhi",
+    "wpiCountry": "India",
+    "unlocode": "IN NAV"
+  },
+  {
+    "id": "ysms-okha-india",
+    "port": "Okha",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.468056,
+    "lng": 69.079722,
+    "aliases": [
+      "OKHA, GUJRAT",
+      "OKHA, GUJRAT ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48670,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Okha",
+    "wpiCountry": "India",
+    "unlocode": "IN OKH"
+  },
+  {
+    "id": "ysms-porbandar-india",
+    "port": "Porbandar",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 21.633333,
+    "lng": 69.6,
+    "aliases": [
+      "PORBANDAR",
+      "PORBANDAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48680,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Porbandar",
+    "wpiCountry": "India",
+    "unlocode": "IN PBD"
+  },
+  {
+    "id": "ysms-salaya-india",
+    "port": "Salaya",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.3138,
+    "lng": 69.6033,
+    "aliases": [
+      "SALAYA",
+      "SALAYA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/salaya",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-sanegoan-india",
+    "port": "Sanegoan",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 18.48637,
+    "lng": 73.04191,
+    "aliases": [
+      "SANEGOAN",
+      "SANEGOAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://environmentclearance.nic.in/writereaddata/Form-1A/Minutes/0608202192855997268thEAC%28Infra-1%29-FinalMoM.pdf#page=30",
+    "coordinateNote": "Jetty at Village Sanegaon"
+  },
+  {
+    "id": "ysms-sikka-india",
+    "port": "Sikka",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.433333,
+    "lng": 69.833333,
+    "aliases": [
+      "SIKKA",
+      "SIKKA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48613,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Sikka",
+    "wpiCountry": "India",
+    "unlocode": "IN SKK"
+  },
+  {
+    "id": "ysms-tuna-india",
+    "port": "Tuna",
+    "country": "India",
+    "region": "South Asia",
+    "lat": 22.9096,
+    "lng": 70.1032,
+    "aliases": [
+      "TUNA ANCHORAGE",
+      "TUNA PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Tuna_Port",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-adang-bay-indonesia",
+    "port": "Adang Bay",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -1.7,
+    "lng": 116.6,
+    "aliases": [
+      "ADANG BAY",
+      "ADANG BAY ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.wilhelmsen.com/contacts-locations/locations/asia/indonesia/ports/adang-bay/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-bahodopi-indonesia",
+    "port": "Bahodopi",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -2.80768,
+    "lng": 122.1647,
+    "aliases": [
+      "BAHODOPI",
+      "BAHODOPI ANCHORAGE",
+      "BAHUDOPI",
+      "BAHUDOPI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/bahudopi",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-balikpapan-indonesia",
+    "port": "Balikpapan",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -1.25,
+    "lng": 116.816667,
+    "aliases": [
+      "BALIKPAPAN",
+      "BALIKPAPAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 51840,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Balikpapan",
+    "wpiCountry": "Indonesia",
+    "unlocode": "IDBPN"
+  },
+  {
+    "id": "ysms-bunati-indonesia",
+    "port": "Bunati",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -3.75332,
+    "lng": 115.64165,
+    "aliases": [
+      "BUNATI",
+      "BUNATI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.atobviac.com/ReleaseInformation/ReleaseInformation?SelectedRelease=1-2-1642-0+released+26%2F11%2F2024",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-cilacap-indonesia",
+    "port": "Cilacap",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -7.733333,
+    "lng": 109.0,
+    "aliases": [
+      "CILACAP",
+      "CILACAP ANCHORAGE",
+      "Tjilatjap"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 51220,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Cilacap",
+    "wpiCountry": "Indonesia",
+    "unlocode": "ID CXP"
+  },
+  {
+    "id": "ysms-gresik-indonesia",
+    "port": "Gresik",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -7.15,
+    "lng": 112.65,
+    "aliases": [
+      "GRESIK",
+      "GRESIK ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 51120,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Gresik",
+    "wpiCountry": "Indonesia",
+    "unlocode": "ID GRE"
+  },
+  {
+    "id": "ysms-kabil-batam-indonesia",
+    "port": "Kabil Batam",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 1.11667,
+    "lng": 104.16806,
+    "aliases": [
+      "KABIL BATAM",
+      "KABIL BATAM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.ptkoneport.com/web/detil/41",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-kaliorang-indonesia",
+    "port": "Kaliorang",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 0.79763,
+    "lng": 117.8892,
+    "aliases": [
+      "KALIORANG",
+      "KALIORANG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/kaliorang",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-kendawangan-indonesia",
+    "port": "Kendawangan",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -2.36902,
+    "lng": 110.1441,
+    "aliases": [
+      "KENDAWANGAN",
+      "KENDAWANGAN ANCHORAGE",
+      "KENDAWANGAN INDONESIA",
+      "KENDAWANGAN INDONESIA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/kendawangan",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-kijang-indonesia",
+    "port": "Kijang",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 0.85,
+    "lng": 104.6,
+    "aliases": [
+      "KIJANG",
+      "KIJANG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 50045,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Kijang",
+    "wpiCountry": "Indonesia",
+    "unlocode": "IDKIJ"
+  },
+  {
+    "id": "ysms-meulaboh-indonesia",
+    "port": "Meulaboh",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 4.13388,
+    "lng": 96.1407,
+    "aliases": [
+      "MEULABOH",
+      "MEULABOH ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/meulaboh",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-muara-banyuasin-indonesia",
+    "port": "Muara Banyuasin",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -2.15688,
+    "lng": 104.95645,
+    "aliases": [
+      "MUARA BANYUASIN",
+      "MUARA BANYUASIN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.atobviac.com/ReleaseInformation/PortsList",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-muara-berau-indonesia",
+    "port": "Muara Berau",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -0.25,
+    "lng": 117.55833,
+    "aliases": [
+      "MUARA BERAU",
+      "MUARA BERAU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.atobviaconline.com/public/downloads/PortListC.pdf#page=43",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-muara-pantai-indonesia",
+    "port": "Muara Pantai",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 1.91667,
+    "lng": 118.13333,
+    "aliases": [
+      "MUARA PANTAI",
+      "MUARA PANTAI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://directories.lloydslist.com/port-browse-listing/portid/10187",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-obi-island-indonesia",
+    "port": "Obi Island",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -1.55118,
+    "lng": 127.40063,
+    "aliases": [
+      "OBI ISLAND",
+      "OBI ISLAND ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://atobviac.com/ReleaseInformation/PortsList",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-samarinda-indonesia",
+    "port": "Samarinda",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -0.516667,
+    "lng": 117.116667,
+    "aliases": [
+      "SAMARINDA",
+      "SAMARINDA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 51820,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Samarinda",
+    "wpiCountry": "Indonesia",
+    "unlocode": "ID SRI"
+  },
+  {
+    "id": "ysms-sangkulirang-indonesia",
+    "port": "Sangkulirang",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 0.983333,
+    "lng": 117.966667,
+    "aliases": [
+      "SANGKULIRANG",
+      "SANGKULIRANG ANCHORAGE",
+      "Benoa"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 51810,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Benoa",
+    "wpiCountry": "Indonesia"
+  },
+  {
+    "id": "ysms-sungai-pakning-indonesia",
+    "port": "Sungai Pakning",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 1.35,
+    "lng": 102.166667,
+    "aliases": [
+      "SUNGAI PAKNING",
+      "SUNGAI PAKNING ANCHORAGE",
+      "Sungaipakning",
+      "Songaipaking"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 50805,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Sungaipakning",
+    "wpiCountry": "Indonesia",
+    "unlocode": "ID SEQ"
+  },
+  {
+    "id": "ysms-taboneo-indonesia",
+    "port": "Taboneo",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -3.67321,
+    "lng": 114.41667,
+    "aliases": [
+      "TABONEO",
+      "TABONEO ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ptkoneport.com/web/detil/84",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-tanjung-bara-indonesia",
+    "port": "Tanjung Bara",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 0.53396,
+    "lng": 117.66116,
+    "aliases": [
+      "TANJUNG BARA",
+      "TANJUNG BARA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.wilhelmsen.com/contacts-locations/locations/asia/indonesia/ports/tanjung-bara/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-tanjung-pemancingan-indonesia",
+    "port": "Tanjung Pemancingan",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -3.21036,
+    "lng": 116.28316,
+    "aliases": [
+      "TANJUNG PEMANCINGAN",
+      "TANJUNG PEMANCINGAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.pt-ini.com/docs/270524-Company-Profile.pdf#page=10",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-tarahan-indonesia",
+    "port": "Tarahan",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -5.54675,
+    "lng": 105.361,
+    "aliases": [
+      "TARAHAN",
+      "TARAHAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/tarahan",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-tarakan-indonesia",
+    "port": "Tarakan",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 3.26667,
+    "lng": 117.58333,
+    "aliases": [
+      "TARAKAN",
+      "TARAKAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://cogoport.id/en-IN/knowledge-center/resources/port-info/tarakan",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-teluk-bayu-indonesia",
+    "port": "Teluk Bayu",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": -1.00111,
+    "lng": 100.35,
+    "aliases": [
+      "TELUK BAYU",
+      "TELUK BAYU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://openjicareport.jica.go.jp/pdf/11834058.pdf#page=176",
+    "coordinateNote": "Mapped as Teluk Bayur, Padang; spelling inferred from the YSMS name"
+  },
+  {
+    "id": "ysms-weda-indonesia",
+    "port": "Weda",
+    "country": "Indonesia",
+    "region": "East & Southeast Asia",
+    "lat": 0.31695,
+    "lng": 127.87489,
+    "aliases": [
+      "WEDA",
+      "WEDA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://jdih.kemenhub.go.id/api/media?data=K9JQndVrNNUKehWn4DDRb58QjjF9Umg9E8cL41ztzn634eVM2sxbnCz4TxjlLpbGDh4pDFze3i0m348h9ePGkmtn4KGy5xFT2Li4jqdw6z6s6s4G2wxrE0bluBmy0zD2E1yf2T77dRz2qdw6DcoHusQZ6H7VlExCIDnRy9C4rZ4gaPfXB5SUcxVMdoUEpX89Qx8Db3Ahmv1QP61vqGa3PXlzwDTM#page=3",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-bandar-abbas-iran",
+    "port": "Bandar Abbas",
+    "country": "Iran",
+    "region": "Middle East",
+    "lat": 27.15,
+    "lng": 56.2,
+    "aliases": [
+      "BANDAR ABBAS ANCHORAGE",
+      "BANDAR ABBAS PORT",
+      "Bandar-e Shahid Bahonar"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48520,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bandar Abbas",
+    "wpiCountry": "Iran",
+    "unlocode": "IR BND"
+  },
+  {
+    "id": "ysms-bandar-imam-khomeini-iran",
+    "port": "Bandar Imam Khomeini",
+    "country": "Iran",
+    "region": "Middle East",
+    "lat": 30.433333,
+    "lng": 49.083333,
+    "aliases": [
+      "BANDAR IMAM KHOMEINI ANCHORAGE",
+      "BANDAR IMAM KHOMEINI PORT",
+      "Bandar Khomeyni",
+      "Banda-e Iman Khomeyni"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48460,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bandar Khomeyni",
+    "wpiCountry": "Iran",
+    "unlocode": "IR BKM"
+  },
+  {
+    "id": "ysms-genoa-italy",
+    "port": "Genoa",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 44.406667,
+    "lng": 8.861389,
+    "aliases": [
+      "GENOA ANCHORAGE",
+      "PORT OF GENOA",
+      "Genova"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 39470,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Genova",
+    "wpiCountry": "Italy",
+    "unlocode": "IT GOA"
+  },
+  {
+    "id": "ysms-gioia-tauro-italy",
+    "port": "Gioia Tauro",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 38.444,
+    "lng": 15.89,
+    "aliases": [
+      "GIOIA TAURO ANCHORAGE",
+      "PORT OF GIOIA TAURO"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 40115,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Gioia Tauro",
+    "wpiCountry": "Italy",
+    "unlocode": "IT GIT"
+  },
+  {
+    "id": "ysms-trieste-italy",
+    "port": "Trieste",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 45.651,
+    "lng": 13.746,
+    "aliases": [
+      "PORT OF TRIESTE",
+      "TRIESTE ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 40820,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Trieste",
+    "wpiCountry": "Italy",
+    "unlocode": "IT TRS"
+  },
+  {
+    "id": "ysms-kakogawa-japan",
+    "port": "Kakogawa",
+    "country": "Japan",
+    "region": "East & Southeast Asia",
+    "lat": 34.7,
+    "lng": 134.833333,
+    "aliases": [
+      "KAKOGAWA",
+      "KAKOGAWA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 61573,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Kakogawa",
+    "wpiCountry": "Japan",
+    "unlocode": "JP KGA"
+  },
+  {
+    "id": "ysms-kobe-japan",
+    "port": "Kobe",
+    "country": "Japan",
+    "region": "East & Southeast Asia",
+    "lat": 34.65,
+    "lng": 135.183333,
+    "aliases": [
+      "KOBE ANCHORAGE",
+      "PORT OF KOBE"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 61560,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Kobe",
+    "wpiCountry": "Japan",
+    "unlocode": "JP UKB"
+  },
+  {
+    "id": "ysms-nagoya-japan",
+    "port": "Nagoya",
+    "country": "Japan",
+    "region": "East & Southeast Asia",
+    "lat": 35.066667,
+    "lng": 136.866667,
+    "aliases": [
+      "NAGOYA ANCHORAGE",
+      "PORT OF NAGOYA",
+      "Nagoya Ko"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 61480,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Nagoya Ko",
+    "wpiCountry": "Japan",
+    "unlocode": "JP NGO"
+  },
+  {
+    "id": "ysms-tokuyama-japan",
+    "port": "Tokuyama",
+    "country": "Japan",
+    "region": "East & Southeast Asia",
+    "lat": 34.033333,
+    "lng": 131.816667,
+    "aliases": [
+      "TOKUYAMA",
+      "TOKUYAMA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 61680,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Tokuyama",
+    "wpiCountry": "Japan",
+    "unlocode": "JP TKY"
+  },
+  {
+    "id": "ysms-tokyo-japan",
+    "port": "Tokyo",
+    "country": "Japan",
+    "region": "East & Southeast Asia",
+    "lat": 35.666667,
+    "lng": 139.75,
+    "aliases": [
+      "PORT OF TOKYO",
+      "TOKYO ANCHORAGE",
+      "Tokyo Ko"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 61380,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Tokyo Ko",
+    "wpiCountry": "Japan",
+    "unlocode": "JP TYO"
+  },
+  {
+    "id": "ysms-yokohama-japan",
+    "port": "Yokohama",
+    "country": "Japan",
+    "region": "East & Southeast Asia",
+    "lat": 35.45,
+    "lng": 139.583333,
+    "aliases": [
+      "PORT OF YOKOHAMA",
+      "YOKOHAMA ANCHORAGE",
+      "Yokohama Ko"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 61390,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Yokohama Ko",
+    "wpiCountry": "Japan",
+    "unlocode": "JP YOK"
+  },
+  {
+    "id": "ysms-aqaba-jordan",
+    "port": "Aqaba",
+    "country": "Jordan",
+    "region": "Middle East",
+    "lat": 29.516667,
+    "lng": 35.0,
+    "aliases": [
+      "AQABA",
+      "AQABA ANCHORAGE",
+      "Al Aqabah"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48090,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Al Aqabah",
+    "wpiCountry": "Jordan",
+    "unlocode": "JO AQJ"
+  },
+  {
+    "id": "ysms-shuaiba-kuwait",
+    "port": "Shuaiba",
+    "country": "Kuwait",
+    "region": "Middle East",
+    "lat": 29.033333,
+    "lng": 48.166667,
+    "aliases": [
+      "SHUAIBA ANCHORAGE",
+      "SHUAIBA PORT",
+      "Mina Ash Shuaybah"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48357,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Mina Ash Shuaybah",
+    "wpiCountry": "Kuwait",
+    "unlocode": "KW SAA"
+  },
+  {
+    "id": "ysms-shuwaikh-kuwait",
+    "port": "Shuwaikh",
+    "country": "Kuwait",
+    "region": "Middle East",
+    "lat": 29.35,
+    "lng": 47.933333,
+    "aliases": [
+      "KUWAIT- SHUWAIKH ANCHORAGE",
+      "KUWAIT- SHUWAIKH PORT",
+      "SHUWAIKH ANCHORAGE",
+      "SHUWAIKH PORT",
+      "Al Kuwayt",
+      "Kuwait",
+      "Mina Ash Shuwaykh"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48370,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Al Kuwayt",
+    "wpiCountry": "Kuwait",
+    "unlocode": "KW KWI"
+  },
+  {
+    "id": "ysms-klaipeda-lithuania",
+    "port": "Klaipeda",
+    "country": "Lithuania",
+    "region": "Europe",
+    "lat": 55.716667,
+    "lng": 21.116667,
+    "aliases": [
+      "KLAIPEDA",
+      "KLAIPEDA ANCHORAGE",
+      "Memel"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 28660,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Klaipeda",
+    "wpiCountry": "Lithuania",
+    "unlocode": "LT KLJ"
+  },
+  {
+    "id": "ysms-tamatave-madagascar",
+    "port": "Tamatave",
+    "country": "Madagascar",
+    "region": "Africa",
+    "lat": -18.166667,
+    "lng": 49.416667,
+    "aliases": [
+      "TAMATAVE",
+      "TAMATAVE ANCHORAGE",
+      "Toamasina"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 47540,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Toamasina",
+    "wpiCountry": "Madagascar",
+    "unlocode": "MG TOA"
+  },
+  {
+    "id": "ysms-lumut-malaysia",
+    "port": "Lumut",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 4.233333,
+    "lng": 100.633333,
+    "aliases": [
+      "LUMUT",
+      "LUMUT ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49890,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Lumut",
+    "wpiCountry": "Malaysia",
+    "unlocode": "MY LUM"
+  },
+  {
+    "id": "ysms-pasir-gudang-malaysia",
+    "port": "Pasir Gudang",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 1.433333,
+    "lng": 103.9,
+    "aliases": [
+      "PASIR GUDANG",
+      "PASIR GUDANG ANCHORAGE",
+      "Johor"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49982,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Johor",
+    "wpiCountry": "Malaysia",
+    "unlocode": "MYJHB"
+  },
+  {
+    "id": "ysms-penang-malaysia",
+    "port": "Penang",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 5.416667,
+    "lng": 100.35,
+    "aliases": [
+      "PENANG ANCHORAGE",
+      "PENANG PORT",
+      "Pulau Pinang"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49850,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Pulau Pinang",
+    "wpiCountry": "Malaysia",
+    "unlocode": "MY PEN"
+  },
+  {
+    "id": "ysms-samalaju-malaysia",
+    "port": "Samalaju",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 3.56278,
+    "lng": 113.31889,
+    "aliases": [
+      "SAMALAJU",
+      "SAMALAJU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.marine.gov.my/jlm/wp-content/uploads/Notis/NTM/Sarawak/159-2024T-%E2%80%93-PIPELINE-SITE-SURVEY-FROM-SAMALAJU-PORT-TO-M3-PLATFORM-DISTANCE-260KM-AND-SOIL-BORING-INVESTIGATION-AT-M3-PLATFORM.pdf#page=1",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-sipitang-malaysia",
+    "port": "Sipitang",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 5.03611,
+    "lng": 115.52472,
+    "aliases": [
+      "SIPITANG",
+      "SIPITANG ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.searates.com/port/sipitang_sabah_my",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-tanjung-bin-malaysia",
+    "port": "Tanjung Bin",
+    "country": "Malaysia",
+    "region": "East & Southeast Asia",
+    "lat": 1.35132,
+    "lng": 103.54229,
+    "aliases": [
+      "TANJUNG BIN",
+      "TANJUNG BIN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://mylaw.my/legislation/peraturan-peraturan-kastam-pindaan-no-4-2025/section-3",
+    "coordinateNote": "Approximate midpoint of four statutory landing-area points"
+  },
+  {
+    "id": "ysms-manzanillo-mexico",
+    "port": "Manzanillo",
+    "country": "Mexico",
+    "region": "North America",
+    "lat": 19.05,
+    "lng": -104.316667,
+    "aliases": [
+      "MANZANILLO ANCHORAGE",
+      "PORT OF MANZANILLO"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 15770,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Manzanillo",
+    "wpiCountry": "Mexico",
+    "unlocode": "MX ZLO"
+  },
+  {
+    "id": "ysms-veracruz-mexico",
+    "port": "Veracruz",
+    "country": "Mexico",
+    "region": "North America",
+    "lat": 19.2,
+    "lng": -96.133333,
+    "aliases": [
+      "PORT OF VERACRUZ",
+      "VERACRUZ ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 9380,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Veracruz",
+    "wpiCountry": "Mexico",
+    "unlocode": "MX VER"
+  },
+  {
+    "id": "ysms-safi-morocco",
+    "port": "Safi",
+    "country": "Morocco",
+    "region": "Africa",
+    "lat": 32.3,
+    "lng": -9.25,
+    "aliases": [
+      "SAFI",
+      "SAFI ANCHORAGE",
+      "Asafi"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45797,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Safi",
+    "wpiCountry": "Morocco",
+    "unlocode": "MA SFI"
+  },
+  {
+    "id": "ysms-beira-mozambique",
+    "port": "Beira",
+    "country": "Mozambique",
+    "region": "Africa",
+    "lat": -19.833333,
+    "lng": 34.833333,
+    "aliases": [
+      "BEIRA ANCHORAGE",
+      "PORT OF BEIRA"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46890,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Beira",
+    "wpiCountry": "Mozambique",
+    "unlocode": "MZ BEW"
+  },
+  {
+    "id": "ysms-maputo-mozambique",
+    "port": "Maputo",
+    "country": "Mozambique",
+    "region": "Africa",
+    "lat": -25.962778,
+    "lng": 32.544722,
+    "aliases": [
+      "MAPUTO",
+      "MAPUTO ANCHORAGE",
+      "Lourenco Marques"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46870,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Maputo",
+    "wpiCountry": "Mozambique",
+    "unlocode": "MZ MPM"
+  },
+  {
+    "id": "ysms-moma-mozambique",
+    "port": "Moma",
+    "country": "Mozambique",
+    "region": "Africa",
+    "lat": -16.60833,
+    "lng": 39.74167,
+    "aliases": [
+      "MOMA",
+      "MOMA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.lbhmozambique.com/wp-content/uploads/2019/03/LBH-Moz_Moma_PortInfo.pdf#page=3",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-walvis-bay-namibia",
+    "port": "Walvis Bay",
+    "country": "Namibia",
+    "region": "Africa",
+    "lat": -22.95,
+    "lng": 14.5,
+    "aliases": [
+      "WALVIS BAY",
+      "WALVIS BAY ANCHORAGE",
+      "Walvisbaai"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46640,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Walvis Bay",
+    "wpiCountry": "Namibia",
+    "unlocode": "NA WVB"
+  },
+  {
+    "id": "ysms-amsterdam-netherlands",
+    "port": "Amsterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "lat": 52.366667,
+    "lng": 4.9,
+    "aliases": [
+      "AMSTERDAM ANCHORAGE",
+      "PORT OF AMSTERDAM"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 31060,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Amsterdam",
+    "wpiCountry": "Netherlands",
+    "unlocode": "NL AMS"
+  },
+  {
+    "id": "ysms-rotterdam-netherlands",
+    "port": "Rotterdam",
+    "country": "Netherlands",
+    "region": "Europe",
+    "lat": 51.9,
+    "lng": 4.483333,
+    "aliases": [
+      "PORT OF ROTTERDAM",
+      "ROTTERDAM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 31140,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Rotterdam",
+    "wpiCountry": "Netherlands",
+    "unlocode": "NL RTM"
+  },
+  {
+    "id": "ysms-auckland-new-zealand",
+    "port": "Auckland",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "lat": -36.83851,
+    "lng": 174.77164,
+    "aliases": [
+      "AUCKLAND ANCHORAGE",
+      "PORT OF AUCKLAND"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 55060,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Auckland",
+    "wpiCountry": "New Zealand",
+    "unlocode": "NZ AKL"
+  },
+  {
+    "id": "ysms-tauranga-new-zealand",
+    "port": "Tauranga",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "lat": -37.633333,
+    "lng": 176.166667,
+    "aliases": [
+      "PORT OF TAURANGA",
+      "TAURANGA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 55080,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Tauranga",
+    "wpiCountry": "New Zealand",
+    "unlocode": "NZ TRG"
+  },
+  {
+    "id": "ysms-calabar-nigeria",
+    "port": "Calabar",
+    "country": "Nigeria",
+    "region": "Africa",
+    "lat": 4.966667,
+    "lng": 8.316667,
+    "aliases": [
+      "CALABAR",
+      "CALABAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46230,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Calabar",
+    "wpiCountry": "Nigeria",
+    "unlocode": "NGCBQ"
+  },
+  {
+    "id": "ysms-lagos-apapa-nigeria",
+    "port": "Lagos (Apapa)",
+    "country": "Nigeria",
+    "region": "Africa",
+    "lat": 6.43925,
+    "lng": 3.39808,
+    "aliases": [
+      "LAGOS ANCHORAGE (APAPA)",
+      "LAGOS PORT (APAPA)"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.wilhelmsen.com/contacts-locations/locations/africa/nigeria/ports/apapa/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-lekki-nigeria",
+    "port": "Lekki",
+    "country": "Nigeria",
+    "region": "Africa",
+    "lat": 6.423198,
+    "lng": 4.008242,
+    "aliases": [
+      "LEKKI",
+      "LEKKI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46135,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Lekki",
+    "wpiCountry": "Nigeria",
+    "unlocode": "NG LKK"
+  },
+  {
+    "id": "ysms-tin-can-island-nigeria",
+    "port": "Tin Can Island",
+    "country": "Nigeria",
+    "region": "Africa",
+    "lat": 6.434439,
+    "lng": 3.348686,
+    "aliases": [
+      "TIN CAN ISLAND ANCHORAGE",
+      "TIN CAN ISLAND PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46131,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Tin Can Island",
+    "wpiCountry": "Nigeria",
+    "unlocode": "NG TIN"
+  },
+  {
+    "id": "ysms-port-sultan-qaboos-oman",
+    "port": "Port Sultan Qaboos",
+    "country": "Oman",
+    "region": "Middle East",
+    "lat": 23.633333,
+    "lng": 58.583333,
+    "aliases": [
+      "PORT SULTAN QABOOS",
+      "PORT SULTAN QABOOS ANCHORAGE",
+      "Mina Qabus"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48250,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Mina Qabus",
+    "wpiCountry": "Oman",
+    "unlocode": "OM STQ"
+  },
+  {
+    "id": "ysms-gwadar-pakistan",
+    "port": "Gwadar",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "lat": 25.133333,
+    "lng": 62.3,
+    "aliases": [
+      "GWADAR ANCHORAGE",
+      "GWADAR PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48590,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Gwadar",
+    "wpiCountry": "Pakistan",
+    "unlocode": "PK GWD"
+  },
+  {
+    "id": "ysms-karachi-pakistan",
+    "port": "Karachi",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "lat": 24.783333,
+    "lng": 66.983333,
+    "aliases": [
+      "KARACHI ANCHORAGE",
+      "KARACHI PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48600,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Karachi",
+    "wpiCountry": "Pakistan",
+    "unlocode": "PK KHI"
+  },
+  {
+    "id": "ysms-pibt-pakistan",
+    "port": "PIBT",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "lat": 24.79081,
+    "lng": 67.27029,
+    "aliases": [
+      "PIBT ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.aiscatcher.org/place/5213/pakistan-international-bulk-terminal",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-port-qasim-pakistan",
+    "port": "Port Qasim",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "lat": 24.766667,
+    "lng": 67.35,
+    "aliases": [
+      "BIN QASIM",
+      "BIN QASIM ANCHORAGE",
+      "PORT QASIM",
+      "PORT QASIM ANCHORAGE",
+      "Muhamamad Bin Qasim"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48605,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Muhamamad Bin Qasim",
+    "wpiCountry": "Pakistan",
+    "unlocode": "PK BQM"
+  },
+  {
+    "id": "ysms-balboa-panama",
+    "port": "Balboa",
+    "country": "Panama",
+    "region": "South & Central America",
+    "lat": 8.95,
+    "lng": -79.566667,
+    "aliases": [
+      "BALBOA ANCHORAGE",
+      "PORT OF BALBOA"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 15410,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Balboa",
+    "wpiCountry": "Panama",
+    "unlocode": "PABLB"
+  },
+  {
+    "id": "ysms-colon-panama",
+    "port": "Colon",
+    "country": "Panama",
+    "region": "South & Central America",
+    "lat": 9.366667,
+    "lng": -79.883333,
+    "aliases": [
+      "COLON ANCHORAGE",
+      "PORT OF COLON",
+      "Puerto Colon"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 9865,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Puerto Colon",
+    "wpiCountry": "Panama",
+    "unlocode": "PAONX"
+  },
+  {
+    "id": "ysms-mauban-philippines",
+    "port": "Mauban",
+    "country": "Philippines",
+    "region": "East & Southeast Asia",
+    "lat": 14.18923,
+    "lng": 121.7444,
+    "aliases": [
+      "MAUBAN",
+      "MAUBAN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/mauban",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-viana-do-castelo-portugal",
+    "port": "Viana Do Castelo",
+    "country": "Portugal",
+    "region": "Europe",
+    "lat": 41.7,
+    "lng": -8.833333,
+    "aliases": [
+      "VIANA DO CASTELO",
+      "VIANA DO CASTELO ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 37940,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Viana Do Castelo",
+    "wpiCountry": "Portugal",
+    "unlocode": "PT VDC"
+  },
+  {
+    "id": "ysms-mesaieed-qatar",
+    "port": "Mesaieed",
+    "country": "Qatar",
+    "region": "Middle East",
+    "lat": 24.916667,
+    "lng": 51.566667,
+    "aliases": [
+      "MESAIEED",
+      "MESAIEED ANCHORAGE",
+      "MESSAIEED",
+      "MESSAIEED ANCHORAGE",
+      "Umm Said",
+      "Musay'id"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48287,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Umm Said",
+    "wpiCountry": "Qatar",
+    "unlocode": "QA UMS"
+  },
+  {
+    "id": "ysms-novorossiysk-russia",
+    "port": "Novorossiysk",
+    "country": "Russia",
+    "region": "Europe",
+    "lat": 44.716667,
+    "lng": 37.783333,
+    "aliases": [
+      "NOVOROSSIYSK ANCHORAGE",
+      "PORT OF NOVOROSSIYSK"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 44200,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Novorossiysk",
+    "wpiCountry": "Russia",
+    "unlocode": "RU NVS"
+  },
+  {
+    "id": "ysms-st-petersburg-russia",
+    "port": "St. Petersburg",
+    "country": "Russia",
+    "region": "Europe",
+    "lat": 59.933333,
+    "lng": 30.3,
+    "aliases": [
+      "PORT OF ST. PETERSBURG",
+      "ST. PETERSBURG ANCHORAGE",
+      "Sankt-Peterburg",
+      "Leningrad",
+      "Petrograd"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 28370,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Sankt-Peterburg",
+    "wpiCountry": "Russia",
+    "unlocode": "RU LED"
+  },
+  {
+    "id": "ysms-vladivostok-russia",
+    "port": "Vladivostok",
+    "country": "Russia",
+    "region": "Europe",
+    "lat": 43.108889,
+    "lng": 131.888333,
+    "aliases": [
+      "PORT OF VLADIVOSTOK",
+      "VLADIVOSTOK ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60610,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Vladivostok",
+    "wpiCountry": "Russia",
+    "unlocode": "RU VVO"
+  },
+  {
+    "id": "ysms-jeddah-islamic-saudi-arabia",
+    "port": "Jeddah Islamic",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 21.483333,
+    "lng": 39.183333,
+    "aliases": [
+      "JEDDAH ISLAMIC ANCHORAGE",
+      "JEDDAH ISLAMIC PORT",
+      "Jiddah",
+      "Jidda"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48140,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Jiddah",
+    "wpiCountry": "Saudi Arabia",
+    "unlocode": "SA JED"
+  },
+  {
+    "id": "ysms-jubail-saudi-arabia",
+    "port": "Jubail",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 27.083333,
+    "lng": 49.666667,
+    "aliases": [
+      "JUBAIL",
+      "JUBAIL ANCHORAGE",
+      "Al Jubayl"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48338,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Al Jubayl",
+    "wpiCountry": "Saudi Arabia",
+    "unlocode": "SA JBI"
+  },
+  {
+    "id": "ysms-jubail-commercial-saudi-arabia",
+    "port": "Jubail Commercial",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 27.02217,
+    "lng": 49.66808,
+    "aliases": [
+      "JUBAIL COMMERCIAL ANCHORAGE",
+      "JUBAIL COMMERCIAL PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://mapcarta.com/W1106937547",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-king-abdulaziz-dammam-saudi-arabia",
+    "port": "King Abdulaziz (Dammam)",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 26.5,
+    "lng": 50.2,
+    "aliases": [
+      "KING ABDULAZIZ ANCHORAGE (DAMMAM)",
+      "KING ABDULAZIZ PORT (DAMMAM)",
+      "Dammam",
+      "King Abdul Aziz Port",
+      "Mina Al Malik Abd Al Aziz"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48335,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Dammam",
+    "wpiCountry": "Saudi Arabia",
+    "unlocode": "SA DMM"
+  },
+  {
+    "id": "ysms-king-abdullah-saudi-arabia",
+    "port": "King Abdullah",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 22.53333,
+    "lng": 39.08333,
+    "aliases": [
+      "KING ABDULLAH",
+      "KING ABDULLAH ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.kingabdullahport.com.sa/wp-content/uploads/2020/11/Port-Info-Guide.pdf#page=6",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-neom-saudi-arabia",
+    "port": "NEOM",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 27.56,
+    "lng": 35.545,
+    "aliases": [
+      "NEOM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://msi.admiralty.co.uk/NoticesToMariners/DownloadFile?batchId=369bfb28-8a9d-48f6-bfcd-b92eb4ddfa7d&fileName=06snii26.pdf&frequency=Weekly&mimeType=application%2Fpdf#page=127",
+    "coordinateNote": "Port of Duba (NEOM), not the broader city project"
+  },
+  {
+    "id": "ysms-ras-al-khair-saudi-arabia",
+    "port": "Ras Al Khair",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 27.5583,
+    "lng": 49.1832,
+    "aliases": [
+      "RAS AL KHAIR",
+      "RAS AL KHAIR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://ports.marinelink.com/ports/port/ras-al-khair",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-yanbu-saudi-arabia",
+    "port": "Yanbu",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "lat": 24.083333,
+    "lng": 38.05,
+    "aliases": [
+      "YANBU",
+      "YANBU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48120,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Yanbu",
+    "wpiCountry": "Saudi Arabia",
+    "unlocode": "SA YBI"
+  },
+  {
+    "id": "ysms-ngqura-south-africa",
+    "port": "Ngqura",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -33.80389,
+    "lng": 25.68393,
+    "aliases": [
+      "NGQURA ANCHORAGE",
+      "PORT OF NGQURA"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.geonames.org/12041540",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-rbct-south-africa",
+    "port": "RBCT",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -28.818,
+    "lng": 32.052,
+    "aliases": [
+      "RBCT ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://rbct.co.za/operations-2/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-richards-bay-south-africa",
+    "port": "Richards Bay",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -28.81,
+    "lng": 32.098333,
+    "aliases": [
+      "RICHARDS BAY",
+      "RICHARDS BAY ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46855,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Richards Bay",
+    "wpiCountry": "South Africa",
+    "unlocode": "ZA RCB"
+  },
+  {
+    "id": "ysms-saldanha-bay-south-africa",
+    "port": "Saldanha Bay",
+    "country": "South Africa",
+    "region": "Africa",
+    "lat": -33.033333,
+    "lng": 17.966667,
+    "aliases": [
+      "SALDANHA BAY",
+      "SALDANHA BAY ANCHORAGE",
+      "Saldanhabaai"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 46750,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Saldanha Bay",
+    "wpiCountry": "South Africa",
+    "unlocode": "ZA SDB"
+  },
+  {
+    "id": "ysms-busan-south-korea",
+    "port": "Busan",
+    "country": "South Korea",
+    "region": "East & Southeast Asia",
+    "lat": 35.1,
+    "lng": 129.033333,
+    "aliases": [
+      "BUSAN ANCHORAGE",
+      "BUSAN PORT",
+      "Pusan"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60390,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Busan",
+    "wpiCountry": "South Korea",
+    "unlocode": "KR PUS"
+  },
+  {
+    "id": "ysms-incheon-south-korea",
+    "port": "Incheon",
+    "country": "South Korea",
+    "region": "East & Southeast Asia",
+    "lat": 37.466667,
+    "lng": 126.616667,
+    "aliases": [
+      "INCHEON ANCHORAGE",
+      "INCHEON PORT",
+      "Inchon",
+      "Chemulpo",
+      "Jinsen"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60320,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Inchon",
+    "wpiCountry": "South Korea",
+    "unlocode": "KR INC"
+  },
+  {
+    "id": "ysms-ulsan-south-korea",
+    "port": "Ulsan",
+    "country": "South Korea",
+    "region": "East & Southeast Asia",
+    "lat": 35.45,
+    "lng": 129.4,
+    "aliases": [
+      "ULSAN",
+      "ULSAN ANCHORAGE",
+      "Urusan"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 60400,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Ulsan",
+    "wpiCountry": "South Korea",
+    "unlocode": "KR USN"
+  },
+  {
+    "id": "ysms-algeciras-spain",
+    "port": "Algeciras",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 36.133333,
+    "lng": -5.433333,
+    "aliases": [
+      "ALGECIRAS ANCHORAGE",
+      "PORT OF ALGECIRAS"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 38310,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Algeciras",
+    "wpiCountry": "Spain",
+    "unlocode": "ES ALG"
+  },
+  {
+    "id": "ysms-barcelona-spain",
+    "port": "Barcelona",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 41.35,
+    "lng": 2.166667,
+    "aliases": [
+      "BARCELONA ANCHORAGE",
+      "PORT OF BARCELONA"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 38550,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Barcelona",
+    "wpiCountry": "Spain",
+    "unlocode": "ES BCN"
+  },
+  {
+    "id": "ysms-valencia-spain",
+    "port": "Valencia",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 39.45,
+    "lng": -0.316667,
+    "aliases": [
+      "PORT OF VALENCIA",
+      "VALENCIA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 38480,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Valencia",
+    "wpiCountry": "Spain",
+    "unlocode": "ES VLC"
+  },
+  {
+    "id": "ysms-puttalam-sri-lanka",
+    "port": "Puttalam",
+    "country": "Sri Lanka",
+    "region": "South Asia",
+    "lat": 8.01882,
+    "lng": 79.67329,
+    "aliases": [
+      "PUTTALAM",
+      "PUTTALAM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://timetocargo.com/ports/sri-lanka/puttalam",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-zanzibar-tanzania",
+    "port": "Zanzibar",
+    "country": "Tanzania",
+    "region": "Africa",
+    "lat": -6.166667,
+    "lng": 39.183333,
+    "aliases": [
+      "ZANZIBAR",
+      "ZANZIBAR ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 47050,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Zanzibar",
+    "wpiCountry": "Tanzania",
+    "unlocode": "TZ ZNZ"
+  },
+  {
+    "id": "ysms-bang-saphan-thailand",
+    "port": "Bang Saphan",
+    "country": "Thailand",
+    "region": "East & Southeast Asia",
+    "lat": 11.183333,
+    "lng": 99.6,
+    "aliases": [
+      "BANG SAPHAN",
+      "BANG SAPHAN ANCHORAGE",
+      "Prachuap Port"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49792,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bang Saphan",
+    "wpiCountry": "Thailand",
+    "unlocode": "TH BSP"
+  },
+  {
+    "id": "ysms-bangkok-thailand",
+    "port": "Bangkok",
+    "country": "Thailand",
+    "region": "East & Southeast Asia",
+    "lat": 13.75,
+    "lng": 100.5,
+    "aliases": [
+      "BANGKOK ANCHORAGE",
+      "BANGKOK PORT",
+      "Krung Thep"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57450,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Bangkok",
+    "wpiCountry": "Thailand",
+    "unlocode": "TH BKK"
+  },
+  {
+    "id": "ysms-khanom-thailand",
+    "port": "Khanom",
+    "country": "Thailand",
+    "region": "East & Southeast Asia",
+    "lat": 9.2,
+    "lng": 99.9,
+    "aliases": [
+      "KHANOM",
+      "KHANOM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 49794,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Khanom",
+    "wpiCountry": "Thailand",
+    "unlocode": "TH KHA"
+  },
+  {
+    "id": "ysms-laem-chabang-thailand",
+    "port": "Laem Chabang",
+    "country": "Thailand",
+    "region": "East & Southeast Asia",
+    "lat": 13.083333,
+    "lng": 100.883333,
+    "aliases": [
+      "LAEM CHABANG ANCHORAGE",
+      "LAEM CHABANG PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57462,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Laem Chabang",
+    "wpiCountry": "Thailand",
+    "unlocode": "TH LCH"
+  },
+  {
+    "id": "ysms-tha-sala-thailand",
+    "port": "Tha Sala",
+    "country": "Thailand",
+    "region": "East & Southeast Asia",
+    "lat": 8.6667,
+    "lng": 99.95,
+    "aliases": [
+      "THASALA ANCHORAGE",
+      "THE SALA",
+      "THE SALA ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.trademo.com/thailand/ports/tha-sala-nakhon-si-thammarat/575829",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-gabes-tunisia",
+    "port": "Gabes",
+    "country": "Tunisia",
+    "region": "Africa",
+    "lat": 33.9,
+    "lng": 10.116667,
+    "aliases": [
+      "GABES",
+      "GABES ANCHORAGE",
+      "Ghannouche",
+      "Rhennouch"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45375,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Gabes",
+    "wpiCountry": "Tunisia",
+    "unlocode": "TN GAE"
+  },
+  {
+    "id": "ysms-sfax-tunisia",
+    "port": "Sfax",
+    "country": "Tunisia",
+    "region": "Africa",
+    "lat": 34.733333,
+    "lng": 10.766667,
+    "aliases": [
+      "SFAX",
+      "SFAX ANCHORAGE",
+      "Mersa Sfax"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 45390,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Mersa Sfax",
+    "wpiCountry": "Tunisia",
+    "unlocode": "TN SFA"
+  },
+  {
+    "id": "ysms-ambarli-turkey",
+    "port": "Ambarli",
+    "country": "Turkey",
+    "region": "Middle East",
+    "lat": 40.966667,
+    "lng": 28.7,
+    "aliases": [
+      "AMBARLI ANCHORAGE",
+      "PORT OF AMBARLI"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 43388,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Ambarli",
+    "wpiCountry": "Turkey",
+    "unlocode": "TR AMR"
+  },
+  {
+    "id": "ysms-mersin-turkey",
+    "port": "Mersin",
+    "country": "Turkey",
+    "region": "Middle East",
+    "lat": 36.8,
+    "lng": 34.633333,
+    "aliases": [
+      "MERSIN ANCHORAGE",
+      "PORT OF MERSIN"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 44860,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Mersin",
+    "wpiCountry": "Turkey",
+    "unlocode": "TR MER"
+  },
+  {
+    "id": "ysms-dibba-uae-united-arab-emirates",
+    "port": "Dibba UAE",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 25.61033,
+    "lng": 56.30217,
+    "aliases": [
+      "DIBBA UAE",
+      "DIBBA UAE ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://fujairahport.ae/wp-content/uploads/2025/05/NTM4_Dibba_Attachment_new.pdf#page=24",
+    "coordinateNote": "Authority PDF used; website overview contains a longitude typo"
+  },
+  {
+    "id": "ysms-fujairah-united-arab-emirates",
+    "port": "Fujairah",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 25.173056,
+    "lng": 56.369167,
+    "aliases": [
+      "FUJAIRAH ANCHORAGE",
+      "PORT OF FUJAIRAH",
+      "Al Fujayrah",
+      "Fujayrah Harbor"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48262,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Al Fujayrah",
+    "wpiCountry": "United Arab Emirates"
+  },
+  {
+    "id": "ysms-khalifa-united-arab-emirates",
+    "port": "Khalifa",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 24.84383,
+    "lng": 54.66506,
+    "aliases": [
+      "KHALIFA ANCHORAGE",
+      "KHALIFA PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://uaelegislation.gov.ae/en/legislations/2221/download#page=2",
+    "coordinateNote": "Government-listed Khalifa Port reference point"
+  },
+  {
+    "id": "ysms-mina-saqr-united-arab-emirates",
+    "port": "Mina Saqr",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 25.983333,
+    "lng": 56.05,
+    "aliases": [
+      "MINA SAQR",
+      "MINA SAQR ANCHORAGE",
+      "Ras Al Khaimah"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48264,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Mina Saqr",
+    "wpiCountry": "United Arab Emirates",
+    "unlocode": "AE MSA"
+  },
+  {
+    "id": "ysms-ruwais-united-arab-emirates",
+    "port": "Ruwais",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "lat": 24.2,
+    "lng": 52.7,
+    "aliases": [
+      "RUWAIS",
+      "RUWAIS ANCHORAGE",
+      "Jabal Az Zannah/ruways",
+      "Jabal Dhanna/ruways"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 48282,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Jabal Az Zannah/ruways",
+    "wpiCountry": "United Arab Emirates",
+    "unlocode": "AE JED"
+  },
+  {
+    "id": "ysms-felixstowe-united-kingdom",
+    "port": "Felixstowe",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 51.95,
+    "lng": 1.316667,
+    "aliases": [
+      "FELIXSTOWE ANCHORAGE",
+      "PORT OF FELIXSTOWE"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 31560,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Felixstowe",
+    "wpiCountry": "United Kingdom",
+    "unlocode": "GB FXT"
+  },
+  {
+    "id": "ysms-london-united-kingdom",
+    "port": "London",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 51.5,
+    "lng": -0.083333,
+    "aliases": [
+      "LONDON ANCHORAGE",
+      "PORT OF LONDON"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 31470,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "London",
+    "wpiCountry": "United Kingdom",
+    "unlocode": "GB LON"
+  },
+  {
+    "id": "ysms-southampton-united-kingdom",
+    "port": "Southampton",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 50.9,
+    "lng": -1.4,
+    "aliases": [
+      "PORT OF SOUTHAMPTON",
+      "SOUTHAMPTON ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 35580,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Southampton",
+    "wpiCountry": "United Kingdom",
+    "unlocode": "GB SOU"
+  },
+  {
+    "id": "ysms-teesport-united-kingdom",
+    "port": "Teesport",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "lat": 54.65,
+    "lng": -1.133333,
+    "aliases": [
+      "TEESPORT",
+      "TEESPORT ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 31720,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Teesport",
+    "wpiCountry": "United Kingdom",
+    "unlocode": "GB TEE"
+  },
+  {
+    "id": "ysms-charleston-united-states",
+    "port": "Charleston",
+    "country": "United States",
+    "region": "North America",
+    "lat": 32.783333,
+    "lng": -79.916667,
+    "aliases": [
+      "CHARLESTON ANCHORAGE",
+      "PORT OF CHARLESTON"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 8500,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Charleston",
+    "wpiCountry": "United States",
+    "unlocode": "US CHS"
+  },
+  {
+    "id": "ysms-corpus-christi-united-states",
+    "port": "Corpus Christi",
+    "country": "United States",
+    "region": "North America",
+    "lat": 27.816667,
+    "lng": -97.4,
+    "aliases": [
+      "CORPUS CHRISTI",
+      "CORPUS CHRISTI ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 9300,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Corpus Christi",
+    "wpiCountry": "United States",
+    "unlocode": "US CRP"
+  },
+  {
+    "id": "ysms-mobile-united-states",
+    "port": "Mobile",
+    "country": "United States",
+    "region": "North America",
+    "lat": 30.683333,
+    "lng": -88.116667,
+    "aliases": [
+      "MOBILE",
+      "MOBILE ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 8770,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Mobile",
+    "wpiCountry": "United States",
+    "unlocode": "US MOB"
+  },
+  {
+    "id": "ysms-new-york-and-new-jersey-united-states",
+    "port": "New York And New Jersey",
+    "country": "United States",
+    "region": "North America",
+    "lat": 40.66833,
+    "lng": -74.04556,
+    "aliases": [
+      "NEW YORK AND NEW JERSEY ANCHORAGE",
+      "PORT OF NEW YORK AND NEW JERSEY"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://en.wikipedia.org/wiki/Port_of_New_York_and_New_Jersey",
+    "coordinateNote": "Port complex geographic reference"
+  },
+  {
+    "id": "ysms-tampa-united-states",
+    "port": "Tampa",
+    "country": "United States",
+    "region": "North America",
+    "lat": 27.916667,
+    "lng": -82.45,
+    "aliases": [
+      "TAMPA FL",
+      "TAMPA FL ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 8670,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Tampa",
+    "wpiCountry": "United States",
+    "unlocode": "US TPA"
+  },
+  {
+    "id": "ysms-cai-mep-vietnam",
+    "port": "Cai Mep",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 10.51721,
+    "lng": 107.0142,
+    "aliases": [
+      "CAI MEP ANCHORAGE",
+      "CAI MEP PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.vpa.org.vn/cai-mep-international-terminal/",
+    "coordinateNote": "Cai Mep International Terminal reference"
+  },
+  {
+    "id": "ysms-campha-vietnam",
+    "port": "Campha",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 21.033333,
+    "lng": 107.366667,
+    "aliases": [
+      "CAMPHA",
+      "CAMPHA ANCHORAGE",
+      "Cam Pha",
+      "Kamfa"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57710,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Cam Pha",
+    "wpiCountry": "Vietnam",
+    "unlocode": "VN CPH"
+  },
+  {
+    "id": "ysms-hai-phong-vietnam",
+    "port": "Hai Phong",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 20.916667,
+    "lng": 106.683333,
+    "aliases": [
+      "HAI PHONG ANCHORAGE",
+      "HAI PHONG PORT"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57680,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Hai Phong",
+    "wpiCountry": "Vietnam",
+    "unlocode": "VN HPH"
+  },
+  {
+    "id": "ysms-ho-chi-minh-city-vietnam",
+    "port": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 10.766667,
+    "lng": 106.716667,
+    "aliases": [
+      "HO CHI MINH CITY ANCHORAGE",
+      "HO CHI MINH CITY PORT",
+      "Thanh Ho Chi Minh",
+      "Saigon"
+    ],
+    "attendanceTypes": [
+      "Anchorage",
+      "Port"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57580,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Thanh Ho Chi Minh",
+    "wpiCountry": "Vietnam",
+    "unlocode": "VN SGN"
+  },
+  {
+    "id": "ysms-hon-gai-vietnam",
+    "port": "Hon Gai",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 20.95,
+    "lng": 107.066667,
+    "aliases": [
+      "HON GAI ANCHORAGE",
+      "Hongal"
+    ],
+    "attendanceTypes": [
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57700,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Hon Gai",
+    "wpiCountry": "Vietnam",
+    "unlocode": "VN HON"
+  },
+  {
+    "id": "ysms-long-an-vietnam",
+    "port": "Long An",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 10.53667,
+    "lng": 106.73889,
+    "aliases": [
+      "LONG AN",
+      "LONG AN ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.vpa.org.vn/long-an-international-port/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-nghi-son-vietnam",
+    "port": "Nghi Son",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 19.30758,
+    "lng": 105.82151,
+    "aliases": [
+      "NGHI SON",
+      "NGHI SON ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.wilhelmsen.com/contacts-locations/locations/asia/vietnam/ports/nghi-son/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-nha-be-vietnam",
+    "port": "Nha Be",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 10.7,
+    "lng": 106.74278,
+    "aliases": [
+      "NHA BE",
+      "NHA BE ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.vpa.org.vn/nha-oil-port/",
+    "coordinateNote": "Nha Be Oil Terminal"
+  },
+  {
+    "id": "ysms-phu-my-vietnam",
+    "port": "Phu My",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 10.583333,
+    "lng": 107.033333,
+    "aliases": [
+      "PHU MY",
+      "PHU MY ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57572,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Phu My",
+    "wpiCountry": "Vietnam",
+    "unlocode": "VN PHU"
+  },
+  {
+    "id": "ysms-quang-ninh-vietnam",
+    "port": "Quang Ninh",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 20.97944,
+    "lng": 107.04306,
+    "aliases": [
+      "QUANG NINH VIETNAM",
+      "QUANG NINH VIETNAM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "online-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "coordinateSource": "Published port or facility reference",
+    "coordinateSourceUrl": "https://www.vpa.org.vn/quang-ninh-port-2/",
+    "coordinateNote": "Approximate port or facility reference"
+  },
+  {
+    "id": "ysms-song-lam-vietnam",
+    "port": "Song Lam",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": null,
+    "lng": null,
+    "aliases": [
+      "SONG LAM",
+      "SONG LAM ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "pending",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation"
+  },
+  {
+    "id": "ysms-vung-tau-vietnam",
+    "port": "Vung Tau",
+    "country": "Vietnam",
+    "region": "East & Southeast Asia",
+    "lat": 10.35,
+    "lng": 107.066667,
+    "aliases": [
+      "VUNG TAU",
+      "VUNG TAU ANCHORAGE"
+    ],
+    "attendanceTypes": [
+      "Port",
+      "Anchorage"
+    ],
+    "coordinateStatus": "wpi-reference",
+    "source": "YSMS export",
+    "coverageStatus": "subject_to_confirmation",
+    "wpi": 57570,
+    "coordinateSource": "NGA World Port Index, archived 2026-10-28",
+    "wpiName": "Vung Tau",
+    "wpiCountry": "Vietnam",
+    "unlocode": "VN VUT"
   }
 ]
