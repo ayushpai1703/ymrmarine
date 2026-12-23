@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS ymrmarine_staging.migration_test (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    message VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
