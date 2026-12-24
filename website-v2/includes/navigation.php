@@ -67,11 +67,6 @@ $navMenus = [
         ],
         'Maritime Intelligence' => [['Regulatory Intelligence', $navRegulatoryPage], ['Maritime Industry News', $navIndustryNewsPage]],
     ],
-    'Resource Centre' => [
-        'Knowledge Library' => [['Technical Articles', null], ['Survey Guides', null], ['Infographics', null], ['Sample Survey Reports', null], ['Brochures & Downloads', null]],
-        'Maritime Explained' => [['Vessel & Cargo Glossary', null], ['Interactive Vessel Explorer', null], ['Useful Maritime Links', null]],
-        'Interactive Tools' => [['Pre-Survey Checklists', null], ['Commercial Exposure Calculator', null], ['Find Your Survey', null]],
-    ],
 ];
 ?>
 <header class="site-header">
