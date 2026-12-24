@@ -296,3 +296,8 @@ body:has(#coverage-map) .site-header :is(.nav-trigger:hover,.nav-trigger[aria-ex
     }
 
 }
+/* Hide globe rotation and reset controls */
+#coverage-map #yc-spin,
+#coverage-map #yc-reset {
+    display: none;
+}

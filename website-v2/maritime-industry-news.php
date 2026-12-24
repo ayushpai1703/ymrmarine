@@ -26,6 +26,83 @@ $newsRenderStory = static function (array $story, string $class, bool $eager = f
     $topic = $story['category'];
     $image = $story['image_url'] ?? '';
     $licensedImage = is_string($image) && mn_https($image);
+    // Default category-specific photograph
+    $fallbackImage = MN_VISUALS[$topic]
+        ?? MN_VISUALS['shipping'];
+
+    $fallbackCredit = null;
+
+    // Reuse licensed harbour photography from Global Presence
+    $photoDirectory = 'assets/port-directory/country-photos/';
+
+    $topicLabel = strtolower(
+        MN_CATEGORIES[$topic] ?? $topic
+    );
+
+    if (
+        str_contains($topicLabel, 'shipping') ||
+        str_contains($topicLabel, 'ports')
+    ) {
+        $indexFile = __DIR__ . '/' . $photoDirectory . 'index.json';
+
+        if (is_readable($indexFile)) {
+
+            $photoIndex = json_decode(
+                file_get_contents($indexFile),
+                true
+            );
+
+            $countries = [
+                'Australia',
+                'Belgium',
+                'Brazil',
+                'Canada',
+                'China',
+                'Djibouti',
+                'Germany',
+                'India',
+                'Jordan',
+                'Malaysia',
+                'Netherlands',
+                'Singapore',
+                'South Korea',
+                'United Arab Emirates',
+                'United Kingdom',
+                'United States'
+            ];
+
+            $available = [];
+
+            foreach ($countries as $country) {
+
+                $photo = $photoIndex[$country] ?? null;
+
+                if (
+                    !empty($photo['file']) &&
+                    is_file(
+                        __DIR__ . '/' .
+                        $photoDirectory .
+                        basename($photo['file'])
+                    )
+                ) {
+                    $available[] = $photo;
+                }
+            }
+
+            if ($available) {
+
+                $imageIndex = hexdec(substr(
+                    hash('sha256', $story['original_url']),
+                    0, 7
+                )) % count($available);
+
+                $fallbackCredit = $available[$imageIndex];
+
+                $fallbackImage = $photoDirectory .
+                    basename($fallbackCredit['file']);
+            }
+        }
+    }
     $date = new DateTimeImmutable($story['published_at'], new DateTimeZone('UTC'));
     ?>
     <article class="mn-story <?= mn_h($class) ?>">
@@ -33,9 +110,37 @@ $newsRenderStory = static function (array $story, string $class, bool $eager = f
         <?php if ($licensedImage): ?>
           <img src="<?= mn_h($image) ?>" alt="<?= mn_h($story['image_alt']) ?>" <?= $eager ? 'fetchpriority="high"' : 'loading="lazy"' ?> decoding="async" referrerpolicy="no-referrer" data-mn-photo>
         <?php else: ?>
-          <img src="<?= mn_h(MN_VISUALS[$topic] ?? MN_VISUALS['shipping']) ?>" alt="" <?= $eager ? 'fetchpriority="high"' : 'loading="lazy"' ?> decoding="async">
+          <img src="<?= mn_h($fallbackImage) ?>" alt="" <?= $eager ? 'fetchpriority="high"' : 'loading="lazy"' ?> decoding="async">
+            <?php endif; ?>
+            <figcaption<?= $licensedImage ? ' hidden' : '' ?>>
+
+        Illustrative photo
+
+        <?php if ($fallbackCredit && !$licensedImage): ?>
+
+            · <a href="<?= mn_h($fallbackCredit['source']) ?>"
+                target="_blank"
+                rel="noopener noreferrer">
+                <?= mn_h($fallbackCredit['author']) ?>
+            </a>
+
+            <?php if (!empty($fallbackCredit['licenseUrl'])): ?>
+
+                · <a href="<?= mn_h($fallbackCredit['licenseUrl']) ?>"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    <?= mn_h($fallbackCredit['license']) ?>
+                </a>
+
+            <?php else: ?>
+
+                · <?= mn_h($fallbackCredit['license']) ?>
+
+            <?php endif; ?>
+
         <?php endif; ?>
-        <figcaption<?= $licensedImage ? ' hidden' : '' ?>>Illustrative photo</figcaption>
+
+    </figcaption>
       </figure>
       <div class="mn-story-body">
         <p class="mn-topic"><?= mn_h(MN_CATEGORIES[$topic] ?? MN_CATEGORIES['shipping']) ?> <span>·</span> <?= mn_h(MN_REGIONS[$story['region']] ?? MN_REGIONS['global']) ?></p>
