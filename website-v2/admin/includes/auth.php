@@ -34,7 +34,21 @@ function adm_redirect(string $page): never
 function adm_secure_request(): bool
 {
     $https = strtolower((string) ($_SERVER['HTTPS'] ?? ''));
-    return $https !== '' && $https !== 'off' && $https !== '0';
+
+    if ($https === 'on' || $https === '1') {
+        return true;
+    }
+
+    // Google Cloud Run terminates HTTPS at its proxy.
+    if (getenv('K_SERVICE')) {
+        $forwardedProto = strtolower(trim(
+            (string) ($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')
+        ));
+
+        return $forwardedProto === 'https';
+    }
+
+    return false;
 }
 
 function adm_start_session(): void
