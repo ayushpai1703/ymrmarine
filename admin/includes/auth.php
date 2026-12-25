@@ -1,14 +1,28 @@
 <?php
 
-// Local pilot only. Remove this pilot folder after testing.
-if (!in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1','::1'], true)
-    || !preg_match('/\A(?:localhost|127\.0\.0\.1|\[::1\])(?::[0-9]+)?\z/i', $_SERVER['HTTP_HOST'] ?? '')
-    || getenv('K_SERVICE')) { http_response_code(404); exit; }
+// Permit the staging service and keep the existing local test restrictions.
+if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) {
+    http_response_code(404);
+    exit;
+}
+$ymrService = (string) getenv('K_SERVICE');
+if ($ymrService !== '' && $ymrService !== 'ymrmarine-staging') {
+    http_response_code(403);
+    exit;
+}
+if ($ymrService === '' && (!in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1','::1'], true)
+    || !preg_match('/\A(?:localhost|127\.0\.0\.1|\[::1\])(?::[0-9]+)?\z/i', $_SERVER['HTTP_HOST'] ?? ''))) {
+    http_response_code(404);
+    exit;
+}
 require_once __DIR__ . '/../../config/database.php';
 require_once __DIR__ . '/../../includes/functions.php';
-if (!defined('LOCAL_DEV') || !LOCAL_DEV || DB_NAME !== 'ymr_marine'
-    || !in_array(DB_HOST, ['127.0.0.1','localhost','::1'], true) || !function_exists('cms_db')) {
-    adm_abort(503, 'Preview requires the consolidated local XAMPP configuration and YMR_LOCAL_DEV=1.');
+if (!function_exists('cms_db')) {
+    adm_abort(503, 'CMS database configuration unavailable.');
+}
+if ($ymrService === '' && (!defined('LOCAL_DEV') || !LOCAL_DEV || DB_NAME !== 'ymr_marine'
+    || !in_array(DB_HOST, ['127.0.0.1','localhost','::1'], true))) {
+    adm_abort(503, 'Local CMS configuration unavailable.');
 }
 
 const ADM_IDLE_SECONDS = 1800;
@@ -69,11 +83,11 @@ function adm_start_session(): void
 
     $loopback = in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1', '::1'], true)
         && preg_match('/\A(?:localhost|127\.0\.0\.1|\[::1\])(?::[0-9]+)?\z/i', $_SERVER['HTTP_HOST'] ?? '') === 1;
-    if (!adm_secure_request() && !$loopback) {
+    if (!adm_secure_request() && (getenv('K_SERVICE') || !$loopback)) {
         adm_abort(403, 'Open the CMS over HTTPS or from localhost.');
     }
 
-    session_name('YMR_ADMIN_PREVIEW');
+    session_name(getenv('K_SERVICE') ? 'YMR_ADMIN_STAGING' : 'YMR_ADMIN_PREVIEW');
     session_set_cookie_params([
         'lifetime' => 0,
         'path' => rtrim(dirname($_SERVER['SCRIPT_NAME']), '/') . '/',
