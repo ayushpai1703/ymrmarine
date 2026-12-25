@@ -1,0 +1,39 @@
+name: YMR staging news
+on:
+  schedule:
+    - cron: '30 6,18 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: ymr-staging-news
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Collect pending articles on staging
+        env:
+          NEWS_KEY: ${{ secrets.YMR_NEWS_TRIGGER }}
+        run: |
+          python3 - <<'PY'
+          import http.client, json, os, re, sys
+          key = os.environ.get('NEWS_KEY', '')
+          if not re.fullmatch('[a-f0-9]{64}',key):
+              sys.exit('Missing or invalid YMR_NEWS_TRIGGER in this repository.')
+          conn = http.client.HTTPSConnection('staging.ymrmarine.in', timeout=260)
+          conn.request('POST','/ymr-news-trigger.php',body=b'',headers={'X-YMR-News-Key':key,'Accept':'application/json'})
+          response = conn.getresponse()
+          if response.status != 200:
+              sys.exit('HTTP %d. Check staging deployment, matching secret and Cloud Run logs.' % response.status)
+          try:
+              result = json.loads(response.read(8192))
+              assert result['mode']=='staging-review-only'
+              for k in ('checked','added','errors'):
+                  assert type(result[k]) is int and result[k]>=0
+          except Exception:
+              sys.exit('Unexpected response. Check the endpoint and staging logs.')
+          print('Feeds checked: %d | Pending articles added: %d | Feed errors: %d' % (result['checked'], result['added'], result['errors']))
+          if result['errors']:
+              sys.exit('Check Sources & Health for publisher errors. Successful imports were retained.')
+          PY
