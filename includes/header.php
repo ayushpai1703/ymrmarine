@@ -4,6 +4,7 @@ require_once __DIR__ . '/../config/database.php';
 require_once __DIR__ . '/functions.php';
 require_once __DIR__ . '/analytics.php';
 trackVisit(getDB());
+$baseUrl ??= './';
 
 $siteName   = getSetting('site_name', 'YMR Marine');
 $phone      = getSetting('phone');
@@ -31,30 +32,30 @@ $logoUrl = "https://www.ymrmarine.com/" . ltrim($logo, '/');
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title><?= $pageTitle ?></title>
+<title><?= e($pageTitle) ?></title>
 
-<meta name="description" content="<?= $pageDescription ?>">
-<meta name="keywords" content="<?= $pageKeywords ?>">
+<meta name="description" content="<?= e($pageDescription) ?>">
+<meta name="keywords" content="<?= e($pageKeywords) ?>">
 <meta name="author" content="YMR Marine Solutions LLP">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="language" content="English">
 <meta name="revisit-after" content="7 days">
 
-<link rel="canonical" href="<?= $currentUrl ?>">
+<link rel="canonical" href="<?= e($currentUrl) ?>">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="<?= $pageTitle ?>">
-<meta property="og:description" content="<?= $pageDescription ?>">
-<meta property="og:url" content="<?= $currentUrl ?>">
-<meta property="og:image" content="<?= $logoUrl ?>">
+<meta property="og:title" content="<?= e($pageTitle) ?>">
+<meta property="og:description" content="<?= e($pageDescription) ?>">
+<meta property="og:url" content="<?= e($currentUrl) ?>">
+<meta property="og:image" content="<?= e($logoUrl) ?>">
 <meta property="og:site_name" content="YMR Marine Solutions LLP">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="<?= $pageTitle ?>">
-<meta name="twitter:description" content="<?= $pageDescription ?>">
-<meta name="twitter:image" content="<?= $logoUrl ?>">
+<meta name="twitter:title" content="<?= e($pageTitle) ?>">
+<meta name="twitter:description" content="<?= e($pageDescription) ?>">
+<meta name="twitter:image" content="<?= e($logoUrl) ?>">
 
 <!-- Theme -->
 <meta name="theme-color" content="<?= e($primary) ?>">
@@ -77,15 +78,18 @@ $logoUrl = "https://www.ymrmarine.com/" . ltrim($logo, '/');
 
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/style.css?v=<?= @filemtime(__DIR__ . '/../assets/css/style.css') ?: time() ?>">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/modern.css?v=<?= @filemtime(__DIR__ . '/../assets/css/modern.css') ?: time() ?>">
-
-<style>
-:root{
-    --accent: <?= e($primary) ?>;
-}
-</style>
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/global.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/navigation.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/homepage.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/core-services.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/ymr-in-action.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/footer.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/service.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/bunker-calculator.css">
+    <link rel="stylesheet" href="<?= e($baseUrl) ?>assets/css/ymr-site.css">
+    <script src="<?= e($baseUrl) ?>assets/js/ymr-site.js" data-accent="<?= e(($ymrSite['primary_color'] ?? $primary)) ?>"></script>
+    <script defer src="<?= e($baseUrl) ?>assets/js/footer.js"></script>
+    <script defer src="<?= e($baseUrl) ?>assets/js/navigation.js"></script>
 
 <!-- Structured Data -->
 <script type="application/ld+json">
@@ -94,10 +98,10 @@ $logoUrl = "https://www.ymrmarine.com/" . ltrim($logo, '/');
  "@type":"ProfessionalService",
  "name":"YMR Marine Solutions LLP",
  "url":"https://www.ymrmarine.com",
- "logo":"https://www.ymrmarine.com/<?= e($logo) ?>",
- "image":"https://www.ymrmarine.com/<?= e($logo) ?>",
- "telephone":"<?= e($phone) ?>",
- "email":"<?= e($email) ?>",
+ "logo":<?= json_encode($logoUrl, JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE) ?>,
+ "image":<?= json_encode($logoUrl, JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE) ?>,
+ "telephone":<?= json_encode($phone, JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE) ?>,
+ "email":<?= json_encode($email, JSON_HEX_TAG | JSON_INVALID_UTF8_SUBSTITUTE) ?>,
  "description":"Marine Survey Company providing Pre Purchase Inspection, Bunker Survey, Draft Survey, Cargo Survey, Condition Survey and Marine Consultancy.",
  "areaServed":"Worldwide",
  "serviceType":[
@@ -113,5 +117,5 @@ $logoUrl = "https://www.ymrmarine.com/" . ltrim($logo, '/');
  ]
 }
 </script></head>
-<body class="msite mhome">
-<?php $navLogo = $logo; $navEmpLogin = $empLogin; $activeNav = 'home'; require __DIR__ . '/site_nav.php'; ?>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
