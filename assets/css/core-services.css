@@ -1,0 +1,204 @@
+/* Homepage: asymmetrical, full-image editorial service mosaic. */
+.ymr-service-mosaic {
+    background: #fff;
+    padding: clamp(48px, 5.5vw, 96px) 0 clamp(48px, 5.5vw, 96px);
+}
+.ymr-mosaic-inner {
+    width: min(1800px, 92%);
+    margin-inline: auto;
+}
+.ymr-mosaic-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin: 0 0 clamp(24px, 3vw, 44px);
+}
+.ymr-mosaic-heading h2 {
+    margin: 0;
+    color: var(--navy, #0b223a);
+    font-size: clamp(2.3rem, 4vw, 4.4rem);
+    line-height: .99;
+    letter-spacing: -.045em;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.ymr-mosaic-heading h2 > span:first-child,
+.ymr-mosaic-heading h2 strong { display: block; }
+.ymr-mosaic-heading h2 strong { font-weight: 800; }
+.ymr-mosaic-accent {
+    display: block;
+    height: 3px;
+    width: 52px;
+    background: #00a8de;
+    margin-top: 16px;
+}
+.ymr-mosaic-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 44px;
+    color: var(--navy, #0b223a);
+    font-size: .95rem;
+    font-weight: 700;
+    border-bottom: 1px solid #b9cbd9;
+    padding: 6px 0;
+    transition: color .25s ease, border-color .25s ease;
+}
+.ymr-mosaic-all:hover { color: var(--blue, #1768b0); border-color: currentColor; }
+.ymr-mosaic-all svg, .ymr-mosaic-link svg { width: 24px; height: 24px; flex: 0 0 24px; }
+.ymr-mosaic-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    grid-template-rows: repeat(2, minmax(250px, 1fr));
+    grid-template-areas: 'bunker inspection' 'bunker cargo';
+    gap: 5px;
+    min-height: clamp(520px, 39vw, 720px);
+}
+.ymr-mosaic-tile {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    min-width: 0;
+    overflow: hidden;
+    color: #fff;
+    background: #102b43;
+    text-decoration: none;
+}
+.ymr-mosaic-tile--1 { grid-area: bunker; }
+.ymr-mosaic-tile--2 { grid-area: inspection; }
+.ymr-mosaic-tile--3 { grid-area: cargo; }
+.ymr-mosaic-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -2;
+    transition: transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.ymr-mosaic-tile--2 .ymr-mosaic-photo { object-position: center 43%; }
+.ymr-mosaic-tile::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(180deg, rgba(5,21,36,.86) 0%, rgba(5,21,36,.23) 38%, rgba(5,21,36,.13) 55%, rgba(5,21,36,.9) 100%);
+    transition: background-color .35s ease;
+}
+.ymr-mosaic-copy {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 44px;
+    padding: clamp(22px, 2.4vw, 42px);
+}
+.ymr-mosaic-title h3 {
+    max-width: 24ch;
+    font-size: clamp(1.5rem, 2.25vw, 2.8rem);
+    line-height: 1.12;
+    font-weight: 750;
+    letter-spacing: -.025em;
+    margin: 0;
+    color: #fff;
+}
+.ymr-mosaic-tile--1 .ymr-mosaic-title h3 { font-size: clamp(2rem, 3.5vw, 4.5rem); }
+.ymr-mosaic-rule {
+    display: block;
+    height: 2px;
+    width: 54px;
+    margin-top: 12px;
+    background: #47c8f2;
+    transition: width .4s ease;
+}
+.ymr-mosaic-bottom p {
+    font-size: clamp(.9rem, 1.1vw, 1.1rem);
+    line-height: 1.45;
+    margin: 0 0 14px;
+    max-width: 36ch;
+    color: #fff;
+    text-shadow: 0 1px 4px #071b2e;
+}
+.ymr-mosaic-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: .83rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+.ymr-mosaic-link svg { transition: transform .35s ease; }
+.ymr-mosaic-tile:focus-visible { outline: 3px solid #47c8f2; outline-offset: -5px; }
+.ymr-mosaic-tile:focus-visible .ymr-mosaic-rule { width: 100px; }
+@media (hover: hover) and (pointer: fine) {
+    .ymr-mosaic-tile:hover .ymr-mosaic-photo { transform: scale(1.055); }
+    .ymr-mosaic-tile:hover::after { background-color: rgba(5,21,36,.13); }
+    .ymr-mosaic-tile:hover .ymr-mosaic-rule { width: 100px; }
+    .ymr-mosaic-tile:hover .ymr-mosaic-link svg { transform: translateX(6px); }
+}
+@media (max-width: 760px) {
+    .ymr-mosaic-inner { width: calc(100% - 40px); }
+    .ymr-mosaic-grid { grid-template-columns: minmax(0,1fr); grid-template-rows: none; grid-template-areas: 'bunker' 'inspection' 'cargo'; gap: 5px; min-height: 0; }
+    .ymr-mosaic-tile { min-height: 300px; }
+    .ymr-mosaic-tile--1 { min-height: 365px; }
+    .ymr-mosaic-title h3, .ymr-mosaic-tile--1 .ymr-mosaic-title h3 { font-size: clamp(1.65rem, 5vw, 2.35rem); }
+}
+@media (max-width: 440px) {
+    .ymr-mosaic-heading { align-items: flex-start; flex-direction: column; gap: 10px; }
+    .ymr-mosaic-all { min-height: 44px; }
+    .ymr-mosaic-tile { min-height: 280px; }
+    .ymr-mosaic-tile--1 { min-height: 320px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .ymr-service-mosaic *, .ymr-service-mosaic *::after { transition: none !important; }
+    .ymr-mosaic-tile:hover .ymr-mosaic-photo, .ymr-mosaic-tile:hover .ymr-mosaic-link svg { transform: none; }
+}
+
+/* Fit the core services section to the viewport after the hero's down arrow. */
+html:has(#news-hero) {
+    --ymr-header-offset: 68px;
+    scroll-padding-top: var(--ymr-header-offset);
+}
+#core-services.ymr-service-mosaic { scroll-margin-top: 0; }
+@media (max-width: 1220px) {
+    html:has(#news-hero) { --ymr-header-offset: 60px; }
+}
+@media (min-width: 761px) {
+    #core-services.ymr-service-mosaic {
+        --ymr-section-padding: clamp(18px, 2.8vh, 28px);
+        padding-block: var(--ymr-section-padding);
+    }
+    #core-services .ymr-mosaic-inner {
+        display: grid;
+        grid-template-rows: auto minmax(min-content, 1fr);
+        min-height: calc(100vh - var(--ymr-header-offset, 68px) - 2 * var(--ymr-section-padding));
+        min-height: calc(100svh - var(--ymr-header-offset, 68px) - 2 * var(--ymr-section-padding));
+        align-content: start;
+    }
+    #core-services .ymr-mosaic-heading {
+        margin: 0 0 clamp(16px, 2.5vh, 24px);
+    }
+    #core-services .ymr-mosaic-heading h2 {
+        font-size: clamp(2rem, min(3.5vw, 6vh), 3.75rem);
+    }
+    #core-services .ymr-mosaic-accent { margin-top: 10px; }
+    #core-services .ymr-mosaic-grid {
+        min-height: 400px;
+        grid-template-rows: repeat(2, minmax(min-content, 1fr));
+    }
+    #core-services .ymr-mosaic-copy {
+        gap: clamp(14px, 2vh, 24px);
+        padding: clamp(18px, 3vh, 28px);
+    }
+    #core-services .ymr-mosaic-title h3 {
+        font-size: clamp(1.45rem, min(2.25vw, 4vh), 2.8rem);
+    }
+    #core-services .ymr-mosaic-tile--1 .ymr-mosaic-title h3 {
+        font-size: clamp(2rem, min(3.5vw, 6vh), 4.5rem);
+    }
+    #core-services .ymr-mosaic-rule { margin-top: 8px; }
+    #core-services .ymr-mosaic-bottom p { margin-bottom: 8px; }
+}

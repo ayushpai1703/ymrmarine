@@ -1,14 +1,30 @@
 <?php
 require_once __DIR__ . '/includes/admin_header.php';
 $pdo = getDB();
-
-if (isset($_GET['delete'])) {
-    $pdo->prepare('DELETE FROM team WHERE id = ?')->execute([(int)$_GET['delete']]);
-    flash('success', 'Member deleted');
-    redirect('team.php');
+$yaProfiles = require __DIR__ . '/about-profiles.php';
+$yaProfileId = filter_input(INPUT_GET, 'profile', FILTER_VALIDATE_INT);
+$yaNormalize = static function (string $name): string {
+    return preg_replace('/[^\p{L}\p{N}]+/u', '', preg_replace('/^(?:captain|capt|mr|mrs|ms|dr)\.?\s+/iu', '', mb_strtolower(trim($name))));
+};
+$yaNameKeys = array_map($yaNormalize, $pdo->query('SELECT name FROM team')->fetchAll(PDO::FETCH_COLUMN));
+foreach ($yaProfiles as $key=>$entry) {
+    if (in_array($yaNormalize($entry['name']), $yaNameKeys,true)) unset($yaProfiles[$key]);
 }
-if (isset($_GET['toggle'])) {
-    $pdo->prepare('UPDATE team SET is_active = 1 - is_active WHERE id = ?')->execute([(int)$_GET['toggle']]);
+
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['row_action'])) {
+    csrf_require();
+    $rowId = filter_var($_POST['row_id'] ?? null, FILTER_VALIDATE_INT);
+    if (!$rowId || $rowId < 1 || !in_array($_POST['row_action'], ['toggle','delete'], true)) {
+        http_response_code(400);
+        exit('Invalid row action.');
+    }
+    if ($_POST['row_action'] === 'toggle') {
+        $pdo->prepare('UPDATE team SET is_active = 1 - is_active WHERE id = ?')->execute([$rowId]);
+    } else {
+        $pdo->prepare('DELETE FROM team WHERE id = ?')->execute([$rowId]);
+        flash('success','Record deleted');
+    }
     redirect('team.php');
 }
 
@@ -21,9 +37,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $sort = (int)($_POST['sort_order'] ?? 0);
     $active = isset($_POST['is_active']) ? 1 : 0;
     $photo = null;
+    if ($id === 0 && isset($_POST['profile'])) {
+        $profile = filter_var($_POST['profile'], FILTER_VALIDATE_INT);
+        if ($profile === false || !isset($yaProfiles[$profile]) || in_array($yaNormalize($name), $yaNameKeys, true)) {
+            flash('error','Check the existing team list before adding this profile.');
+            redirect('team.php');
+        }
+        $photo = $yaProfiles[$profile]['photo'] ?: null;
+    }
 
     if (!empty($_FILES['photo']['name'])) {
         $photo = uploadImage($_FILES['photo'], 'team');
+        if (!$photo) {
+            flash('error','Photo upload failed. Check the file type and size before trying again.');
+            redirect('team.php' . ($id > 0 ? '?edit=' . $id : ''));
+        }
     }
 
     if ($id > 0) {
@@ -48,15 +76,22 @@ if (isset($_GET['edit'])) {
     $stmt = $pdo->prepare('SELECT * FROM team WHERE id = ?');
     $stmt->execute([(int)$_GET['edit']]);
     $edit = $stmt->fetch();
+} elseif (is_int($yaProfileId) && isset($yaProfiles[$yaProfileId])) {
+    $edit = $yaProfiles[$yaProfileId];
 }
-$members = $pdo->query('SELECT * FROM team ORDER BY sort_order')->fetchAll();
+$members = $pdo->query('SELECT * FROM team ORDER BY sort_order, id')->fetchAll();
 ?>
+<link rel="stylesheet" href="assets/community.css">
 <div class="card">
-  <div class="card-title"><?= $edit ? 'Edit Member' : 'Add Team Member' ?>
+  <div class="card-title"><?= !empty($edit['id']) ? 'Edit Member' : 'Add Team Member' ?>
     <?php if ($edit): ?><a href="team.php" class="btn btn-sm-action btn-secondary">Cancel</a><?php endif; ?>
   </div>
   <form method="POST" enctype="multipart/form-data"><?= csrf_field() ?>
-    <input type="hidden" name="id" value="<?= $edit['id'] ?? 0 ?>">
+    <?php if ($edit && !isset($edit['id'])): ?>
+    <input type="hidden" name="profile" value="<?= (int)$yaProfileId ?>">
+    <p class="ya-form-note">Review the original profile. Check Active before saving to display it on About.</p>
+    <?php endif; ?>
+    <input type="hidden" name="id"  value="<?= $edit['id'] ?? 0 ?>">
     <div class="form-grid">
       <div class="form-group">
         <label>Full Name</label>
@@ -83,8 +118,8 @@ $members = $pdo->query('SELECT * FROM team ORDER BY sort_order')->fetchAll();
         <input type="file" name="photo" accept="image/*">
         <?php if (!empty($edit['photo'])): ?><img src="../<?= e($edit['photo']) ?>" class="img-preview"><?php endif; ?>
       </div>
-      <div class="form-group" style="padding-top:1.5rem;">
-        <label style="display:flex;align-items:center;gap:0.4rem;text-transform:none;">
+      <div class="form-group ya-spaced">
+        <label class="ya-switch">
           <input type="checkbox" name="is_active" <?= ($edit['is_active'] ?? 1) ? 'checked' : '' ?>> Active
         </label>
       </div>
@@ -104,10 +139,14 @@ $members = $pdo->query('SELECT * FROM team ORDER BY sort_order')->fetchAll();
           <td><?= $m['sort_order'] ?></td>
           <td><?= e($m['name']) ?></td>
           <td><?= e($m['role']) ?></td>
-          <td><a href="?toggle=<?= $m['id'] ?>"><span class="badge <?= $m['is_active']?'badge-success':'badge-muted' ?>"><?= $m['is_active']?'Active':'Hidden' ?></span></a></td>
+          <td><form class="ya-action" method="post" action="team.php"><?= csrf_field() ?>
+            <input type="hidden" name="row_id" value="<?= (int) $m['id'] ?>">
+            <button type="submit" name="row_action" value="toggle" class="btn-sm-action" aria-label="Toggle visibility"><span class="badge <?= $m['is_active']?'badge-success':'badge-muted' ?>"><?= $m['is_active']?'Active':'Hidden' ?></span></button></form></td>
           <td>
             <a href="?edit=<?= $m['id'] ?>" class="btn btn-sm-action btn-secondary"><i class="fas fa-edit"></i></a>
-            <a href="?delete=<?= $m['id'] ?>" class="btn btn-sm-action btn-danger" onclick="return confirm('Delete?')"><i class="fas fa-trash"></i></a>
+            <form class="ya-action" method="post" action="team.php"><?= csrf_field() ?>
+            <input type="hidden" name="row_id" value="<?= (int) $m['id'] ?>">
+            <button type="submit" name="row_action" value="delete" class="btn btn-sm-action btn-danger" aria-label="Delete" data-confirm="Delete this record?"><i class="fas fa-trash"></i></button></form>
           </td>
         </tr>
         <?php endforeach; ?>
@@ -115,4 +154,15 @@ $members = $pdo->query('SELECT * FROM team ORDER BY sort_order')->fetchAll();
     </table>
   </div>
 </div>
+<?php if ($yaProfiles): ?>
+<div class="card">
+  <div class="card-title">Profiles from the original About page</div>
+  <p class="ya-form-note">These names did not match a team record. Check for different spellings before adding anyone. Review opens a form without saving.</p>
+  <div class="table-wrap"><table><thead><tr><th>Name</th><th>Role</th><th>Action</th></tr></thead><tbody>
+  <?php foreach ($yaProfiles as $key=>$profile): ?>
+    <tr><td><?= e($profile['name']) ?></td><td><?= e($profile['role']) ?></td><td><a class="btn btn-sm-action btn-secondary" href="team.php?profile=<?= (int)$key ?>">Review</a></td></tr>
+  <?php endforeach; ?>
+  </tbody></table></div>
+</div>
+<?php endif; ?>
 <?php require_once __DIR__ . '/includes/admin_footer.php'; ?>

@@ -1,0 +1,11 @@
+.site-header .nav-trigger.is-current,
+.site-header .nav-sub-link:hover,
+.ymr-port-footer .ymr-port-footer__message h2 em,
+.ymr-port-footer .ymr-footer-socials a:hover,
+.ymr-port-footer .ymr-port-footer__top:hover {color:var(--ymr-site-accent,#02bbff)}
+.ymr-port-footer .ymr-port-footer__pulse {background-color:var(--ymr-site-accent,#02bbff)}
+.ymr-port-footer .ymr-port-footer__description, .ymr-port-footer__bottom span {overflow-wrap:anywhere}
+.ymr-port-footer .ymr-site-contact {display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1rem;margin-top:1rem;font:inherit;font-size:.86rem;line-height:1.5;color:inherit;overflow-wrap:anywhere}
+.ymr-site-contact a {color:inherit;text-decoration:underline;text-decoration-color:var(--ymr-site-accent,#02bbff);text-underline-offset:4px}
+.ymr-site-contact span {flex-basis:100%}
+.ymr-site-contact a:focus-visible {outline:2px solid var(--ymr-site-accent,#02bbff);outline-offset:5px}

@@ -6,7 +6,7 @@
  */
 
 define('DB_HOST', getenv('YMR_DB_HOST') ?: '/cloudsql/ymr-sms:asia-south1:ymrmarine');
-define('DB_USER', getenv('YMR_DB_USER') ?: 'ymrmarine');
+define('DB_USER', getenv('YMR_DB_USER') ?: 'ymrmarine');    
 define('DB_PASS', getenv('YMR_DB_PASS') ?: '');
 define('DB_NAME', getenv('YMR_DB_NAME') ?: 'ymrmarine');
 define('DB_CHARSET', 'utf8mb4');
@@ -77,5 +77,9 @@ function getDB(): PDO
             <pre>' . htmlspecialchars($e->getMessage()) . '</pre>
         </div>'
     );
+    }
 }
-}
+
+
+
+

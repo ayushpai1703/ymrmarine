@@ -1,0 +1,16 @@
+.ya-action{display:inline-block;margin:0}
+.ya-action button{cursor:pointer;border:0}
+.ya-form-note{margin:0 0 1rem}
+.ya-field-label{margin-top:.4rem}
+.ya-switch{display:flex;align-items:center;gap:.4rem;text-transform:none}
+.ya-spaced{padding-top:1.5rem}
+
+  .tab-bar { display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1.25rem; }
+  .tab-bar a {
+    padding:0.5rem 1rem; border-radius:8px; text-decoration:none; font-size:0.88rem; font-weight:600;
+    background:#f1f5f9; color:#334155; border:1px solid #e2e8f0;
+  }
+  .tab-bar a.active { background:#02bbff; color:#fff; border-color:#02bbff; }
+  .hint { font-size:0.78rem; color:#64748b; margin-top:0.25rem; }
+  .img-preview { max-width:220px; max-height:110px; border-radius:8px; margin-top:0.5rem; object-fit:cover; display:block; }
+  .view-link { font-size:0.85rem; color:#02bbff; margin-left:0.75rem; text-decoration:none; }

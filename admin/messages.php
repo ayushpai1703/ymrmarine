@@ -2,42 +2,48 @@
 require_once __DIR__ . '/includes/admin_header.php';
 $pdo = getDB();
 
-if (isset($_GET['read'])) {
-    $pdo->prepare('UPDATE contact_submissions SET is_read = 1 WHERE id = ?')->execute([(int)$_GET['read']]);
-    redirect('messages.php');
-}
-if (isset($_GET['delete'])) {
-    $pdo->prepare('DELETE FROM contact_submissions WHERE id = ?')->execute([(int)$_GET['delete']]);
-    flash('success', 'Message deleted');
-    redirect('messages.php');
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    csrf_require();
+    $id = filter_var($_POST['id'] ?? null, FILTER_VALIDATE_INT);
+    $action = $_POST['action'] ?? '';
+    if (!$id || $id < 1 || !in_array($action,['view','delete','read','unread'],true)) {
+        http_response_code(400);
+        exit('Invalid message action.');
+    }
+    if ($action === 'delete') {
+        $pdo->prepare('DELETE FROM contact_submissions WHERE id = ?')->execute([$id]);
+        flash('success','Message deleted');
+    } else {
+        $pdo->prepare('UPDATE contact_submissions SET is_read = ? WHERE id = ?')->execute([$action === 'unread' ? 0 : 1,$id]);
+    }
+    redirect('messages.php'.($action === 'view' ? '?view='.$id : ''));
 }
 if (isset($_GET['view'])) {
     $stmt = $pdo->prepare('SELECT * FROM contact_submissions WHERE id = ?');
     $stmt->execute([(int)$_GET['view']]);
     $msg = $stmt->fetch();
-    if ($msg && !$msg['is_read']) {
-        $pdo->prepare('UPDATE contact_submissions SET is_read = 1 WHERE id = ?')->execute([$msg['id']]);
-    }
+
 }
 
-$messages = $pdo->query('SELECT * FROM contact_submissions ORDER BY created_at DESC')->fetchAll();
+$messages = $pdo->query('SELECT * FROM contact_submissions ORDER BY created_at DESC,id DESC')->fetchAll();
 ?>
+<link rel="stylesheet" href="assets/community.css">
 <?php if (!empty($msg)): ?>
 <div class="card">
   <div class="card-title">
     Message from <?= e($msg['name']) ?>
     <a href="messages.php" class="btn btn-sm-action btn-secondary">Back</a>
   </div>
-  <div style="display:grid;gap:0.6rem;font-size:0.95rem;">
+  <div class="ymr-message">
     <p><strong>Company:</strong> <?= e($msg['company']) ?></p>
     <p><strong>Email:</strong> <a href="mailto:<?= e($msg['email']) ?>"><?= e($msg['email']) ?></a></p>
     <p><strong>Phone:</strong> <?= e($msg['phone']) ?></p>
     <p><strong>Service:</strong> <?= e($msg['service']) ?></p>
     <p><strong>Port:</strong> <?= e($msg['port']) ?></p>
     <p><strong>Date:</strong> <?= date('d M Y, H:i', strtotime($msg['created_at'])) ?></p>
-    <hr style="border:none;border-top:1px solid #e2eaf0;margin:0.5rem 0;">
+    <hr >
     <p><strong>Message:</strong></p>
-    <p style="white-space:pre-wrap;background:#f8fafc;padding:1rem;border-radius:8px;"><?= e($msg['message']) ?></p>
+    <p class="ymr-body"><?= e($msg['message']) ?></p>
   </div>
 </div>
 <?php endif; ?>
@@ -54,15 +60,19 @@ $messages = $pdo->query('SELECT * FROM contact_submissions ORDER BY created_at D
       </thead>
       <tbody>
         <?php foreach ($messages as $m): ?>
-        <tr style="<?= !$m['is_read'] ? 'font-weight:600;' : '' ?>">
+        <tr class="<?= !$m['is_read'] ? 'ymr-new' : '' ?>">
           <td><?= date('d M Y', strtotime($m['created_at'])) ?></td>
           <td><?= e($m['name']) ?></td>
           <td><?= e($m['company']) ?></td>
           <td><?= e($m['service']) ?></td>
           <td><?= $m['is_read'] ? '<span class="badge badge-muted">Read</span>' : '<span class="badge badge-warning">New</span>' ?></td>
-          <td style="white-space:nowrap;">
-            <a href="?view=<?= $m['id'] ?>" class="btn btn-sm-action btn-secondary"><i class="fas fa-eye"></i></a>
-            <a href="?delete=<?= $m['id'] ?>" class="btn btn-sm-action btn-danger" onclick="return confirm('Delete this message?')"><i class="fas fa-trash"></i></a>
+          <td>
+            <form class="ya-action" method="post" action="messages.php">
+              <?= csrf_field() ?><input type="hidden" name="id" value="<?= (int)$m['id'] ?>">
+              <button type="submit" class="btn btn-sm-action btn-secondary" name="action" value="view" aria-label="View message"><i class="fas fa-eye"></i></button>
+              <button type="submit" class="btn btn-sm-action btn-secondary" name="action" value="<?= $m['is_read']?'unread':'read' ?>"><?= $m['is_read']?'Mark unread':'Mark read' ?></button>
+              <button type="submit" class="btn btn-sm-action btn-danger" name="action" value="delete" data-confirm="Delete this message?" aria-label="Delete message"><i class="fas fa-trash"></i></button>
+            </form>
           </td>
         </tr>
         <?php endforeach; ?>

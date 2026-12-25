@@ -1195,10 +1195,6 @@ footer {
   .callback-fab .callback-fab-text { display: none; }
 }
 
-@media (max-width: 1050px) {
-  .callback-fab { display: none; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   *, .ticker-track, .reveal { animation: none !important; transition: none !important; }
 }

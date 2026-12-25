@@ -51,29 +51,7 @@ $trendMax = max(1, ...array_values($trend));
 
 function rangeUrl(string $r): string { return 'analytics.php?range=' . urlencode($r); }
 ?>
-<style>
-.an-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
-@media (max-width: 900px) { .an-tiles { grid-template-columns: repeat(2, 1fr); } }
-.an-tile { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem; }
-.an-tile .lbl { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.4rem; }
-.an-tile .val { font-size: 1.9rem; font-weight: 700; color: var(--text); line-height: 1.1; }
-.an-tile .sub { font-size: 0.8rem; color: var(--muted); margin-top: 0.3rem; }
-.an-range { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
-.an-range a { padding: 0.45rem 0.95rem; border-radius: 999px; border: 1px solid var(--border); font-size: 0.85rem; color: var(--text); background: var(--card); }
-.an-range a.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
-.an-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-@media (max-width: 900px) { .an-grid2 { grid-template-columns: 1fr; } }
-.an-bar-row { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.65rem; }
-.an-bar-label { width: 130px; flex-shrink: 0; font-size: 0.85rem; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.an-bar-track { flex: 1; background: var(--bg); border-radius: 4px; height: 10px; overflow: hidden; }
-.an-bar-fill { background: var(--accent); height: 100%; border-radius: 4px; }
-.an-bar-count { width: 78px; flex-shrink: 0; text-align: right; font-size: 0.82rem; color: var(--muted); }
-.an-note { font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }
-.an-trend { display: flex; align-items: flex-end; gap: 3px; height: 120px; margin-top: 0.5rem; }
-.an-trend-bar { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; min-height: 2px; }
-.an-trend-labels { display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--muted); margin-top: 0.4rem; }
-.an-empty { color: var(--muted); font-size: 0.85rem; padding: 1rem 0; }
-</style>
+<link rel="stylesheet" href="assets/analytics.css">
 
 <div class="an-tiles">
   <?php foreach ($rangeLabels as $key => $label): $h = $headline[$key]; ?>
@@ -89,7 +67,7 @@ function rangeUrl(string $r): string { return 'analytics.php?range=' . urlencode
   <div class="card-title">Visits — last 30 days</div>
   <div class="an-trend">
     <?php foreach ($trend as $d => $cnt): $h = max(2, round(($cnt / $trendMax) * 100)); ?>
-    <div class="an-trend-bar" style="height:<?= $h ?>%" title="<?= e(date('d M', strtotime($d))) ?>: <?= (int)$cnt ?> visits"></div>
+    <div class="an-trend-bar an-size-<?= (int) $h ?>" title="<?= e(date('d M', strtotime($d))) ?>: <?= (int)$cnt ?> visits"></div>
     <?php endforeach; ?>
   </div>
   <div class="an-trend-labels">
@@ -115,7 +93,7 @@ function rangeUrl(string $r): string { return 'analytics.php?range=' . urlencode
     ?>
     <div class="an-bar-row">
       <div class="an-bar-label"><?= e($r['device_type']) ?></div>
-      <div class="an-bar-track"><div class="an-bar-fill" style="width:<?= $w ?>%"></div></div>
+      <div class="an-bar-track"><div class="an-bar-fill an-size-<?= (int) $w ?>"></div></div>
       <div class="an-bar-count"><?= number_format((int)$r['cnt']) ?> (<?= $pct ?>%)</div>
     </div>
     <?php endforeach; endif; ?>
@@ -131,7 +109,7 @@ function rangeUrl(string $r): string { return 'analytics.php?range=' . urlencode
     ?>
     <div class="an-bar-row">
       <div class="an-bar-label"><?= e(ymrCountryName($r['country'])) ?></div>
-      <div class="an-bar-track"><div class="an-bar-fill" style="width:<?= $w ?>%"></div></div>
+      <div class="an-bar-track"><div class="an-bar-fill an-size-<?= (int) $w ?>"></div></div>
       <div class="an-bar-count"><?= number_format((int)$r['cnt']) ?> (<?= $pct ?>%)</div>
     </div>
     <?php endforeach; endif; ?>
@@ -145,7 +123,7 @@ function rangeUrl(string $r): string { return 'analytics.php?range=' . urlencode
   </div>
 </div>
 
-<div class="an-note" style="margin-top:1.5rem;">
+<div class="an-note an-source">
   Country data — where not provided by a CDN header — comes from a bundled, offline IPv4 lookup
   based on the DB-IP "Country Lite" dataset, © <a href="https://db-ip.com" target="_blank" rel="noopener">DB-IP.com</a>,
   licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.

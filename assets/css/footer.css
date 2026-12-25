@@ -1,0 +1,116 @@
+/* YMR — Final Port of Call footer */
+.ymr-port-footer{--ymr-ink:#061b2e;--ymr-cyan:#55c8eb;position:relative;isolation:isolate;overflow:hidden;background:var(--ymr-ink);color:#fff;font-family:inherit}
+.ymr-port-footer::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 25% 50%,rgba(39,119,151,.18),transparent 55%)}
+.ymr-port-footer *{box-sizing:border-box}.ymr-port-footer a{color:inherit;text-decoration:none}
+.ymr-port-footer__inner{width:min(92%,1800px);margin:auto;min-height:410px;display:grid;grid-template-columns:minmax(300px,.85fr) 1.15fr;gap:clamp(30px,7vw,140px);align-items:center;padding:42px 0}
+.ymr-port-compass{text-align:center}.ymr-port-compass__dial{width:clamp(240px,25vw,315px);aspect-ratio:1;position:relative;margin:auto}
+.ymr-port-compass__ring{position:absolute;inset:17%;border:1px solid rgba(125,198,224,.38);border-radius:50%;box-shadow:0 0 0 22px rgba(86,178,215,.025),inset 0 0 35px rgba(85,200,235,.05)}
+.ymr-port-compass__ring::after{content:"";position:absolute;inset:12%;border:1px dashed rgba(255,255,255,.14);border-radius:50%}
+.ymr-port-compass__axis{position:absolute;background:rgba(143,201,224,.17);left:50%;top:50%;transform:translate(-50%,-50%)}.ymr-port-compass__axis--v{width:1px;height:65%}.ymr-port-compass__axis--h{height:1px;width:65%}
+.ymr-port-compass__needle{position:absolute;top:50%;left:50%;height:36%;width:3px;transform-origin:50% 0;transform:rotate(var(--compass-angle,0deg));transition:transform .55s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.ymr-port-compass__needle::before{content:"";position:absolute;bottom:50%;left:-5px;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:70px solid var(--ymr-cyan);filter:drop-shadow(0 0 6px rgba(85,200,235,.35))}
+.ymr-port-compass__center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:13px;font-weight:900;letter-spacing:.12em;background:var(--ymr-ink);border:1px solid var(--ymr-cyan);border-radius:50%;width:58px;height:58px;display:grid;place-items:center;z-index:2}
+.ymr-port-compass__point{position:absolute;display:flex;align-items:center;gap:6px;flex-direction:column;font-size:10px;letter-spacing:.13em;font-weight:700;padding:7px;min-width:75px;transition:color .2s,transform .2s;z-index:3}
+.ymr-port-compass__point:hover,.ymr-port-compass__point:focus-visible{color:var(--ymr-cyan);transform:scale(1.06)}.ymr-port-compass__dir{font-size:19px;font-weight:300}.ymr-port-compass__point--n{top:0;left:50%;transform:translateX(-50%)}.ymr-port-compass__point--n:hover,.ymr-port-compass__point--n:focus-visible{transform:translateX(-50%) scale(1.06)}.ymr-port-compass__point--s{bottom:0;left:50%;transform:translateX(-50%)}.ymr-port-compass__point--s:hover,.ymr-port-compass__point--s:focus-visible{transform:translateX(-50%) scale(1.06)}.ymr-port-compass__point--e{right:0;top:50%;transform:translateY(-50%)}.ymr-port-compass__point--e:hover,.ymr-port-compass__point--e:focus-visible{transform:translateY(-50%) scale(1.06)}.ymr-port-compass__point--w{left:0;top:50%;transform:translateY(-50%)}.ymr-port-compass__point--w:hover,.ymr-port-compass__point--w:focus-visible{transform:translateY(-50%) scale(1.06)}
+.ymr-port-compass__caption{font-size:10px;letter-spacing:.18em;color:#8ca8ba;margin:10px 0 0}.ymr-port-compass__caption span{color:var(--ymr-cyan)}
+.ymr-port-footer__message{min-width:0}.ymr-port-footer__kicker{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.22em;color:#a6bdcd;margin:0 0 22px}.ymr-port-footer__pulse{width:8px;height:8px;border-radius:50%;background:var(--ymr-cyan);box-shadow:0 0 0 6px rgba(85,200,235,.1)}
+.ymr-port-footer__message h2{font-size:clamp(39px,5.1vw,88px);line-height:.99;letter-spacing:-.06em;margin:0;font-weight:800}.ymr-port-footer__message h2 em{font-style:normal;color:var(--ymr-cyan)}.ymr-port-footer__description{color:#b6c7d2;font-size:clamp(14px,1.2vw,18px);margin:24px 0 28px}
+.ymr-port-footer__contact{display:inline-flex;align-items:center;gap:35px;border-bottom:1px solid var(--ymr-cyan);padding:0 0 12px;font-size:13px;font-weight:800;letter-spacing:.15em;transition:color .2s}.ymr-port-footer__contact:hover{color:var(--ymr-cyan)}.ymr-port-footer__contact span{font-size:22px;transition:transform .2s}.ymr-port-footer__contact:hover span{transform:translate(4px,-4px)}
+.ymr-port-footer__bottom{width:min(92%,1800px);margin:auto;border-top:1px solid rgba(255,255,255,.15);min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:18px;color:#a1b4c2;font-size:10px;font-weight:700;letter-spacing:.1em}.ymr-port-footer__top{white-space:nowrap}.ymr-port-footer__top:hover{color:var(--ymr-cyan)}.ymr-port-footer__top span{font-size:18px;margin-left:10px}
+@media(max-width:800px){.ymr-port-footer__inner{grid-template-columns:1fr;gap:28px;padding:45px 0 38px}.ymr-port-footer__message{text-align:center;order:-1}.ymr-port-footer__kicker{justify-content:center}.ymr-port-footer__message h2{font-size:clamp(40px,9vw,68px)}.ymr-port-footer__bottom{flex-wrap:wrap;justify-content:center;text-align:center;padding:18px 0}.ymr-port-compass__dial{width:min(315px,82vw)}}
+@media(prefers-reduced-motion:reduce){.ymr-port-footer *{transition:none!important}}
+
+/* Icon-only destinations, replacing the original Get in Touch text link. */
+.ymr-port-footer__social{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:8px}
+.ymr-port-footer__icon-link{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:50px;padding:12px 17px;border:1px solid rgba(130,196,221,.36);border-radius:8px;background:rgba(255,255,255,.035);color:#fff;letter-spacing:.1em;font-size:11px;font-weight:800;transition:border-color .2s,background .2s,transform .2s}
+.ymr-port-footer__icon-link svg{width:21px;height:21px;flex:none;color:var(--ymr-cyan)}
+.ymr-port-footer__icon-link:hover,.ymr-port-footer__icon-link:focus-visible{border-color:var(--ymr-cyan);background:rgba(85,200,235,.11);transform:translateY(-2px)}
+@media(max-width:800px){.ymr-port-footer__social{justify-content:center}}
+/* Consistent footer icons */
+.ymr-footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.ymr-footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #55c8eb;
+    transition: color .25s ease, transform .25s ease;
+}
+
+.ymr-footer-socials svg {
+    width: 28px;
+    height: 28px;
+    fill: none;
+}
+
+.ymr-footer-socials a:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Mobile footer layout */
+@media (max-width: 800px) {
+
+    .ymr-port-footer__inner {
+        width: 92%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        min-height: 0;
+        padding: 36px 0;
+    }
+
+    .ymr-port-footer__message {
+        text-align: center;
+        order: -1;
+    }
+
+    .ymr-port-footer__kicker {
+        justify-content: center;
+        margin-bottom: 18px;
+        font-size: 10px;
+    }
+
+    .ymr-port-footer__message h2 {
+        font-size: clamp(27px, 7.7vw, 54px);
+        line-height: 1.08;
+        letter-spacing: -0.045em;
+    }
+
+    .ymr-port-footer__description {
+        font-size: 14px;
+        margin: 16px 0;
+    }
+
+    .ymr-footer-socials {
+        justify-content: center;
+        margin-top: 12px;
+    }
+
+    .ymr-port-compass__dial {
+        width: min(300px, 100%);
+    }
+
+    .ymr-port-footer__bottom {
+        flex-direction: column;
+        gap: 12px;
+        padding: 20px 0;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ymr-footer-socials a {
+        transition: none;
+        transform: none;
+    }
+}

@@ -1,142 +1,113 @@
 <?php
-require_once __DIR__ . '/config/database.php';
-require_once __DIR__ . '/includes/functions.php';
-require_once __DIR__ . '/includes/page_helpers.php';
-require_once __DIR__ . '/includes/service_helpers.php';
-if (session_status() === PHP_SESSION_NONE) session_start();
-
-$pdo = getDB();
-$chrome = loadSiteChrome();
-$pc = getPageContent($pdo, 'contact');
-
-$services = [];
-try {
-    ensureServicePageColumns($pdo);
-    $services = $pdo->query('SELECT * FROM services WHERE is_active = 1 ORDER BY sort_order')->fetchAll(PDO::FETCH_ASSOC);
-} catch (Exception $e) {}
-
-$heroImage = !empty($pc['hero_image']) ? $pc['hero_image'] : pageDefaultHero('contact');
-$pageTitle = $pc['meta_title'] ?: 'Contact YMR Marine Solutions | Request a Survey';
-$pageDescription = $pc['meta_description'] ?: '';
-$pageKeywords = $pc['meta_keywords'] ?: '';
-$canonicalUrl = 'https://www.ymrmarine.com/contact.php';
-$activeNav = 'contact';
-
-$schemaJson = json_encode([
-    '@context' => 'https://schema.org',
-    '@type' => 'ContactPage',
-    'name' => $pageTitle,
-    'description' => $pageDescription,
-    'url' => $canonicalUrl,
-    'mainEntity' => [
-        '@type' => 'ProfessionalService',
-        'name' => 'YMR Marine Solutions LLP',
-        'telephone' => $chrome['phone'],
-        'email' => $chrome['email'],
-        'address' => [
-            '@type' => 'PostalAddress',
-            'streetAddress' => $chrome['address'],
-            'addressCountry' => 'IN',
-        ],
-    ],
-], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-
-require __DIR__ . '/includes/public_layout_start.php';
+$baseUrl = './';
+$pageTitle = 'Contact Us | YMR Marine Solutions LLP';
+$services = [
+ ['Bunker Survey','bunkersurvey.jpg','Marine fuel quantities','bunker-survey'],
+ ['Pre-Purchase Inspection','prepurchase.jpg','Vessel condition','pre-purchase-inspection'],
+ ['Cargo Survey','cargosurvey.jpg','Cargo quantity and condition','cargo-survey']
+];
+require __DIR__.'/includes/header.php';
+require __DIR__.'/includes/navigation.php';
 ?>
+<link rel="stylesheet" href="assets/contact/contact.css">
+<main id="main-content">
+<section id="ymr-contact" aria-labelledby="yc-title">
+ <header class="yc-intro">
+    <div class="yc-hero-content">
+        <p class="yc-kicker">Contact YMR Marine</p>
 
-<section class="page-hero">
-  <div class="section">
-    <nav class="page-breadcrumb" aria-label="Breadcrumb">
-      <a href="index.php">Home</a><span>/</span><span aria-current="page">Contact</span>
-    </nav>
-    <div class="page-eyebrow"><i class="fas fa-envelope"></i> Get In Touch</div>
-    <h1 class="page-h1">Start your survey request</h1>
-    <?php if (!empty($pc['hero_subtitle'])): ?>
-    <p class="page-lead"><?= e($pc['hero_subtitle']) ?></p>
-    <?php endif; ?>
-  </div>
-</section>
+        <h1>
+            YOUR NEXT PORT.<br>
+            OUR NEXT <strong>CONNECTION.</strong>
+        </h1>
 
-<div class="section-alt">
-<section id="request">
-  <div class="section">
-    <?php if (!empty($pc['body'])): ?>
-    <p class="sec-body reveal" style="margin-bottom:1.75rem; max-width:720px;"><?= nl2br(e($pc['body'])) ?></p>
-    <?php endif; ?>
-    <div class="contact-grid">
-      <div class="reveal">
-        <div class="tag">Contact Details</div>
-        <h2 class="sec-h2">Talk to operations</h2>
-        <div class="contact-info" style="margin-top:1.25rem;">
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-building"></i></div>
-            <div><div class="ct">Office</div><span class="cv"><?= e($chrome['address']) ?></span></div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-            <div><div class="ct">Email</div><a href="mailto:<?= e($chrome['email']) ?>" class="cv"><?= e($chrome['email']) ?></a></div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-phone"></i></div>
-            <div><div class="ct">Phone</div><a href="tel:<?= e(preg_replace('/\s+/', '', $chrome['phone'])) ?>" class="cv"><?= e($chrome['phone']) ?></a></div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-clock"></i></div>
-            <div><div class="ct">Availability</div><span class="cv">24 / 7 — including weekends &amp; holidays</span></div>
-          </div>
-        </div>
-        <?php if (!empty($chrome['mapEmbed'])): ?>
-        <div class="map-frame" style="margin-top:1.5rem;">
-          <iframe src="<?= e($chrome['mapEmbed']) ?>" width="600" height="250" style="border:0;" allowfullscreen loading="lazy" title="YMR Marine office map"></iframe>
-        </div>
-        <?php endif; ?>
-      </div>
-      <div class="reveal reveal-delay-2">
-        <form method="POST" action="process_contact.php">
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label">Your Name</label>
-              <input type="text" name="name" class="form-input" placeholder="John Smith" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label">Company</label>
-              <input type="text" name="company" class="form-input" placeholder="ABC Shipping Ltd" required>
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label">Email</label>
-              <input type="email" name="email" class="form-input" placeholder="you@company.com" required>
-            </div>
-            <div class="form-group">
-              <label class="form-label">Phone</label>
-              <input type="tel" name="phone" class="form-input" placeholder="+91 00000 00000">
-            </div>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Service Required</label>
-            <select name="service" class="form-select form-input">
-              <option value="">Select a service…</option>
-              <?php foreach ($services as $s): ?>
-              <option><?= e($s['title']) ?></option>
-              <?php endforeach; ?>
-              <option>Other</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Port / Location</label>
-            <input type="text" name="port" class="form-input" placeholder="e.g. Visakhapatnam">
-          </div>
-          <div class="form-group">
-            <label class="form-label">Message</label>
-            <textarea name="message" class="form-textarea" placeholder="Vessel name, ETA, survey type…"></textarea>
-          </div>
-          <button type="submit" class="btn-submit"><?= e($pc['cta_text'] ?: 'Send Request') ?> <i class="fas fa-arrow-right"></i></button>
-        </form>
-      </div>
+        <p>
+            Wherever your vessel is headed, let's connect
+            and coordinate your next marine survey.
+        </p>
+
+        <a href="#yc-form" class="yc-hero-btn">
+            Start a conversation ↗
+        </a>
     </div>
-  </div>
-</section>
-</div>
 
-<?php require __DIR__ . '/includes/public_layout_end.php'; ?>
+    <div class="yc-radar" aria-hidden="true">
+        <div class="yc-radar-ring ring-1"></div>
+        <div class="yc-radar-ring ring-2"></div>
+        <div class="yc-radar-ring ring-3"></div>
+        <div class="yc-radar-ring ring-4"></div>
+
+        <div class="yc-radar-sweep"></div>
+
+        <div class="yc-radar-point point-1"></div>
+        <div class="yc-radar-point point-2"></div>
+        <div class="yc-radar-point point-3"></div>
+
+        <div class="yc-radar-centre"></div>
+    </div>
+</header>
+ <div class="yc-grid">
+  <aside class="yc-contacts" aria-label="Direct contact details">
+   <div class="yc-contact-top">
+    <span class="yc-kicker">Marine operations</span>
+    <h2>Your next port call.<br>One point of contact.</h2>
+    <p>For survey availability, quotations and urgent operational enquiries, reach our coordination team directly.</p>
+   </div>
+   <div class="yc-contact-list">
+    <a href="mailto:ops@ymrmarine.com" class="yc-contact-row">
+     <span class="yc-contact-icon" aria-hidden="true">✉</span><span><small>Email operations</small><strong>ops@ymrmarine.com</strong></span><span aria-hidden="true">↗</span>
+    </a>
+    <a href="tel:+919820482713" class="yc-contact-row">
+     <span class="yc-contact-icon" aria-hidden="true">☎</span><span><small>Call operations</small><strong>+91 982 048 2713</strong></span><span aria-hidden="true">↗</span>
+    </a>
+    <div class="yc-contact-row yc-address">
+     <span class="yc-contact-icon" aria-hidden="true">◎</span><span><small>Mumbai office</small><strong>YMR Marine Solutions LLP</strong><address>711 A, Chandak Unicorn, Veera Desai Road,<br>Andheri West, Mumbai, India – 400053</address></span>
+    </div>
+   </div>
+   <div class="yc-contact-bottom"><a href="https://www.google.com/maps/search/?api=1&amp;query=Chandak+Unicorn+1105" target="_blank" rel="noopener noreferrer">Find our office ↗</a><a href="https://www.linkedin.com/company/ymr-marine-solutions-llp/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+  </aside>
+  <section class="yc-form-panel" aria-labelledby="yc-form-title">
+   <div class="yc-form-head"><div><h2 id="yc-form-title">How can we help?</h2><p>Share a few details to help us understand your enquiry.</p></div><span> * Required</span></div>
+   <form id="yc-form" method="post" action="send-enquiry.php" data-recipient="ops@ymrmarine.com">
+    <input hidden type="text" name="website" autocomplete="off" tabindex="-1">
+    <fieldset id="yc-fields" disabled>
+     <div class="yc-fields">
+      <label>Full name *<input required maxlength="100" name="name" autocomplete="name" placeholder="Your name"></label>
+      <label>Company<input maxlength="120" name="company" autocomplete="organization" placeholder="Company name"></label>
+      <label>Work email *<input required type="email" maxlength="150" name="email" autocomplete="email" placeholder="name@company.com"></label>
+      <label>Phone / WhatsApp<input type="tel" maxlength="40" name="phone" autocomplete="tel" placeholder="+ country code"></label>
+      <label class="yc-wide">Type of enquiry *
+       <select name="type" required id="yc-type">
+        <option value="">Select an enquiry type</option>
+        <option value="survey">Survey request / quotation</option>
+        <option value="commercial">Commercial rates</option>
+        <option value="network">Surveyor network / partnership</option>
+        <option value="general">General enquiry</option>
+       </select>
+      </label>
+     </div>
+     <div class="yc-survey" id="yc-survey" hidden>
+      <div class="yc-fields">
+       <label class="yc-wide">Survey type<select name="service" id="yc-service">
+        <option value="">Select a service (if known)</option>
+        <option>Bunker Survey / BQS</option><option>ROB Survey</option><option>Pre-Purchase Inspection</option><option>Cargo Survey</option><option>Draft Survey</option><option>On-Hire / Off-Hire</option><option>Vessel Condition / Technical Inspection</option><option>Damage / P&amp;I Survey</option><option>Port Captaincy</option><option>Other / not sure</option>
+       </select></label>
+       <label>Vessel name / IMO number<input name="vessel" maxlength="100" placeholder="If available"></label>
+       <label>Port / country<input name="port" maxlength="100" placeholder="e.g. Singapore"></label>
+       <label>Expected attendance date<input name="date" type="date"></label>
+      </div>
+     </div>
+     <label class="yc-message">Your message *<textarea name="message" required maxlength="1200" rows="4" placeholder="Tell us about your requirements..."></textarea></label>
+     <div class="yc-form-note">Please do not include confidential vessel documents here.</div>
+     <div class="yc-actions"><button class="yc-primary" type="submit">Send enquiry <span aria-hidden="true">↗</span></button><button class="yc-secondary" type="button" id="yc-copy">Copy enquiry</button></div>
+     <p role="status" aria-live="polite" id="yc-status"></p>
+    </fieldset>
+    <noscript><p>Please email <a href="mailto:ops@ymrmarine.com">ops@ymrmarine.com</a> directly to make an enquiry.</p></noscript>
+   </form>
+  </section>
+ </div>
+ <div class="yc-bottom"><div><p class="yc-kicker">Planning your next port call?</p><h2>Explore where we operate.</h2></div><a href="global-presence.php">View global coverage <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+<script defer src="assets/contact/contact.js?v=8"></script>
+<?php require __DIR__.'/includes/footer.php'; ?>

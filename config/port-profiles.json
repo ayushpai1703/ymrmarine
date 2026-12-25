@@ -1,0 +1,4514 @@
+{
+  "48840": {
+    "authority": "Mumbai Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "Mumbai Port handles multiple cargo categories, including bulk and packaged cargo.",
+    "source": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1750685347.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1750685347.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48845": {
+    "authority": "Jawaharlal Nehru Port Authority",
+    "kind": "Container and multipurpose port",
+    "cargo": [
+      "Containers",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Navi Mumbai’s container gateway also has facilities for coastal, general and liquid cargo.",
+    "source": "https://www.jnport.gov.in/page/about-us/TFE5ZFErYlJLRTExcHdrbDVHV2x5QT09",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.jnport.gov.in/page/about-us/TFE5ZFErYlJLRTExcHdrbDVHV2x5QT09",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48617": {
+    "authority": "Adani Ports and SEZ — Mundra",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk",
+      "Project cargo",
+      "Vehicles"
+    ],
+    "description": "The operator’s port booklet covers container, bulk, project and vehicle-handling facilities.",
+    "source": "https://www.adaniports.com/-/media/Project/Ports/PortsAndTerminals/Mundra-Documents/Marine-Documents/port-information-booklet.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/-/media/Project/Ports/PortsAndTerminals/Mundra-Documents/Marine-Documents/port-information-booklet.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48630": {
+    "authority": "Deendayal Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "The port lies in Kandla Creek near Gandhidham, Gujarat.",
+    "source": "https://www.deendayalport.gov.in/wp-content/uploads/2025/04/EG-WK-4751-Part-3-remaining-facilities-II-57.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.deendayalport.gov.in/wp-content/uploads/2025/04/EG-WK-4751-Part-3-remaining-facilities-II-57.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48790": {
+    "authority": "Adani Hazira Port",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "The operator describes container berths and multipurpose cargo facilities.",
+    "source": "https://www.adaniports.com/-/media/project/ports/portsandterminals/hazira-port-documents/documents/port-information-book.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/-/media/project/ports/portsandterminals/hazira-port-documents/documents/port-information-book.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48730": {
+    "authority": "APM Terminals Pipavav",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "The operator describes dedicated liquid cargo facilities, including LPG handling.",
+    "source": "https://www2.apmterminals.com/en/pipavav/about/our-terminal",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www2.apmterminals.com/en/pipavav/about/our-terminal",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48674": {
+    "authority": "Adani Petronet (Dahej) Port — terminal profile",
+    "kind": "Bulk and project cargo terminal",
+    "cargo": [
+      "Dry bulk",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "The named terminal handles dry bulk and non-containerised cargo. Confirm the specific terminal for each call.",
+    "source": "https://www.adaniports.com/-/media/Project/Ports/PortsAndTerminals/Dahej-Port/Marine-Documents/Port-Information-Booklet.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/-/media/Project/Ports/PortsAndTerminals/Dahej-Port/Marine-Documents/Port-Information-Booklet.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48970": {
+    "authority": "Mormugao Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo",
+      "Containers"
+    ],
+    "description": "The port on India’s west coast has diversified from iron ore into multiple cargo segments.",
+    "source": "https://mptgoa.gov.in/admin/tender-documents/1773654788678886TENDER%20DOCUMENT%20FOR%20INSURANCE%20OF%20PORT%20PROPERTIES%20W.E.F%2010.04.2026_compressed.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://mptgoa.gov.in/admin/tender-documents/1773654788678886TENDER%20DOCUMENT%20FOR%20INSURANCE%20OF%20PORT%20PROPERTIES%20W.E.F%2010.04.2026_compressed.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49030": {
+    "authority": "New Mangalore Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "General cargo"
+    ],
+    "description": "The authority’s facilities documentation includes general cargo, coal, container and crude oil facilities.",
+    "source": "https://newmangaloreport.gov.in/sites/default/files/2022-08/RFP-TA-B13-29042022%20with%20Corrigendum.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://newmangaloreport.gov.in/sites/default/files/2022-08/RFP-TA-B13-29042022%20with%20Corrigendum.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49130": {
+    "authority": "Cochin Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Liquid bulk",
+      "Dry bulk"
+    ],
+    "description": "Port documentation describes crude oil, LNG, container, cement and fertiliser handling.",
+    "source": "https://www.cochinport.gov.in/sites/default/files/2021-02/Press%20Release%20%E2%80%93%20Inauguration%20of%20Sagarika%20and%20SCB%2C%20Cochin%20Port.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.cochinport.gov.in/sites/default/files/2021-02/Press%20Release%20%E2%80%93%20Inauguration%20of%20Sagarika%20and%20SCB%2C%20Cochin%20Port.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49320": {
+    "authority": "V.O. Chidambaranar Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "The port handles cargo including coal, fertilisers, food grains and petroleum products.",
+    "source": "https://www.vocport.gov.in/api/files/tenders/tender-1778161314044-908783475.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.vocport.gov.in/api/files/tenders/tender-1778161314044-908783475.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49450": {
+    "authority": "Chennai Port Authority",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Vehicles",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "The land-use plan identifies facilities for automotive exports, containers and oil products.",
+    "source": "https://chennaiport.gov.in/api/static/default/events/lup2022.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://chennaiport.gov.in/api/static/default/events/lup2022.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49454": {
+    "authority": "Kamarajar Port Limited",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Vehicles",
+      "Containers"
+    ],
+    "description": "Originally developed for coal, the port has expanded into several cargo segments.",
+    "source": "https://www.kamarajarport.in/about/genesis",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.kamarajarport.in/about/genesis",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49480": {
+    "authority": "Visakhapatnam Port Authority",
+    "kind": "Bulk cargo port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Major commodities include coal, petroleum products and iron ore.",
+    "source": "https://vpt.shipping.gov.in/Template/navigateTemplate/gnt/T3VyIEJ1c2luZXNz",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://vpt.shipping.gov.in/Template/navigateTemplate/gnt/T3VyIEJ1c2luZXNz",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49535": {
+    "authority": "Paradip Port Authority",
+    "kind": "Bulk and multipurpose port",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Project cargo"
+    ],
+    "description": "The authority lists coal, crude oil, ores, steel, fertilisers and other cargo.",
+    "source": "https://paradipport.gov.in/know-your-port/",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://paradipport.gov.in/know-your-port/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49555": {
+    "authority": "Syama Prasad Mookerjee Port, Kolkata",
+    "kind": "Riverine dock system",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Breakbulk"
+    ],
+    "description": "Haldia is one of the two dock systems of the riverine Port of Kolkata. The source describes cargo capabilities across the overall port.",
+    "source": "https://smportkolkata.shipping.gov.in/smpk/en/citizens-corner/",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://smportkolkata.shipping.gov.in/smpk/en/citizens-corner/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49560": {
+    "authority": "Syama Prasad Mookerjee Port, Kolkata",
+    "kind": "Riverine dock system",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Breakbulk"
+    ],
+    "description": "Kolkata Dock System and Haldia Dock Complex form the wider port. Check facilities with the relevant dock.",
+    "source": "https://smportkolkata.shipping.gov.in/smpk/en/citizens-corner/",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://smportkolkata.shipping.gov.in/smpk/en/citizens-corner/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49240": {
+    "authority": "Sri Lanka Ports Authority",
+    "kind": "Container transshipment hub",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "The port plays a major role in South Asian container transshipment.",
+    "source": "https://www.slpa.lk/uploads/article_attachment/attachment_2026_05_10_17784005271778400564.pdf",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.slpa.lk/uploads/article_attachment/attachment_2026_05_10_17784005271778400564.pdf",
+    "cargoBasis": "Existing published port profile"
+  },
+  "50000": {
+    "authority": "Maritime and Port Authority of Singapore",
+    "kind": "Port of Singapore — regional profile",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "Singapore’s port system includes container and other commercial cargo terminals. Confirm the terminal for your call.",
+    "source": "https://www.mpa.gov.sg/port-marine-ops/operations/port-infrastructure/terminals",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://www.mpa.gov.sg/port-marine-ops/operations/port-infrastructure/terminals",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48276": {
+    "authority": "DP World — Jebel Ali",
+    "kind": "Container and general cargo port",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "The operator describes container logistics facilities and a general cargo terminal.",
+    "source": "https://dpw-prod-cd-1.dpworld.com/en/uae/ports-and-terminals/jebel-ali-port",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://dpw-prod-cd-1.dpworld.com/en/uae/ports-and-terminals/jebel-ali-port",
+    "cargoBasis": "Existing published port profile"
+  },
+  "16080": {
+    "authority": "Port of Los Angeles",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Vehicles",
+      "Breakbulk",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "The port in San Pedro Bay has both passenger and commercial cargo terminals.",
+    "source": "https://portoflosangeles.org/about",
+    "reviewed": "2026-12-18",
+    "ymrServices": [],
+    "cargoSource": "https://portoflosangeles.org/about",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48650": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://gmbports.org/gmb-owned-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48760": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://gmbports.org/gmb-owned-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://gmbports.org/bhavnagar-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48770": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://gmbports.org/gmb-owned-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.shipmin.gov.in/sites/default/files/BPS%202024-25_compressed.pdf#page=43",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48635": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://gmbports.org/gmb-owned-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://indextb.com/files/2024/6/a413c4b2-8c99-4e89-b051-14be99814830_5.%20Installation%20of%20Mechanized%20Handling%20at%20Navlakhi%20Port.pdf#page=3",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48670": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://gmbports.org/gmb-owned-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48680": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "LPG"
+    ],
+    "description": "",
+    "source": "https://gmbports.org/gmb-owned-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://gmbports.org/assets/downloads/Admin_Report_2023_24_English.pdf#page=53",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-jakhau-india": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "Lighterage port",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://gmbports.org//jakhau-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://gmbports.org/jakhau-salt",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-salaya-india": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority / port jurisdiction",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Individual private terminals may have different operators.",
+    "source": "https://shipmin.gov.in/sites/default/files/Update%20on%20the%20Indian%20Port%20Sector%20April-Sept%202025.%20%281%29.pdf#page=21",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.gem.wiki/Salaya_port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48613": {
+    "authority": "Gujarat Maritime Board",
+    "authorityRole": "Port authority / port jurisdiction",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "Individual private terminals may have different operators.",
+    "source": "https://shipmin.gov.in/sites/default/files/Update%20on%20the%20Indian%20Port%20Sector%20April-Sept%202025.%20%281%29.pdf#page=21",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.sptl.co.in/business.html",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49540": {
+    "authority": "Dhamra Port Company Limited (Adani Ports)",
+    "authorityRole": "Port operator",
+    "kind": "Deep-water multipurpose port",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.adaniports.com/ports-and-terminals/dhamra-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/Ports-and-Terminals/dhamra-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49479": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Breakbulk",
+      "Containers"
+    ],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/Ports-and-Terminals/Gangavaram-Port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49500": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [
+      "Project cargo"
+    ],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/Ports-and-Terminals/Gopalpur-Port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49370": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Project cargo"
+    ],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/ports-and-terminals/karaikal-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49455": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/Ports-and-Terminals/Kattupalli-Port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49457": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [
+      "Breakbulk",
+      "Dry bulk"
+    ],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/ports-and-terminals/krishnapatnam-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-hazira-adani-india": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [
+      "Project cargo"
+    ],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/ports-and-terminals/hazira-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-tuna-india": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.adaniports.com/ports-and-terminals/tuna-terminal",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-karanja-india": {
+    "authority": "Adani Ports and SEZ Ltd",
+    "authorityRole": "Port / terminal operator",
+    "kind": "",
+    "cargo": [],
+    "description": "Listed in the operator's port and terminal network; confirm the specific berth operator.",
+    "source": "https://www.adaniports.com/ports-and-terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "ysms-amns-hazira-india": {
+    "authority": "AMNS Ports Hazira Limited",
+    "authorityRole": "Port operator",
+    "kind": "Industrial terminal",
+    "cargo": [
+      "Dry bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://corporate.amns.in/storage/statutory-documents/April2024/dkUOq4dLe2HKHfD4sdWd.pdf#page=28",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://environmentclearance.nic.in/writereaddata/Online/TOR/02_Oct_2021_12360199045259454AdditionalDocuments.pdf#page=11",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Published cargo handling documentation for AMNS plant; confirm specific terminal.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-dharamtar-india": {
+    "authority": "JSW Dharamtar Port (JSW Infrastructure)",
+    "authorityRole": "Port operator",
+    "kind": "Riverine bulk facility",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://group.jsw.in/media/dharamtar-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://group.jsw.in/media/dharamtar-port",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48895": {
+    "authority": "JSW Infrastructure — Jaigarh Port",
+    "authorityRole": "Port operator",
+    "kind": "Deep-water port",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.jswinfrastructure.in/ports/jaigarh-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.jsw.in/wp-content/uploads/2025/09/JSWIL-Integrated-Report-2024-25.pdf#page=27",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-diamond-harbor-india": {
+    "authority": "Syama Prasad Mookerjee Port, Kolkata",
+    "authorityRole": "Port authority / anchorage jurisdiction",
+    "kind": "River anchorage",
+    "cargo": [],
+    "description": "",
+    "source": "https://smportkolkata.shipping.gov.in/smpk/wp-content/uploads/2026/03/DIAMOND-HARBOUR-MAY-2026.pdf#page=1",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "49470": {
+    "authority": "Kakinada Seaports Ltd — Deep Water Port",
+    "authorityRole": "Port operator",
+    "kind": "Deep-water port",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Anchorage and other terminals may have separate arrangements.",
+    "source": "https://kakinadaseaports.in/?page_id=6",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://kakinadaseaports.in/?page_id=6",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48990": {
+    "authority": "Karnataka Maritime Board",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://karnatakamaritime.in/karwar-port/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://abhinavinfo.com/idd_new/assets/pdf/Strategy%20Plan_v37%2028.09.2017%20Final.pdf#page=63",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-sanegoan-india": {
+    "authority": "Indo Energy International Ltd / Shreeji Shipping Global Ltd",
+    "authorityRole": "Terminal / cargo handling agreement",
+    "kind": "Dry bulk jetty",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Published agreement covers permitted dry-bulk cargo handling; does not imply all port operations.",
+    "source": "https://www.shreejishipping.in/assets/img/disclosur_under_regulation_30/REG%2030%2014-09-2026.pdf#page=1",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.shreejishipping.in/assets/img/disclosur_under_regulation_30/REG%2030%2014-09-2026.pdf#page=1",
+    "cargoBasis": "Existing published port profile"
+  },
+  "49590": {
+    "authority": "Chattogram Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.ndc.gov.bd/publications/1eb722ba-985e-4256-9c34-33740ff2c010.pdf#page=110",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49580": {
+    "authority": "Mongla Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mpa/2026/3/6a826ca6-610d-482f-9236-5b8a6d8bda38.pdf#page=1",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bssnews.net/business/304378/business",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-payra-bangladesh": {
+    "authority": "Payra Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://ppa.teletalk.com.bd/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://ppa.portal.gov.bd/site/page/baa1e3c7-9aaa-41ce-92be-b8fa8eb38582/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%A4%20%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-matarbari-bangladesh": {
+    "authority": "Chattogram Port Authority — development project",
+    "authorityRole": "Project implementing authority",
+    "kind": "Deep-water port project",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "The commercial port project is distinct from the power plant's existing facility.",
+    "source": "https://www.jica.go.jp/Resource/english/our_work/social_environmental/id/asia/south/bangladesh/c8h0vm0000bikdzb-att/c8h0vm0000e1ubt4.pdf#page=38",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.gem.wiki/Matarbari_Port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Established coal terminal; the broader commercial port development is distinct.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49255": {
+    "authority": "Hambantota International Port Group",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.hipg.lk/about-us/hipg",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49290": {
+    "authority": "Sri Lanka Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Breakbulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.slpa.lk/port-colombo/terminal-info",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ft.lk/shippingaviation/beyond-colombo--strategic-port-development-for-sri-lanka-s-maritime-future/21-790507",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49930": {
+    "authority": "Port Klang Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Northport and Westports operate individual terminals.",
+    "source": "https://www.mot.gov.my/en/maritime/infrastructure/development-administration-of-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.group-cce.com/wp-content/uploads/2014/09/PKA-CTB.pdf#page=11",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51587": {
+    "authority": "Johor Port Authority / Pelabuhan Tanjung Pelepas Sdn Bhd",
+    "authorityRole": "Port authority and operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.mot.gov.my/en/maritime/infrastructure/development-administration-of-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www2.apmterminals.com/en/tanjung-pelepas/about/our-terminal",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51585": {
+    "authority": "Bintulu Port Authority / Bintulu Port Sdn Bhd",
+    "authorityRole": "Port authority and operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.mot.gov.my/en/maritime/infrastructure/development-administration-of-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bintuluport.com.my/media/dupfqloy/bphb-iar2025.pdf#page=49",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49982": {
+    "authority": "Johor Port Authority / Johor Port Berhad",
+    "authorityRole": "Port authority and operator",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.mot.gov.my/en/maritime/infrastructure/development-administration-of-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://openjicareport.jica.go.jp/pdf/12022869_02.pdf#page=84",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49850": {
+    "authority": "Penang Port Commission / Penang Port Sdn Bhd",
+    "authorityRole": "Port authority and operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.mot.gov.my/en/maritime/infrastructure/development-administration-of-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.iaphworldports.org/iaph-md/directory/port_details/110",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49890": {
+    "authority": "Lumut Maritime Terminal Sdn Bhd",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://lumutport.com/about/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://lumutport.com/lumut-port-builds-new-facility-with-enhanced-capacity-and-productivity/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-samalaju-malaysia": {
+    "authority": "Samalaju Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Breakbulk",
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.lps.gov.my/web/subpage/webpage_view/110",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bintuluport.com.my/media/dupfqloy/bphb-iar2025.pdf#page=53",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-tanjung-bin-malaysia": {
+    "authority": "ATT Tanjung Bin Sdn Bhd",
+    "authorityRole": "Terminal operator",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://cdn.gac.com/prod/docs/MALAYSIA-Tanjung-Bin_ATB-Terminal-Regulations-Information-Booklet-v10.pdf#page=1",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.vtti.com/location/atb-malaysia/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48600": {
+    "authority": "Karachi Port Trust",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.kpt.gov.pk/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48605": {
+    "authority": "Port Qasim Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk",
+      "LNG"
+    ],
+    "description": "",
+    "source": "https://moma.gov.pk/Detail/NzIxMTIzM2EtMjQwOC00MjUyLTlhOTctMTViNzVkYzA2NmIy",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48590": {
+    "authority": "Gwadar Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://gwadarport.gov.pk/aboutport.aspx",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.gwadarport.gov.pk/vessel.aspx",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-pibt-pakistan": {
+    "authority": "Pakistan International Bulk Terminal Ltd",
+    "authorityRole": "Terminal operator",
+    "kind": "Bulk cargo terminal",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://pibt.com.pk/wp-content/uploads/2026/10/PIBT-Annual-Report-2026.pdf#page=4",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://pibt.com.pk/wp-content/uploads/2026/10/PIBT-Annual-Report-2026.pdf#page=4",
+    "cargoBasis": "Existing published port profile"
+  },
+  "50970": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://hpi.co.id/business/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51130": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.pelindomultiterminal.co.id/portfolio/jamrud-nilam-mirah",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "50730": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.pelindomultiterminal.co.id/portfolio/belawan",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51840": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "General cargo"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://pelindomultiterminal.co.id/portfolio/balikpapan",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51220": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://pelindomultiterminal.co.id/portfolio/tanjung-intan",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51120": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.pelindomultiterminal.co.id/portfolio/gresik",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51820": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://stowage.id/en/ports/samarinda",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "50805": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "Individual terminals may have different operators.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.iss-shipping.com/ports/sungai-pakningsumatra/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-teluk-bayu-indonesia": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Teluk Bayu refers to Teluk Bayur in the source; individual terminals may differ.",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/60",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://pelindomultiterminal.com/portfolio/teluk-bayur",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Teluk Bayur port operator (YSMS label: Teluk Bayu).",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-tarakan-indonesia": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://pelindo.co.id/index.php/port/pelabuhan-tarakan",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.pelindotpk.co.id/assets/source/files/report/sptp-ar-2025---290726.pdf#page=95",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-tanjung-bara-indonesia": {
+    "authority": "PT Kaltim Prima Coal",
+    "authorityRole": "Industrial operator",
+    "kind": "Coal terminal",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.kpc.co.id/what-we-do/operations/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.kpc.co.id/what-we-do/operations/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "58370": {
+    "authority": "Philippine Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://directory.ppa.net.ph/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://ambmanila.esteri.it/wp-content/uploads/2023/11/business_guide_-_embassy_of_italy_in_manila_design_draft_6_-_definitive_compressed_1-1.pdf#page=26",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Regular vessel calls include container and general cargo ships.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "59430": {
+    "authority": "Philippine Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://directory.ppa.net.ph/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://ambmanila.esteri.it/wp-content/uploads/2023/11/business_guide_-_embassy_of_italy_in_manila_design_draft_6_-_definitive_compressed_1-1.pdf#page=26",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Vessel-call data identifies container traffic.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "58960": {
+    "authority": "Cebu Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [],
+    "description": "",
+    "source": "https://www.cpa.gov.ph/home",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "ysms-mauban-philippines": {
+    "authority": "Philippine Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.ppa.com.ph/sites/default/files/proc_proj_docs_contract/16_0203-8201%20%20%20Contract%20%20%20Repair%20of%20damaged%20port%20facilities%20Port%20of%20Mauban%20%28PMO%20Marquez%29_0.pdf#page=1",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ism-isps.com/details.php?term=PHQUE-0004",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "59940": {
+    "authority": "Ningbo Zhoushan Port Group (Zhejiang Seaport Group)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/367",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.cmport.com.hk/enTouch/business/Infor.aspx?id=10005365",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-ningbo-zhoushan-china": {
+    "authority": "Ningbo Zhoushan Port Group (Zhejiang Seaport Group)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/367",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.cmport.com.hk/enTouch/business/Infor.aspx?id=10005365",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Combined port complex.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "59960": {
+    "authority": "Ningbo Zhoushan Port Group (Zhejiang Seaport Group)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/367",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ezhejiang.gov.cn/2026-01/09/c_1154573.htm",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "59970": {
+    "authority": "Shanghai International Port Group",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "General cargo",
+      "Ro-Ro"
+    ],
+    "description": "",
+    "source": "https://en.portshanghai.com.cn/AboutUs/index.jhtml",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://en.portshanghai.com.cn/OurServices/index.jhtml",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60190": {
+    "authority": "Tianjin Port Development Holdings",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.tianjinportdev.com/html/about.php",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.tianjinportdev.com/html/bus_cargo.php",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57777": {
+    "authority": "China Merchants Port — South China Management Center",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://en.portshekou.com/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://en.portshekou.com/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57830": {
+    "authority": "Guangzhou Port Group",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://en.gzport.com/pub/ywwzmb1/aboutGZP/location/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://en.gzport.com/pub/ywwzmb1/index.html?id=122",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-nansha-china": {
+    "authority": "Guangzhou Port Group",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://en.gzport.com/pub/ywwzmb1/aboutGZP/location/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portofnansha.com/port-facts",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57822": {
+    "authority": "Guangzhou Port Group",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://en.gzport.com/pub/ywwzmb1/aboutGZP/location/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.iss-shipping.com/ports/huangpu/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57840": {
+    "authority": "Hong Kong Marine Department",
+    "authorityRole": "Maritime authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "Individual terminals have separate operators.",
+    "source": "https://www.mardep.gov.hk/en/aboutus/functions/index.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.hkmpdb.gov.hk/en/port.html",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60150": {
+    "authority": "Shandong Port Weihai Port Co., Ltd.",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Containers",
+      "Ro-Ro"
+    ],
+    "description": "",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0829/2024082900779.pdf#page=48",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://autonews.gasgoo.com/articles/icv/70035830",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60140": {
+    "authority": "Qingdao Port International Co., Ltd.",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0618/2026061800942.pdf#page=1",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://ulsco.com/en/gkjs.asp?id=21",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57820": {
+    "authority": "Guangxi Beibu Gulf Port Group",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.bbwgw.com/bbwport/en/list?columnsId=2027",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.evermaritime.com/ports/qinzhou",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-dibba-uae-united-arab-emirates": {
+    "authority": "Fujairah Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://fujairahport.ae/port-overview/dibba-port/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://fujairahport.ae/port-overview/dibba-port/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48262": {
+    "authority": "Fujairah Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://fujairahport.ae/port-overview/dibba-port/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-khalifa-united-arab-emirates": {
+    "authority": "AD Ports Group",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.adports.ae/ports-terminals/commercial-ports/khalifa-port/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://khalifaport.adports.ae/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48264": {
+    "authority": "RAK Ports",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.rakports.ae/ports/saqr-port-and-free-zone/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.rakports.ae/wp-content/uploads/2026/04/marine-information-guide.pdf#page=9",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48230": {
+    "authority": "Salalah Port Services Company",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.asyad.com/ports/salalah-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48257": {
+    "authority": "Sohar Industrial Port Company",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.oict.com.om/en/sohar-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48235": {
+    "authority": "Port of Duqm Company",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk",
+      "LNG"
+    ],
+    "description": "",
+    "source": "https://www.fm.gov.om/en/1557/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48250": {
+    "authority": "ASYAD Ports",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://asyadports.com/ports/sultan-qaboos",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48288": {
+    "authority": "Mwani Qatar",
+    "authorityRole": "Port manager",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.mwani.com.qa/English/Ports/HamadPort/Pages/default.aspx",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48290": {
+    "authority": "Mwani Qatar",
+    "authorityRole": "Port manager",
+    "kind": "",
+    "cargo": [],
+    "description": "",
+    "source": "https://www.mwani.com.qa/English/Ports/Pages/DohaPort.aspx",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "48297": {
+    "authority": "QatarEnergy",
+    "authorityRole": "Port authority / operator",
+    "kind": "Industrial port",
+    "cargo": [
+      "Liquid bulk",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.qatarenergy.qa/en/MarketingAndTrading/Pages/PortsInformation.aspx",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.qatarenergy.qa/en/MarketingAndTrading/Pages/PortsInformation.aspx",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48287": {
+    "authority": "QatarEnergy",
+    "authorityRole": "Port authority / operator",
+    "kind": "Industrial port",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.qatarenergy.qa/en/MarketingAndTrading/Pages/PortsInformation.aspx",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.qatarenergy.qa/en/Whatwedo/IndustrialCities/Pages/default.aspx",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48140": {
+    "authority": "Saudi Ports Authority (Mawani)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Port complex may include multiple terminals.",
+    "source": "https://www.iaphworldports.org/memberports/saudi-ports-authority/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://ajwa.com/products-and-services/ajwa-port-services/jeddah-islamic-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48338": {
+    "authority": "Saudi Ports Authority (Mawani)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "Port complex may include multiple terminals.",
+    "source": "https://www.iaphworldports.org/memberports/saudi-ports-authority/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.gulftainer.com/ports-terminals/jubail-commercial-port/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-jubail-commercial-saudi-arabia": {
+    "authority": "Saudi Ports Authority (Mawani)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "Port complex may include multiple terminals.",
+    "source": "https://www.iaphworldports.org/memberports/saudi-ports-authority/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.globalpsa.com/wp-content/uploads/2026/04/nr260402.pdf#page=1",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48335": {
+    "authority": "Saudi Ports Authority (Mawani)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "Port complex may include multiple terminals.",
+    "source": "https://www.iaphworldports.org/memberports/saudi-ports-authority/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.saudiglobalports.com.sa/en/company_profile",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-ras-al-khair-saudi-arabia": {
+    "authority": "Saudi Ports Authority (Mawani)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "General cargo"
+    ],
+    "description": "Port complex may include multiple terminals.",
+    "source": "https://www.iaphworldports.org/memberports/saudi-ports-authority/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.sharafshippingkuwait.com/port-info",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48120": {
+    "authority": "Saudi Ports Authority (Mawani)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "Port complex may include multiple terminals.",
+    "source": "https://www.iaphworldports.org/memberports/saudi-ports-authority/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.iss-shipping.com/ports/yanbu-industrial-port/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Liquid cargo is listed for both industrial and commercial port areas.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-king-abdullah-saudi-arabia": {
+    "authority": "Ports Development Company",
+    "authorityRole": "Port owner / developer",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.kingabdullahport.com.sa/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.qcc.org.sa/sites/default/files/2026-03/An%20introductory%20guide%20for%20beneficiaries%20in%20the%20logistics%20sector%20under%20the%20current%20circumstances.pdf#page=14",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-neom-saudi-arabia": {
+    "authority": "Port of NEOM",
+    "authorityRole": "Port management",
+    "kind": "",
+    "cargo": [
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://www.neom.com/en-us/newsroom/neom-port-business",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portofneom.com/en-us/our-services",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48327": {
+    "authority": "APM Terminals Bahrain",
+    "authorityRole": "Port operator",
+    "kind": "Multipurpose port",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.mtt.gov.bh/khalifa-bin-salman-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.mtt.gov.bh/khalifa-bin-salman-port",
+    "cargoBasis": "Existing published port profile"
+  },
+  "47100": {
+    "authority": "Kenya Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://kpa.co.ke/Ports/PortOfMombasa",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://kpa.co.ke/Ports/PortOfMombasa",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46850": {
+    "authority": "Transnet National Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.transnet.net/TNPA",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46770": {
+    "authority": "Transnet National Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk",
+      "LNG"
+    ],
+    "description": "",
+    "source": "https://www.transnet.net/TNPA",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-ngqura-south-africa": {
+    "authority": "Transnet National Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.transnet.net/TNPA",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.transnetnationalportsauthority.net/Infrastructure%20and%20Port%20Planning/Documents/Copy%20Port%20Development%20Framework%20Plans%202022%20Update.pdf#page=64",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46855": {
+    "authority": "Transnet National Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.transnet.net/TNPA",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46750": {
+    "authority": "Transnet National Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.transnet.net/TNPA",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.transnetnationalportsauthority.net/Infrastructure%20and%20Port%20Planning/Documents/National%20Ports%20Plan%202017%20update.pdf#page=127",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-rbct-south-africa": {
+    "authority": "Richards Bay Coal Terminal (Pty) Ltd",
+    "authorityRole": "Terminal operator",
+    "kind": "Coal export terminal",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://rbct.co.za/who-we-are-15-jun-2022/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://rbct.co.za/who-we-are-15-jun-2022/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "47010": {
+    "authority": "Tanzania Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Containers",
+      "Breakbulk",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://ports.go.tz/index.php/en/ports/dar-es-salaam-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.dpworld.com/en/ports-terminals/dar-es-salaam/services",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "47050": {
+    "authority": "Zanzibar Ports Corporation",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.zpc.go.tz/contact_us",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.zpc.go.tz/cargo_service.php",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "47850": {
+    "authority": "Djibouti Ports and Free Zones Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/40",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46070": {
+    "authority": "Ghana Ports and Harbours Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://ghanaports.gov.gh/page/index/4/ZE4GGQFA/Welcome-to-Port-Of-Tema",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46040": {
+    "authority": "Ghana Ports and Harbours Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://ghanaports.gov.gh/page/index/4/ZE4GGQFA/Welcome-to-Port-Of-Tema",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46130": {
+    "authority": "Nigerian Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://nigerianports.gov.ng/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46230": {
+    "authority": "Nigerian Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://nigerianports.gov.ng/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-lagos-apapa-nigeria": {
+    "authority": "Nigerian Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://nigerianports.gov.ng/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://nigerianports.gov.ng/terminals/western-ports/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46135": {
+    "authority": "Nigerian Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://nigerianports.gov.ng/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46131": {
+    "authority": "Nigerian Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://nigerianports.gov.ng/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "54520": {
+    "authority": "Fremantle Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk",
+      "LNG"
+    ],
+    "description": "",
+    "source": "https://www.transport.wa.gov.au/supply-chains/ports/authorities",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-kwinana-australia": {
+    "authority": "Fremantle Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.transport.wa.gov.au/supply-chains/ports/authorities",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.australiancruiseassociation.com/member/fremantle-ports",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "54620": {
+    "authority": "Pilbara Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.transport.wa.gov.au/supply-chains/ports/authorities",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "54500": {
+    "authority": "Southern Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://www.portsaustralia.com.au/members/southern-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.southernports.com.au/our-story/our-ports/port-of-bunbury",
+    "cargoBasis": "Published port information",
+    "cargoNote": "The operator identifies lithium exports and project cargo imports.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "54450": {
+    "authority": "Southern Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.portsaustralia.com.au/members/southern-ports",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "53490": {
+    "authority": "Port of Brisbane Pty Ltd",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.portbris.com.au/About/Who-We-Are",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "54030": {
+    "authority": "Port of Melbourne",
+    "authorityRole": "Port manager",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.portofmelbourne.com/about-us/about-the-port/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "53650": {
+    "authority": "Port Authority of New South Wales",
+    "authorityRole": "Maritime authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.service.nsw.gov.au/nswgovdirectory/port-authority-of-nsw",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "54220": {
+    "authority": "Flinders Ports",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.flindersportholdings.com.au/port-adelaide/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "54050": {
+    "authority": "GeelongPort / Ports Victoria (marine operations)",
+    "authorityRole": "Port operator and marine authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://geelongport.com.au/contact/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "55060": {
+    "authority": "Port of Auckland Ltd",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.portconnect.co.nz/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "55080": {
+    "authority": "Port of Tauranga Ltd",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.portconnect.co.nz/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "2235": {
+    "authority": "Montreal Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.port-montreal.com/en/the-port-of-montreal/about-the-port/structure-and-governance",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ccib.ca/main/member/port-de-montreal/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "18150": {
+    "authority": "Vancouver Fraser Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Liquid bulk",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.ccib.ca/main/member/vancouver-fraser-port-authority/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://sustainableworldports.org/clean-marine-fuels/about-our-cmf-working-group/cmf-members/port-of-vancouver/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "9240": {
+    "authority": "Port Houston (Port of Houston Authority)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Breakbulk",
+      "Dry bulk",
+      "Liquid bulk",
+      "Project cargo",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://porthouston.com/about/our-port/about-port-houston/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://porthouston.com/toolbox/multi-purpose-terminals/schedules-gate-information/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "8860": {
+    "authority": "Board of Commissioners of the Port of New Orleans",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://portnola.com/info/board-and-staff",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://portnola.com/business/cargo/ocean-carriers",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "8530": {
+    "authority": "Georgia Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://gaports.com/facilities/port-of-savannah/ocean-terminal/ocean-terminal-address-driving-directions/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://gaports.com/cargo/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "17730": {
+    "authority": "Port of Seattle",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://portseattle.org/about/commission",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portseattle.org/page/northwest-seaport-alliance",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Seattle and Tacoma alliance terminal information.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "16070": {
+    "authority": "City of Long Beach Harbor Department",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.parks.ca.gov/BoatingFacilities/f/1083",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "8500": {
+    "authority": "South Carolina Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://scspa.com/about-the-port/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://scspa.com/wp-content/uploads/acfr-fy24.pdf#page=6",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "9300": {
+    "authority": "Port of Corpus Christi Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.txdot.gov/content/dam/docs/division/mrd/port-profiles/2026/2026-pmp-port-of-corpus-christi-profile.pdf#page=1",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://portofcc.com/business-capabilities/industries/crude-oil/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "8770": {
+    "authority": "Alabama Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://alports.com/port-of-mobile/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://alports.com/port-of-mobile/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "8670": {
+    "authority": "Tampa Port Authority (Port Tampa Bay)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk",
+      "General cargo",
+      "Ro-Ro"
+    ],
+    "description": "",
+    "source": "https://www.flauditor.gov/Pages/specialdistricts_efile%20rpts/2025%20tampa%20port%20authority.pdf#page=34",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bts.gov/sites/bts.dot.gov/files/docs/browse-statistical-products-and-data/port-performance/216906/bts-ppfsp-ar-congress-2017.pdf#page=247",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-new-york-and-new-jersey-united-states": {
+    "authority": "Port Authority of New York and New Jersey",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Ro-Ro",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://www.panynj.gov/port/en/index.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portauthoritybuilds.com/port/en/shipping.html",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "31250": {
+    "authority": "Port of Antwerp-Bruges",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Liquid bulk",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.portofantwerpbruges.com/en/our-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ccr-zkr.org/sites/default/files/2026-10/om26_II_en.pdf#page=75",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Port complex figures include Antwerp area.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "31280": {
+    "authority": "Port of Antwerp-Bruges",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Vehicles",
+      "Ro-Ro",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.portofantwerpbruges.com/en/our-port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.espo.be/news/port-of-the-month-zeebrugge",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "35840": {
+    "authority": "HAROPA PORT",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.haropaport.com/en/who-we-are",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.haropaport.com/en/terminaux-nord",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "35850": {
+    "authority": "HAROPA PORT",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Containers",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.haropaport.com/en/who-we-are",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.sogena.com/en/dockseine-en/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "38810": {
+    "authority": "Marseille Fos Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk",
+      "Dry bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.marseille-port.fr/en/port-marseille-fos-governing-bodies",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.marseille-port.fr/index.php/en/multi-purpose-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "30850": {
+    "authority": "Niedersachsen Ports",
+    "authorityRole": "Port manager",
+    "kind": "",
+    "cargo": [
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://www.nports.de/en/ports/brake",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.seaports.de/en/brake/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "30800": {
+    "authority": "Niedersachsen Ports",
+    "authorityRole": "Port manager",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "General cargo",
+      "Project cargo",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.nports.de/en/ports/cuxhaven",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.nports.de/en/ports/cuxhaven",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "30900": {
+    "authority": "bremenports (infrastructure manager)",
+    "authorityRole": "Port infrastructure manager",
+    "kind": "",
+    "cargo": [
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://www.bremenports.de/en/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bremenports.de/en/ports/competences/breakbulk",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "30810": {
+    "authority": "bremenports (infrastructure manager)",
+    "authorityRole": "Port infrastructure manager",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.bremenports.de/en/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bremenports.de/en/ports/bremerhaven/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "30780": {
+    "authority": "Hamburg Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "General cargo",
+      "Containers",
+      "Liquid bulk",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.hamburg.com/publicservice/info/11939560/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.hamburg-port-authority.de/fileadmin/user_upload/HPA_PIG_2023.pdf#page=34",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "31140": {
+    "authority": "Port of Rotterdam Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.portofrotterdam.com/en",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portofrotterdam.com/en/logistics",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "31060": {
+    "authority": "Port of Amsterdam",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Containers",
+      "Breakbulk",
+      "Ro-Ro",
+      "Vehicles",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.portofamsterdam.com/en/about-port-amsterdam/our-organisation",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.findaport.com/port-of-amsterdam",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "38480": {
+    "authority": "Port Authority of Valencia",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.valenciaport.com/en/port-authority-valencia/about-valencia-port/about-us/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.valenciaport.com/en/business/containers/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "38550": {
+    "authority": "Barcelona Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Vehicles",
+      "Ro-Ro",
+      "Liquid bulk",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.portdebarcelona.cat/en/know-port/port-authority",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portdebarcelona.cat/en/business-and-services/doing-business-port/why-do-business-port/advanced-logistics-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "38310": {
+    "authority": "Algeciras Bay Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Liquid bulk",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.apba.es/uploads/files/cartas-servicios-pif/carta-servicios-eng-2023.pdf#page=6",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://mertramar.com/en/shipping/algeciras/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "31470": {
+    "authority": "Port of London Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.london.gov.uk/who-we-are/what-london-assembly-does/london-assembly-research-unit-publications/port-london-authority",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://pla.co.uk/sites/default/files/2024-03/oeportoflondonreportfinal.pdf#page=54",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "35580": {
+    "authority": "Associated British Ports",
+    "authorityRole": "Port operator / statutory harbour authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Vehicles",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.abports.co.uk/media/oublkww4/abp-southampton-masterplan-2026-vfinal.pdf#page=50",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.1stcontainers.co.uk/locations/southampton/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "31560": {
+    "authority": "Hutchison Ports",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Ro-Ro"
+    ],
+    "description": "",
+    "source": "https://www.portoffelixstowe.co.uk/about/hutchison-ports/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.findaport.com/port-of-felixstowe",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "31720": {
+    "authority": "PD Ports",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://www.pdlogistics.co.uk/locations/teesport/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.teesport.co.uk/businesses/the-teesport-estate/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "13760": {
+    "authority": "Agencia Nacional de Puertos y Navegación",
+    "authorityRole": "Port administration",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Ro-Ro",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.argentina.gob.ar/economia/agencia-nacional-de-puertos-y-navegacion/puertos/puerto-buenos-aires",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.findaport.com/port-of-buenos-aires",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "12980": {
+    "authority": "Portos do Paraná",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "General cargo",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.portosdoparana.pr.gov.br/Endereco/Porto-de-Paranagua",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portosdoparana.pr.gov.br/sites/portos/arquivos_restritos/files/documento/2026-05/PERS-Paranagua-2025-review2.pdf#page=16",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "12920": {
+    "authority": "PortosRio",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.portosrio.gov.br/en/corporate/about-us",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://amartshipping.com/en/filiais/rio-janeiro",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "12970": {
+    "authority": "Santos Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk",
+      "Ro-Ro",
+      "General cargo",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://www.portodesantos.com.br/en/about-us/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.portodesantos.com.br/en/business/terminals/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "14470": {
+    "authority": "Empresa Portuaria San Antonio",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Breakbulk",
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.dipres.gob.cl/599/w3-propertyvalue-20866.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.dpworld.com/en/ports-terminals/chile/san-antonio",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "14500": {
+    "authority": "Empresa Portuaria Valparaíso",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "General cargo",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.puertovalparaiso.cl/quienes_somos",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://tpvsa.com/en/services/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46000": {
+    "authority": "Port Autonome d’Abidjan",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/37",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48030": {
+    "authority": "Suez Canal Economic Zone (SCZONE)",
+    "authorityRole": "Port jurisdiction",
+    "kind": "",
+    "cargo": [],
+    "description": "",
+    "source": "https://www.mts.gov.eg/en/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "45140": {
+    "authority": "Suez Canal Economic Zone (SCZONE)",
+    "authorityRole": "Port jurisdiction",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.mts.gov.eg/en/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://itpo-tokyo.unido.org/files/sites/2/9_SCZONE-Strategy-2020-2025-Oct-20th-2021.pdf#page=15",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "47980": {
+    "authority": "Red Sea Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "General cargo",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.mts.gov.eg/en/%D9%87%D9%8A%D8%A6%D8%A9-%D9%85%D9%88%D8%A7%D9%86%D8%A6-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://kadmar.com/ports/safaga-port/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "45165": {
+    "authority": "Alexandria Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo",
+      "Ro-Ro",
+      "Liquid bulk",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.mts.gov.eg/en/%D9%87%D9%8A%D8%A6%D8%A9-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://apa.gov.eg/en/page/alexandria-port-details/alex-port-details/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Published vessel and facility types.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "45151": {
+    "authority": "Damietta Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.mts.gov.eg/en/%D9%87%D9%8A%D8%A6%D8%A9-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%AF%D9%85%D9%8A%D8%A7%D8%B7/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://dchc.com.eg/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-gibraltar-gibraltar": {
+    "authority": "Gibraltar Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.gibraltarport.com/port-information",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.gibraltarport.com/index.php/maritime-services/cargo-handling",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "42230": {
+    "authority": "Piraeus Port Authority S.A.",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "General cargo",
+      "Containers",
+      "Ro-Ro",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.olp.gr/en/investor-relations/company-profile",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bep.gr/assets/images/020906.pdf#page=8",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "45855": {
+    "authority": "Conakry Port S.A. (Albayrak Group)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://conakryport.com/contact/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "45850": {
+    "authority": "Compagnie des Bauxites de Guinée (CBG)",
+    "authorityRole": "Industrial port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.westports.net/assets/PORTCBGKAMSAR.pdf#page=2",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.westports.net/assets/PORTCBGKAMSAR.pdf#page=1",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "39470": {
+    "authority": "Western Ligurian Sea Port System Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.assoporti.it/en/autoritasistemaportuale/adsp/adsp-del-mar-ligure-occidentale/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "40115": {
+    "authority": "Southern Tyrrhenian and Ionian Seas Port System Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.portodigioiatauro.it/autorita-portuale/?lang=en",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "40820": {
+    "authority": "Eastern Adriatic Sea Port System Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro"
+    ],
+    "description": "",
+    "source": "https://www.adrijo.eu/en/port/trieste",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://samer.com/port-terminals/ro-ro-terminals",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "61480": {
+    "authority": "Nagoya Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "General cargo",
+      "Containers",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.port-of-nagoya.jp/english/authority/1001418.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.port-of-nagoya.jp/english/aboutport/1001385.html",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "61390": {
+    "authority": "City of Yokohama — Port and Harbor Bureau",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Vehicles"
+    ],
+    "description": "",
+    "source": "https://www.port-of-nagoya.jp/english/authority/1001418.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://yokohamaport.co.jp/en/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "61560": {
+    "authority": "City of Kobe — Ports and Harbors Bureau",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.port-of-nagoya.jp/english/authority/1001418.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://hanshinport.co.jp/en/facilities/liner/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "61380": {
+    "authority": "Tokyo Metropolitan Government — Bureau of Port and Harbor",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.mlit.go.jp/kankocho/cruise/detail/018/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.kouwan.metro.tokyo.lg.jp/documents/d/kouwan/cnp_keiseikeikaku_2_0_1e#page=6",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48090": {
+    "authority": "Aqaba Development Corporation (multipurpose port management agreement with AD Ports Group)",
+    "authorityRole": "Port development / management agreement",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "General cargo",
+      "Vehicles",
+      "Ro-Ro"
+    ],
+    "description": "",
+    "source": "https://www.adportsgroup.com/en/news-and-media/2026/02/05/ad-ports-group-signs-30-year-agreement-with-aqaba-development-corporation",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.acpom.com.jo/EN/Pages/Main_Port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48357": {
+    "authority": "Kuwait Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [],
+    "description": "",
+    "source": "https://kpa.gov.kw/en/about-us/",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "48370": {
+    "authority": "Kuwait Ports Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [],
+    "description": "",
+    "source": "https://kpa.gov.kw/en/about-us/",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "28660": {
+    "authority": "Klaipėda State Seaport Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk",
+      "LNG"
+    ],
+    "description": "",
+    "source": "https://portofklaipeda.lt/en/port-authority/contacts/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "47540": {
+    "authority": "Société du Port à gestion Autonome de Toamasina (SPAT)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://toamasina-port.com/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "15770": {
+    "authority": "ASIPONA Manzanillo",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk",
+      "LNG"
+    ],
+    "description": "",
+    "source": "https://puertomanzanillo.mx/esps/2110564/asipona-manzanillo.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "9380": {
+    "authority": "ASIPONA Veracruz",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.puertodeveracruz.mx/quienes-somos-2/historia/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "45797": {
+    "authority": "Agence Nationale des Ports",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.anp.org.ma/sites/prod/fra/Documents%20partages/Lois_et_reglementation/Reglementations_portuaires/Reglement_dexploitation_port_Safi.pdf#page=7",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.marsamaroc.co.ma/en/ports-and-terminals/safi-port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46890": {
+    "authority": "Cornelder de Moçambique",
+    "authorityRole": "Terminal operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://api.cornelder.co.mz/publications/1776405797.pdf#page=17",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.cfm.co.mz/en/porto-da-beira/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "46870": {
+    "authority": "Maputo Port Development Company",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.portmaputo.com/who-we-are/about-us/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-moma-mozambique": {
+    "authority": "Kenmare Resources",
+    "authorityRole": "Industrial terminal operator",
+    "kind": "Mineral sands export facility",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.kenmareresources.com/our-business/the-moma-mine/momas-operating-process/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.kenmareresources.com/our-business/the-moma-mine/momas-operating-process/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "46640": {
+    "authority": "Namibian Ports Authority (Namport)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.namport.com.na/about-namport/about-us/625/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "37940": {
+    "authority": "APDL — Port of Viana do Castelo",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "General cargo",
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://viana.apdl.pt/en/o-porto/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.iss-shipping.com/ports/viana-do-castelo/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60390": {
+    "authority": "Busan Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.busanpa.com/eng/index.do",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.korea.net/NewsFocus/Business/view?articleId=304850&koreanId=304817",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60320": {
+    "authority": "Incheon Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Vehicles",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://eng.icpa.or.kr/eng/content/view.do?contentKey=320&menuKey=607",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.icpa.or.kr/eng/content/view.do?contentKey=145&menuKey=637",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60400": {
+    "authority": "Ulsan Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.upa.or.kr/eng/contents.do?mid=0102060000",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.upa.or.kr/eng/contents.do?mid=0203020000",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57450": {
+    "authority": "Port Authority of Thailand",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/1979",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://lcp.port.co.th/cs/Satellite?blobcol=urldata&blobheadername1=Content-Disposition&blobheadername2=filename&blobheadervalue1=inline%3B+filename%3D%22East_Quay_Coastal_Berth.pdf%22&blobheadervalue2=filename%3D%22East_Quay_Coastal_Berth.pdf%22&blobkey=id&blobtable=MungoBlobs&blobwhere=1473753521596&ssbinary=true#page=2",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57462": {
+    "authority": "Port Authority of Thailand",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Vehicles",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/1979",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.namyongterminal.com/business/terminal_services?lang=en",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49792": {
+    "authority": "Prachuap Port Company Limited",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://www.ppc.co.th/en/about-ppc/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ssi-steel.com/en/ssifamily/domestic/prachuap-port-co-ltd/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Finished steel products.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "45375": {
+    "authority": "Office de la Marine Marchande et des Ports (OMMP)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.ommp.nat.tn/ports/gabes-en/?lang=en",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://mail.ism-isps.com/details.php?term=TNGAE-0001",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "45390": {
+    "authority": "Office de la Marine Marchande et des Ports (OMMP)",
+    "authorityRole": "Port authority",
+    "kind": "Commercial port",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.ommp.nat.tn/ports/sfax-en/?lang=en",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ommp.nat.tn/ports/sfax-en/?lang=en",
+    "cargoBasis": "Existing published port profile"
+  },
+  "44860": {
+    "authority": "Mersin International Port",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo",
+      "Dry bulk",
+      "Project cargo",
+      "Liquid bulk",
+      "Ro-Ro"
+    ],
+    "description": "",
+    "source": "https://www.bic-code.org/facility-codes/smdg/trmermip/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.turklim.org/wp-content/uploads/2022/10/Turklim-Sektor-Raporu-ENGLISH.pdf#page=209",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-cai-mep-vietnam": {
+    "authority": "Cai Mep International Terminal (CMIT)",
+    "authorityRole": "Terminal operator",
+    "kind": "Container terminal",
+    "cargo": [
+      "Containers"
+    ],
+    "description": "Cai Mep includes multiple terminals; this is the named reference terminal.",
+    "source": "https://www.cmit.com.vn/en/About",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.cmit.com.vn/en/About",
+    "cargoBasis": "Existing published port profile"
+  },
+  "57710": {
+    "authority": "Vietnam National Coal and Mineral Industries (Vinacomin)",
+    "authorityRole": "Port parent organization",
+    "kind": "Coal port",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.vpa.org.vn/cam-pha-port/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.vpa.org.vn/cam-pha-port/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "57680": {
+    "authority": "Hai Phong Maritime Administration",
+    "authorityRole": "Maritime authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/Circulars/MSC-MEPC.6-Circ.23%20including%20Annex%20-%20as%20at%2031%20October%202025.pdf#page=57",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://haiphongport.com.vn/en/cargo-handling/cargo-handling.html",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57580": {
+    "authority": "Ho Chi Minh City Maritime Administration",
+    "authorityRole": "Maritime authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/Circulars/MSC-MEPC.6-Circ.23%20including%20Annex%20-%20as%20at%2031%20October%202025.pdf#page=57",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.icontainers.com/ports/hochiminh/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-long-an-vietnam": {
+    "authority": "Long An International Port",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "description": "",
+    "source": "https://longanport.com/contact-us/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://longanport.com/bulk-general-cargo/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-nghi-son-vietnam": {
+    "authority": "Nghi Son International General Port",
+    "authorityRole": "Port facility",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "The port area includes several separate operators.",
+    "source": "https://vimawa.gov.vn/vi/noi-dung/ben-cang-tong-hop-quoc-te-nghi-son",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.vpa.org.vn/english/members/berths.htm",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Cement terminal within the broader port area.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57572": {
+    "authority": "Baria Serece — Phu My Port",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "General cargo",
+      "Liquid bulk"
+    ],
+    "description": "Named Phu My terminal; other facilities in the port complex may have different operators.",
+    "source": "https://www.bariaserece.com/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.iss-shipping.com/ports/phu-my/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "50017": {
+    "authority": "Maritime and Port Authority of Singapore",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "Individual industrial terminals are operated separately.",
+    "source": "https://www.mpa.gov.sg/port-marine-ops/operations/port-infrastructure/terminals",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.jp.com.sg/our-expertise/terminals/jurong-port-tank-terminals/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48275": {
+    "authority": "DP World — Mina Rashid",
+    "authorityRole": "Named port operator",
+    "kind": "",
+    "cargo": [
+      "Breakbulk",
+      "Ro-Ro"
+    ],
+    "description": "Dubai comprises multiple ports; Mina Rashid is one named reference.",
+    "source": "https://www.dpworld.com/en/ports-terminals/uae/mina-rashid",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://hasacoship.com/port-rashid/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Mina Rashid facilities; not the entire Dubai port network.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48282": {
+    "authority": "ADNOC Petroleum Ports Authority",
+    "authorityRole": "Petroleum port authority",
+    "kind": "Petroleum port",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://ppa.adnoc.ae/en/about-us/who-we-are-old",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://ppa.adnoc.ae/en/about-us/who-we-are-old",
+    "cargoBasis": "Existing published port profile"
+  },
+  "48320": {
+    "authority": "Bapco Refining",
+    "authorityRole": "Terminal operator",
+    "kind": "Petroleum loading facility",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.bapcoenergies.com/bapco-refining-new/our-products-and-services/loading-facilities",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.bapcoenergies.com/bapco-refining-new/our-products-and-services/loading-facilities",
+    "cargoBasis": "Existing published port profile"
+  },
+  "60133": {
+    "authority": "Rizhao Port Group (Shandong Port Group)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Containers",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1127/2024112700897.pdf#page=22",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://msi.nga.mil/api/publications/download?key=16694491%2FSFH00000%2FPub157bk.pdf#page=222",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60125": {
+    "authority": "Rizhao Port Lanshan",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [],
+    "description": "",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/1127/2024112700897.pdf#page=22",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "57870": {
+    "authority": "Xiamen Port Authority",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://en.ftz.xm.gov.cn/2023-05/17/c_886955.htm",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60000": {
+    "authority": "Nanjing Port (Group) Co., Ltd.",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://www.njp.com.cn/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://szse.io/companies/002040-nanjing-port-co-ltd?page=2",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "50045": {
+    "authority": "PT Pelabuhan Indonesia (Pelindo)",
+    "authorityRole": "Port operator",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://pelindo.co.id/download/id-laporan-tahunan-tahun-2025#page=99",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://ppid.kemenhub.go.id/fileupload/informasi-berkala/20240328102932.DAFTAR_FASILITAS_PELABUHAN_YANG_MENERAPKAN_ISPS_CODE.pdf#page=3",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-bunati-indonesia": {
+    "authority": "PT Bina Indo Raya",
+    "authorityRole": "Terminal operator",
+    "kind": "Coal terminal",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Bunati has more than one coal terminal; this is a named facility reference.",
+    "source": "https://binaindoraya.com/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://binaindoraya.com/",
+    "cargoBasis": "Existing published port profile"
+  },
+  "ysms-obi-island-indonesia": {
+    "authority": "Harita Nickel",
+    "authorityRole": "Industrial terminal operator",
+    "kind": "",
+    "cargo": [],
+    "description": "The company operates multiple dedicated industrial terminals on Obi Island; confirm the facility.",
+    "source": "https://tbpnickel.com/en/from-remote-island-to-global-market-local-talent-powers-harita-nickels-logistics-hub",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "ysms-weda-indonesia": {
+    "authority": "PT Weda Bay Port",
+    "authorityRole": "Port concession operator",
+    "kind": "",
+    "cargo": [],
+    "description": "",
+    "source": "https://iwip.co.id/en/weda-bay-port-raih-konsesi-pengelolaan-pelabihan-lellilef-2/",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "ysms-tarahan-indonesia": {
+    "authority": "PT Bukit Asam Tbk",
+    "authorityRole": "Terminal operator",
+    "kind": "Coal terminal",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.gem.wiki/Tarahan_Coal_Port",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.gem.wiki/Tarahan_Coal_Port",
+    "cargoBasis": "Existing published port profile"
+  },
+  "ysms-kabil-batam-indonesia": {
+    "authority": "BP Batam — Batam Port Management",
+    "authorityRole": "Port administration",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk",
+      "General cargo"
+    ],
+    "description": "Kabil has multiple terminals; confirm the individual berth operator.",
+    "source": "https://bpbatam.go.id/unit-bisnis/port-business-entity/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ptkoneport.com/web/detil/41",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48520": {
+    "authority": "Ports and Maritime Organization (PMO)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/61",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "48460": {
+    "authority": "Ports and Maritime Organization (PMO)",
+    "authorityRole": "Port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk",
+      "Containers",
+      "Liquid bulk",
+      "Ro-Ro",
+      "Breakbulk"
+    ],
+    "description": "",
+    "source": "https://www.iaphworldports.org/iaph-md/directory/port_details/61",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.findaport.com/port-of-bandar-imam-khomeini",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "61680": {
+    "authority": "Shunan Port and Harbor Management Office",
+    "authorityRole": "Port administration",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "",
+    "source": "https://www.mlit.go.jp/kankocho/cruise/detail/082/index.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.gem.wiki/Tokuyama-Kudamatsu_Port",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "15410": {
+    "authority": "APM Terminals — interim operator",
+    "authorityRole": "Terminal operator (interim)",
+    "kind": "",
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "description": "Terminal operator changed in 2026; confirm current arrangement.",
+    "source": "https://www.seatrade-maritime.com/ports-logistics/maersk-wants-to-keep-managing-former-hutchison-port-in-panama",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-puttalam-sri-lanka": {
+    "authority": "Sri Lanka Ports Authority",
+    "authorityRole": "National port authority",
+    "kind": "",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "Exact jetty / terminal operator not confirmed.",
+    "source": "https://www.adb.org/sites/default/files/project-documents/50184/50184-001-tacr-en.pdf#page=27",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.lankacoal.lk/docs/25-02-2026-Sample%20Doc-EMERGENCY%20Procurement.pdf#page=15",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-quang-ninh-vietnam": {
+    "authority": "Quang Ninh Maritime Administration",
+    "authorityRole": "Maritime authority",
+    "kind": "",
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Vehicles"
+    ],
+    "description": "Individual terminals have different operators.",
+    "source": "https://www.cangvuhanghaiquangninh.gov.vn/images/uploads/attach/PH%E1%BB%A4%20L%E1%BB%A4C%20N%E1%BB%98I%20QUY%20C%E1%BA%A2NG%20BI%E1%BB%82N%20QU%E1%BA%A2NG%20NINH%202026.signed.pdf#page=35",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://quangninhport.com.vn/en/handling-capacity/xep-do-19485.html",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "57700": {
+    "authority": "Quang Ninh Maritime Administration",
+    "authorityRole": "Maritime authority",
+    "kind": "",
+    "cargo": [],
+    "description": "Individual terminals have different operators.",
+    "source": "https://www.cangvuhanghaiquangninh.gov.vn/images/uploads/attach/PH%E1%BB%A4%20L%E1%BB%A4C%20N%E1%BB%98I%20QUY%20C%E1%BA%A2NG%20BI%E1%BB%82N%20QU%E1%BA%A2NG%20NINH%202026.signed.pdf#page=35",
+    "reviewed": "2026-12-22",
+    "ymrServices": []
+  },
+  "ysms-nha-be-vietnam": {
+    "authority": "Petrolimex Saigon — Nha Be Oil Terminal",
+    "authorityRole": "Terminal operator",
+    "kind": "Oil terminal",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "",
+    "source": "https://saigon.petrolimex.com.vn/introduction/introduction/nha-be-oil-terminal.html",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://saigon.petrolimex.com.vn/introduction/introduction/nha-be-oil-terminal.html",
+    "cargoBasis": "Existing published port profile"
+  },
+  "57570": {
+    "authority": "Vung Tau Maritime Administration",
+    "authorityRole": "Maritime authority",
+    "kind": "",
+    "cargo": [
+      "General cargo"
+    ],
+    "description": "",
+    "source": "https://cangvuhanghaivungtau.gov.vn/Uploads/N%E1%BB%99i%20quy%20c%E1%BA%A3ng%20bi%E1%BB%83n%20V%C5%A9ng%20T%C3%A0u%20n%C4%83m%202017.pdf#page=75",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://thoresenvinama.com/en/port-information",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-yizheng-china": {
+    "authority": "Nanjing Port (Group) Co., Ltd.",
+    "authorityRole": "Port area operator",
+    "kind": "",
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "description": "Yizheng is one of the four operating port areas listed by the group.",
+    "source": "https://www.njp.com.cn/",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.ism-isps.com/details.php?term=CNNJG-0027",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-alumar-brazil": {
+    "authority": "Alumar consortium — private terminal",
+    "authorityRole": "Terminal owner / facility",
+    "kind": "Industrial bulk terminal",
+    "cargo": [
+      "Dry bulk"
+    ],
+    "description": "The source identifies the private terminal; confirm current corporate operator before attendance.",
+    "source": "https://www.scielo.br/j/ccrh/a/3j4JggfQvvsGtLKZfHKYY8s/?lang=pt",
+    "reviewed": "2026-12-22",
+    "ymrServices": [],
+    "cargoSource": "https://www.scielo.br/j/ccrh/a/3j4JggfQvvsGtLKZfHKYY8s/?lang=pt",
+    "cargoBasis": "Existing published port profile"
+  },
+  "ysms-caofeidian-china": {
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk",
+      "Breakbulk"
+    ],
+    "cargoSource": "https://www.findaport.com/port-of-caofeidian",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-dongguan-china": {
+    "cargo": [
+      "Containers",
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.unisco.com/international-ports/dongguan-china",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-jinzhou-china": {
+    "cargo": [
+      "General cargo",
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "cargoSource": "https://www.findaport.com/port-of-jinzhou",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-lanqiao-china": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.starcharge.com/resource-support/cases/all/70",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60170": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.drycargomag.com/ThreeDmags/Magazine-Editions/Dry-Cargo-Handling-Directory-2026/offline/download.pdf#page=191",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "59991": {
+    "cargo": [
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk",
+      "Project cargo"
+    ],
+    "cargoSource": "https://www.findaport.com/port-of-nantong",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "59976": {
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "Liquid bulk"
+    ],
+    "cargoSource": "https://www.findaport.com/port-of-taicang",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-adang-bay-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.gem.wiki/Adang_Bay_Anchorage",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-bahodopi-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.scribd.com/document/1016217526/Bahodopi-ID-Guide-to-Port-Entry-HiFleet",
+    "cargoBasis": "Published port information",
+    "cargoNote": "Nickel ore reference.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-kendawangan-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://ppid.kemenhub.go.id/fileupload/informasi-berkala/20240328102932.DAFTAR_FASILITAS_PELABUHAN_YANG_MENERAPKAN_ISPS_CODE.pdf#page=3",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-meulaboh-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://mifacoal.co.id/en/operational/transhipment",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-muara-banyuasin-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://astrindonusantara.com/pt-putra-hulu-lematang/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-muara-berau-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://ptb.co.id/operation-area/samarinda/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-muara-pantai-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.findaport.com/port-of-muara-pantai",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "51810": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.ism-isps.com/details.php?term=IDSKI-0001",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-taboneo-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.gem.wiki/Taboneo%2C_Banjarmasin_Ancourage",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-tanjung-pemancingan-indonesia": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.findaport.com/port-of-tanjung-pemancingan",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "61573": {
+    "cargo": [
+      "Dry bulk"
+    ],
+    "cargoSource": "https://www.kobelco-logis.co.jp/en/our-business/consulting.html",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "ysms-sipitang-malaysia": {
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "cargoSource": "https://www.iss-shipping.com/ports/sipitang/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "9865": {
+    "cargo": [
+      "Ro-Ro",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "44200": {
+    "cargo": [
+      "Liquid bulk"
+    ],
+    "cargoSource": "https://www.scribd.com/document/846344988/Guide-on-Handling-Vessels",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "28370": {
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "60610": {
+    "cargo": [
+      "Ro-Ro",
+      "Dry bulk",
+      "Liquid bulk",
+      "Containers",
+      "Breakbulk"
+    ],
+    "cargoBasis": "WPI cargo facilities",
+    "cargoSource": "https://msi.nga.mil/Publications/WPI",
+    "cargoNote": "Facility types listed in the 28 October 2026 World Port Index; not a verified current cargo manifest.",
+    "cargoReviewed": "2026-12-22"
+  },
+  "49794": {
+    "cargo": [
+      "General cargo",
+      "Liquid bulk"
+    ],
+    "cargoSource": "https://www.iss-shipping.com/ports/khanom/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  },
+  "43388": {
+    "cargo": [
+      "Containers",
+      "Dry bulk",
+      "General cargo"
+    ],
+    "cargoSource": "https://agsship.com/istanbul-kocaeli/",
+    "cargoBasis": "Published port information",
+    "cargoNote": "",
+    "cargoReviewed": "2026-12-22"
+  }
+}

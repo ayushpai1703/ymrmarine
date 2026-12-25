@@ -1,0 +1,36 @@
+{
+  "source": "YMR Commercial Offerings rate sheet supplied by Ayush Pai on 18 December 2026",
+  "groups": [
+    {
+      "id": "on-off-hire", "title": "On-hire / Off-hire", "scope": "All ports in listed regions", "variants": [{"id":"bunker","label":"Bunker survey"},{"id":"combined","label":"Bunker + condition"}],
+      "rows": [
+        {"id":"india","location":"India","currency":"USD","fees":{"bunker":350,"combined":550},"travel":100},
+        {"id":"malaysia","location":"Malaysia","currency":"USD","fees":{"bunker":650,"combined":900},"travel":100},
+        {"id":"china","location":"China","currency":"USD","fees":{"bunker":450,"combined":700},"travel":200},
+        {"id":"gulf","location":"Oman / Qatar / Kuwait / Bahrain / Saudi Arabia","currency":"USD","fees":{"bunker":800,"combined":1000},"travel":100},
+        {"id":"australia","location":"Australia","currency":"USD","fees":{"bunker":850,"combined":1200},"travel":null},
+        {"id":"brazil","location":"Brazil","currency":"USD","fees":{"bunker":650,"combined":900},"travel":100},
+        {"id":"argentina","location":"Argentina","currency":"USD","fees":{"bunker":650,"combined":900},"travel":100},
+        {"id":"north-america","location":"USA / Canada","currency":"USD","fees":{"bunker":750,"combined":1200},"travel":null}
+      ]
+    },
+    {
+      "id": "indonesia", "title": "Indonesia", "scope": "All ports · by attendance location", "variants": [{"id":"bunker","label":"Bunker survey"},{"id":"combined","label":"Bunker + condition"}],
+      "rows": [
+        {"id":"indonesia-berth","location":"At berth","currency":"USD","fees":{"bunker":550,"combined":800},"travel":100},
+        {"id":"indonesia-anchorage","location":"At anchorage","currency":"USD","fees":{"bunker":800,"combined":900},"travel":100}
+      ]
+    },
+    {
+      "id": "bqs", "title": "Bunker Quantity (BQS)", "scope": "Selected ports", "variants": [{"id":"bqs","label":"Bunker Quantity Survey"}],
+      "rows": [
+        {"id":"fujairah","location":"Fujairah","currency":"USD","fees":{"bqs":650},"travel":100},
+        {"id":"khor-fakkan","location":"Khor Fakkan","currency":"USD","fees":{"bqs":650},"travel":100},
+        {"id":"singapore","location":"Singapore","currency":"USD","fees":{"bqs":500},"travel":100},
+        {"id":"port-klang","location":"Port Klang","currency":"USD","fees":{"bqs":600},"travel":100},
+        {"id":"las-palmas","location":"Las Palmas","currency":"EUR","fees":{"bqs":750},"travel":100},
+        {"id":"gibraltar","location":"Gibraltar","currency":"EUR","fees":{"bqs":750},"travel":100}
+      ]
+    }
+  ]
+}

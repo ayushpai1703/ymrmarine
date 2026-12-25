@@ -1,0 +1,3911 @@
+[
+  {
+    "port": "Mumbai",
+    "country": "India",
+    "records": [
+      {
+        "port": "MUMBAI ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "MUMBAI PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Jawaharlal Nehru Port",
+    "country": "India",
+    "records": [
+      {
+        "port": "MUMBAI (NHAVA SHEVA/JNPT)",
+        "country": "INDIA"
+      },
+      {
+        "port": "MUMBAI (NHAVA SHEVA/JNPT) ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Mundra",
+    "country": "India",
+    "records": [
+      {
+        "port": "MUNDRA ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "MUNDRA PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Deendayal (Kandla)",
+    "country": "India",
+    "records": [
+      {
+        "port": "KANDLA ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "KANDLA OPL",
+        "country": "INDIA"
+      },
+      {
+        "port": "KANDLA OPL ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "KANDLA PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Hazira",
+    "country": "India",
+    "records": [
+      {
+        "port": "HAZIRA",
+        "country": "INDIA"
+      },
+      {
+        "port": "HAZIRA ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Pipavav",
+    "country": "India",
+    "records": []
+  },
+  {
+    "port": "Dahej",
+    "country": "India",
+    "records": [
+      {
+        "port": "DAHEJ",
+        "country": "INDIA"
+      },
+      {
+        "port": "DAHEJ ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Mormugao",
+    "country": "India",
+    "records": []
+  },
+  {
+    "port": "New Mangalore",
+    "country": "India",
+    "records": [
+      {
+        "port": "NEW MANGALORE",
+        "country": "INDIA"
+      },
+      {
+        "port": "NEW MANGALORE ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "NEW MANGALORE PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Kochi",
+    "country": "India",
+    "records": [
+      {
+        "port": "COCHIN ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "COCHIN PORT",
+        "country": "INDIA"
+      },
+      {
+        "port": "KOCHIN",
+        "country": "INDIA"
+      },
+      {
+        "port": "KOCHIN ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "V.O. Chidambaranar",
+    "country": "India",
+    "records": [
+      {
+        "port": "TUTICORIN ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "TUTICORIN PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Chennai",
+    "country": "India",
+    "records": [
+      {
+        "port": "CHENNAI ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "CHENNAI PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Kamarajar",
+    "country": "India",
+    "records": [
+      {
+        "port": "ENNORE ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "ENNORE PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Visakhapatnam",
+    "country": "India",
+    "records": [
+      {
+        "port": "VISAKHAPATNAM ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "VISAKHAPATNAM PORT",
+        "country": "INDIA"
+      },
+      {
+        "port": "VIZAG",
+        "country": "INDIA"
+      },
+      {
+        "port": "VIZAG ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Paradip",
+    "country": "India",
+    "records": [
+      {
+        "port": "PARADIP ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "PARADIP PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Haldia Port",
+    "country": "India",
+    "records": [
+      {
+        "port": "HALDIA",
+        "country": "INDIA"
+      },
+      {
+        "port": "HALDIA ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Kolkata",
+    "country": "India",
+    "records": [
+      {
+        "port": "KOLKATA ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "KOLKATA PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Chattogram",
+    "country": "Bangladesh",
+    "records": [
+      {
+        "port": "CHATTOGRAM ANCHORAGE",
+        "country": "BANGLADESH"
+      },
+      {
+        "port": "CHATTOGRAM PORT",
+        "country": "BANGLADESH"
+      },
+      {
+        "port": "CHITTAGONG",
+        "country": "BANGLADESH"
+      },
+      {
+        "port": "CHITTAGONG ANCHORAGE",
+        "country": "BANGLADESH"
+      }
+    ]
+  },
+  {
+    "port": "Mongla",
+    "country": "Bangladesh",
+    "records": [
+      {
+        "port": "MONGLA ANCHORAGE",
+        "country": "BANGLADESH"
+      },
+      {
+        "port": "MONGLA PORT",
+        "country": "BANGLADESH"
+      }
+    ]
+  },
+  {
+    "port": "Colombo",
+    "country": "Sri Lanka",
+    "records": [
+      {
+        "port": "COLOMBO ANCHORAGE",
+        "country": "SRI LANKA"
+      },
+      {
+        "port": "COLOMBO PORT",
+        "country": "SRI LANKA"
+      }
+    ]
+  },
+  {
+    "port": "Hambantota",
+    "country": "Sri Lanka",
+    "records": [
+      {
+        "port": "HAMBANTOTA ANCHORAGE",
+        "country": "SRI LANKA"
+      },
+      {
+        "port": "HAMBANTOTA PORT",
+        "country": "SRI LANKA"
+      }
+    ]
+  },
+  {
+    "port": "Trincomalee",
+    "country": "Sri Lanka",
+    "records": [
+      {
+        "port": "TRINCOMALEE",
+        "country": "SRI LANKA"
+      },
+      {
+        "port": "TRINCOMALEE ANCHORAGE",
+        "country": "SRI LANKA"
+      }
+    ]
+  },
+  {
+    "port": "Port Klang",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "PORT KLANG",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "PORT KLANG ANCHORAGE",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Tanjung Pelepas",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "TANJUNG PELEPAS ANCHORAGE",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "TANJUNG PELEPAS PORT",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Bintulu Port",
+    "country": "Malaysia",
+    "records": []
+  },
+  {
+    "port": "Keppel Harbour",
+    "country": "Singapore",
+    "records": [
+      {
+        "port": "PORT OF SINGAPORE",
+        "country": "SINGAPORE"
+      },
+      {
+        "port": "SINGAPORE ANCHORAGE",
+        "country": "SINGAPORE"
+      },
+      {
+        "port": "SINGAPORE PORT",
+        "country": "SINGAPORE"
+      }
+    ]
+  },
+  {
+    "port": "Jurong Island",
+    "country": "Singapore",
+    "records": [
+      {
+        "port": "JURONG ANCHORAGE",
+        "country": "SINGAPORE"
+      },
+      {
+        "port": "JURONG PORT",
+        "country": "SINGAPORE"
+      }
+    ]
+  },
+  {
+    "port": "Jakarta",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TANJUNG PRIOK ANCHORAGE (JAKARTA)",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TANJUNG PRIOK PORT (JAKARTA)",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Surabaya",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TANJUNG PERAK ANCHORAGE (SURABAYA)",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TANJUNG PERAK PORT (SURABAYA)",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Belawan",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "BELAWAN ANCHORAGE",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "BELAWAN PORT",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Manila",
+    "country": "Philippines",
+    "records": [
+      {
+        "port": "MANILA ANCHORAGE",
+        "country": "PHILIPPINES"
+      },
+      {
+        "port": "MANILA PORT",
+        "country": "PHILIPPINES"
+      }
+    ]
+  },
+  {
+    "port": "Cebu",
+    "country": "Philippines",
+    "records": [
+      {
+        "port": "CEBU ANCHORAGE",
+        "country": "PHILIPPINES"
+      },
+      {
+        "port": "CEBU PORT",
+        "country": "PHILIPPINES"
+      }
+    ]
+  },
+  {
+    "port": "Davao",
+    "country": "Philippines",
+    "records": []
+  },
+  {
+    "port": "Shanghai",
+    "country": "China",
+    "records": [
+      {
+        "port": "SHANGHAI ANCHORAGE",
+        "country": "CHINA"
+      },
+      {
+        "port": "SHANGHAI PORT",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Ningbo",
+    "country": "China",
+    "records": []
+  },
+  {
+    "port": "Qingdao",
+    "country": "China",
+    "records": [
+      {
+        "port": "QINGDAO ANCHORAGE",
+        "country": "CHINA"
+      },
+      {
+        "port": "QINGDAO PORT",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Tianjin",
+    "country": "China",
+    "records": [
+      {
+        "port": "TIANJIN ANCHORAGE",
+        "country": "CHINA"
+      },
+      {
+        "port": "TIANJIN PORT",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Shekou",
+    "country": "China",
+    "records": [
+      {
+        "port": "SHENZHEN ANCHORAGE",
+        "country": "CHINA"
+      },
+      {
+        "port": "SHENZHEN PORT",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Jebel Ali",
+    "country": "United Arab Emirates",
+    "records": [
+      {
+        "port": "JEBEL ALI ANCHORAGE",
+        "country": "UAE"
+      },
+      {
+        "port": "JEBEL ALI PORT",
+        "country": "UAE"
+      }
+    ]
+  },
+  {
+    "port": "Dubai",
+    "country": "United Arab Emirates",
+    "records": []
+  },
+  {
+    "port": "Salalah",
+    "country": "Oman",
+    "records": [
+      {
+        "port": "PORT OF SALALAH",
+        "country": "OMAN"
+      },
+      {
+        "port": "SALALAH ANCHORAGE",
+        "country": "OMAN"
+      }
+    ]
+  },
+  {
+    "port": "Sohar",
+    "country": "Oman",
+    "records": [
+      {
+        "port": "SOHAR",
+        "country": "OMAN"
+      },
+      {
+        "port": "SOHAR ANCHORAGE",
+        "country": "OMAN"
+      }
+    ]
+  },
+  {
+    "port": "Duqm",
+    "country": "Oman",
+    "records": [
+      {
+        "port": "DUQM",
+        "country": "OMAN"
+      },
+      {
+        "port": "DUQM ANCHORAGE",
+        "country": "OMAN"
+      }
+    ]
+  },
+  {
+    "port": "Doha",
+    "country": "Qatar",
+    "records": [
+      {
+        "port": "DOHA",
+        "country": "QATAR"
+      },
+      {
+        "port": "DOHA ANCHORAGE",
+        "country": "QATAR"
+      }
+    ]
+  },
+  {
+    "port": "Hamad",
+    "country": "Qatar",
+    "records": [
+      {
+        "port": "HAMAD ANCHORAGE",
+        "country": "QATAR"
+      },
+      {
+        "port": "HAMAD PORT",
+        "country": "QATAR"
+      }
+    ]
+  },
+  {
+    "port": "Ras Laffan",
+    "country": "Qatar",
+    "records": []
+  },
+  {
+    "port": "Mombasa",
+    "country": "Kenya",
+    "records": [
+      {
+        "port": "MOMBASA ANCHORAGE",
+        "country": "KENYA"
+      },
+      {
+        "port": "MOMBASA PORT",
+        "country": "KENYA"
+      }
+    ]
+  },
+  {
+    "port": "Durban",
+    "country": "South Africa",
+    "records": [
+      {
+        "port": "DURBAN ANCHORAGE",
+        "country": "SOUTH AFRICA"
+      },
+      {
+        "port": "PORT OF DURBAN",
+        "country": "SOUTH AFRICA"
+      }
+    ]
+  },
+  {
+    "port": "Dar es Salaam",
+    "country": "Tanzania",
+    "records": [
+      {
+        "port": "DAR ES SALAAM",
+        "country": "TANZANIA"
+      },
+      {
+        "port": "DAR ES SALAAM ANCHORAGE",
+        "country": "TANZANIA"
+      }
+    ]
+  },
+  {
+    "port": "Djibouti",
+    "country": "Djibouti",
+    "records": []
+  },
+  {
+    "port": "Cape Town",
+    "country": "South Africa",
+    "records": [
+      {
+        "port": "CAPE TOWN ANCHORAGE",
+        "country": "SOUTH AFRICA"
+      },
+      {
+        "port": "PORT OF CAPE TOWN",
+        "country": "SOUTH AFRICA"
+      }
+    ]
+  },
+  {
+    "port": "Tema",
+    "country": "Ghana",
+    "records": [
+      {
+        "port": "TEMA",
+        "country": "GHANA"
+      },
+      {
+        "port": "TEMA ANCHORAGE",
+        "country": "GHANA"
+      }
+    ]
+  },
+  {
+    "port": "Lagos",
+    "country": "Nigeria",
+    "records": []
+  },
+  {
+    "port": "Fremantle",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "FREMANTLE ANCHORAGE",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "PORT OF FREMANTLE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Brisbane",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "BRISBANE ANCHORAGE",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "PORT OF BRISBANE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Port Hedland",
+    "country": "Australia",
+    "records": []
+  },
+  {
+    "port": "Melbourne",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "MELBOURNE ANCHORAGE",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "PORT OF MELBOURNE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Sydney",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "PORT OF SYDNEY",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "SYDNEY ANCHORAGE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Houston",
+    "country": "United States",
+    "records": [
+      {
+        "port": "HOUSTON ANCHORAGE",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "PORT OF HOUSTON",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "New Orleans",
+    "country": "United States",
+    "records": [
+      {
+        "port": "NEW ORLEANS",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "NEW ORLEANS ANCHORAGE",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Savannah",
+    "country": "United States",
+    "records": [
+      {
+        "port": "PORT OF SAVANNAH",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "SAVANNAH ANCHORAGE",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Seattle",
+    "country": "United States",
+    "records": []
+  },
+  {
+    "port": "Los Angeles",
+    "country": "United States",
+    "records": [
+      {
+        "port": "LOS ANGELES ANCHORAGE",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "PORT OF LOS ANGELES",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Long Beach",
+    "country": "United States",
+    "records": [
+      {
+        "port": "LONG BEACH ANCHORAGE",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "PORT OF LONG BEACH",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Buenos Aires",
+    "country": "Argentina",
+    "records": [
+      {
+        "port": "BUENOS AIRES ANCHORAGE",
+        "country": "ARGENTINA"
+      },
+      {
+        "port": "PORT OF BUENOS AIRES",
+        "country": "ARGENTINA"
+      }
+    ]
+  },
+  {
+    "port": "Adelaide",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "ADELAIDE",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "ADELAIDE ANCHORAGE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Bunbury",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "BUNBURY",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "BUNBURY ANCHORAGE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Esperance",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "ESPERANCE",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "ESPERANCE ANCHORAGE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Geelong",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "GEELONG",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "GEELONG ANCHORAGE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Kwinana",
+    "country": "Australia",
+    "records": [
+      {
+        "port": "KWINANA",
+        "country": "AUSTRALIA"
+      },
+      {
+        "port": "KWINANA ANCHORAGE",
+        "country": "AUSTRALIA"
+      }
+    ]
+  },
+  {
+    "port": "Khalifa Bin Salman",
+    "country": "Bahrain",
+    "records": [
+      {
+        "port": "KHALIFA BIN SALMAN ANCHORAGE",
+        "country": "BAHRAIN"
+      },
+      {
+        "port": "KHALIFA BIN SALMAN PORT",
+        "country": "BAHRAIN"
+      }
+    ]
+  },
+  {
+    "port": "Sitra",
+    "country": "Bahrain",
+    "records": [
+      {
+        "port": "SITRA",
+        "country": "BAHRAIN"
+      },
+      {
+        "port": "SITRA ANCHORAGE",
+        "country": "BAHRAIN"
+      }
+    ]
+  },
+  {
+    "port": "Matarbari",
+    "country": "Bangladesh",
+    "records": [
+      {
+        "port": "MATARBARI",
+        "country": "BANGLADESH"
+      },
+      {
+        "port": "MATARBARI ANCHORAGE",
+        "country": "BANGLADESH"
+      }
+    ]
+  },
+  {
+    "port": "Payra",
+    "country": "Bangladesh",
+    "records": [
+      {
+        "port": "PAYRA",
+        "country": "BANGLADESH"
+      },
+      {
+        "port": "PAYRA ANCHORAGE",
+        "country": "BANGLADESH"
+      }
+    ]
+  },
+  {
+    "port": "Antwerp",
+    "country": "Belgium",
+    "records": [
+      {
+        "port": "ANTWERP ANCHORAGE",
+        "country": "BELGIUM"
+      },
+      {
+        "port": "PORT OF ANTWERP",
+        "country": "BELGIUM"
+      }
+    ]
+  },
+  {
+    "port": "Zeebrugge",
+    "country": "Belgium",
+    "records": [
+      {
+        "port": "PORT OF ZEEBRUGGE",
+        "country": "BELGIUM"
+      },
+      {
+        "port": "ZEEBRUGGE ANCHORAGE",
+        "country": "BELGIUM"
+      }
+    ]
+  },
+  {
+    "port": "Alumar",
+    "country": "Brazil",
+    "records": [
+      {
+        "port": "ALUMAR",
+        "country": "BRAZIL"
+      },
+      {
+        "port": "ALUMAR ANCHORAGE",
+        "country": "BRAZIL"
+      }
+    ]
+  },
+  {
+    "port": "Paranagua",
+    "country": "Brazil",
+    "records": [
+      {
+        "port": "PARANAGUA ANCHORAGE",
+        "country": "BRAZIL"
+      },
+      {
+        "port": "PORT OF PARANAGUA",
+        "country": "BRAZIL"
+      }
+    ]
+  },
+  {
+    "port": "Rio De Janeiro",
+    "country": "Brazil",
+    "records": [
+      {
+        "port": "PORT OF RIO DE JANEIRO",
+        "country": "BRAZIL"
+      },
+      {
+        "port": "RIO DE JANEIRO ANCHORAGE",
+        "country": "BRAZIL"
+      }
+    ]
+  },
+  {
+    "port": "Santos",
+    "country": "Brazil",
+    "records": [
+      {
+        "port": "PORT OF SANTOS",
+        "country": "BRAZIL"
+      },
+      {
+        "port": "SANTOS ANCHORAGE",
+        "country": "BRAZIL"
+      }
+    ]
+  },
+  {
+    "port": "Montreal",
+    "country": "Canada",
+    "records": [
+      {
+        "port": "MONTREAL ANCHORAGE",
+        "country": "CANADA"
+      },
+      {
+        "port": "PORT OF MONTREAL",
+        "country": "CANADA"
+      }
+    ]
+  },
+  {
+    "port": "Vancouver",
+    "country": "Canada",
+    "records": [
+      {
+        "port": "PORT OF VANCOUVER",
+        "country": "CANADA"
+      },
+      {
+        "port": "VANCOUVER",
+        "country": "CANADA"
+      },
+      {
+        "port": "VANCOUVER / CANADA ANCHORAGE",
+        "country": "CANADA"
+      },
+      {
+        "port": "VANCOUVER ANCHORAGE",
+        "country": "CANADA"
+      }
+    ]
+  },
+  {
+    "port": "San Antonio",
+    "country": "Chile",
+    "records": [
+      {
+        "port": "PORT OF SAN ANTONIO",
+        "country": "CHILE"
+      },
+      {
+        "port": "SAN ANTONIO ANCHORAGE",
+        "country": "CHILE"
+      }
+    ]
+  },
+  {
+    "port": "Valparaiso",
+    "country": "Chile",
+    "records": [
+      {
+        "port": "PORT OF VALPARAISO",
+        "country": "CHILE"
+      },
+      {
+        "port": "VALPARAISO ANCHORAGE",
+        "country": "CHILE"
+      }
+    ]
+  },
+  {
+    "port": "Caofeidian",
+    "country": "China",
+    "records": [
+      {
+        "port": "CAOFEIDIAN",
+        "country": "CHINA"
+      },
+      {
+        "port": "CAOFEIDIAN ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Dongguan",
+    "country": "China",
+    "records": [
+      {
+        "port": "DONGGUAN",
+        "country": "CHINA"
+      },
+      {
+        "port": "DONGGUAN ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Guangzhou",
+    "country": "China",
+    "records": [
+      {
+        "port": "GUANGZHOU ANCHORAGE",
+        "country": "CHINA"
+      },
+      {
+        "port": "GUANGZHOU PORT",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Hong Kong",
+    "country": "China",
+    "records": [
+      {
+        "port": "HONG KONG ANCHORAGE",
+        "country": "CHINA"
+      },
+      {
+        "port": "HONG KONG PORT",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Huangpu",
+    "country": "China",
+    "records": [
+      {
+        "port": "HUANGPU",
+        "country": "CHINA"
+      },
+      {
+        "port": "HUANGPU ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Jinzhou",
+    "country": "China",
+    "records": [
+      {
+        "port": "JINZHOU",
+        "country": "CHINA"
+      },
+      {
+        "port": "JINZHOU ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Lanqiao",
+    "country": "China",
+    "records": [
+      {
+        "port": "LANQIAO",
+        "country": "CHINA"
+      },
+      {
+        "port": "LANQIAO ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Lanshan",
+    "country": "China",
+    "records": [
+      {
+        "port": "LANSHAN",
+        "country": "CHINA"
+      },
+      {
+        "port": "LANSHAN ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Longkou",
+    "country": "China",
+    "records": [
+      {
+        "port": "LONGKOU",
+        "country": "CHINA"
+      },
+      {
+        "port": "LONGKOU ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Nanjing",
+    "country": "China",
+    "records": [
+      {
+        "port": "NANJING",
+        "country": "CHINA"
+      },
+      {
+        "port": "NANJING ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Nansha",
+    "country": "China",
+    "records": [
+      {
+        "port": "NANSHA",
+        "country": "CHINA"
+      },
+      {
+        "port": "NANSHA ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Nantong",
+    "country": "China",
+    "records": [
+      {
+        "port": "NANTONG",
+        "country": "CHINA"
+      },
+      {
+        "port": "NANTONG ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Ningbo-Zhoushan",
+    "country": "China",
+    "records": [
+      {
+        "port": "NINGBO-ZHOUSHAN ANCHORAGE",
+        "country": "CHINA"
+      },
+      {
+        "port": "NINGBO-ZHOUSHAN PORT",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Qinzhou",
+    "country": "China",
+    "records": [
+      {
+        "port": "QINZHOU",
+        "country": "CHINA"
+      },
+      {
+        "port": "QINZHOU ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Rizhao",
+    "country": "China",
+    "records": [
+      {
+        "port": "RIZHAO",
+        "country": "CHINA"
+      },
+      {
+        "port": "RIZHAO ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Taicang",
+    "country": "China",
+    "records": [
+      {
+        "port": "TAICANG",
+        "country": "CHINA"
+      },
+      {
+        "port": "TAICANG ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Weihai",
+    "country": "China",
+    "records": [
+      {
+        "port": "WEIHAI",
+        "country": "CHINA"
+      },
+      {
+        "port": "WEIHAI ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Xiamen",
+    "country": "China",
+    "records": [
+      {
+        "port": "XIAMEN",
+        "country": "CHINA"
+      },
+      {
+        "port": "XIAMEN ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Xingang",
+    "country": "China",
+    "records": [
+      {
+        "port": "XINGANG",
+        "country": "CHINA"
+      },
+      {
+        "port": "XINGANG ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Yizheng",
+    "country": "China",
+    "records": [
+      {
+        "port": "YIZHENG",
+        "country": "CHINA"
+      },
+      {
+        "port": "YIZHENG ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Zhoushan",
+    "country": "China",
+    "records": [
+      {
+        "port": "ZHOUSHAN",
+        "country": "CHINA"
+      },
+      {
+        "port": "ZHOUSHAN ANCHORAGE",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Zhoushan Drydock",
+    "country": "China",
+    "records": [
+      {
+        "port": "ZHOUSHAN DRYDOCK",
+        "country": "CHINA"
+      }
+    ]
+  },
+  {
+    "port": "Abidjan",
+    "country": "Cote d'Ivoire",
+    "records": [
+      {
+        "port": "ABIDJAN",
+        "country": "COTE D'IVOIRE"
+      },
+      {
+        "port": "ABIDJAN ANCHORAGE",
+        "country": "COTE D'IVOIRE"
+      }
+    ]
+  },
+  {
+    "port": "Ain Sukhna",
+    "country": "Egypt",
+    "records": [
+      {
+        "port": "AIN SUKHNA",
+        "country": "EGYPT"
+      },
+      {
+        "port": "AIN SUKHNA ANCHORAGE",
+        "country": "EGYPT"
+      }
+    ]
+  },
+  {
+    "port": "Alexandria",
+    "country": "Egypt",
+    "records": [
+      {
+        "port": "ALEXANDRIA ANCHORAGE",
+        "country": "EGYPT"
+      },
+      {
+        "port": "ALEXANDRIA PORT",
+        "country": "EGYPT"
+      }
+    ]
+  },
+  {
+    "port": "Damietta",
+    "country": "Egypt",
+    "records": [
+      {
+        "port": "DAMIETTA",
+        "country": "EGYPT"
+      },
+      {
+        "port": "DAMIETTA ANCHORAGE",
+        "country": "EGYPT"
+      },
+      {
+        "port": "DAMIETTA PORT",
+        "country": "EGYPT"
+      }
+    ]
+  },
+  {
+    "port": "Port Said",
+    "country": "Egypt",
+    "records": [
+      {
+        "port": "PORT SAID",
+        "country": "EGYPT"
+      },
+      {
+        "port": "PORT SAID ANCHORAGE",
+        "country": "EGYPT"
+      }
+    ]
+  },
+  {
+    "port": "Safaga",
+    "country": "Egypt",
+    "records": [
+      {
+        "port": "SAFAGA",
+        "country": "EGYPT"
+      },
+      {
+        "port": "SAFAGA ANCHORAGE",
+        "country": "EGYPT"
+      }
+    ]
+  },
+  {
+    "port": "Le Havre",
+    "country": "France",
+    "records": [
+      {
+        "port": "LE HAVRE ANCHORAGE",
+        "country": "FRANCE"
+      },
+      {
+        "port": "PORT OF LE HAVRE",
+        "country": "FRANCE"
+      }
+    ]
+  },
+  {
+    "port": "Marseille",
+    "country": "France",
+    "records": [
+      {
+        "port": "MARSEILLE ANCHORAGE",
+        "country": "FRANCE"
+      },
+      {
+        "port": "PORT OF MARSEILLE",
+        "country": "FRANCE"
+      }
+    ]
+  },
+  {
+    "port": "Rouen",
+    "country": "France",
+    "records": [
+      {
+        "port": "ROUEN",
+        "country": "FRANCE"
+      },
+      {
+        "port": "ROUEN ANCHORAGE",
+        "country": "FRANCE"
+      }
+    ]
+  },
+  {
+    "port": "Brake",
+    "country": "Germany",
+    "records": [
+      {
+        "port": "BRAKE",
+        "country": "GERMANY"
+      },
+      {
+        "port": "BRAKE ANCHORAGE",
+        "country": "GERMANY"
+      }
+    ]
+  },
+  {
+    "port": "Bremen",
+    "country": "Germany",
+    "records": [
+      {
+        "port": "BREMEN",
+        "country": "GERMAN"
+      },
+      {
+        "port": "BREMEN ANCHORAGE",
+        "country": "GERMAN"
+      }
+    ]
+  },
+  {
+    "port": "Bremerhaven",
+    "country": "Germany",
+    "records": [
+      {
+        "port": "BREMERHAVEN ANCHORAGE",
+        "country": "GERMANY"
+      },
+      {
+        "port": "PORT OF BREMERHAVEN",
+        "country": "GERMANY"
+      }
+    ]
+  },
+  {
+    "port": "Cuxhaven",
+    "country": "Germany",
+    "records": [
+      {
+        "port": "CUXHAVEN",
+        "country": "GERMANY"
+      },
+      {
+        "port": "CUXHAVEN ANCHORAGE",
+        "country": "GERMANY"
+      }
+    ]
+  },
+  {
+    "port": "Hamburg",
+    "country": "Germany",
+    "records": [
+      {
+        "port": "HAMBURG ANCHORAGE",
+        "country": "GERMANY"
+      },
+      {
+        "port": "PORT OF HAMBURG",
+        "country": "GERMANY"
+      }
+    ]
+  },
+  {
+    "port": "Takoradi",
+    "country": "Ghana",
+    "records": [
+      {
+        "port": "TAKORADI",
+        "country": "GHANA"
+      },
+      {
+        "port": "TAKORADI ANCHORAGE",
+        "country": "GHANA"
+      }
+    ]
+  },
+  {
+    "port": "Gibraltar",
+    "country": "Gibraltar",
+    "records": [
+      {
+        "port": "GIBRALTAR",
+        "country": "GIBRALTAR"
+      },
+      {
+        "port": "GIBRALTAR ANCHORAGE",
+        "country": "GIBRALTAR"
+      }
+    ]
+  },
+  {
+    "port": "Piraeus",
+    "country": "Greece",
+    "records": [
+      {
+        "port": "PIRAEUS ANCHORAGE",
+        "country": "GREECE"
+      },
+      {
+        "port": "PORT OF PIRAEUS",
+        "country": "GREECE"
+      }
+    ]
+  },
+  {
+    "port": "Conakry",
+    "country": "Guinea",
+    "records": [
+      {
+        "port": "CONAKRY",
+        "country": "GUINEA"
+      },
+      {
+        "port": "CONAKRY ANCHORAGE",
+        "country": "GUINEA"
+      }
+    ]
+  },
+  {
+    "port": "Kamsar",
+    "country": "Guinea",
+    "records": [
+      {
+        "port": "KAMSAR",
+        "country": "GUINEA"
+      },
+      {
+        "port": "KAMSAR ANCHORAGE",
+        "country": "GUINEA"
+      }
+    ]
+  },
+  {
+    "port": "AMNS Hazira",
+    "country": "India",
+    "records": [
+      {
+        "port": "AMNS HAZIRA",
+        "country": "INDIA"
+      },
+      {
+        "port": "AMNS HAZIRA ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Bedi",
+    "country": "India",
+    "records": [
+      {
+        "port": "BEDI",
+        "country": "INDIA"
+      },
+      {
+        "port": "BEDI ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Bhavnagar",
+    "country": "India",
+    "records": [
+      {
+        "port": "BHAVNAGAR",
+        "country": "INDIA"
+      },
+      {
+        "port": "BHAVNAGAR ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Dhamra",
+    "country": "India",
+    "records": [
+      {
+        "port": "DHAMRA ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "DHAMRA PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Dharamtar",
+    "country": "India",
+    "records": [
+      {
+        "port": "DHARAMTAR",
+        "country": "INDIA"
+      },
+      {
+        "port": "DHARAMTAR ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Diamond Harbor",
+    "country": "India",
+    "records": [
+      {
+        "port": "DIAMOND HARBOR",
+        "country": "INDIA"
+      },
+      {
+        "port": "DIAMOND HARBOR ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Gangavaram",
+    "country": "India",
+    "records": [
+      {
+        "port": "GANGAVARAM ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "GANGAVARAM PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Gopalpur",
+    "country": "India",
+    "records": [
+      {
+        "port": "GOPALPUR",
+        "country": "INDIA"
+      },
+      {
+        "port": "GOPALPUR ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Hazira Adani",
+    "country": "India",
+    "records": [
+      {
+        "port": "HAZIRA ADANI",
+        "country": "INDIA"
+      },
+      {
+        "port": "HAZIRA ADANI ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Jaigarh",
+    "country": "India",
+    "records": [
+      {
+        "port": "JAIGHAR",
+        "country": "INDIA"
+      },
+      {
+        "port": "JAIGHAR ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Jakhau",
+    "country": "India",
+    "records": [
+      {
+        "port": "JAKHAU",
+        "country": "INDIA"
+      },
+      {
+        "port": "JAKHAU ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Kakinada",
+    "country": "India",
+    "records": [
+      {
+        "port": "KAKINADA ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "KAKINADA PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Karanja",
+    "country": "India",
+    "records": [
+      {
+        "port": "KARANJA",
+        "country": "INDIA"
+      },
+      {
+        "port": "KARANJA ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Karikal",
+    "country": "India",
+    "records": [
+      {
+        "port": "KARIKAL",
+        "country": "INDIA"
+      },
+      {
+        "port": "KARIKAL ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Karwar",
+    "country": "India",
+    "records": [
+      {
+        "port": "KARWAR",
+        "country": "INDIA"
+      },
+      {
+        "port": "KARWAR ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Kattupalli",
+    "country": "India",
+    "records": [
+      {
+        "port": "KATTUPALLI",
+        "country": "INDIA"
+      },
+      {
+        "port": "KATTUPALLI ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Krishnapatnam",
+    "country": "India",
+    "records": [
+      {
+        "port": "KRISHNAPATNAM",
+        "country": "INDIA"
+      },
+      {
+        "port": "KRISHNAPATNAM ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Magdalla",
+    "country": "India",
+    "records": [
+      {
+        "port": "MAGDALLA",
+        "country": "INDIA"
+      },
+      {
+        "port": "MAGDALLA ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Navlakhi",
+    "country": "India",
+    "records": [
+      {
+        "port": "NAVLAKHI, GUJARAT",
+        "country": "INDIA"
+      },
+      {
+        "port": "NAVLAKHI, GUJRAT ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Okha",
+    "country": "India",
+    "records": [
+      {
+        "port": "OKHA, GUJRAT",
+        "country": "INDIA"
+      },
+      {
+        "port": "OKHA, GUJRAT ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Porbandar",
+    "country": "India",
+    "records": [
+      {
+        "port": "PORBANDAR",
+        "country": "INDIA"
+      },
+      {
+        "port": "PORBANDAR ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Salaya",
+    "country": "India",
+    "records": [
+      {
+        "port": "SALAYA",
+        "country": "INDIA"
+      },
+      {
+        "port": "SALAYA ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Sanegoan",
+    "country": "India",
+    "records": [
+      {
+        "port": "SANEGOAN",
+        "country": "INDIA"
+      },
+      {
+        "port": "SANEGOAN ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Sikka",
+    "country": "India",
+    "records": [
+      {
+        "port": "SIKKA",
+        "country": "INDIA"
+      },
+      {
+        "port": "SIKKA ANCHORAGE",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Tuna",
+    "country": "India",
+    "records": [
+      {
+        "port": "TUNA ANCHORAGE",
+        "country": "INDIA"
+      },
+      {
+        "port": "TUNA PORT",
+        "country": "INDIA"
+      }
+    ]
+  },
+  {
+    "port": "Adang Bay",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "ADANG BAY",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "ADANG BAY ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Bahodopi",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "BAHODOPI",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "BAHODOPI ANCHORAGE",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "BAHUDOPI",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "BAHUDOPI ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Balikpapan",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "BALIKPAPAN",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "BALIKPAPAN ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Bunati",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "BUNATI",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "BUNATI ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Cilacap",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "CILACAP",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "CILACAP ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Gresik",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "GRESIK",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "GRESIK ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Kabil Batam",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "KABIL BATAM",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "KABIL BATAM ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Kaliorang",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "KALIORANG",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "KALIORANG ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Kendawangan",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "KENDAWANGAN",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "KENDAWANGAN ANCHORAGE",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "KENDAWANGAN INDONESIA",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "KENDAWANGAN INDONESIA ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Kijang",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "KIJANG",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "KIJANG ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Meulaboh",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "MEULABOH",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "MEULABOH ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Muara Banyuasin",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "MUARA BANYUASIN",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "MUARA BANYUASIN ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Muara Berau",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "MUARA BERAU",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "MUARA BERAU ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Muara Pantai",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "MUARA PANTAI",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "MUARA PANTAI ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Obi Island",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "OBI ISLAND",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "OBI ISLAND ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Samarinda",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "SAMARINDA",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "SAMARINDA ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Sangkulirang",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "SANGKULIRANG",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "SANGKULIRANG ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Sungai Pakning",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "SUNGAI PAKNING",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "SUNGAI PAKNING ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Taboneo",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TABONEO",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TABONEO ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Tanjung Bara",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TANJUNG BARA",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TANJUNG BARA ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Tanjung Pemancingan",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TANJUNG PEMANCINGAN",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TANJUNG PEMANCINGAN ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Tarahan",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TARAHAN",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TARAHAN ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Tarakan",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TARAKAN",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TARAKAN ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Teluk Bayu",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "TELUK BAYU",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "TELUK BAYU ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Weda",
+    "country": "Indonesia",
+    "records": [
+      {
+        "port": "WEDA",
+        "country": "INDONESIA"
+      },
+      {
+        "port": "WEDA ANCHORAGE",
+        "country": "INDONESIA"
+      }
+    ]
+  },
+  {
+    "port": "Bandar Abbas",
+    "country": "Iran",
+    "records": [
+      {
+        "port": "BANDAR ABBAS ANCHORAGE",
+        "country": "IRAN"
+      },
+      {
+        "port": "BANDAR ABBAS PORT",
+        "country": "IRAN"
+      }
+    ]
+  },
+  {
+    "port": "Bandar Imam Khomeini",
+    "country": "Iran",
+    "records": [
+      {
+        "port": "BANDAR IMAM KHOMEINI ANCHORAGE",
+        "country": "IRAN"
+      },
+      {
+        "port": "BANDAR IMAM KHOMEINI PORT",
+        "country": "IRAN"
+      }
+    ]
+  },
+  {
+    "port": "Genoa",
+    "country": "Italy",
+    "records": [
+      {
+        "port": "GENOA ANCHORAGE",
+        "country": "ITALY"
+      },
+      {
+        "port": "PORT OF GENOA",
+        "country": "ITALY"
+      }
+    ]
+  },
+  {
+    "port": "Gioia Tauro",
+    "country": "Italy",
+    "records": [
+      {
+        "port": "GIOIA TAURO ANCHORAGE",
+        "country": "ITALY"
+      },
+      {
+        "port": "PORT OF GIOIA TAURO",
+        "country": "ITALY"
+      }
+    ]
+  },
+  {
+    "port": "Trieste",
+    "country": "Italy",
+    "records": [
+      {
+        "port": "PORT OF TRIESTE",
+        "country": "ITALY"
+      },
+      {
+        "port": "TRIESTE ANCHORAGE",
+        "country": "ITALY"
+      }
+    ]
+  },
+  {
+    "port": "Kakogawa",
+    "country": "Japan",
+    "records": [
+      {
+        "port": "KAKOGAWA",
+        "country": "JAPAN"
+      },
+      {
+        "port": "KAKOGAWA ANCHORAGE",
+        "country": "JAPAN"
+      }
+    ]
+  },
+  {
+    "port": "Kobe",
+    "country": "Japan",
+    "records": [
+      {
+        "port": "KOBE ANCHORAGE",
+        "country": "JAPAN"
+      },
+      {
+        "port": "PORT OF KOBE",
+        "country": "JAPAN"
+      }
+    ]
+  },
+  {
+    "port": "Nagoya",
+    "country": "Japan",
+    "records": [
+      {
+        "port": "NAGOYA ANCHORAGE",
+        "country": "JAPAN"
+      },
+      {
+        "port": "PORT OF NAGOYA",
+        "country": "JAPAN"
+      }
+    ]
+  },
+  {
+    "port": "Tokuyama",
+    "country": "Japan",
+    "records": [
+      {
+        "port": "TOKUYAMA",
+        "country": "JAPAN"
+      },
+      {
+        "port": "TOKUYAMA ANCHORAGE",
+        "country": "JAPAN"
+      }
+    ]
+  },
+  {
+    "port": "Tokyo",
+    "country": "Japan",
+    "records": [
+      {
+        "port": "PORT OF TOKYO",
+        "country": "JAPAN"
+      },
+      {
+        "port": "TOKYO ANCHORAGE",
+        "country": "JAPAN"
+      }
+    ]
+  },
+  {
+    "port": "Yokohama",
+    "country": "Japan",
+    "records": [
+      {
+        "port": "PORT OF YOKOHAMA",
+        "country": "JAPAN"
+      },
+      {
+        "port": "YOKOHAMA ANCHORAGE",
+        "country": "JAPAN"
+      }
+    ]
+  },
+  {
+    "port": "Aqaba",
+    "country": "Jordan",
+    "records": [
+      {
+        "port": "AQABA",
+        "country": "JORDAN"
+      },
+      {
+        "port": "AQABA ANCHORAGE",
+        "country": "JORDAN"
+      }
+    ]
+  },
+  {
+    "port": "Shuaiba",
+    "country": "Kuwait",
+    "records": [
+      {
+        "port": "SHUAIBA ANCHORAGE",
+        "country": "KUWAIT"
+      },
+      {
+        "port": "SHUAIBA PORT",
+        "country": "KUWAIT"
+      }
+    ]
+  },
+  {
+    "port": "Shuwaikh",
+    "country": "Kuwait",
+    "records": [
+      {
+        "port": "KUWAIT- SHUWAIKH ANCHORAGE",
+        "country": "KUWAIT"
+      },
+      {
+        "port": "KUWAIT- SHUWAIKH PORT",
+        "country": "KUWAIT"
+      },
+      {
+        "port": "SHUWAIKH ANCHORAGE",
+        "country": "KUWAIT"
+      },
+      {
+        "port": "SHUWAIKH PORT",
+        "country": "KUWAIT"
+      }
+    ]
+  },
+  {
+    "port": "Klaipeda",
+    "country": "Lithuania",
+    "records": [
+      {
+        "port": "KLAIPEDA",
+        "country": "LITHUANIA"
+      },
+      {
+        "port": "KLAIPEDA ANCHORAGE",
+        "country": "LITHUANIA"
+      }
+    ]
+  },
+  {
+    "port": "Tamatave",
+    "country": "Madagascar",
+    "records": [
+      {
+        "port": "TAMATAVE",
+        "country": "MADAGASCAR"
+      },
+      {
+        "port": "TAMATAVE ANCHORAGE",
+        "country": "MADAGASCAR"
+      }
+    ]
+  },
+  {
+    "port": "Lumut",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "LUMUT",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "LUMUT ANCHORAGE",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Pasir Gudang",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "PASIR GUDANG",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "PASIR GUDANG ANCHORAGE",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Penang",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "PENANG ANCHORAGE",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "PENANG PORT",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Samalaju",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "SAMALAJU",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "SAMALAJU ANCHORAGE",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Sipitang",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "SIPITANG",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "SIPITANG ANCHORAGE",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Tanjung Bin",
+    "country": "Malaysia",
+    "records": [
+      {
+        "port": "TANJUNG BIN",
+        "country": "MALAYSIA"
+      },
+      {
+        "port": "TANJUNG BIN ANCHORAGE",
+        "country": "MALAYSIA"
+      }
+    ]
+  },
+  {
+    "port": "Manzanillo",
+    "country": "Mexico",
+    "records": [
+      {
+        "port": "MANZANILLO ANCHORAGE",
+        "country": "MEXICO"
+      },
+      {
+        "port": "PORT OF MANZANILLO",
+        "country": "MEXICO"
+      }
+    ]
+  },
+  {
+    "port": "Veracruz",
+    "country": "Mexico",
+    "records": [
+      {
+        "port": "PORT OF VERACRUZ",
+        "country": "MEXICO"
+      },
+      {
+        "port": "VERACRUZ ANCHORAGE",
+        "country": "MEXICO"
+      }
+    ]
+  },
+  {
+    "port": "Safi",
+    "country": "Morocco",
+    "records": [
+      {
+        "port": "SAFI",
+        "country": "MOROCCO"
+      },
+      {
+        "port": "SAFI ANCHORAGE",
+        "country": "MOROCCO"
+      }
+    ]
+  },
+  {
+    "port": "Beira",
+    "country": "Mozambique",
+    "records": [
+      {
+        "port": "BEIRA ANCHORAGE",
+        "country": "MOZAMBIQUE"
+      },
+      {
+        "port": "PORT OF BEIRA",
+        "country": "MOZAMBIQUE"
+      }
+    ]
+  },
+  {
+    "port": "Maputo",
+    "country": "Mozambique",
+    "records": [
+      {
+        "port": "MAPUTO",
+        "country": "MOZAMBIQUE"
+      },
+      {
+        "port": "MAPUTO ANCHORAGE",
+        "country": "MOZAMBIQUE"
+      }
+    ]
+  },
+  {
+    "port": "Moma",
+    "country": "Mozambique",
+    "records": [
+      {
+        "port": "MOMA",
+        "country": "MOZAMBIQUE"
+      },
+      {
+        "port": "MOMA ANCHORAGE",
+        "country": "MOZAMBIQUE"
+      }
+    ]
+  },
+  {
+    "port": "Walvis Bay",
+    "country": "Namibia",
+    "records": [
+      {
+        "port": "WALVIS BAY",
+        "country": "NAMIBIA"
+      },
+      {
+        "port": "WALVIS BAY ANCHORAGE",
+        "country": "NAMIBIA"
+      }
+    ]
+  },
+  {
+    "port": "Amsterdam",
+    "country": "Netherlands",
+    "records": [
+      {
+        "port": "AMSTERDAM ANCHORAGE",
+        "country": "NETHERLANDS"
+      },
+      {
+        "port": "PORT OF AMSTERDAM",
+        "country": "NETHERLANDS"
+      }
+    ]
+  },
+  {
+    "port": "Rotterdam",
+    "country": "Netherlands",
+    "records": [
+      {
+        "port": "PORT OF ROTTERDAM",
+        "country": "NETHERLANDS"
+      },
+      {
+        "port": "ROTTERDAM ANCHORAGE",
+        "country": "NETHERLANDS"
+      }
+    ]
+  },
+  {
+    "port": "Auckland",
+    "country": "New Zealand",
+    "records": [
+      {
+        "port": "AUCKLAND ANCHORAGE",
+        "country": "NEW ZEALAND"
+      },
+      {
+        "port": "PORT OF AUCKLAND",
+        "country": "NEW ZEALAND"
+      }
+    ]
+  },
+  {
+    "port": "Tauranga",
+    "country": "New Zealand",
+    "records": [
+      {
+        "port": "PORT OF TAURANGA",
+        "country": "NEW ZEALAND"
+      },
+      {
+        "port": "TAURANGA ANCHORAGE",
+        "country": "NEW ZEALAND"
+      }
+    ]
+  },
+  {
+    "port": "Calabar",
+    "country": "Nigeria",
+    "records": [
+      {
+        "port": "CALABAR",
+        "country": "NIGERIA"
+      },
+      {
+        "port": "CALABAR ANCHORAGE",
+        "country": "NIGERIA"
+      }
+    ]
+  },
+  {
+    "port": "Lagos (Apapa)",
+    "country": "Nigeria",
+    "records": [
+      {
+        "port": "LAGOS ANCHORAGE (APAPA)",
+        "country": "NIGERIA"
+      },
+      {
+        "port": "LAGOS PORT (APAPA)",
+        "country": "NIGERIA"
+      }
+    ]
+  },
+  {
+    "port": "Lekki",
+    "country": "Nigeria",
+    "records": [
+      {
+        "port": "LEKKI",
+        "country": "NIGERIA"
+      },
+      {
+        "port": "LEKKI ANCHORAGE",
+        "country": "NIGERIA"
+      }
+    ]
+  },
+  {
+    "port": "Tin Can Island",
+    "country": "Nigeria",
+    "records": [
+      {
+        "port": "TIN CAN ISLAND ANCHORAGE",
+        "country": "NIGERIA"
+      },
+      {
+        "port": "TIN CAN ISLAND PORT",
+        "country": "NIGERIA"
+      }
+    ]
+  },
+  {
+    "port": "Port Sultan Qaboos",
+    "country": "Oman",
+    "records": [
+      {
+        "port": "PORT SULTAN QABOOS",
+        "country": "OMAN"
+      },
+      {
+        "port": "PORT SULTAN QABOOS ANCHORAGE",
+        "country": "OMAN"
+      }
+    ]
+  },
+  {
+    "port": "Gwadar",
+    "country": "Pakistan",
+    "records": [
+      {
+        "port": "GWADAR ANCHORAGE",
+        "country": "PAKISTAN"
+      },
+      {
+        "port": "GWADAR PORT",
+        "country": "PAKISTAN"
+      }
+    ]
+  },
+  {
+    "port": "Karachi",
+    "country": "Pakistan",
+    "records": [
+      {
+        "port": "KARACHI ANCHORAGE",
+        "country": "PAKISTAN"
+      },
+      {
+        "port": "KARACHI PORT",
+        "country": "PAKISTAN"
+      }
+    ]
+  },
+  {
+    "port": "PIBT",
+    "country": "Pakistan",
+    "records": [
+      {
+        "port": "PIBT",
+        "country": "PAKISTHAN"
+      },
+      {
+        "port": "PIBT ANCHORAGE",
+        "country": "PAKISTHAN"
+      }
+    ]
+  },
+  {
+    "port": "Port Qasim",
+    "country": "Pakistan",
+    "records": [
+      {
+        "port": "BIN QASIM",
+        "country": "PAKISTAN"
+      },
+      {
+        "port": "BIN QASIM ANCHORAGE",
+        "country": "PAKISTAN"
+      },
+      {
+        "port": "PORT QASIM",
+        "country": "PAKISTAN"
+      },
+      {
+        "port": "PORT QASIM ANCHORAGE",
+        "country": "PAKISTAN"
+      }
+    ]
+  },
+  {
+    "port": "Balboa",
+    "country": "Panama",
+    "records": [
+      {
+        "port": "BALBOA ANCHORAGE",
+        "country": "PANAMA"
+      },
+      {
+        "port": "PORT OF BALBOA",
+        "country": "PANAMA"
+      }
+    ]
+  },
+  {
+    "port": "Colon",
+    "country": "Panama",
+    "records": [
+      {
+        "port": "COLON ANCHORAGE",
+        "country": "PANAMA"
+      },
+      {
+        "port": "PORT OF COLON",
+        "country": "PANAMA"
+      }
+    ]
+  },
+  {
+    "port": "Mauban",
+    "country": "Philippines",
+    "records": [
+      {
+        "port": "MAUBAN",
+        "country": "PHILIPPINES"
+      },
+      {
+        "port": "MAUBAN ANCHORAGE",
+        "country": "PHILIPPINES"
+      }
+    ]
+  },
+  {
+    "port": "Viana Do Castelo",
+    "country": "Portugal",
+    "records": [
+      {
+        "port": "VIANA DO CASTELO",
+        "country": "PORTUGAL"
+      },
+      {
+        "port": "VIANA DO CASTELO ANCHORAGE",
+        "country": "PORTUGAL"
+      }
+    ]
+  },
+  {
+    "port": "Mesaieed",
+    "country": "Qatar",
+    "records": [
+      {
+        "port": "MESAIEED",
+        "country": "QATAR"
+      },
+      {
+        "port": "MESAIEED ANCHORAGE",
+        "country": "QATAR"
+      },
+      {
+        "port": "MESSAIEED",
+        "country": "QATAR"
+      },
+      {
+        "port": "MESSAIEED ANCHORAGE",
+        "country": "QATAR"
+      }
+    ]
+  },
+  {
+    "port": "Novorossiysk",
+    "country": "Russia",
+    "records": [
+      {
+        "port": "NOVOROSSIYSK ANCHORAGE",
+        "country": "RUSSIA"
+      },
+      {
+        "port": "PORT OF NOVOROSSIYSK",
+        "country": "RUSSIA"
+      }
+    ]
+  },
+  {
+    "port": "St. Petersburg",
+    "country": "Russia",
+    "records": [
+      {
+        "port": "PORT OF ST. PETERSBURG",
+        "country": "RUSSIA"
+      },
+      {
+        "port": "ST. PETERSBURG ANCHORAGE",
+        "country": "RUSSIA"
+      }
+    ]
+  },
+  {
+    "port": "Vladivostok",
+    "country": "Russia",
+    "records": [
+      {
+        "port": "PORT OF VLADIVOSTOK",
+        "country": "RUSSIA"
+      },
+      {
+        "port": "VLADIVOSTOK ANCHORAGE",
+        "country": "RUSSIA"
+      }
+    ]
+  },
+  {
+    "port": "Jeddah Islamic",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "JEDDAH ISLAMIC ANCHORAGE",
+        "country": "SAUDI ARABIA"
+      },
+      {
+        "port": "JEDDAH ISLAMIC PORT",
+        "country": "SAUDI ARABIA"
+      }
+    ]
+  },
+  {
+    "port": "Jubail",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "JUBAIL",
+        "country": "SAUDI ARABIA"
+      },
+      {
+        "port": "JUBAIL ANCHORAGE",
+        "country": "SAUDI ARABIA"
+      }
+    ]
+  },
+  {
+    "port": "Jubail Commercial",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "JUBAIL COMMERCIAL ANCHORAGE",
+        "country": "SAUDI ARABIA"
+      },
+      {
+        "port": "JUBAIL COMMERCIAL PORT",
+        "country": "SAUDI ARABIA"
+      }
+    ]
+  },
+  {
+    "port": "King Abdulaziz (Dammam)",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "KING ABDULAZIZ ANCHORAGE (DAMMAM)",
+        "country": "SAUDI ARABIA"
+      },
+      {
+        "port": "KING ABDULAZIZ PORT (DAMMAM)",
+        "country": "SAUDI ARABIA"
+      }
+    ]
+  },
+  {
+    "port": "King Abdullah",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "KING ABDULLAH",
+        "country": "SAUDI ARABIA"
+      },
+      {
+        "port": "KING ABDULLAH ANCHORAGE",
+        "country": "SAUDI ARABIA"
+      }
+    ]
+  },
+  {
+    "port": "NEOM",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "NEOM",
+        "country": "SAUDI"
+      },
+      {
+        "port": "NEOM ANCHORAGE",
+        "country": "SAUDI"
+      }
+    ]
+  },
+  {
+    "port": "Ras Al Khair",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "RAS AL KHAIR",
+        "country": "SAUDI AREIBA"
+      },
+      {
+        "port": "RAS AL KHAIR ANCHORAGE",
+        "country": "SAUDI AREIBA"
+      }
+    ]
+  },
+  {
+    "port": "Yanbu",
+    "country": "Saudi Arabia",
+    "records": [
+      {
+        "port": "YANBU",
+        "country": "SAUDI ARABIA"
+      },
+      {
+        "port": "YANBU ANCHORAGE",
+        "country": "SAUDI ARABIA"
+      }
+    ]
+  },
+  {
+    "port": "Ngqura",
+    "country": "South Africa",
+    "records": [
+      {
+        "port": "NGQURA ANCHORAGE",
+        "country": "SOUTH AFRICA"
+      },
+      {
+        "port": "PORT OF NGQURA",
+        "country": "SOUTH AFRICA"
+      }
+    ]
+  },
+  {
+    "port": "RBCT",
+    "country": "South Africa",
+    "records": [
+      {
+        "port": "RBCT",
+        "country": "SOUTH AFRICA"
+      },
+      {
+        "port": "RBCT ANCHORAGE",
+        "country": "SOUTH AFRICA"
+      }
+    ]
+  },
+  {
+    "port": "Richards Bay",
+    "country": "South Africa",
+    "records": [
+      {
+        "port": "RICHARDS BAY",
+        "country": "SOUTH AFRICA"
+      },
+      {
+        "port": "RICHARDS BAY ANCHORAGE",
+        "country": "SOUTH AFRICA"
+      }
+    ]
+  },
+  {
+    "port": "Saldanha Bay",
+    "country": "South Africa",
+    "records": [
+      {
+        "port": "SALDANHA BAY",
+        "country": "SOUTH AFRICA"
+      },
+      {
+        "port": "SALDANHA BAY ANCHORAGE",
+        "country": "SOUTH AFRICA"
+      }
+    ]
+  },
+  {
+    "port": "Busan",
+    "country": "South Korea",
+    "records": [
+      {
+        "port": "BUSAN ANCHORAGE",
+        "country": "SOUTH KOREA"
+      },
+      {
+        "port": "BUSAN PORT",
+        "country": "SOUTH KOREA"
+      }
+    ]
+  },
+  {
+    "port": "Incheon",
+    "country": "South Korea",
+    "records": [
+      {
+        "port": "INCHEON ANCHORAGE",
+        "country": "SOUTH KOREA"
+      },
+      {
+        "port": "INCHEON PORT",
+        "country": "SOUTH KOREA"
+      }
+    ]
+  },
+  {
+    "port": "Ulsan",
+    "country": "South Korea",
+    "records": [
+      {
+        "port": "ULSAN",
+        "country": "SOUTH KOREA"
+      },
+      {
+        "port": "ULSAN ANCHORAGE",
+        "country": "SOUTH KOREA"
+      }
+    ]
+  },
+  {
+    "port": "Algeciras",
+    "country": "Spain",
+    "records": [
+      {
+        "port": "ALGECIRAS ANCHORAGE",
+        "country": "SPAIN"
+      },
+      {
+        "port": "PORT OF ALGECIRAS",
+        "country": "SPAIN"
+      }
+    ]
+  },
+  {
+    "port": "Barcelona",
+    "country": "Spain",
+    "records": [
+      {
+        "port": "BARCELONA ANCHORAGE",
+        "country": "SPAIN"
+      },
+      {
+        "port": "PORT OF BARCELONA",
+        "country": "SPAIN"
+      }
+    ]
+  },
+  {
+    "port": "Valencia",
+    "country": "Spain",
+    "records": [
+      {
+        "port": "PORT OF VALENCIA",
+        "country": "SPAIN"
+      },
+      {
+        "port": "VALENCIA ANCHORAGE",
+        "country": "SPAIN"
+      }
+    ]
+  },
+  {
+    "port": "Puttalam",
+    "country": "Sri Lanka",
+    "records": [
+      {
+        "port": "PUTTALAM",
+        "country": "SRI LANKA"
+      },
+      {
+        "port": "PUTTALAM ANCHORAGE",
+        "country": "SRI LANKA"
+      }
+    ]
+  },
+  {
+    "port": "Zanzibar",
+    "country": "Tanzania",
+    "records": [
+      {
+        "port": "ZANZIBAR",
+        "country": "TANZANIA"
+      },
+      {
+        "port": "ZANZIBAR ANCHORAGE",
+        "country": "TANZANIA"
+      }
+    ]
+  },
+  {
+    "port": "Bang Saphan",
+    "country": "Thailand",
+    "records": [
+      {
+        "port": "BANG SAPHAN",
+        "country": "THAILAND"
+      },
+      {
+        "port": "BANG SAPHAN ANCHORAGE",
+        "country": "THAILAND"
+      }
+    ]
+  },
+  {
+    "port": "Bangkok",
+    "country": "Thailand",
+    "records": [
+      {
+        "port": "BANGKOK ANCHORAGE",
+        "country": "THAILAND"
+      },
+      {
+        "port": "BANGKOK PORT",
+        "country": "THAILAND"
+      }
+    ]
+  },
+  {
+    "port": "Khanom",
+    "country": "Thailand",
+    "records": [
+      {
+        "port": "KHANOM",
+        "country": "THAILAND"
+      },
+      {
+        "port": "KHANOM ANCHORAGE",
+        "country": "THAILAND"
+      }
+    ]
+  },
+  {
+    "port": "Laem Chabang",
+    "country": "Thailand",
+    "records": [
+      {
+        "port": "LAEM CHABANG ANCHORAGE",
+        "country": "THAILAND"
+      },
+      {
+        "port": "LAEM CHABANG PORT",
+        "country": "THAILAND"
+      }
+    ]
+  },
+  {
+    "port": "Tha Sala",
+    "country": "Thailand",
+    "records": [
+      {
+        "port": "THASALA ANCHORAGE",
+        "country": "THAILAND"
+      },
+      {
+        "port": "THE SALA",
+        "country": "THAILAND"
+      },
+      {
+        "port": "THE SALA ANCHORAGE",
+        "country": "THAILAND"
+      }
+    ]
+  },
+  {
+    "port": "Gabes",
+    "country": "Tunisia",
+    "records": [
+      {
+        "port": "GABES",
+        "country": "TUNISIA"
+      },
+      {
+        "port": "GABES ANCHORAGE",
+        "country": "TUNISIA"
+      }
+    ]
+  },
+  {
+    "port": "Sfax",
+    "country": "Tunisia",
+    "records": [
+      {
+        "port": "SFAX",
+        "country": "TUNISIA"
+      },
+      {
+        "port": "SFAX ANCHORAGE",
+        "country": "TUNISIA"
+      }
+    ]
+  },
+  {
+    "port": "Ambarli",
+    "country": "Turkey",
+    "records": [
+      {
+        "port": "AMBARLI ANCHORAGE",
+        "country": "TURKEY"
+      },
+      {
+        "port": "PORT OF AMBARLI",
+        "country": "TURKEY"
+      }
+    ]
+  },
+  {
+    "port": "Mersin",
+    "country": "Turkey",
+    "records": [
+      {
+        "port": "MERSIN ANCHORAGE",
+        "country": "TURKEY"
+      },
+      {
+        "port": "PORT OF MERSIN",
+        "country": "TURKEY"
+      }
+    ]
+  },
+  {
+    "port": "Dibba UAE",
+    "country": "United Arab Emirates",
+    "records": [
+      {
+        "port": "DIBBA UAE",
+        "country": "UNITED ARAB EMIRATES"
+      },
+      {
+        "port": "DIBBA UAE ANCHORAGE",
+        "country": "UNITED ARAB EMIRATES"
+      }
+    ]
+  },
+  {
+    "port": "Fujairah",
+    "country": "United Arab Emirates",
+    "records": [
+      {
+        "port": "FUJAIRAH ANCHORAGE",
+        "country": "UNITED ARAB EMIRATES"
+      },
+      {
+        "port": "PORT OF FUJAIRAH",
+        "country": "UNITED ARAB EMIRATES"
+      }
+    ]
+  },
+  {
+    "port": "Khalifa",
+    "country": "United Arab Emirates",
+    "records": [
+      {
+        "port": "KHALIFA ANCHORAGE",
+        "country": "UNITED ARAB EMIRATES"
+      },
+      {
+        "port": "KHALIFA PORT",
+        "country": "UNITED ARAB EMIRATES"
+      }
+    ]
+  },
+  {
+    "port": "Mina Saqr",
+    "country": "United Arab Emirates",
+    "records": [
+      {
+        "port": "MINA SAQR",
+        "country": "UNITED ARAB EMIRATES"
+      },
+      {
+        "port": "MINA SAQR ANCHORAGE",
+        "country": "UNITED ARAB EMIRATES"
+      }
+    ]
+  },
+  {
+    "port": "Ruwais",
+    "country": "United Arab Emirates",
+    "records": [
+      {
+        "port": "RUWAIS",
+        "country": "UAE"
+      },
+      {
+        "port": "RUWAIS ANCHORAGE",
+        "country": "UAE"
+      }
+    ]
+  },
+  {
+    "port": "Felixstowe",
+    "country": "United Kingdom",
+    "records": [
+      {
+        "port": "FELIXSTOWE ANCHORAGE",
+        "country": "UNITED KINGDOM"
+      },
+      {
+        "port": "PORT OF FELIXSTOWE",
+        "country": "UNITED KINGDOM"
+      }
+    ]
+  },
+  {
+    "port": "London",
+    "country": "United Kingdom",
+    "records": [
+      {
+        "port": "LONDON ANCHORAGE",
+        "country": "UNITED KINGDOM"
+      },
+      {
+        "port": "PORT OF LONDON",
+        "country": "UNITED KINGDOM"
+      }
+    ]
+  },
+  {
+    "port": "Southampton",
+    "country": "United Kingdom",
+    "records": [
+      {
+        "port": "PORT OF SOUTHAMPTON",
+        "country": "UNITED KINGDOM"
+      },
+      {
+        "port": "SOUTHAMPTON ANCHORAGE",
+        "country": "UNITED KINGDOM"
+      }
+    ]
+  },
+  {
+    "port": "Teesport",
+    "country": "United Kingdom",
+    "records": [
+      {
+        "port": "TEESPORT",
+        "country": "UK"
+      },
+      {
+        "port": "TEESPORT ANCHORAGE",
+        "country": "UK"
+      }
+    ]
+  },
+  {
+    "port": "Charleston",
+    "country": "United States",
+    "records": [
+      {
+        "port": "CHARLESTON ANCHORAGE",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "PORT OF CHARLESTON",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Corpus Christi",
+    "country": "United States",
+    "records": [
+      {
+        "port": "CORPUS CHRISTI",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "CORPUS CHRISTI ANCHORAGE",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Mobile",
+    "country": "United States",
+    "records": [
+      {
+        "port": "MOBILE",
+        "country": "USA."
+      },
+      {
+        "port": "MOBILE ANCHORAGE",
+        "country": "USA."
+      }
+    ]
+  },
+  {
+    "port": "New York And New Jersey",
+    "country": "United States",
+    "records": [
+      {
+        "port": "NEW YORK AND NEW JERSEY ANCHORAGE",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "PORT OF NEW YORK AND NEW JERSEY",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Tampa",
+    "country": "United States",
+    "records": [
+      {
+        "port": "TAMPA FL",
+        "country": "UNITED STATES"
+      },
+      {
+        "port": "TAMPA FL ANCHORAGE",
+        "country": "UNITED STATES"
+      }
+    ]
+  },
+  {
+    "port": "Cai Mep",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "CAI MEP ANCHORAGE",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "CAI MEP PORT",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Campha",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "CAMPHA",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "CAMPHA ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Hai Phong",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "HAI PHONG ANCHORAGE",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "HAI PHONG PORT",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "HO CHI MINH CITY ANCHORAGE",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "HO CHI MINH CITY PORT",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Hon Gai",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "HON GAI ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Long An",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "LONG AN",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "LONG AN ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Nghi Son",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "NGHI SON",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "NGHI SON ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Nha Be",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "NHA BE",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "NHA BE ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Phu My",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "PHU MY",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "PHU MY ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Quang Ninh",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "QUANG NINH VIETNAM",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "QUANG NINH VIETNAM ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Song Lam",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "SONG LAM",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "SONG LAM ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  },
+  {
+    "port": "Vung Tau",
+    "country": "Vietnam",
+    "records": [
+      {
+        "port": "VUNG TAU",
+        "country": "VIETNAM"
+      },
+      {
+        "port": "VUNG TAU ANCHORAGE",
+        "country": "VIETNAM"
+      }
+    ]
+  }
+]

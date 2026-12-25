@@ -1,9 +1,15 @@
 <?php
-require_once __DIR__ . '/includes/admin_header.php';
-require_once __DIR__ . '/../includes/callback_helpers.php';
+require_once __DIR__ . '/includes/workflow.php';
+adm_start_session();
+$user = adm_require('dashboard');
+if (!adm_can($user, 'legacy')) {
+    cms_begin_page('Dashboard', $user);
+    echo '<section class="card"><h2>My account</h2><a href="profile.php">View profile and recent activity</a></section>';
+    cms_end_page();
+    exit;
+}
 $pdo = getDB();
-ensureCallbackRequestsTable($pdo);
-
+cms_begin_page('Dashboard', $user);
 $counts = [
     'services' => $pdo->query('SELECT COUNT(*) FROM services')->fetchColumn(),
     'team' => $pdo->query('SELECT COUNT(*) FROM team')->fetchColumn(),
@@ -52,13 +58,11 @@ $recent = $pdo->query('SELECT * FROM contact_submissions ORDER BY created_at DES
 
 <div class="card">
   <div class="card-title">Quick Links</div>
-  <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+  <div class="ymr-quick">
     <a href="callbacks.php" class="btn btn-secondary"><i class="fas fa-phone-volume"></i> Callback Requests<?= $counts['callbacks'] > 0 ? ' (' . $counts['callbacks'] . ')' : '' ?></a>
     <a href="analytics.php" class="btn btn-secondary"><i class="fas fa-chart-line"></i> View Analytics</a>
-    <a href="hero.php" class="btn btn-secondary"><i class="fas fa-home"></i> Edit Hero</a>
-    <a href="services.php" class="btn btn-secondary"><i class="fas fa-ship"></i> Manage Services</a>
     <a href="team.php" class="btn btn-secondary"><i class="fas fa-users"></i> Manage Team</a>
     <a href="settings.php" class="btn btn-secondary"><i class="fas fa-cog"></i> Site Settings</a>
   </div>
 </div>
-<?php require_once __DIR__ . '/includes/admin_footer.php'; ?>
+<?php cms_end_page(); ?>

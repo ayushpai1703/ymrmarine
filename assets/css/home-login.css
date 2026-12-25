@@ -1,0 +1,4 @@
+/* Keep navigation.css in charge of typography, spacing and interaction states. */
+.main-nav .nav-contact.ymr-home-login:not(:hover):not(:focus-visible):not(:active) {
+    color: #02bbff;
+}
