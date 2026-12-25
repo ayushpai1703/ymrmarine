@@ -35,7 +35,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     adm_check_csrf();
     $action = cms_input('action', $_POST);
     $id = cms_id($_POST['id'] ?? null);
-    $tab = in_array($action, ['save-source', 'refresh'], true) ? 'sources' : 'articles';
+    $tab = in_array($action, ['save-source', 'refresh', 'fetch-one'], true) ? 'sources' : 'articles';
     try {
         if ($action === 'save-source') {
             if (!$canManageSources) {
@@ -57,6 +57,31 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 return $sourceId;
             });
             cms_flash('Source saved.');
+        } elseif ($action === 'fetch-one') {
+            if (!$canManageSources) {
+                adm_abort(403, 'Only a Super Admin can run collection.');
+            }
+            $id = 0;
+            try {
+                $ready = (int) $db->query("SELECT COUNT(*) FROM cms_industry_sources
+                    WHERE state='active' AND feed_url IS NOT NULL")->fetchColumn();
+                if (!$ready) {
+                    cms_flash('Activate an approved source with a feed URL first.', true);
+                } else {
+                    adm_log($db, (int)$user['id'], 'industry_fetch_requested', 'industry_source', null);
+                    $batch = mn_run_due($db, 1);
+                    if (!$batch) {
+                        cms_flash('No feeds are due yet, or collection is already running. Check the next fetch time.');
+                    } else {
+                        $run = reset($batch);
+                        cms_flash(sprintf('%s — %s. Received %d items, added %d. See Articles for review or open the source for its log.',
+                            array_key_first($batch), $run['outcome'], $run['received'], $run['inserted']));
+                    }
+                }
+            } catch (Throwable $failure) {
+                error_log('Industry collection failed: '.get_class($failure).' in '.basename($failure->getFile()).':'.$failure->getLine().' code '.$failure->getCode());
+                cms_flash('Collection failed. Check the Cloud Run PHP logs and feed dependencies.', true);
+            }
         } elseif ($action === 'refresh') {
             cms_transaction(static function (PDO $database) use ($id, $user): void {
                 $selection = $id ? ' AND id = ?' : '';
@@ -304,11 +329,17 @@ cms_begin_page('Maritime Industry News', $user);
     ?>
     <section class="cms-panel work-stack">
       <div class="work-actions"><h2>Source registry</h2>
+        <?php if ($canManageSources): ?>
+        <form method="post" action="industry-news.php?view=sources">
+          <?php cms_csrf_field(); ?>
+          <button class="work-btn work-primary" name="action" value="fetch-one">Fetch one due feed</button>
+        </form>
+        <?php endif; ?>
         <?php if ($sources): ?><form method="post" action="industry-news.php?view=sources">
           <?php cms_csrf_field(); ?><button class="work-btn" name="action" value="refresh">Queue active sources</button>
         </form><?php endif; ?>
       </div>
-      <p class="cms-empty">The scheduled worker fetches active sources when due. Candidates stay offline until a Super Admin verifies access and reuse.</p>
+      <p class="cms-empty">Fetch one due feed checks the next eligible active source. Queueing alone does not fetch articles. Candidates stay offline until a Super Admin verifies access and reuse.</p>
       <form method="get" class="work-filters">
         <input type="hidden" name="view" value="sources">
         <?php $textInput('source_q', 'Find a publisher', ['source_q' => $sourceSearch], 'search', 'maxlength="100"');
