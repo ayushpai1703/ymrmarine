@@ -215,6 +215,25 @@ require __DIR__.'/includes/navigation.php';
 
 @media(prefers-reduced-motion:reduce){#discover *,#discover *:after,#discover *:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{#discover .deck{display:grid;grid-template-columns:1fr 1fr}#discover .ya-person{width:auto}#discover .controls{display:none}}
+
+#discover .lab h2{font-size:clamp(44px,5.2vw,94px);margin-bottom:24px}
+#discover .lab h2 span{color:#a5f3ff}
+#discover .lab .reading{font-size:clamp(60px,7vw,128px)}
+#discover .lab .comparison{margin:24px 0 30px;font-size:15px}
+#discover .lab .rail{position:relative;height:36px;margin:8px 0;background:#002d78}
+#discover .lab .rail i{display:block;height:100%;background:#84efff;width:93.3333%}
+#discover .lab .rail b{position:absolute;inset:0 auto 0 93.3333%;width:1px;background:white}
+#discover .lab .rail:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(100% / 105 - 1px),#0045a3 0 calc(100% / 105))}
+#discover .lab .rail b{z-index:1;top:-5px;bottom:-5px;width:2px}
+#discover .lab .comparison p{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#discover .lab .comparison p span{color:#a5f3ff}
+#discover .lab .scale{display:flex;justify-content:space-between;font-size:13px;margin:-10px 0 22px}
+#discover .lab .choices{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+#discover .lab .choices button{font-size:14px;font-weight:700;border:1px solid #ffffff80;padding:10px 14px;transition:background .2s}
+#discover .lab .choices button:hover{background:#ffffff26}
+#discover .lab .choices button[aria-pressed=true]{background:#a5f3ff;color:#06263e}
+#discover .lab .instrument{min-width:0}
+@media(max-width:760px){#discover .lab h2{font-size:clamp(36px,9vw,64px)}#discover .lab .reading{font-size:17vw}#discover .lab .choices button{padding:10px 8px}}
 </style>
 <noscript><style>#discover .ya-person{aspect-ratio:auto;overflow:visible}#discover .ya-person>div,#discover .ya-person .ya-face{position:static;padding:16px;height:auto}#discover .ya-person .ya-face{aspect-ratio:1}#discover .controls,#discover .instrument input{display:none}</style></noscript>
 <main id="main-content"><div id="discover">
@@ -289,17 +308,26 @@ require __DIR__.'/includes/navigation.php';
 </section>
 <section id="technology-innovation" class="lab pair inset space">
 <div><p class="kicker">Technology &amp; Innovation</p>
-<h2>Every tonne<br>counts.</h2>
-<p class="body">How much could a small difference in fuel quantity be worth? Move the scale to compare a measured delivery with a 1,000-tonne order at US$600 per tonne.</p>
-<a class="jump" href="service.php?service=bunker-survey#service-overview">Open the full calculator <span aria-hidden="true">↗</span></a></div>
+<h2>Would you spot<br><span id="gap">a 2% gap?</span></h2>
+<p class="body">You ordered 1,000 tonnes of fuel. The delivery note says you received it all. What do the tank readings show?</p>
+<div class="comparison">
+<p><span id="received">980 MT measured</span><b>1,000 MT ordered</b></p>
+<div class="rail" aria-hidden="true"><i id="level"></i><b></b></div>
+</div>
+<p class="body">YMR surveyors compare onboard measurements with delivery records so your team knows what to question before signing off.</p>
+<a class="jump" href="service.php?service=bunker-survey#service-overview">Explore bunker surveys <span aria-hidden="true">↗</span></a></div>
 <div class="instrument">
 <label for="delivery">Measured delivery <b id="tonnes">980 MT</b></label>
 <input type="range" min="950" max="1050" value="980" id="delivery" aria-valuetext="980 metric tonnes">
-<div aria-live="polite" aria-atomic="true"><p id="difference">20 MT below order</p>
-<output class="reading" for="delivery" aria-label="Value of difference in US dollars">$12,000</output></div>
-<small>Illustrative value in US dollars. A quantity difference alone does not establish a loss.</small></div>
-</section>
-</div></main>
+<div class="scale" aria-hidden="true"><span>950 MT</span><span>1,000 MT</span><span>1,050 MT</span></div>
+<div class="choices" role="group" aria-label="Try a delivery scenario">
+<button type="button" data-mt="990">1% short</button>
+<button type="button" data-mt="980" aria-pressed="true">2% short</button>
+<button type="button" data-mt="1000">Exact match</button></div>
+<div aria-live="polite" aria-atomic="true"><p id="difference">2% below the ordered quantity</p>
+<output class="reading" for="delivery" aria-label="Quantity difference in metric tonnes">20 MT</output></div>
+<small>Move the slider to compare deliveries. MT stands for metric tonnes.</small></div>
+</section></div></main>
 <script>
 (() => {
  const page=document.getElementById('discover');
@@ -422,13 +450,20 @@ require __DIR__.'/includes/navigation.php';
    scenes.forEach((img,j)=>img.style.opacity=Number(i===j));
  }));
  const slider=page.querySelector('#delivery');
+ const presets=page.querySelectorAll('#technology-innovation [data-mt]');
  function calculate(){
-   const q=Number(slider.value), d=q-1000;
-   page.querySelector('#tonnes').textContent=q.toLocaleString('en-US')+' MT';
+   const q=Number(slider.value), d=q-1000, pct=Math.abs(d)/10;
+   const mt=q.toLocaleString('en-US')+' MT';
+   page.querySelector('#tonnes').textContent=mt;
+   page.querySelector('#received').textContent=mt+' measured';
+   page.querySelector('#level').style.width=(100*q/1050)+'%';
+   page.querySelector('#gap').textContent=d===0?'a match?':'a '+pct+'% gap?';
    slider.setAttribute('aria-valuetext',q+' metric tonnes');
-   page.querySelector('#difference').textContent=d===0?'Order matched':Math.abs(d)+' MT '+(d>0?'above':'below')+' order';
-   page.querySelector('output').value='$'+(Math.abs(d)*600).toLocaleString('en-US');
+   page.querySelector('#difference').textContent=d===0?'Order matched':pct+'% '+(d>0?'above':'below')+' the ordered quantity';
+   page.querySelector('#technology-innovation output').value=Math.abs(d)+' MT';
+   presets.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.mt)===q)));
  }
+ presets.forEach(b=>b.addEventListener('click',()=>{slider.value=b.dataset.mt;calculate()}));
  slider.addEventListener('input',calculate);calculate();
  if('IntersectionObserver' in window&&!motion.matches){
    const enter=new IntersectionObserver(entries=>entries.forEach(item=>{

@@ -15,7 +15,6 @@ $navGlobalPages = [
     'global-presence.php' => 'Global Coverage Map',
     'port-directory.php' => 'Port & Service Directory',
     'commercial-offerings.php' => 'Commercial Offerings',
-    'surveyor-network.php' => 'Global Surveyor Network',
 ];
 $navGlobalLinks = [];
 $navCurrentGlobalPage = null;

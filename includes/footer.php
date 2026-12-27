@@ -14,7 +14,7 @@ $footerLink = static fn(string $path): string => htmlspecialchars($footerBase . 
         <span class="ymr-port-compass__needle" aria-hidden="true"></span>
         <span class="ymr-port-compass__center" aria-hidden="true">YMR</span>
         <a class="ymr-port-compass__point ymr-port-compass__point--n" href="<?= $footerLink('about.php') ?>" data-angle="0"><span class="ymr-port-compass__dir">N</span><span>ABOUT</span></a>
-        <a class="ymr-port-compass__point ymr-port-compass__point--e" href="<?= $footerLink('services.php') ?>" data-angle="90"><span class="ymr-port-compass__dir">E</span><span>SERVICES</span></a>
+        <a class="ymr-port-compass__point ymr-port-compass__point--e" href="<?= $footerLink('service.php') ?>" data-angle="90"><span class="ymr-port-compass__dir">E</span><span>SERVICES</span></a>
         <a class="ymr-port-compass__point ymr-port-compass__point--s" href="<?= $footerLink('contact.php') ?>" data-angle="180"><span class="ymr-port-compass__dir">S</span><span>CONTACT</span></a>
         <a class="ymr-port-compass__point ymr-port-compass__point--w" href="<?= $footerLink('global-presence.php') ?>" data-angle="270"><span class="ymr-port-compass__dir">W</span><span>GLOBAL</span></a>
       </div>
