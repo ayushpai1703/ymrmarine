@@ -9,17 +9,17 @@ $services = [
 ];
 require __DIR__.'/includes/header.php';
 require __DIR__.'/includes/navigation.php';
-$portFile = __DIR__.'/config/coverage-ports.json';
-$portRows = is_readable($portFile) ? json_decode(file_get_contents($portFile), true) : [];
-if (!is_array($portRows)) $portRows = [];
-$profileFile = __DIR__.'/config/port-profiles.json';
-$profiles = is_readable($profileFile) ? json_decode(file_get_contents($profileFile), true) : [];
-if (!is_array($profiles)) $profiles = [];
+$portRows=$profiles=[];
+$directoryUnavailable=false;
 require __DIR__ . '/includes/service-ports.php';
 ?>
 <link rel="stylesheet" href="assets/coverage/coverage.css">
 <link rel="stylesheet" href="assets/port-directory/directory.css">
 <main id="main-content">
+<?php if ($directoryUnavailable): ?>
+<section style="padding:8vw;background:#071e31;color:white"><h1>Global Presence</h1>
+<p role="status">The port directory is temporarily unavailable. Please try again later or <a style="color:#70e6ff" href="contact.php">contact operations</a>.</p></section>
+<?php else: ?>
 <section id="coverage-map" aria-labelledby="yc-heading">
   <div class="yc-hero">
     <div class="yc-stage">
@@ -97,7 +97,6 @@ require __DIR__ . '/includes/service-ports.php';
             <p id="pd-kind"></p>
             <div class="pd-coords"><span aria-hidden="true">⌖</span><p id="pd-location"></p></div>
           </div>
-          <small class="pd-photo-note">Illustrative harbour image</small>
         </header>
         <div class="pd-facts">
           <div class="pd-fact-copy"><span class="pd-label">PORT AUTHORITY / OPERATOR</span><strong id="pd-authority"></strong><p id="pd-description"></p><a id="pd-source" href="#" target="_blank" rel="noopener noreferrer" hidden>Official port information ↗</a></div>
@@ -113,10 +112,11 @@ require __DIR__ . '/includes/service-ports.php';
     <div class="pd-notes"><p>Reference locations · NGA World Port Index. Cargo categories come from selected public port sources, and may be incomplete. Confirm vessel and terminal requirements with Operations.</p><p>Survey enquiries open an email draft.</p></div>
   </section>
 </section>
-</main>
 <script id="yc-ports" type="application/json"><?= json_encode($portRows, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
 <script id="pd-profile-data" type="application/json"><?= json_encode($profiles, JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT) ?></script>
 <script defer src="assets/coverage/globe-land.js"></script>
 <script defer src="assets/coverage/coverage.js"></script>
-<script defer src="assets/port-directory/directory.js"></script>
+<script defer src="assets/port-directory/directory.js?v=ports3"></script>
+<?php endif ?>
+</main>
 <?php require __DIR__.'/includes/footer.php'; ?>

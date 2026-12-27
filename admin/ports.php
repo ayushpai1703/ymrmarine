@@ -1,6 +1,53 @@
 <?php
 require_once __DIR__.'/includes/admin_header.php';
 $db=getDB();
+if (isset($_GET['remove'])) {
+    $removeId=filter_var($_GET['remove'], FILTER_VALIDATE_INT, ['options'=>['min_range'=>1]]);
+    $lookup=$db->prepare('SELECT id,port_key,port_name,country,updated_at FROM cms_service_ports WHERE id=?');
+    $lookup->execute([$removeId ?: 0]);
+    $target=$lookup->fetch(PDO::FETCH_ASSOC);
+    $version=$target ? hash('sha256',serialize($target)) : '';
+    $problem='';
+    if ($_SERVER['REQUEST_METHOD']==='POST') {
+        csrf_require();
+        if (!$target || ($_POST['confirm_delete']??'')!=='yes' || ($_POST['version']??'')!==$version) {
+            $problem='This entry is unavailable or has changed. Return to the directory and check the port.';
+        } else {
+            try {
+                $delete=$db->prepare('DELETE FROM cms_service_ports WHERE id=? AND port_key=? AND updated_at=?');
+                $delete->execute([$removeId,$target['port_key'],$target['updated_at']]);
+                if ($delete->rowCount()===1) {
+                    flash('success','Port deleted from the directory.');
+                    redirect('ports.php#directory');
+                    exit;
+                }
+                $problem='The entry changed. Refresh the directory and try again.';
+            } catch (Throwable $ex) {
+                error_log('Port deletion failed: '.$ex->getCode());
+                $problem='Could not delete this port. Check the directory before retrying.';
+            }
+        }
+    }
+    ?>
+    <div class="card">
+    <?php if (!$target || $problem): ?>
+        <p role="alert"><?= e($problem ?: 'This port is no longer available.') ?></p>
+        <a href="ports.php#directory">Return to directory</a>
+    <?php else: ?>
+        <h2>Delete <?= e($target['port_name']) ?>, <?= e($target['country']) ?>?</h2>
+        <p>This permanently removes this port from the CMS directory. To hide it temporarily, edit the port and uncheck Active.</p>
+        <form method="post" action="ports.php?remove=<?= $removeId ?>">
+            <?= csrf_field() ?>
+            <input type="hidden" name="version" value="<?= e($version) ?>">
+            <a class="btn btn-secondary" href="ports.php#directory">Cancel</a>
+            <button type="submit" name="confirm_delete" value="yes" class="btn" style="background:#ac2030;color:white">Delete permanently</button>
+        </form>
+    <?php endif ?>
+    </div>
+    <?php
+    require __DIR__.'/includes/admin_footer.php';
+    return;
+}
 $regions=['South Asia','East & Southeast Asia','Middle East','Africa','Oceania','North America','South & Central America','Europe'];
 $fields=['port_name'=>'Port name','country'=>'Country','region'=>'Region','latitude'=>'Latitude (−90 to 90)','longitude'=>'Longitude (−180 to 180)',
  'coordinate_url'=>'Coordinate source URL','authority'=>'Port authority or operator','port_type'=>'Port type','description'=>'Port description',
@@ -95,13 +142,16 @@ $all=$db->query('SELECT id,port_name,country,region,latitude,longitude,is_active
 <p>Keep “WPI cargo facilities” for facility evidence. Use “Published port information” for documented cargo handled.</p>
 <label><input type="checkbox" name="is_active" <?= $v['is_active']?'checked':'' ?>> Active</label>
 <button class="btn" type="submit">Save port</button> <a href="ports.php">Cancel</a>
-</form></div>
-<div class="card" id="directory"><div class="card-title">Service ports (<?= count($all) ?>)</div>
+</form>
+<?php if ($id): ?><p><a style="color:#a11c2a" href="ports.php?remove=<?= $id ?>">Delete port</a></p><?php endif ?>
+</div>
+<div class="card" id="directory"><div class="card-title">Service ports (<?= count($all) ?>) · <?= array_sum(array_column($all,"is_active")) ?> active</div>
 <div class="table-wrap"><table><thead><tr><th>Port</th><th>Country</th><th>Region</th><th>Coordinates</th><th>Status</th><th></th></tr></thead><tbody>
 <?php foreach ($all as $r): ?>
 <tr><td><?= e($r['port_name']) ?></td><td><?= e($r['country']) ?></td><td><?= e($r['region']) ?></td>
 <td><?= $r['latitude']===null?'Pending':e($r['latitude'].', '.$r['longitude']) ?></td>
-<td><?= $r['is_active']?'Active':'Hidden' ?></td><td><a class="btn btn-sm-action btn-secondary" href="?edit=<?= (int)$r['id'] ?>">Edit</a></td></tr>
+<td><?= $r['is_active']?'Active':'Hidden' ?></td><td><a class="btn btn-sm-action btn-secondary" href="?edit=<?= (int)$r['id'] ?>">Edit</a>
+<a class="btn btn-sm-action" style="color:#a11c2a;background:#ffeded" href="ports.php?remove=<?= (int)$r['id'] ?>" aria-label="Delete <?= e($r['port_name']) ?>">Delete</a></td></tr>
 <?php endforeach ?>
 </tbody></table></div></div>
 <?php require __DIR__.'/includes/admin_footer.php'; ?>
