@@ -48,7 +48,8 @@ if (isset($_GET['remove'])) {
     require __DIR__.'/includes/admin_footer.php';
     return;
 }
-$regions=['South Asia','East & Southeast Asia','Middle East','Africa','Oceania','North America','South & Central America','Europe'];
+require_once __DIR__.'/../includes/port-regions.php';
+$regions=YMR_PORT_REGIONS;
 $fields=['port_name'=>'Port name','country'=>'Country','region'=>'Region','latitude'=>'Latitude (−90 to 90)','longitude'=>'Longitude (−180 to 180)',
  'coordinate_url'=>'Coordinate source URL','authority'=>'Port authority or operator','port_type'=>'Port type','description'=>'Port description',
  'info_url'=>'Port information source URL','cargo'=>'Cargo types, separated by commas','cargo_url'=>'Cargo source URL',
@@ -63,6 +64,8 @@ if ($id) {
     if (!$old) { echo '<p>Port unavailable. <a href="ports.php">Return to directory</a></p>'; require __DIR__.'/includes/admin_footer.php'; return; }
 }
 $v=$old ?: ['is_active'=>1,'sort_order'=>0,'cargo_basis'=>'Published port information'];
+$v['region']=ymrPortRegion($v['region']??'');
+$photoName=json_decode($old['profile_extra']??'{}',true)['directoryPhoto']??'';
 $v['cargo']=implode(', ',json_decode($old['cargo']??'[]',true));
 $error='';
 if ($_SERVER['REQUEST_METHOD']==='POST') {
@@ -71,6 +74,8 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
         $v=[];
         foreach ($fields as $key=>$label) $v[$key]=trim((string)($_POST[$key]??''));
         $v['is_active']=isset($_POST['is_active'])?1:0;
+        $v['region']=ymrPortRegion($v['region']);
+        $photoName=trim((string)($_POST['directory_photo']??$photoName));
         $a=$v;
         if ($a['port_name']==='' || $a['country']==='' || !in_array($a['region'],$regions,true))
             throw new InvalidArgumentException('Enter a port, country and supported region.');
@@ -100,6 +105,9 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
             if (json_decode($a['cargo'],true)!==json_decode($old['cargo'],true) || $a['cargo_url']!==($old['cargo_url']??'') || $a['cargo_basis']!==($old['cargo_basis']??'')) unset($f['cargoReviewed']);
         }
         $a['location_extra']=json_encode((object)$loc,JSON_THROW_ON_ERROR);
+        if ($photoName==='') unset($f['directoryPhoto']);
+        elseif (ymrPortPhoto($photoName)!==null || $photoName===($f['directoryPhoto']??'')) $f['directoryPhoto']=$photoName;
+        else throw new InvalidArgumentException('Use an existing JPG, PNG or WebP filename in assets/port-directory/open-photos/ with letters, numbers, dashes or underscores.');
         $a['profile_extra']=json_encode((object)$f,JSON_THROW_ON_ERROR);
         if (!$id) $a['port_key']='cms-'.bin2hex(random_bytes(12));
         $set=implode(',',array_map(static fn($k)=>$k.'=?',array_keys($a)));
@@ -138,6 +146,11 @@ $all=$db->query('SELECT id,port_name,country,region,latitude,longitude,is_active
 </div>
 <?php endforeach ?>
 </div>
+<div class="form-group">
+<label for="directory-photo">Port photo filename (optional)</label>
+<input id="directory-photo" name="directory_photo" maxlength="116" value="<?= e($photoName) ?>" placeholder="valparaiso.jpg">
+<small>Place your own photo in assets/port-directory/open-photos/ before saving. Leave blank for an automatic background.</small>
+</div>
 <datalist id="countries"><?php foreach (array_unique(array_column($all,'country')) as $c): ?><option value="<?= e($c) ?>"></option><?php endforeach ?></datalist>
 <p>Keep “WPI cargo facilities” for facility evidence. Use “Published port information” for documented cargo handled.</p>
 <label><input type="checkbox" name="is_active" <?= $v['is_active']?'checked':'' ?>> Active</label>
@@ -148,7 +161,7 @@ $all=$db->query('SELECT id,port_name,country,region,latitude,longitude,is_active
 <div class="card" id="directory"><div class="card-title">Service ports (<?= count($all) ?>) · <?= array_sum(array_column($all,"is_active")) ?> active</div>
 <div class="table-wrap"><table><thead><tr><th>Port</th><th>Country</th><th>Region</th><th>Coordinates</th><th>Status</th><th></th></tr></thead><tbody>
 <?php foreach ($all as $r): ?>
-<tr><td><?= e($r['port_name']) ?></td><td><?= e($r['country']) ?></td><td><?= e($r['region']) ?></td>
+<tr><td><?= e($r['port_name']) ?></td><td><?= e($r['country']) ?></td><td><?= e(ymrPortRegion($r['region'])) ?></td>
 <td><?= $r['latitude']===null?'Pending':e($r['latitude'].', '.$r['longitude']) ?></td>
 <td><?= $r['is_active']?'Active':'Hidden' ?></td><td><a class="btn btn-sm-action btn-secondary" href="?edit=<?= (int)$r['id'] ?>">Edit</a>
 <a class="btn btn-sm-action" style="color:#a11c2a;background:#ffeded" href="ports.php?remove=<?= (int)$r['id'] ?>" aria-label="Delete <?= e($r['port_name']) ?>">Delete</a></td></tr>

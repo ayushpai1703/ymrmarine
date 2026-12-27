@@ -23,31 +23,42 @@
  #ymr-directory .pd-cargo-evidence a{color:#087994;text-decoration:underline;text-underline-offset:3px}
  `;
  document.head.append(style);
- const photoIndex=new Map(Object.entries({"Sri Lanka": "sri-lanka.jpg", "Italy": "italy.jpg", "Canada": "canada.jpg", "Kenya": "kenya.jpg"}));
+ const portOrder=(a,b)=>a.country===b.country?(a.country==='India'?ports.indexOf(a)-ports.indexOf(b):a.port.localeCompare(b.port)):a.country==='India'?-1:b.country==='India'?1:a.country.localeCompare(b.country);
+ const backgrounds=['kenya.jpg','canada.jpg','sri-lanka.jpg','italy.jpg'];
+ const sequence=new Map([...ports].sort(portOrder).map((p,i)=>[p,i]));
  const photoBase=new URL('open-photos/',document.currentScript?.src||new URL('assets/port-directory/directory.js',document.baseURI));
  const photoHeader=root.querySelector('.pd-port-header');
- let photoCountry=null, photoToken=0;
+ let lastPort=null, token=0, lastFile='';
  function link(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
- function showPhoto(country){
-   if(!photoHeader||photoCountry===country)return;
-   photoCountry=country;
-   const token=++photoToken;
-   const local=photoIndex.has(country);
-   const fallback=()=>{photoHeader.style.backgroundImage='linear-gradient(112deg,#061b30,#0d5271)';};
-   fallback();
-   if(!country)return;
-   const url=new URL(photoIndex.get(country)||'sri-lanka.jpg',photoBase).href;
-   const img=new Image();
-   img.onload=()=>{
-     if(token!==photoToken)return;
-     const shade=local?'linear-gradient(90deg,rgba(7,28,46,.98),rgba(7,28,46,.85) 32%,rgba(7,28,46,.18))':'linear-gradient(95deg,#061d32 0%,rgba(7,36,59,.91) 36%,rgba(4,74,105,.55))';
-     photoHeader.style.backgroundImage=shade+', url("'+url+'")';
-     photoHeader.style.backgroundSize=local?'cover':'cover, 230% auto';
-     photoHeader.style.backgroundPosition=local?'center':'center, 0% 55%';
-     photoHeader.style.backgroundRepeat='no-repeat';
-   };
-   img.onerror=()=>{if(token===photoToken)fallback();};
-   img.src=url;
+ function showPhoto(p){
+   if(!photoHeader||lastPort===p)return;
+   lastPort=p;
+   const request=++token;
+   photoHeader.style.backgroundImage='linear-gradient(112deg,#061b30,#0d5271)';
+   if(!p)return;
+   const index=sequence.get(p)||0;
+   const choices=backgrounds.map((_,n)=>backgrounds[(index+n)%backgrounds.length]);
+   if(choices[0]===lastFile)choices.push(choices.shift());
+   if(p.portPhoto)choices.unshift(p.portPhoto);
+   function load(){
+     if(request!==token||!choices.length)return;
+     const file=choices.shift(), custom=file===p.portPhoto;
+     const url=new URL(file,photoBase).href;
+     const img=new Image();
+     img.onerror=load;
+     img.onload=()=>{
+       if(request!==token)return;
+       lastFile=file;
+       const tint=custom?'rgba(7,28,46,.15)':'rgba(5,52,77,.35)';
+       photoHeader.style.backgroundImage='linear-gradient(90deg,#071c2e 0%,rgba(7,28,46,.88) 30%,'+tint+' 100%),url("'+url+'")';
+       photoHeader.style.backgroundSize=custom?'cover':'cover, 158% auto';
+       photoHeader.style.backgroundPosition=custom?'center':'center, '+(index*37%101)+'% 64%';
+       photoHeader.style.backgroundRepeat='no-repeat';
+       photoHeader.style.backgroundColor='#092d45';
+     };
+     img.src=url;
+   }
+   load();
  }
  const manifest=root.querySelector('.pd-cargo-manifest');
  const cargoHeading=manifest?.querySelector('.pd-label');
@@ -94,13 +105,8 @@
   }
   ground();return tile;
  }
- const cargo=[...new Set(ports.flatMap(p=>facts(p).cargo||[]))].sort();
- cargo.forEach(c=> $('cargo').add(new Option(c,c)));
- const countryFilter=el('select');countryFilter.id='pd-country-filter';countryFilter.setAttribute('aria-label','Filter by country');
- countryFilter.add(new Option('All countries',''));
+ const countryFilter=$('country-filter');
  [...new Set(ports.map(p=>p.country))].sort().forEach(c=>countryFilter.add(new Option(c,c)));
- const countryLabel=el('label',undefined,'pd-cargo-label');countryLabel.append(el('span','Country'),countryFilter);
- const cargoLabel=$('cargo').closest('label');cargoLabel.before(countryLabel);
  const params=new URLSearchParams(location.search);
  let scope='all', globeRegion='', page=1, selected=ports.find(p=>portKey(p)===params.get('port'))||ports.find(p=>Number(p.wpi)===48845)||ports[0], filtered=[], perPage=5;
  function contactLink(p,topic,label='Contact our operations team ↗'){
@@ -111,7 +117,7 @@
  }
  function detail(){
   const p=selected,f=facts(p);
-  showPhoto(p?.country||'');
+  showPhoto(p);
   $('country').textContent=p?p.country+' / '+p.region:'PORT INFORMATION';
   $('name').textContent=p?.port||'No port selected';
   $('location').textContent=mapped(p)?Math.abs(p.lat).toFixed(2)+'° '+(p.lat>=0?'N':'S')+'  ·  '+Math.abs(p.lng).toFixed(2)+'° '+(p.lng>=0?'E':'W')+(p.coordinateStatus==='online-reference'?' · Approx. reference':p.wpiName&&norm(p.wpiName)!==norm(p.port)?' · WPI: '+p.wpiName:''):(p?'Contact us for precise location details':'');
@@ -146,11 +152,11 @@
   $('enquire').href='mailto:ops@ymrmarine.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
  }
  function update({preservePage=false}={}){
-  const q=norm($('search').value),c=$('cargo').value, country=countryFilter.value;
+  const q=norm($('search').value), country=countryFilter.value;
   filtered=ports.filter(p=>{
     const kw=tokens(p);
-    return (!country||p.country===country)&&(!globeRegion||p.region===globeRegion)&&(scope==='all'||(scope==='india'?p.country==='India':p.country!=='India'))&&(!c||(facts(p).cargo||[]).includes(c))&&(!q||q.split(' ').every(t=>kw.includes(t)));
-  }).sort((a,b)=>a.country===b.country?(a.country==='India'?ports.indexOf(a)-ports.indexOf(b):a.port.localeCompare(b.port)):a.country==='India'?-1:b.country==='India'?1:a.country.localeCompare(b.country));
+    return (!country||p.country===country)&&(!globeRegion||p.region===globeRegion)&&(scope==='all'||(scope==='india'?p.country==='India':p.country!=='India'))&&(!q||q.split(' ').every(t=>kw.includes(t)));
+  }).sort(portOrder);
   if(!filtered.includes(selected))selected=filtered[0]||null;
   if(!preservePage){page=selected?Math.floor(filtered.indexOf(selected)/perPage)+1:1;}
   draw();
@@ -175,24 +181,23 @@
  }
  root.querySelectorAll('[data-scope]').forEach(b=>b.onclick=()=>{scope=b.dataset.scope;countryFilter.value='';clearRegion();selected=null;update();});
  $('search').addEventListener('input',()=>{selected=null;update();});
- $('cargo').addEventListener('change',()=>{selected=null;update();});
  countryFilter.addEventListener('change',()=>{globeRegion='';scope='all';selected=null;update();document.dispatchEvent(new CustomEvent('ymr:directory-country',{detail:{country:countryFilter.value}}));});
  $('survey').addEventListener('change',mail);
- $('clear').onclick=()=>{scope='all';clearRegion();$('search').value='';$('cargo').value='';countryFilter.value='';selected=ports.find(p=>Number(p.wpi)===48845)||ports[0];update();};
+ $('clear').onclick=()=>{scope='all';clearRegion();$('search').value='';countryFilter.value='';selected=ports.find(p=>Number(p.wpi)===48845)||ports[0];update();};
  function clearRegion(){
    globeRegion='';
    document.dispatchEvent(new CustomEvent('ymr:directory-clear-region'));
  }
  $('region-clear').onclick=()=>{clearRegion();selected=null;update();};
  document.addEventListener('ymr:globe-region',e=>{
-   globeRegion=e.detail?.region||'';scope='all';$('search').value='';$('cargo').value='';countryFilter.value='';
+   globeRegion=e.detail?.region||'';scope='all';$('search').value='';countryFilter.value='';
    selected=null;update();
  });
  document.addEventListener('ymr:globe-port',e=>{
    const key=e.detail?.portId??e.detail?.wpi;
    const p=key==null?null:ports.find(p=>mapped(p)&&portKey(p)===String(key));
    if(!p)return;
-   globeRegion=p.region;scope='all';$('search').value='';$('cargo').value='';countryFilter.value='';selected=p;update();
+   globeRegion=p.region;scope='all';$('search').value='';countryFilter.value='';selected=p;update();
  });
  $('prev').onclick=()=>{page--;draw()};
  $('next').onclick=()=>{page++;draw()};
