@@ -1,27 +1,26 @@
-USE `ymr_marine`;
-
+-- Run once, on the selected website database. MySQL has no ADD COLUMN IF NOT EXISTS, so a second run stops with a duplicate column error.
 ALTER TABLE cms_articles
-    ADD COLUMN IF NOT EXISTS owner_id INT UNSIGNED NULL,
-    ADD COLUMN IF NOT EXISTS edit_version INT UNSIGNED NOT NULL DEFAULT 1,
-    ADD INDEX IF NOT EXISTS idx_cms_articles_owner (owner_id, status);
+    ADD COLUMN owner_id INT UNSIGNED NULL,
+    ADD COLUMN edit_version INT UNSIGNED NOT NULL DEFAULT 1,
+    ADD INDEX idx_cms_articles_owner (owner_id, status);
 
 ALTER TABLE cms_media
-    ADD COLUMN IF NOT EXISTS width INT UNSIGNED NULL,
-    ADD COLUMN IF NOT EXISTS height INT UNSIGNED NULL,
-    ADD COLUMN IF NOT EXISTS credit VARCHAR(255) NULL,
-    ADD COLUMN IF NOT EXISTS variants LONGTEXT NULL,
-    ADD COLUMN IF NOT EXISTS deleted_at DATETIME NULL;
+    ADD COLUMN width INT UNSIGNED NULL,
+    ADD COLUMN height INT UNSIGNED NULL,
+    ADD COLUMN credit VARCHAR(255) NULL,
+    ADD COLUMN variants LONGTEXT NULL,
+    ADD COLUMN deleted_at DATETIME NULL;
 
 ALTER TABLE cms_users
-    ADD COLUMN IF NOT EXISTS auth_version INT UNSIGNED NOT NULL DEFAULT 1,
-    ADD COLUMN IF NOT EXISTS reset_hash CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NULL,
-    ADD COLUMN IF NOT EXISTS reset_expires_at DATETIME NULL,
-    ADD UNIQUE INDEX IF NOT EXISTS uq_cms_users_reset_hash (reset_hash);
+    ADD COLUMN auth_version INT UNSIGNED NOT NULL DEFAULT 1,
+    ADD COLUMN reset_hash CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NULL,
+    ADD COLUMN reset_expires_at DATETIME NULL,
+    ADD UNIQUE INDEX uq_cms_users_reset_hash (reset_hash);
 
 ALTER TABLE cms_activity_logs
-    ADD COLUMN IF NOT EXISTS subject_type VARCHAR(24) NULL,
-    ADD COLUMN IF NOT EXISTS subject_id INT UNSIGNED NULL,
-    ADD INDEX IF NOT EXISTS idx_cms_activity_subject (subject_type, subject_id);
+    ADD COLUMN subject_type VARCHAR(24) NULL,
+    ADD COLUMN subject_id INT UNSIGNED NULL,
+    ADD INDEX idx_cms_activity_subject (subject_type, subject_id);
 
 CREATE TABLE IF NOT EXISTS cms_article_revisions (
     id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,

@@ -1,12 +1,12 @@
 <?php
 
-// Permit the staging service and keep the existing local test restrictions.
+// Permit the staging and production services and keep the existing local test restrictions.
 if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) {
     http_response_code(404);
     exit;
 }
 $ymrService = (string) getenv('K_SERVICE');
-if ($ymrService !== '' && $ymrService !== 'ymrmarine-staging') {
+if ($ymrService !== '' && !in_array($ymrService, ['ymrmarine-staging', 'ymrmarine'], true)) {
     http_response_code(403);
     exit;
 }

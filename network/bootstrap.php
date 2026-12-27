@@ -9,7 +9,7 @@ function accountMenu(array $user): void {
 <details class="member-menu"><summary><img src="<?= $sitePath ?>/network/photo.php" alt="" width="34" height="34"><span><?= sanitize($user['name']) ?></span> ▾</summary>
 <div class="member-links"><a href="<?= $sitePath ?>/network/profile.php">My details</a>
 <?php if ($user['role'] === 'Surveyor'): ?><a href="<?= $sitePath ?>/network/history.php">My bid history</a><?php endif; ?>
-<a href="<?= $sitePath ?>/ymr7.html#contact">Contact us</a>
+<a href="<?= $sitePath ?>/contact.php">Contact us</a>
 <form action="<?= $sitePath ?>/network/logout.php" method="post"><?=csrf_field()?><button>Sign out</button></form></div></details>
 <?php }
 function memberHeader(string $title): void {

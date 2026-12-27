@@ -1,4 +1,3 @@
-USE `ymr_marine`;
 
 CREATE TABLE IF NOT EXISTS cms_users (
     id INT UNSIGNED NOT NULL AUTO_INCREMENT,

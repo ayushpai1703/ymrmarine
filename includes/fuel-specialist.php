@@ -65,7 +65,7 @@ $grades = [
  <div class="ys-wrap yfs-scope-grid">
   <div><h2>What the survey covers.</h2><div class="yfs-scope-list"><?php foreach ($selected['scope'] as [$title,$copy]): ?><article><h3><?= $svcEscape($title) ?></h3><p><?= $svcEscape($copy) ?></p></article><?php endforeach; ?></div></div>
   <aside class="yfs-reports"><h3>Survey findings</h3><ul><?php foreach ($selected['deliverables'] as $item): ?><li><?= $svcEscape($item) ?></li><?php endforeach; ?></ul><h3>Who uses this service?</h3><ul><?php foreach ($selected['clients'] as $client): ?><li><?= $svcEscape($client) ?></li><?php endforeach; ?></ul>
-  <?php if ($isBqs): ?><a href="commercial-offerings.php">Explore published commercial offerings →</a><?php else: ?><a href="<?= $svcEscape($svcUrl('on-hire-survey')) ?>">Explore on-hire surveys →</a><?php endif; ?></aside>
+  <?php if ($isBqs && ymr_section_visible('commercial')): ?><a href="commercial-offerings.php">Explore published commercial offerings →</a><?php else: ?><a href="<?= $svcEscape($svcUrl('on-hire-survey')) ?>">Explore on-hire surveys →</a><?php endif; ?></aside>
  </div>
 </section>
 </div>
