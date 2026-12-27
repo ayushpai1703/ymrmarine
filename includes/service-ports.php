@@ -27,5 +27,7 @@ try {
         return [$rows,$facts];
     })();
 } catch (Throwable $ex) {
-    error_log('Port directory using static backup: '.$ex->getMessage());
+    $portRows=$profiles=[];
+    $directoryUnavailable=true;
+    error_log('Port directory unavailable: '.$ex->getMessage());
 }
