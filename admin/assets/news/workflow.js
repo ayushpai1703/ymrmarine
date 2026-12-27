@@ -42,7 +42,7 @@
         meter.value = 0;
         status.textContent = 'Uploading…';
         try {
-            const result = await upload(files, form.elements.csrf.value, form.action, value => { meter.value = value; });
+            const result = await upload(files, form.elements.csrf.value, 'media.php' + window.location.search, value => { meter.value = value; });
             status.textContent = result.message;
             if (result.ids.length) {
                 const resultLink = document.createElement('a');
