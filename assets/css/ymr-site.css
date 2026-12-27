@@ -100,3 +100,9 @@
     filter: none;
 }
 .ymr-port-footer .ymr-port-compass__needle::after { content: none; }
+
+/* Keep generated navigation symbols monochrome, including CSS arrows. */
+:where(a, button, [aria-hidden="true"], .yc-hint, .yc-region),
+body ::before, body ::after {
+    font-variant-emoji: text;
+}

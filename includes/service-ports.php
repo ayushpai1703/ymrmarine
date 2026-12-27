@@ -1,5 +1,5 @@
 <?php
-// Include after the existing JSON loaders, before counts and rendering.
+require_once __DIR__.'/port-regions.php';
 if (!isset($portRows,$profiles)) return;
 try {
     [$portRows,$profiles] = (static function (): array {
@@ -13,7 +13,8 @@ try {
             if (!isset($loc['wpi'])) $loc['id']=$r['port_key'];
             $loc['port']=$r['port_name'];
             $loc['country']=$r['country'];
-            $loc['region']=$r['region'];
+            $loc['region']=ymrPortRegion($r['region']);
+            $loc['portPhoto']=ymrPortPhoto($f['directoryPhoto']??'');
             foreach (['lat'=>'latitude','lng'=>'longitude'] as $k=>$col)
                 $loc[$k]=$r[$col]===null ? null : (float)$r[$col];
             if ($r['coordinate_url']) $loc['coordinateSourceUrl']=$r['coordinate_url'];
