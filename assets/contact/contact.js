@@ -77,3 +77,12 @@
     }
   });
 })();
+
+(() => {
+  const clock = document.getElementById('yc-time');
+  if (!clock) return;
+  const local = new Intl.DateTimeFormat('en-GB', { timeZone:'Asia/Kolkata', hour:'2-digit', minute:'2-digit', hourCycle:'h23' });
+  const tick = () => { clock.textContent = local.format(new Date()) + ' IST'; };
+  tick();
+  setInterval(tick, 15000);
+})();
