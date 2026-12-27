@@ -1,0 +1,26 @@
+.ymr-home-reviews #client-reviews{background:#fbfcfd;color:#092238;padding:clamp(46px,5vw,90px) 0;--ys-cyan:#008cac}
+.ymr-home-reviews .yr-layout{width:min(87.5%,1600px);margin:auto;display:grid;grid-template-columns:1fr 2fr;grid-template-rows:auto auto;align-items:center;row-gap:22px}
+.ymr-home-reviews #yr-title{font-size:clamp(36px,3vw,54px);line-height:1.06;letter-spacing:-.045em;max-width:10ch;margin:0;font-weight:700;align-self:end}
+.ymr-home-reviews #yr-title:before{content:"";display:block;background:var(--ys-cyan);height:3px;width:52px;margin-bottom:19px}
+.ymr-home-reviews .yr-track{grid-column:2;grid-row:1/3;min-width:0;border-left:1px solid #bfd2da;padding-left:clamp(32px,4vw,72px);overflow-wrap:anywhere}
+.ymr-home-reviews figure,.ymr-home-reviews blockquote{margin:0;padding:0;border:0}
+.ymr-home-reviews blockquote{font:400 clamp(24px,2vw,37px)/1.34 Georgia,serif;letter-spacing:-.015em}
+.ymr-home-reviews figcaption{display:flex;gap:22px;align-items:center;margin-top:28px;color:#405a69;font-size:15px;line-height:1.55}
+.ymr-home-reviews figcaption svg{flex:none}
+.ymr-home-reviews figcaption strong{display:block;font-size:16px;color:#092238}
+.ymr-home-reviews .yr-controls{display:flex;gap:12px;align-self:start}
+.ymr-home-reviews .yr-controls[hidden],.ymr-home-reviews figure[aria-hidden="true"]{display:none}
+.ymr-home-reviews .yr-controls button{background:transparent;border:0;border-bottom:1px solid #93bac7;color:inherit;font:32px/1 Arial,sans-serif;width:54px;height:46px;cursor:pointer}
+.ymr-home-reviews .yr-controls button:hover{color:#007997;border-color:currentColor}
+.ymr-home-reviews .yr-controls button:focus-visible{outline:2px solid #007997;outline-offset:3px}
+.ymr-home-reviews [data-ymr-reviews]:not([data-ready]) figure+figure{margin-top:32px}
+@media(prefers-reduced-motion:no-preference){
+ .ymr-home-reviews figure[aria-hidden="false"]{animation:ymrReviewIn .32s ease-out}
+ @keyframes ymrReviewIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+}
+@media(max-width:760px){
+ .ymr-home-reviews .yr-layout{grid-template-columns:100%;gap:26px}
+ .ymr-home-reviews #yr-title{max-width:none}
+ .ymr-home-reviews .yr-track{grid-column:1;grid-row:2;border:0;border-top:1px solid #bfd2da;padding:24px 0 0}
+ .ymr-home-reviews figcaption{gap:14px}
+}

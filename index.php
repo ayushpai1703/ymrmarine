@@ -11,11 +11,15 @@ $services = [
 require __DIR__ . '/includes/header.php';
 require __DIR__ . '/includes/navigation.php';
 ?>
+<link rel="stylesheet" href="assets/css/home-testimonials.css">
 <main id="main-content">
     <?php require __DIR__ . '/includes/news-hero.php'; ?>
     
     <?php require __DIR__ . '/includes/core-services.php'; ?>
     <?php require __DIR__ . '/includes/ymr-in-action.php'; ?>
+    <div class="ymr-home-reviews">
+        <?php require __DIR__ . '/includes/client-reviews.php'; ?>
+    </div>
 </main>
 <script defer src="<?= htmlspecialchars($baseUrl, ENT_QUOTES, 'UTF-8') ?>assets/js/news-hero.js"></script>
 <?php require __DIR__ . '/includes/footer.php'; ?>

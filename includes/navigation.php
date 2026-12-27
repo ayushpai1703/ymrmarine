@@ -69,14 +69,9 @@ $navMenus = [
         'Maritime Intelligence' => [['Regulatory Intelligence', $navRegulatoryPage], ['Maritime Industry News', $navIndustryNewsPage]],
     ],  
 ];
-?>
-<?php
-$ymrHomeLogin = $navCurrentScript !== false && $navCurrentScript === realpath(dirname(__DIR__) . '/index.php');
-if ($ymrHomeLogin):
-    $ymrLoginUrl = $ymrSite['employee_login_url'] !== '' ? $ymrSite['employee_login_url'] : $navBase . 'YSMS/';
+$ymrLoginUrl = $ymrSite['employee_login_url'] !== '' ? $ymrSite['employee_login_url'] : $navBase . 'YSMS/';
 ?>
 <link rel="stylesheet" href="<?= $navUrl('assets/css/home-login.css?v=3') ?>">
-<?php endif; ?>
 <header class="site-header">
     <div class="wrap nav-inner">
         <a class="brand" href="<?= $navUrl('index.php') ?>" aria-label="<?= e($ymrSite['site_name']) ?> homepage">
@@ -137,9 +132,7 @@ if ($ymrHomeLogin):
                 </div>
             <?php endforeach; ?>
             <a class="nav-contact" href="<?= $navUrl('contact.php') ?>">Contact Us</a>
-            <?php if ($ymrHomeLogin): ?>
             <a class="nav-contact ymr-home-login" href="<?= e($ymrLoginUrl) ?>" aria-label="Employee Login">Login</a>
-            <?php endif; ?>
         </nav>
     </div>
 </header>

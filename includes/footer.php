@@ -63,13 +63,7 @@ $footerLink = static fn(string $path): string => htmlspecialchars($footerBase . 
     </a>
 
 </div>
-      <?php if ($ymrSite['phone'] || $ymrSite['email'] || $ymrSite['address']): ?>
-      <address class="ymr-site-contact">
-        <?php if ($ymrSite['tel']): ?><a href="tel:<?= e($ymrSite['tel']) ?>"><?= e($ymrSite['phone']) ?></a><?php endif; ?>
-        <?php if ($ymrSite['email']): ?><a href="mailto:<?= e($ymrSite['email']) ?>"><?= e($ymrSite['email']) ?></a><?php endif; ?>
-        <?php if ($ymrSite['address']): ?><span><?= e($ymrSite['address']) ?></span><?php endif; ?>
-      </address>
-      <?php endif; ?>
+
     </div>
   </div>
   <div class="ymr-port-footer__bottom">
