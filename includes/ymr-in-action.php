@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/homepage-cms.php';
+require_once __DIR__ . '/site-visibility.php';
 $actionBase = isset($baseUrl) ? $baseUrl : './';
 $operations = hp_action_cards($actionBase);
 ?>
@@ -9,7 +10,7 @@ $operations = hp_action_cards($actionBase);
       <div><p class="ymr-action__eyebrow">BEYOND THE SURVEY</p><h2 id="ymr-action-heading">YMR <strong>IN ACTION.</strong></h2></div>
       <div class="ymr-action__intro">
         <p>Explore the work, people and technical expertise behind marine surveying and inspection.</p>
-        <a href="<?= nr_h($actionBase . 'newsroom.php#nr-stories') ?>">View all stories <span aria-hidden="true">↗</span></a>
+        <?php if (ymr_section_visible('news')): ?><a href="<?= nr_h($actionBase . 'newsroom.php#nr-stories') ?>">View all stories <span aria-hidden="true">↗</span></a><?php endif; ?>
       </div>
     </header>
     <?php if ($operations): $featured = $operations[0]; ?>

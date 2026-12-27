@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/includes/site-visibility.php';
+ymr_require_section('commercial');
 // The shared navigation reads these three core service entries.
 $baseUrl = './';
 $pageTitle = 'Commercial Offerings | YMR Marine Solutions LLP';

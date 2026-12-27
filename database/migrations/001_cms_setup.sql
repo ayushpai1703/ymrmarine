@@ -1,5 +1,4 @@
 -- Phase 1 for the existing local XAMPP website schema.
-USE `ymr_marine`;
 SET NAMES utf8mb4;
 
 CREATE TABLE IF NOT EXISTS cms_categories (

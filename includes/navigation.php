@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/ymr-site.php';
+require_once __DIR__ . '/site-visibility.php';
 $ymrSite = ymr_public_site();
 // Shared public navigation. Set $baseUrl on each page (e.g. './' or '../').
 $navBase = $baseUrl ?? './';
@@ -16,6 +17,7 @@ $navGlobalPages = [
     'port-directory.php' => 'Port & Service Directory',
     'commercial-offerings.php' => 'Commercial Offerings',
 ];
+if (!ymr_section_visible('commercial')) unset($navGlobalPages['commercial-offerings.php']);
 $navGlobalLinks = [];
 $navCurrentGlobalPage = null;
 $navCurrentScript = isset($_SERVER['SCRIPT_FILENAME']) ? realpath($_SERVER['SCRIPT_FILENAME']) : false;
@@ -69,7 +71,13 @@ $navMenus = [
         'Maritime Intelligence' => [['Regulatory Intelligence', $navRegulatoryPage], ['Maritime Industry News', $navIndustryNewsPage]],
     ],  
 ];
-$ymrLoginUrl = $ymrSite['employee_login_url'] !== '' ? $ymrSite['employee_login_url'] : $navBase . 'YSMS/';
+if (!ymr_section_visible('news')) {
+    unset($navMenus['News & Insights']);
+}
+
+$ymrLoginUrl = $ymrSite['employee_login_url'] !== ''
+    ? $ymrSite['employee_login_url']
+    : $navBase . 'YSMS/';
 ?>
 <link rel="stylesheet" href="<?= $navUrl('assets/css/home-login.css?v=3') ?>">
 <header class="site-header">

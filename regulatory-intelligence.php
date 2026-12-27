@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/includes/site-visibility.php';
+ymr_require_section('news');
 
 require_once __DIR__ . '/includes/regulatory-repository.php';
 
